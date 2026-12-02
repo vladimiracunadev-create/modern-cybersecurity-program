@@ -70,3 +70,7 @@ knowledge/cwe/original/*
 labs/llmjacking-defense/salida/
 labs/hardware-tamper-defense/salida/
 labs/ingenieria-inversa-triage/salida/
+
+# Volcado oficial cvelistV5 (se conserva solo en local, ver docs/casos-reales)
+knowledge/cve/original/*
+!knowledge/cve/original/.gitkeep

@@ -172,6 +172,10 @@ Practica en los laboratorios, que es donde se aprende de verdad:
   contenedor y CI/CD) y entregar el informe priorizado. Es la práctica de la Parte 11.
 - 🚩 [CTF de web](../ctf/README.md) para afilar bajo presión y sin pistas.
 
+### Casos reales de noviembre de 2026
+
+Clases [095](../classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md), [101](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md), [105](../classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md), [106](../classes/parte-4-seguridad-de-aplicaciones-web/106-deserializacion-insegura/README.md) y [108](../classes/parte-4-seguridad-de-aplicaciones-web/108-vulnerabilidades-en-carga-de-archivos/README.md); practica con el [laboratorio de noviembre de 2026](../labs/noviembre-2026-casos-reales/README.md) y revisa el [análisis técnico de los CVE del mes](../docs/casos-reales/2026-11/analisis-tecnico.md). Evidencia: una prueba que bloquea el caso hostil y otra que conserva el legítimo.
+
 ## 🎓 Certificaciones
 
 Las certis abren puertas en filtros de RR. HH., pero lo que te contrata (o te hace ganar un

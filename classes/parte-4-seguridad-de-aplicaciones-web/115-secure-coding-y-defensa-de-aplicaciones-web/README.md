@@ -116,6 +116,8 @@ Lo que importa para quien defiende una aplicación web:
 
 **Respuesta.** Revisar el código del proyecto y el historial de cambios y de accesos, rotar *tokens* y sesiones, exigir MFA en el gestor de etiquetas, y mantener un **inventario de guiones de terceros** con responsable y motivo. En páginas de pago o de acceso, la pregunta de revisión es sencilla: ¿hace falta este guion **aquí**? (Contexto y fuentes en el [informe](../../../docs/casos-reales/2026-11/README.md).)
 
+**Fichas técnicas completas:** [CVE-2026-132224](../../../docs/casos-reales/2026-11/cve/CVE-2026-132224.md).
+
 ## 📖 Definiciones y características
 
 - **Secure coding**: prácticas de programación que previenen vulnerabilidades. Característica: es más barato prevenir que parchear.

@@ -144,6 +144,10 @@ Refuerzo desde las Partes 6 y 9:
 - 🚩 [CTF de forense](../ctf/README.md) — los retos de **forense** son el entrenamiento más
   directo del rol: leer una imagen, tirar de un timeline, seguir el rastro y contar la historia.
 
+### Casos reales de noviembre de 2026
+
+Clases [216](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md) y [217](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/217-analisis-de-causa-raiz/README.md), con el postmortem de mittwald; [detecciones de noviembre en el laboratorio SOC](../labs/blue-team-soc/DETECCIONES-NOVIEMBRE-2026.md). Evidencia: cronología y causa raíz que separen lo documentado de lo que sigue en investigación.
+
 ## CaaS, evidencia y causa raíz
 
 En incidentes DDoS, DFIR preserva la línea temporal, consultas, cambios de mitigación y comunicaciones;

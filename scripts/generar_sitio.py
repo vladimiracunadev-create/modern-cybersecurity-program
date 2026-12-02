@@ -402,6 +402,13 @@ def main() -> int:
         escribir(rel, open(p, encoding="utf-8").read())
         generados += 1
 
+    # Informes de casos reales: las clases enlazan a ellos, así que sin estas
+    # páginas esos enlaces daban 404 en el sitio publicado.
+    for p in glob.glob(os.path.join(ROOT, "docs", "casos-reales", "**", "*.md"), recursive=True):
+        rel = os.path.relpath(p, ROOT).replace("\\", "/")
+        escribir(rel, open(p, encoding="utf-8").read())
+        generados += 1
+
     # Portada diseñada (NO se usa el README como landing: el markdown dentro de
     # <div align="center"> no se renderiza y se veía roto).
     escribir_landing(datos_partes())

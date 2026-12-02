@@ -115,11 +115,13 @@ Lo que enseña el aviso sobre la respuesta: **actualizar no borra los archivos y
 
 **Otras entradas a KEV del mes:**
 
-- `CVE-2026-133275` (Mitel MiCollab, componente AWV): subida **sin autenticar** por validación de tipo insuficiente (CWE-434).
-- `CVE-2026-111793` (Openwave Webtop Media Transcoder): las restricciones de tipo que define el administrador **no se aplican** en el servidor; un usuario autenticado que evite la interfaz de correo convierte documentos no previstos. CVSS 4,3 y aun así explotado: una restricción que solo vive en la interfaz no existe.
+- `CVE-2026-133275` (Mitel MiCollab, componente AWV): subida **sin autenticar** por validación de tipo insuficiente (CWE-434). Con CVSS de solo 5,3, Accenture informa de actividad de *web shell* en una víctima antes del aviso, órdenes a los 12 minutos del primer acceso y root en unos 30; el aviso de Mitel leído no menciona explotación.
+- `CVE-2026-111793` (Openwave Webtop Media Transcoder): las restricciones de tipo que define el administrador **no se aplican** en el servidor; un usuario autenticado que evite la interfaz de correo convierte documentos no previstos. CVSS 4,3 y aun así explotado: una restricción que solo vive en la interfaz no existe. Ojo con las versiones: el registro da como corregida la 1.1.22.0 y el aviso del fabricante, modificado el 30 de noviembre, exige la **1.1.30.0**.
 - `CVE-2026-125160` (TYPO3): los archivos de un formulario se guardan en una carpeta **imposible de adivinar**, pero si el guardado fallaba (por ejemplo, un nombre demasiado largo para el sistema de archivos) **el mensaje de error mostraba la ruta**. Con ella se calcula la URL pública del archivo y, si el formulario admite tipos que el navegador ejecuta, se llega a XSS.
 
 El caso de TYPO3 desmonta una confianza habitual: un nombre aleatorio es un secreto, y los secretos se filtran por errores, registros y cabeceras. No sustituye a validar el tipo ni a servir las cargas desde un origen sin ejecución (fuentes en el [informe](../../../docs/casos-reales/2026-11/README.md)).
+
+**Fichas técnicas completas:** [CVE-2026-111793](../../../docs/casos-reales/2026-11/cve/CVE-2026-111793.md) · [CVE-2026-125160](../../../docs/casos-reales/2026-11/cve/CVE-2026-125160.md) · [CVE-2026-133275](../../../docs/casos-reales/2026-11/cve/CVE-2026-133275.md).
 
 ## 📖 Definiciones y características
 

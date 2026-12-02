@@ -284,6 +284,10 @@ Clases concretas por las que empezar:
 - 🧪 [`cloud-security`](../labs/cloud-security/README.md) — hallazgos de IaC y de postura, la
   frontera con [Cloud Security](cloud-security.md).
 
+### Casos reales de noviembre de 2026
+
+Clases [246](../classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md), [367](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md) y [369](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md); [laboratorio de noviembre de 2026](../labs/noviembre-2026-casos-reales/README.md) y el [análisis técnico de los CVE del mes](../docs/casos-reales/2026-11/analisis-tecnico.md). Evidencia: triaje justificado de cinco CVE del mes con exposición propia.
+
 ## 🧩 Proyecto integrador
 
 **"De 20 000 a 12".** Partiendo de la salida cruda de varios escáneres sobre el repositorio

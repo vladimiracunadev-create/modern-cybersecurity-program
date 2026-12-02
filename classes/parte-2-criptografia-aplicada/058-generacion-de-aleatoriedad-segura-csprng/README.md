@@ -112,7 +112,7 @@ por pruebas estadísticas una salida de `random` de una de `secrets`, y aprender
 
 El 2026-11-30 CISA incorporó a KEV `CVE-2026-61500`, de **Rejetto HTTP File Server** (3.0.0 a 3.2.0, corregido en 3.2.1). El registro describe el fallo completo, y es casi un resumen de esta clase (datos del registro CVE, consultado el 2026-12-02; ver el [informe del mes](../../../docs/casos-reales/2026-11/README.md)):
 
-1. La clave que **firma** la cookie de sesión se derivaba de `Math.random()`, un generador no criptográfico.
+1. La clave que **firma** la cookie de sesión se derivaba de `Math.random()`, un generador no criptográfico, cuando no se había definido una propia (variable `COOKIE_SIGN_KEYS`, según Horizon3 y el commit de corrección). Se generaba de nuevo en cada arranque.
 2. Durante el inicio de sesión, el servidor entregaba a clientes **sin autenticar** salidas del mismo generador.
 3. Con unas pocas respuestas se puede reconstruir el estado del generador, recalcular la clave y fabricar una cookie de administrador válida.
 4. Esa cookie permite, además, ejecutar código en el servidor mediante la opción de configuración `server_code`.
@@ -124,6 +124,8 @@ Fíjate en lo que **no** falló: la cookie estaba firmada y la verificación de 
 **Demostración local.** En el [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md), `identidad.py` implementa `ServidorConPrngDebil`: publica 624 identificadores y firma sesiones con una clave sacada del mismo generador. `falsificar_firma` deshace la función de salida de MT19937, reconstruye el estado, avanza hasta el punto en que se creó la clave y firma como `admin`. `ServidorSeguro` cambia **una línea** (`secrets.token_bytes(32)`) y la misma falsificación deja de funcionar. El modelo usa el generador de Python, no el de JavaScript: el algoritmo concreto cambia, el principio no.
 
 **Qué hacer en un sistema real.** Actualizar a la versión corregida; **rotar la clave de firma** y cerrar las sesiones existentes (parchear no invalida una cookie ya falsificada); revisar la configuración en busca de `server_code` no reconocido; y, en tu código, buscar `Math.random`, `random.`, `rand()` o `srand(time` cerca de palabras como `token`, `secret`, `key`, `nonce` o `session`.
+
+**Fichas técnicas completas:** [CVE-2026-61500](../../../docs/casos-reales/2026-11/cve/CVE-2026-61500.md).
 
 ## 📖 Definiciones y características
 

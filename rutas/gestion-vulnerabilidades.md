@@ -156,6 +156,10 @@ Practica en los laboratorios, que es donde el ciclo se vuelve músculo:
   remediación con verificación y reversión, y la sección de **cobertura** del informe, que es
   lo que separa un reporte creíble de un volcado de escáner.
 
+### Casos reales de noviembre de 2026
+
+Clases [367](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md), [368](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md), [369](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md) y [370](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md); el [análisis técnico de los CVE del mes](../docs/casos-reales/2026-11/analisis-tecnico.md) y el [contraste con la lista oficial](../docs/casos-reales/2026-11/README.md). Evidencia: un informe de priorización que declare el campo de fecha y la fuente de cada dato.
+
 ## 🎓 Certificaciones
 
 Las certis abren filtros de RR. HH., pero lo que te contrata es demostrar que sostienes un

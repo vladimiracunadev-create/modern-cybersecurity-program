@@ -125,6 +125,8 @@ Cuatro entradas a KEV del mes comparten familia (CWE-502 o la afín CWE-470) y e
 
 **Regla operativa.** Autenticar no sirve si el analizador ya construyó objetos. En una revisión, localiza en qué línea se deserializa y en qué línea se autentica; si la primera va antes, el hallazgo es crítico con independencia de la autenticación. La defensa sigue siendo la de esta clase: formatos de datos sin tipos ejecutables y listas cerradas de clases (contexto en el [informe del mes](../../../docs/casos-reales/2026-11/README.md)).
 
+**Fichas técnicas completas:** [CVE-2026-115731](../../../docs/casos-reales/2026-11/cve/CVE-2026-115731.md) · [CVE-2026-129448](../../../docs/casos-reales/2026-11/cve/CVE-2026-129448.md) · [CVE-2026-131914](../../../docs/casos-reales/2026-11/cve/CVE-2026-131914.md) · [CVE-2026-90436](../../../docs/casos-reales/2026-11/cve/CVE-2026-90436.md).
+
 ## 📖 Definiciones y características
 
 - **Serialización**: convertir un objeto en bytes/texto para almacenarlo o transmitirlo. Característica: reversible mediante deserialización.

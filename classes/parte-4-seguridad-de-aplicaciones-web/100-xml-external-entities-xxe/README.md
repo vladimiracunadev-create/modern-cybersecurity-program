@@ -106,7 +106,7 @@ Un detalle que evita errores de clasificación: la expansión recursiva de entid
 <!-- noviembre-2026-100 -->
 ### Casos reales de noviembre de 2026: el valor por defecto y el XML que se concatena
 
-**Cisco BroadWorks, `CVE-2026-20320`.** El analizador de la interfaz de aprovisionamiento (OCI-P) resolvía **entidades externas por defecto**: un mensaje XML manipulado, **sin autenticar**, permitía leer archivos con los privilegios del usuario de BroadWorks. Es el XXE de manual. El registro se publicó el 2026-08-19 y entró a KEV el 2026-11-10: casi tres meses en los que existía la corrección y alguien seguía sin aplicarla.
+**Cisco BroadWorks, `CVE-2026-20320`.** El analizador de la interfaz de aprovisionamiento (OCI-P) resolvía **entidades externas por defecto**: un mensaje XML manipulado, **sin autenticar**, permitía leer archivos con los privilegios del usuario de BroadWorks. Es el XXE de manual; Cisco fija la primera versión corregida en RI.2026.07 y declara que no hay solución alternativa. El registro se publicó el 2026-08-19 y entró a KEV el 2026-11-10: casi tres meses en los que existía la corrección y alguien seguía sin aplicarla.
 
 **GeoServer, `CVE-2026-120705`.** Este es más instructivo porque combina dos errores. La consulta almacenada `GetFeatureById`, expuesta en la operación pública `GetFeature`, **insertaba el parámetro ID dentro de una plantilla XML sin escaparlo** y después analizaba el resultado sin el resolutor de entidades de GeoServer. Quien llamaba, sin autenticar, podía inyectar XML, incluido un `xi:include`. Está corregido en `gs-wfs-core` 2.27.7, 2.28.6 y 3.0.2 y en `gt-metadata` 33.7, 34.6 y 35.2 (en KEV desde el 2026-11-27, antes incluso de que el registro CVE figurara como publicado, el 2026-11-30).
 
@@ -117,6 +117,8 @@ Lo que añade a la defensa de esta clase:
 3. **La configuración segura se pierde en los caminos secundarios.** El producto tenía un resolutor controlado, pero este camino analizaba sin él. La prueba de regresión debe recorrer **cada punto donde se crea un analizador**, no solo el principal.
 
 El CWE que registra el CNA para GeoServer es el 91; la entrada KEV añade 611 (XXE) y 918 (SSRF), porque la inclusión también puede provocar peticiones salientes (véase la [clase 367](../../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md) sobre discrepancias entre fuentes, y el [informe del mes](../../../docs/casos-reales/2026-11/README.md)).
+
+**Fichas técnicas completas:** [CVE-2026-120705](../../../docs/casos-reales/2026-11/cve/CVE-2026-120705.md) · [CVE-2026-20320](../../../docs/casos-reales/2026-11/cve/CVE-2026-20320.md).
 
 ## 📖 Definiciones y características
 

@@ -20,6 +20,7 @@ import cadena_suministro as S  # noqa: E402
 import cve_inventario as C  # noqa: E402
 import identidad as D  # noqa: E402
 import interpretes as I  # noqa: E402
+import reales as R  # noqa: E402
 import triaje as T  # noqa: E402
 import verificacion as V  # noqa: E402
 
@@ -197,6 +198,45 @@ class Triaje(unittest.TestCase):
         interno = {f["cve"]: f for f in T.filas(expuesto=False)}
         self.assertNotEqual({c: f["plazo_bod"] for c, f in interno.items()},
                             {c: f["plazo_bod"] for c, f in self.filas.items()})
+
+
+class ComportamientoReal(unittest.TestCase):
+    def test_el_shell_sustituye_dentro_de_comillas_dobles(self):
+        salida = R.con_shell()
+        if salida is None:
+            self.skipTest("sin shell POSIX")
+        self.assertEqual(salida, "equipo-EJECUTADO")
+        self.assertIn("sustitucion", I.peligros_en_linea(f'printf %s "{R.DATO}"'))  # el modelo coincide
+
+    def test_sin_shell_el_dato_llega_literal(self):
+        self.assertEqual(R.sin_shell(), R.DATO)
+
+    def test_pth_ejecuta_al_registrar_la_carpeta(self):
+        self.assertEqual(R.pth_se_ejecuta(), "PTH-EJECUTADO")
+
+    def test_xinclude_no_necesita_doctype(self):
+        self.assertNotIn("DATO-INTERNO", R.xinclude(False))
+        self.assertIn("DATO-INTERNO", R.xinclude(True))
+
+
+class ContrasteDeFechas(unittest.TestCase):
+    def test_cruce_en_los_dos_sentidos(self):
+        filas = [{"cve": "CVE-2026-1000", "publicado": "2026-11-02", "estado_nvd": "Analyzed"},
+                 {"cve": "CVE-2026-1001", "publicado": "2026-11-01", "estado_nvd": "Received"},
+                 {"cve": "CVE-2026-1002", "publicado": "2026-11-03", "estado_nvd": "Rejected"}]
+        oficiales = [("CVE-2026-1000", "PUBLISHED", "2026-11-02"), ("CVE-2026-1001", "PUBLISHED", "2026-10-31"),
+                     ("CVE-2026-1003", "PUBLISHED", "2026-11-30"), ("CVE-2025-1", "PUBLISHED", "2025-01-01")]
+        resumen, difs = C.cruzar(filas, oficiales, "2026-11")
+        self.assertEqual((resumen["en_ambos"], resumen["mismo_dia"]), (1, 1))
+        self.assertEqual({d["cve"]: d["motivo"] for d in difs},
+                         {"CVE-2026-1001": "fecha-cna-fuera-del-mes", "CVE-2026-1003": "nvd-lo-fecha-fuera-del-mes"})
+
+    def test_resultado_guardado_es_coherente(self):
+        r = json.loads((DATOS / "contraste-cvelist.json").read_text(encoding="utf-8"))
+        solo_registro = r["por_motivo"].get("nvd-lo-fecha-fuera-del-mes", 0)
+        solo_nvd = r["por_motivo"].get("fecha-cna-fuera-del-mes", 0)
+        self.assertEqual(r["publicados_en_el_mes_segun_registro"], r["en_ambos"] + solo_registro)
+        self.assertEqual(r["publicados_en_el_mes_segun_nvd"], r["en_ambos"] + solo_nvd)
 
 
 class Trazabilidad(unittest.TestCase):

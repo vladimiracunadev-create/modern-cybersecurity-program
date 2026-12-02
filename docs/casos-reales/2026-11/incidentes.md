@@ -63,21 +63,24 @@
 - **Vector:** publicación de dos versiones maliciosas; el acceso inicial no está establecido.
 - **CVE asociados:** ninguno.
 - **Clases:** [246](../../../classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md), [242](../../../classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md), [295](../../../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
-- **Incertidumbre:** media: análisis de terceros; no se localizó el comunicado de Microsoft.
+- **Incertidumbre:** baja para el hecho (confirmado por Microsoft); alta para el vector de publicación.
 
 **Hechos documentados**
 
 - El 17 de noviembre se subieron 1.26.1 (20:35 UTC) y 1.26.2 (21:08 UTC); ambas quedaron en cuarentena en menos de una hora.
 - Un archivo .pth ejecutaba un recolector de credenciales en cada arranque de Python, sin necesidad de importar el paquete.
 - El código intentaba obtener tokens de identidad federada (GitHub Actions, Azure DevOps) y de identidad administrada.
+- Microsoft confirmó el 25 de noviembre que las versiones se subieron sin autorización y que el código malicioso no estaba en el repositorio.
 
 **No confirmado**
 
-- Cómo consiguió el atacante permiso de publicación.
+- Cómo consiguió el atacante permiso de publicación: ni Microsoft ni el aviso lo explican.
 - Si la exfiltración se completó o algún token se llegó a usar.
 
 **Fuentes**
 
+- <https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/>
+- <https://github.com/advisories/GHSA-764m-3ppc-5m73>
 - <https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised>
 - <https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer>
 

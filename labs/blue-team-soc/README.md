@@ -94,6 +94,10 @@ cerrado**. Ahí empieza otro oficio:
   del parcheo, SLA con tiempos registrados, cierre con evidencia y mejora preventiva. Es la práctica
   principal de la ruta [Analista SecOps](../../rutas/secops-analista.md).
 
+## 🗓️ Detecciones de noviembre de 2026
+
+[Siete reglas derivadas de incidentes reales](DETECCIONES-NOVIEMBRE-2026.md), medidas en Python y en Elasticsearch 8.15.3: shell lanzada por un servicio, barrido por webhooks, cambio y reversión en CI, recolector publicado, administración sin autenticación y cadena de frío.
+
 ## 🧯 Apagar y limpiar
 
 ```bash

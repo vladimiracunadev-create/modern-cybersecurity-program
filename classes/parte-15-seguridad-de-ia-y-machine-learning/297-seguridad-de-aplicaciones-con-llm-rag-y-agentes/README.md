@@ -72,11 +72,13 @@ Un agente es, además de una fuente de acciones, un **consumidor de inferencia c
 
 Tres componentes que sostienen aplicaciones con modelos entraron al catálogo de explotación conocida en noviembre:
 
-- **LiteLLM, `CVE-2026-40217`** (versiones hasta el 2026-04-08; en KEV desde el 18 de noviembre): ejecución remota de código mediante reescritura de *bytecode* en `/guardrails/test_custom_code`. La función estaba pensada para **probar un guardarraíl**. Ejecutar código aportado por el usuario dentro del proceso que tiene las claves de todos los proveedores convierte cualquier escape de la restricción en el control de la pasarela. Una caja de arena dentro del propio intérprete de Python no es una frontera de seguridad: la frontera es otro proceso, sin secretos y sin red. El registro se publicó en abril: siete meses entre corrección disponible y alta en KEV.
+- **LiteLLM, `CVE-2026-40217`** (versiones hasta el 2026-04-08; en KEV desde el 18 de noviembre): ejecución remota de código mediante reescritura de *bytecode* en `/guardrails/test_custom_code`. La función estaba pensada para **probar un guardarraíl**. Ejecutar código aportado por el usuario dentro del proceso que tiene las claves de todos los proveedores convierte cualquier escape de la restricción en el control de la pasarela. Una caja de arena dentro del propio intérprete de Python no es una frontera de seguridad: la frontera es otro proceso, sin secretos y sin red. El registro se publicó en abril: siete meses entre su publicación y el alta en KEV. El aviso del proyecto se contradice sobre la versión corregida (1.83.10 u 1.83.11); un tercero recomienda 1.83.14-stable o superior para cerrar además la escalada asociada. Mientras no actualices, bloquea la ruta de prueba y restringe el rol de administrador.
 - **GPUStack, `CVE-2026-102895`**: la confianza en el origen *loopback* daba administración sin autenticar a un gestor de clústeres de GPU, con secretos de nube dentro ([clase 101](../../parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md)).
 - **MONAI Label, `CVE-2026-133968`**: un *path traversal* de escritura en un servidor de anotación de imagen médica con modelos acaba en ejecución de código ([clase 105](../../parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md)).
 
 La lección de arquitectura es que estos productos **no son accesorios del modelo**: son servidores web con vulnerabilidades web clásicas y con un botín mayor. Requieren el inventario, el parcheo y la segmentación de cualquier sistema de producción. Para el caso del servidor MCP comprometido en un proveedor de alojamiento, ver la [clase 332](../../parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md).
+
+**Fichas técnicas completas:** [CVE-2026-40217](../../../docs/casos-reales/2026-11/cve/CVE-2026-40217.md).
 
 ## 📔 Glosario operativo
 

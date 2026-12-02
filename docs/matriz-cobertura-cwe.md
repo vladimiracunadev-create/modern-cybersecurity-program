@@ -124,52 +124,53 @@ Aparecen como **mencionados** (no se afirma que se enseñen). Si alguno debe cub
 | CWE-15 | External Control of System or Configuration Setting | 1 |
 | CWE-16 | Configuration | 2 |
 | CWE-23 | Relative Path Traversal | 8 |
-| CWE-24 | Path Traversal: '../filedir' | 4 |
+| CWE-24 | Path Traversal: '../filedir' | 9 |
 | CWE-36 | Absolute Path Traversal | 2 |
 | CWE-61 | UNIX Symbolic Link (Symlink) Following | 1 |
-| CWE-73 | External Control of File Name or Path | 6 |
+| CWE-73 | External Control of File Name or Path | 11 |
 | CWE-80 | Improper Neutralization of Script-Related HTML Tags in a Web Page | 1 |
 | CWE-83 | Improper Neutralization of Script in Attributes in a Web Page | 1 |
 | CWE-84 | Improper Neutralization of Encoded URI Schemes in a Web Page | 1 |
 | CWE-90 | Improper Neutralization of Special Elements used in an LDAP Query | 2 |
-| CWE-91 | XML Injection | 8 |
-| CWE-116 | Improper Encoding or Escaping of Output | 4 |
+| CWE-91 | XML Injection | 19 |
+| CWE-116 | Improper Encoding or Escaping of Output | 9 |
 | CWE-118 | Incorrect Access of Indexable Resource | 7 |
 | CWE-123 | Write-what-where Condition | 2 |
-| CWE-140 | Improper Neutralization of Delimiters | 4 |
+| CWE-140 | Improper Neutralization of Delimiters | 9 |
 | CWE-158 | Improper Neutralization of Null Byte or NUL Character | 2 |
+| CWE-184 | Incomplete List of Disallowed Inputs | 1 |
 | CWE-194 | Unexpected Sign Extension | 1 |
 | CWE-195 | Signed to Unsigned Conversion Error | 1 |
 | CWE-196 | Unsigned to Signed Conversion Error | 1 |
 | CWE-197 | Numeric Truncation Error | 1 |
 | CWE-204 | Observable Response Discrepancy | 1 |
-| CWE-209 | Generation of Error Message Containing Sensitive Information | 4 |
+| CWE-209 | Generation of Error Message Containing Sensitive Information | 9 |
 | CWE-257 | Storing Passwords in a Recoverable Format | 2 |
 | CWE-260 | Password in Configuration File | 1 |
 | CWE-276 | Incorrect Default Permissions | 5 |
 | CWE-285 | Improper Authorization | 5 |
-| CWE-288 | Authentication Bypass Using an Alternate Path or Channel | 9 |
-| CWE-290 | Authentication Bypass by Spoofing | 6 |
-| CWE-305 | Authentication Bypass by Primary Weakness | 3 |
-| CWE-308 | Use of Single-factor Authentication | 4 |
+| CWE-288 | Authentication Bypass Using an Alternate Path or Channel | 19 |
+| CWE-290 | Authentication Bypass by Spoofing | 11 |
+| CWE-305 | Authentication Bypass by Primary Weakness | 8 |
+| CWE-308 | Use of Single-factor Authentication | 9 |
 | CWE-312 | Cleartext Storage of Sensitive Information | 2 |
 | CWE-319 | Cleartext Transmission of Sensitive Information | 1 |
 | CWE-325 | Missing Cryptographic Step | 1 |
 | CWE-328 | Use of Weak Hash | 6 |
-| CWE-338 | Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) | 5 |
+| CWE-338 | Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) | 10 |
 | CWE-345 | Insufficient Verification of Data Authenticity | 7 |
-| CWE-356 | Missing User Interaction for Potentially Unsafe Action | 3 |
+| CWE-356 | Missing User Interaction for Potentially Unsafe Action | 8 |
 | CWE-364 | Signal Handler Race Condition | 21 |
-| CWE-394 | Unexpected Status Code or Return Value | 4 |
+| CWE-394 | Unexpected Status Code or Return Value | 8 |
 | CWE-405 | Asymmetric Resource Consumption (Amplification) | 1 |
-| CWE-420 | Unprotected Alternate Channel | 3 |
+| CWE-420 | Unprotected Alternate Channel | 8 |
 | CWE-426 | Untrusted Search Path | 2 |
 | CWE-427 | Uncontrolled Search Path Element | 3 |
 | CWE-436 | Interpretation Conflict | 1 |
 | CWE-441 | Unintended Proxy or Intermediary | 2 |
 | CWE-447 | Unimplemented or Unsupported Feature in UI | 1 |
 | CWE-456 | Missing Initialization of a Variable | 1 |
-| CWE-470 | Use of Externally-Controlled Input to Select Classes or Code | 4 |
+| CWE-470 | Use of Externally-Controlled Input to Select Classes or Code | 8 |
 | CWE-477 | Use of Obsolete Function | 1 |
 | CWE-526 | Cleartext Storage of Sensitive Information in an Environment Variable | 5 |
 | CWE-547 | Use of Hard-coded, Security-relevant Constants | 1 |
@@ -177,23 +178,23 @@ Aparecen como **mencionados** (no se afirma que se enseñen). Si alguno debe cub
 | CWE-605 | Multiple Binds to the Same Port | 11 |
 | CWE-610 | Externally Controlled Reference to a Resource in Another Sphere | 2 |
 | CWE-613 | DEPRECATED: Insufficient Session Expiration | 5 |
-| CWE-636 | Not Failing Securely | 4 |
+| CWE-636 | Not Failing Securely | 14 |
 | CWE-640 | Weak Password Recovery Mechanism for Forgotten Password | 1 |
-| CWE-642 | External Control of Critical State Data | 7 |
+| CWE-642 | External Control of Critical State Data | 11 |
 | CWE-643 | Improper Neutralization of Data within XPath Expressions | 2 |
 | CWE-657 | Violation of Secure Design Principles | 1 |
 | CWE-662 | Improper Synchronization | 2 |
 | CWE-664 | Improper Control of a Resource Through its Lifetime | 12 |
 | CWE-666 | Operation on Resource in Wrong Phase of Lifetime | 3 |
 | CWE-668 | Exposure of Resource to Wrong Sphere | 2 |
-| CWE-669 | Incorrect Resource Transfer Between Spheres | 3 |
+| CWE-669 | Incorrect Resource Transfer Between Spheres | 8 |
 | CWE-672 | Operation on a Resource after Expiration or Release | 2 |
 | CWE-682 | Incorrect Calculation | 4 |
 | CWE-693 | Protection Mechanism Failure | 5 |
 | CWE-706 | Use of Incorrectly-Resolved Name or Reference | 3 |
 | CWE-707 | Improper Neutralization | 9 |
-| CWE-749 | Exposed Dangerous Method or Function | 3 |
-| CWE-754 | Improper Check for Unusual or Exceptional Conditions | 3 |
+| CWE-749 | Exposed Dangerous Method or Function | 8 |
+| CWE-754 | Improper Check for Unusual or Exceptional Conditions | 8 |
 | CWE-755 | Improper Handling of Exceptional Conditions | 9 |
 | CWE-759 | Use of a One-Way Hash without a Salt | 1 |
 | CWE-763 | Release of Invalid Pointer or Reference | 2 |
@@ -204,16 +205,16 @@ Aparecen como **mencionados** (no se afirma que se enseñen). Si alguno debe cub
 | CWE-825 | Expired Pointer Dereference | 4 |
 | CWE-837 | Improper Enforcement of a Single, Unique Action | 1 |
 | CWE-840 | Business Logic Errors | 1 |
-| CWE-913 | Improper Control of Dynamically-Managed Code Resources | 5 |
+| CWE-913 | Improper Control of Dynamically-Managed Code Resources | 6 |
 | CWE-917 | Improper Neutralization of Special Elements used in an Expression Language Statement | 9 |
 | CWE-1021 | Improper Restriction of Rendered UI Layers or Frames | 2 |
 | CWE-1035 | OWASP Top Ten 2017 Category A9 - Using Components with Known Vulnerabilities | 1 |
 | CWE-1275 | Sensitive Cookie with Improper SameSite Attribute | 2 |
-| CWE-1287 | Improper Validation of Specified Type of Input | 4 |
+| CWE-1287 | Improper Validation of Specified Type of Input | 9 |
 | CWE-1327 | Binding to an Unrestricted IP Address | 10 |
 | CWE-1329 | Reliance on Component That is Not Updateable | 3 |
 | CWE-1345 | OWASP Top Ten 2021 Category A01:2021 - Broken Access Control | 2 |
-| CWE-1390 | Weak Authentication | 5 |
+| CWE-1390 | Weak Authentication | 11 |
 | CWE-1391 | Use of Weak Credentials | 2 |
 | CWE-1392 | Use of Default Credentials | 10 |
 | CWE-1393 | Use of Default Password | 4 |

@@ -1,0 +1,19 @@
+{
+ "mes": "2026-11",
+ "registros_en_el_volcado": 435993,
+ "publicados_en_el_mes_segun_registro": 17243,
+ "publicados_en_el_mes_segun_nvd": 17226,
+ "en_ambos": 17225,
+ "mismo_dia": 16872,
+ "por_motivo": {
+  "fecha-cna-fuera-del-mes": 1,
+  "nvd-lo-fecha-fuera-del-mes": 18
+ },
+ "volcado": {
+  "archivo": "all_CVEs_at_midnight.zip",
+  "bytes": 680914918,
+  "sha256": "5f6f2e7303f6a9d51fd10e7d6aec535b29a0cc4e2113e4d3dc823f62ed6afcda",
+  "origen": "https://github.com/CVEProject/cvelistV5/releases",
+  "nota": "se conserva solo en local; no se versiona"
+ }
+}

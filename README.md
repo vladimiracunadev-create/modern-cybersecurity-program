@@ -78,10 +78,10 @@ Eso también permite detectar cuándo una norma deja de estar vigente, que es cu
 |---|---|---:|
 | [MITRE ATT&CK: Adversarial Tactics, Techniques and Common…](https://attack.mitre.org/) | MITRE ATT&CK v19.2 | 15 (0, 1, 3, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 21) |
 | [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | OWASP Cheat Sheet Series | 8 (0, 2, 3, 4, 10, 11, 17, 20) |
+| [CVE Program: glosario y formato de registro](https://www.cve.org/ResourcesSupport/Glossary) | CVE Program | 6 (2, 3, 4, 13, 15, 20) |
 | [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/) | MITRE CWE 5.0 | 7 (2, 3, 4, 5, 11, 17, 20) |
 | [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) | OWASP WSTG v4.2 | 8 (1, 3, 4, 11, 12, 16, 17, 18) |
 | [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | CISA KEV Catalog | 9 (0, 2, 3, 4, 11, 13, 15, 17, 20) |
-| [CVE Program: glosario y formato de registro](https://www.cve.org/ResourcesSupport/Glossary) | CVE Program | 6 (2, 3, 4, 13, 15, 20) |
 | [Common Vulnerability Scoring System (CVSS)](https://www.first.org/cvss) | FIRST CVSS | 7 (2, 3, 4, 16, 17, 18, 20) |
 | [CISA: avisos, catálogos y recursos de ciberseguridad](https://www.cisa.gov/) | CISA | 8 (0, 9, 12, 13, 14, 15, 16, 17) |
 | [Security and Privacy Controls for Information Systems and…](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) | NIST SP 800-53 Rev. 5 | 8 (7, 8, 9, 13, 14, 16, 17, 21) |
@@ -108,7 +108,7 @@ Detectado al construir el registro: el organismo que las publica las ha retirado
 | [RFC 7489](https://www.rfc-editor.org/rfc/rfc7489) | obsoleta | 1 |
 | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) | obsoleta | 1 |
 
-Las 838 obras que usa el programa — 61 libros, 25 artículos, 175 normas y 577 documentaciones oficiales — están en [`sources/bibliography.json`](sources/bibliography.json), cada una con su localizador. Comprobado por última vez el 2026-12-02 con [`scripts/verify-sources`](scripts/verify-sources), que corre en CI.
+Las 839 obras que usa el programa — 61 libros, 25 artículos, 175 normas y 578 documentaciones oficiales — están en [`sources/bibliography.json`](sources/bibliography.json), cada una con su localizador. Comprobado por última vez el 2026-12-02 con [`scripts/verify-sources`](scripts/verify-sources), que corre en CI.
 
 <!-- fuentes:fin -->
 

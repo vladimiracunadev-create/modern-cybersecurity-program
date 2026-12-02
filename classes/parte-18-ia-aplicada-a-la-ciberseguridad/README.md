@@ -74,7 +74,7 @@ Las clases 331–333 construyen límites del modelo y la arquitectura de agentes
 
 **[Clase 331 — IA generativa y LLMs en ciberseguridad: panorama, capacidades y límites](331-ia-generativa-y-llms-en-ciberseguridad-panorama-y-limites/README.md).** Entender qué son los modelos generativos de lenguaje (LLM) y qué papel real juegan como **herramienta de trabajo** para hacer ciberseguridad: dónde aportan valor (acelerar tareas repetitivas, sintetizar información, redactar) y dónde fallan (alucinaciones, falta de contexto, datos desactualizados).
 
-**[Clase 332 — Agentes de IA y el Model Context Protocol (MCP) para seguridad](332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md).** Entender qué es un **agente de IA** y cómo el **Model Context Protocol (MCP)** le permite usar herramientas reales (escáneres, bases de datos, sistemas de archivos) de forma estandarizada.
+**[Clase 332 — Agentes de IA y el Model Context Protocol (MCP) para seguridad](332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md).** Entender qué es un **agente de IA** y cómo el **Model Context Protocol (MCP)** le permite usar herramientas reales (escáneres, bases de datos, sistemas de archivos) de forma estandarizada. Disecciona la cadena documentada de un servidor MCP comprometido (noviembre de 2026).
 
 **[Clase 333 — kali-mcp: orquestar herramientas de Kali desde un agente de IA](333-kali-mcp-orquestar-herramientas-de-kali-desde-un-agente-de-ia/README.md).** Montar y entender **kali-mcp**, un servidor MCP (de código abierto, MIT) que conecta un agente de IA con más de 50 herramientas de Kali Linux dentro de un contenedor Docker.
 

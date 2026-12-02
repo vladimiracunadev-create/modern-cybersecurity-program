@@ -5336,6 +5336,7 @@
    },
    "accessed": "2026-08-19",
    "used_in": [
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md",
     "classes/parte-13-seguridad-movil-iot-e-inalambrica/269-radio-definida-por-software-sdr/README.md",
     "classes/parte-16-capstones-y-preparacion-de-certificaciones/308-capstone-campana-de-bug-bounty/README.md",
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md",
@@ -18210,9 +18211,11 @@
     "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/362-del-sintoma-a-la-causa-raiz-mapeo-cwe/README.md",
+    "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/363-familias-cwe-entradas-no-confiables/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/365-familias-cwe-memoria-enteros-concurrencia-recursos/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md",
+    "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md",
@@ -20023,6 +20026,28 @@
    "accessed": "2026-12-02",
    "used_in": [
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md"
+   ]
+  },
+  {
+   "id": "microsoft-agent-framework-2026-11",
+   "type": "reference",
+   "title": "Microsoft Agent Framework repository update",
+   "authors": [
+    "Microsoft"
+   ],
+   "locator": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/",
+   "authority": "Microsoft",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md"
    ]
   }
  ]

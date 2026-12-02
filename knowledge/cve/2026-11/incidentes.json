@@ -81,17 +81,20 @@
    "hechos_observados": [
     "El 17 de noviembre se subieron 1.26.1 (20:35 UTC) y 1.26.2 (21:08 UTC); ambas quedaron en cuarentena en menos de una hora.",
     "Un archivo .pth ejecutaba un recolector de credenciales en cada arranque de Python, sin necesidad de importar el paquete.",
-    "El código intentaba obtener tokens de identidad federada (GitHub Actions, Azure DevOps) y de identidad administrada."
+    "El código intentaba obtener tokens de identidad federada (GitHub Actions, Azure DevOps) y de identidad administrada.",
+    "Microsoft confirmó el 25 de noviembre que las versiones se subieron sin autorización y que el código malicioso no estaba en el repositorio."
    ],
    "no_confirmado": [
-    "Cómo consiguió el atacante permiso de publicación.",
+    "Cómo consiguió el atacante permiso de publicación: ni Microsoft ni el aviso lo explican.",
     "Si la exfiltración se completó o algún token se llegó a usar."
    ],
    "fuentes": [
+    "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update/",
+    "https://github.com/advisories/GHSA-764m-3ppc-5m73",
     "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised",
     "https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer"
    ],
-   "incertidumbre": "media: análisis de terceros; no se localizó el comunicado de Microsoft"
+   "incertidumbre": "baja para el hecho (confirmado por Microsoft); alta para el vector de publicación"
   },
   {
    "id": "INC-2026-11-WFX-LOOT",

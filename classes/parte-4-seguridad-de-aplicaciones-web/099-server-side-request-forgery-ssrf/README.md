@@ -142,6 +142,8 @@ Dos matices que la sección de defensas ingenuas anticipaba:
 
 **Defensa que cubre ambos casos.** Resolver el nombre y validar la dirección **resuelta** en cada conexión; permitir solo destinos y puertos de una lista cuando el caso de uso lo admita; ejecutar emisores de webhooks y pruebas de conexión en un segmento **sin ruta hacia la red interna**; y registrar quién cambia un destino y con qué frecuencia (miles de cambios de una URL son una señal clara). La función `validar_destino` del [laboratorio de octubre](../../../labs/octubre-2026-casos-reales/README.md) sirve de punto de partida; recuerda que valida esquemas HTTP y habría que adaptarla a otros protocolos.
 
+**Fichas técnicas completas:** [CVE-2026-134624](../../../docs/casos-reales/2026-11/cve/CVE-2026-134624.md).
+
 ## 📖 Definiciones y características
 
 - **SSRF**: el servidor hace una petición a una URL controlada por el atacante. Característica: usa la posición de red del servidor.

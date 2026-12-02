@@ -18,6 +18,7 @@ on:
       # docs/ tampoco estaba: syllabus, rubrica, examen final y la matriz de
       # roles se publican en el sitio, asi que sus cambios deben desplegarse.
       - "docs/*.md"
+      - "docs/casos-reales/**"
       - "mobile/**"
       - "ctf/**"
       - "templates/**"

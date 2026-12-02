@@ -147,6 +147,10 @@ Refuerzo desde las Partes 1, 6 y 9:
 - 🚩 [CTF de forense y redes](../ctf/README.md) — los retos de **forense** y **redes** entrenan
   justo los músculos del blue team: leer una captura, seguir un flujo, reconstruir qué pasó.
 
+### Casos reales de noviembre de 2026
+
+Clases [242](../classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md), [273](../classes/parte-13-seguridad-movil-iot-e-inalambrica/273-seguridad-de-sistemas-de-control-industrial-ics-scada/README.md) y [295](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md); [detecciones de noviembre en el laboratorio SOC](../labs/blue-team-soc/DETECCIONES-NOVIEMBRE-2026.md). Evidencia: reglas con verdaderos y falsos positivos medidos.
+
 ## CaaS y respuesta DDoS
 
 Antes de certificarte, completa el [escenario DDoS del laboratorio SOC](../labs/blue-team-soc/PLAYBOOK-DDOS.md).

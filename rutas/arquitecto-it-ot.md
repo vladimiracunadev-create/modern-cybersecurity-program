@@ -235,6 +235,10 @@ Clases concretas por las que empezar:
 - 🚩 [CTF de redes y forense](../ctf/README.md) — leer una captura y reconstruir un flujo, que es
   el músculo del análisis pasivo.
 
+### Casos reales de noviembre de 2026
+
+Clases [273](../classes/parte-13-seguridad-movil-iot-e-inalambrica/273-seguridad-de-sistemas-de-control-industrial-ics-scada/README.md) y [332](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md); `cadena_frio.py` del [laboratorio de noviembre de 2026](../labs/noviembre-2026-casos-reales/README.md). Evidencia: diagrama de zonas y conductos que habría impedido la exposición descrita.
+
 ## 🎓 Certificaciones
 
 Con archivo en el programa (mapean a partes concretas):

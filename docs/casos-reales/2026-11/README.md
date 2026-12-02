@@ -3,7 +3,7 @@
 > **Periodo:** 1 al 30 de noviembre de 2026. **Fecha de verificación:** 2026-12-02 (catálogo KEV versión 2026.11.30).
 > Este informe documenta qué se investigó, qué se confirmó, dónde se integró y **qué no se hizo**. Los hechos van separados de las hipótesis; donde una fuente no lo dice, el informe tampoco.
 
-**Decisión curricular.** El programa es un curso, no un archivo de noticias: los casos se incorporan **dentro de clases existentes** (sin clases ni partes nuevas y sin renumerar) donde enseñan una competencia. Cada familia tiene una clase canónica. Archivos de este informe: [registro verificado](registro-verificado.md) · [incidentes](incidentes.md) · [matriz de trazabilidad](matriz-curricular.md). Datos reutilizables en `knowledge/cve/2026-11/` y práctica en [`labs/noviembre-2026-casos-reales`](../../../labs/noviembre-2026-casos-reales/README.md). El mes anterior está en [2026-10](../2026-10/README.md).
+**Decisión curricular.** El programa es un curso, no un archivo de noticias: los casos se incorporan **dentro de clases existentes** (sin clases ni partes nuevas y sin renumerar) donde enseñan una competencia. Cada familia tiene una clase canónica. Archivos de este informe: [análisis técnico por CVE](analisis-tecnico.md) · [registro verificado](registro-verificado.md) · [incidentes](incidentes.md) · [matriz de trazabilidad](matriz-curricular.md). Datos reutilizables en `knowledge/cve/2026-11/` y práctica en [`labs/noviembre-2026-casos-reales`](../../../labs/noviembre-2026-casos-reales/README.md). El mes anterior está en [2026-10](../2026-10/README.md).
 
 ## 1. Contexto del mes
 
@@ -35,6 +35,37 @@ Notas de lectura:
 - **CWE más frecuentes:** 79 (1 623), 862 (1 063), 416 (645), 863 (620), 284 (521), 639 (500), 22 (489).
 - Identificadores incorrectos o inexistentes detectados: **ninguno** entre los 44 detallados. Ningún registro del mes llevaba la etiqueta de disputado en NVD.
 - Un `CVE` ausente de KEV **no** está demostrado como no explotado (fila 3).
+
+### Contraste con el registro oficial (`cvelistV5`)
+
+El inventario usa el campo `published` de NVD. Se contrastó con **todo** el registro oficial a partir del volcado `all_CVEs_at_midnight.zip` (publicado como `2026-12-02_all_CVEs_at_midnight.zip.zip`):
+
+| Medida | Valor |
+|---|---|
+| Registros en el volcado (todos los años) | 435993 |
+| Publicados en noviembre según el registro (`datePublished`, estado `PUBLISHED`) | **17243** |
+| Publicados en noviembre según NVD (no rechazados) | 17226 |
+| En ambos | 17225 |
+| En ambos y con el mismo día | 16872 |
+| En noviembre según el registro, fuera según NVD | 18 |
+| En noviembre según NVD, fuera según el registro | 1 |
+
+Las diferencias, una por una, están en `knowledge/cve/2026-11/contraste-diferencias.csv.gz`. Que dos fechas difieran de día dentro del mes es habitual: cada fuente anota un momento distinto.
+
+**El volcado no está en este repositorio.** Se conserva solo en local, en `knowledge/cve/original/cvelistV5-2026-12-02/` (ignorado por Git).
+
+| Referencia | Valor |
+|---|---|
+| Origen oficial | <https://github.com/CVEProject/cvelistV5/releases> (versión `cve_2026-12-02_1500Z`) |
+| Copia del propietario del programa | <https://github.com/vladimiracunadev-create/cvelistV5> (*fork*; la fuente de autoridad sigue siendo la oficial) |
+| Tamaño | 680914918 bytes |
+| SHA-256 | `5f6f2e7303f6a9d51fd10e7d6aec535b29a0cc4e2113e4d3dc823f62ed6afcda` (coincide con la huella publicada del archivo) |
+
+Para repetirlo con un volcado descargado:
+
+```bash
+python scripts/cve_inventario.py contrastar --mes 2026-11 --volcado knowledge/cve/original/cvelistV5-2026-12-02/all_CVEs_at_midnight.zip
+```
 
 ## 3. Explotación confirmada (CISA KEV)
 
@@ -82,44 +113,44 @@ La [matriz](matriz-curricular.md) distingue cadenas documentadas (mittwald, 1Pas
 
 ## 8. Aplicación educativa
 
-**23 clases modificadas** (cada una con fila de temas, sección, ejercicio con solución y fuentes): 058, 076, 095, 099, 100, 101, 105, 106, 108, 115, 216, 217, 242, 246, 273, 295, 297, 332, 365, 366, 367, 369 y 370. Diagramas nuevos en 242, 332 y 370. **16 preguntas** nuevas de autoevaluación (de 171 a 187). **Un laboratorio** nuevo, con el mismo patrón mensual que octubre, que reutiliza su triaje, `bod2604.py` y remite a `llmjacking-defense`.
+**28 clases modificadas** (cada una con fila de temas, sección, ejercicio con solución y fuentes): 058, 076, 095, 099, 100, 101, 105, 106, 108, 115, 216, 217, 242, 246, 273, 295, 297, 332, 361, 362, 363, 364, 365, 366, 367, 368, 369 y 370. Diagramas nuevos en 242, 332 y 370. **16 preguntas** nuevas de autoevaluación (de 171 a 187).
 
-**Parte 20.** Se actualizaron 365, 366, 367, 369 y 370. En 361–364 y 368 no se incorporó nada: no se identificó un cambio de CWE o CVSS del mes que lo exigiera, y **no se hizo una relectura completa** de esas cinco.
-
-No se cambiaron rutas, certificaciones ni los README de parte: no cambia el recorrido ni la secuencia de clases.
+- **46 fichas técnicas**, una por CVE con explotación confirmada: [índice](analisis-tecnico.md). Cada clase canónica enlaza las suyas.
+- **Laboratorios:** uno nuevo ([noviembre](../../../labs/noviembre-2026-casos-reales/README.md)) y uno ampliado ([detecciones en Blue Team / SOC](../../../labs/blue-team-soc/DETECCIONES-NOVIEMBRE-2026.md)).
+- **Recorridos:** actualizados los README de las nueve partes afectadas y nueve rutas por rol. No se cambiaron certificaciones: los casos no alteran los objetivos de examen.
 
 ## 9. Laboratorios: qué se hizo y qué no
 
-| Propuesta | Estado | Razón |
+| Propuesta | Estado | Alcance |
 |---|---|---|
-| Intérpretes (MCP y despachador) | hecho (modelo) | no se ejecuta ninguna orden |
+| Intérpretes (MCP y despachador) | hecho | modelo, más sustitución de órdenes en un shell **real** con una marca inofensiva |
 | Autenticación, canonicalización y PRNG | hecho (modelo) | usa MT19937 de Python, no el generador de JavaScript |
-| Cadena de suministro | hecho | `auditar_pth` es utilizable en un entorno real; las reglas de repositorio usan eventos sintéticos |
+| Cadena de suministro | hecho | `auditar_pth` utilizable de verdad; ejecución **real** de un `.pth` propio |
+| XML | hecho | XInclude **real** de la biblioteca estándar |
 | Verificación de correcciones | hecho (hipotético) | no reproduce Drupal |
 | Cadena de frío | hecho (sintético) | sin protocolos industriales |
-| Reproducción de CVE concretos en productos reales | **no hecho** | exigiría montar software vulnerable y escribir exploits; no es necesario para la competencia |
-| Reglas en `blue-team-soc` (Elastic) | **no hecho** | pendiente |
+| Detecciones SOC | hecho | siete reglas con igual resultado en Python y en **Elasticsearch 8.15.3** |
+| Reproducir los CVE contra los productos reales | **no se hace, por decisión** | exigiría publicar en el repositorio código de explotación contra fallos que se están explotando; las competencias se verifican con modelos y con intérpretes reales |
 
 ## 10. Motor de actualización mensual
 
 Se amplió lo existente, sin arquitectura nueva:
 
 - `scripts/cve_mensual.py snapshot --mes AAAA-MM` (ya existía): detalle de los CVE de KEV del mes.
-- `scripts/cve_inventario.py` (nuevo): `adquirir` (NVD paginado, EPSS, KEV), `estadisticas`, `verificar` (duplicados, fechas, cuadre y clases citadas; se ejecuta en CI) y `cobertura` (qué clases citan ya cada CVE y propuesta por CWE).
+- `scripts/cve_inventario.py` (nuevo): `adquirir` (NVD paginado, EPSS, KEV), `estadisticas`, `verificar` (integridad; se ejecuta en CI), `cobertura` (qué clases citan cada CVE) y `contrastar` (NVD frente al registro oficial).
 
-Adquisición, análisis e integración están separadas: ninguna orden modifica clases. La detección de materiales existentes es por identificador CVE: **no** detecta un caso ya explicado sin su número, ni incidentes sin CVE.
+Adquisición, análisis e integración están separadas: ninguna orden modifica clases. La detección de materiales existentes es por identificador CVE: **no** detecta un caso ya explicado sin su número, ni incidentes sin CVE. Las fichas por CVE se redactan y revisan; no se generan solas.
 
 ## 11. Limitaciones
 
-- El inventario usa NVD, no el repositorio `cvelistV5`: no se contrastó registro por registro la fecha del CNA para los 17 750.
-- El inventario completo guarda un fabricante y producto por registro y una referencia; el detalle con versiones y descripción existe solo para los 44 de KEV.
-- Los avisos de los fabricantes se leyeron en su texto solo en parte; en el resto, el programa se apoya en el registro CVE que los enlaza (por ejemplo, X41 y Check Point se comprobaron solo como localizadores).
-- El aviso de Broadcom sobre vCenter no se leyó.
-- No se localizó el comunicado de Microsoft sobre `agent-framework`.
-- El *flash* del FBI sobre ARTEX no se pudo extraer.
-- La lista de incidentes es una selección, no un censo.
+- Las fichas se apoyan en los avisos que se pudieron leer; muchas páginas se leyeron con una herramienta que **resume**, así que versiones y órdenes exactas deben cotejarse con el original antes de aplicarlas. Cada ficha lista lo no leído (29 enlaces en total).
+- Sin leer el aviso original: SonicWall (`CVE-2026-19868`, página que exige JavaScript), Danfoss (rechaza el acceso automatizado; se usan DIVD, Synacktiv, CISA y Claroty), Perforce (`CVE-2026-115731`) y Vanderbilt (canal solo para administradores).
+- El *flash* del FBI sobre ARTEX no se incorporó.
+- Las categorías ATT&CK por CVE son un mapeo del programa; OWASP se deriva de la vista CWE 1450.
+- La lista de incidentes es una selección, no un censo; tres siguen sin verificar.
+- El inventario guarda un fabricante y producto por registro y una referencia.
 - Los registros cambian: la copia es del 2026-12-02.
-- Los datos posteriores al 30 de noviembre solo se usan cuando completan un hecho del mes (alerta de CERT-FR cerrada el 1 de diciembre; actualización de 1Password del 1 de diciembre).
+- Los datos posteriores al 30 de noviembre solo se usan cuando completan un hecho del mes.
 
 ## 12. Evidencia de validación
 
@@ -127,11 +158,12 @@ Ejecutada el 2026-12-02 en Windows con Python 3.12. El resultado de CI se consul
 
 | Comprobación | Resultado |
 |---|---|
-| `validar_estructura.py`, `generar_navegacion.py --check`, `validar_rutas.py`, `validar_encoding.py` | en verde |
-| `verify-sources` | en verde; 838 entradas (18 nuevas); 4 avisos que ya existían |
+| Estructura, navegación, rutas, codificación y `verify-sources` | en verde |
 | `cve_inventario.py verificar --mes 2026-11` | íntegro |
-| Laboratorio de noviembre (35 pruebas) y de octubre | en verde |
+| Contraste con `cvelistV5` | ejecutado; resultados en la sección 2 |
+| Laboratorio de noviembre (41 pruebas), de octubre y detecciones SOC (6) | en verde |
+| `noviembre.py --elastic` | siete reglas iguales en Python y en Elasticsearch 8.15.3 |
 | Resto de pruebas del CI, `bandit -ll` y `markdownlint-cli2@0.23.0` | en verde |
-| `generar_curriculum_movil.py --check`, `generar_glosario_global.py --check`, `cwe_kb.py cobertura --check` | en verde tras regenerar |
-| PDF y PPTX de las 23 clases y manual PDF | regenerados |
+| Catálogo móvil, glosario y matriz CWE | regenerados y comprobados |
+| PDF y PPTX de las clases modificadas y manual PDF | regenerados |
 | `expo export` y verificación del bundle | los ejecuta el CI; el APK **no** se reconstruyó ni se publicó ningún release |

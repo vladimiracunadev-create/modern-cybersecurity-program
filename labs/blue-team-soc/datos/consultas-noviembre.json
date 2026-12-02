@@ -1,0 +1,178 @@
+{
+ "shell": {
+  "tipo": "dsl",
+  "cuerpo": {
+   "query": {
+    "bool": {
+     "filter": [
+      {
+       "term": {
+        "event.action": "process_start"
+       }
+      },
+      {
+       "terms": {
+        "process.name": [
+         "sh",
+         "bash"
+        ]
+       }
+      },
+      {
+       "term": {
+        "process.parent.name": "node"
+       }
+      }
+     ],
+     "must_not": [
+      {
+       "term": {
+        "service.name": "ci-builder"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "webhook": {
+  "tipo": "agregacion",
+  "cuerpo": {
+   "size": 0,
+   "query": {
+    "bool": {
+     "filter": [
+      {
+       "term": {
+        "event.action": "webhook_update"
+       }
+      },
+      {
+       "term": {
+        "destino.interno": true
+       }
+      }
+     ]
+    }
+   },
+   "aggs": {
+    "u": {
+     "terms": {
+      "field": "user.name",
+      "min_doc_count": 20
+     },
+     "aggs": {
+      "ids": {
+       "top_hits": {
+        "size": 100,
+        "_source": false
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "ida_y_vuelta": {
+  "tipo": "eql",
+  "cuerpo": {
+   "query": "sequence by user.name, git.branch with maxspan=5m [any where event.action == \"push\" and ci.toca_flujos == true] [any where event.action == \"revert\"]"
+  }
+ },
+ "borrado": {
+  "tipo": "dsl",
+  "cuerpo": {
+   "query": {
+    "term": {
+     "event.action": "workflow_run_deleted"
+    }
+   }
+  }
+ },
+ "recolector": {
+  "tipo": "dsl",
+  "cuerpo": {
+   "query": {
+    "bool": {
+     "filter": [
+      {
+       "term": {
+        "process.name": "python3"
+       }
+      },
+      {
+       "term": {
+        "destination.domain": "webhook.site"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "admin_sin_auth": {
+  "tipo": "dsl",
+  "cuerpo": {
+   "query": {
+    "bool": {
+     "filter": [
+      {
+       "term": {
+        "event.action": "admin_api"
+       }
+      },
+      {
+       "term": {
+        "auth.metodo": "ninguno"
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "frio": {
+  "tipo": "dsl",
+  "cuerpo": {
+   "query": {
+    "bool": {
+     "filter": [
+      {
+       "term": {
+        "event.action": "setpoint_change"
+       }
+      }
+     ],
+     "should": [
+      {
+       "range": {
+        "frio.consigna": {
+         "lt": -25.0
+        }
+       }
+      },
+      {
+       "range": {
+        "frio.consigna": {
+         "gt": -15.0
+        }
+       }
+      },
+      {
+       "bool": {
+        "must_not": [
+         {
+          "term": {
+           "source.ip": "10.20.0.5"
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "minimum_should_match": 1
+    }
+   }
+  }
+ }
+}

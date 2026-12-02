@@ -1,6 +1,6 @@
 # Laboratorio — Noviembre de 2026: casos reales defendidos con código
 
-**Modalidad:** modelos locales y deterministas, **sin red, sin exploits y sin credenciales reales**. Solo biblioteca estándar de Python 3.12 (sin Docker ni dependencias).
+**Modalidad:** modelos locales y deterministas más tres demostraciones con intérpretes reales y cargas inofensivas (`reales.py`), **sin red, sin exploits y sin credenciales reales**. Solo biblioteca estándar de Python 3.12 (sin Docker ni dependencias).
 **Clases:** [058](../../classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md),
 [095](../../classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md),
 [101](../../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md),
@@ -54,7 +54,8 @@ Convertir seis casos del mes en controles comprobables. Al terminar podrás:
 | `verificacion.py` | instalador con tres políticas (**modelo hipotético**) | Drupal SA-CORE-2026-017 y 019 |
 | `cadena_frio.py` | telemetría de dos cámaras y cuatro reglas | nota conjunta de CISA y CERT-FR |
 | `triaje.py` | plazos BOD 26-04 de los KEV del mes (reutiliza el código de octubre) | catálogo KEV |
-| `tests/test_noviembre_2026.py` | 35 pruebas, incluidas las de datos y trazabilidad | — |
+| `reales.py` | **comportamiento real**, no modelo: sustitución de órdenes en un shell, ejecución de `.pth` y XInclude, con marcas inofensivas | mittwald, `agent-framework`, GeoServer |
+| `tests/test_noviembre_2026.py` | 41 pruebas, incluidas las de comportamiento real, contraste de fechas, datos y trazabilidad | — |
 
 Datos: `knowledge/cve/2026-11/` (`instantanea.json`, `mapa-curricular.json`, `incidentes.json`, `inventario.csv.gz`, `estadisticas.json`).
 
@@ -66,7 +67,13 @@ Desde la raíz del repositorio. No hay nada que instalar ni configurar.
 python -m unittest discover -s labs/noviembre-2026-casos-reales/tests -v
 ```
 
-Esperado: `Ran 35 tests` y `OK`.
+Esperado: `Ran 41 tests` y `OK` (en un sistema sin `sh`, una se marca como omitida).
+
+```bash
+python labs/noviembre-2026-casos-reales/reales.py
+```
+
+Esperado: con shell, `equipo-EJECUTADO`; sin shell, el texto literal; `PTH-EJECUTADO`; y el dato interno solo cuando se procesa XInclude.
 
 ```bash
 python labs/noviembre-2026-casos-reales/verificacion.py
@@ -172,7 +179,7 @@ Cada corrección tiene dos pruebas: **bloquea** el caso hostil y **no rompe** el
 
 ## 12. Criterios de aceptación
 
-1. Las 35 pruebas terminan en `OK`.
+1. Las 41 pruebas terminan en `OK`.
 2. Puedes explicar cada corrección **y qué no cubre**.
 3. Dejas por escrito qué parte de cada caso es dato documentado y cuál es inferencia.
 

@@ -315,6 +315,10 @@ Clases concretas por las que empezar:
 - 🧰 **Tu propio repositorio** como laboratorio final: aplica todo lo anterior a un proyecto tuyo.
   Es el portafolio más convincente que puedes tener para este puesto.
 
+### Casos reales de noviembre de 2026
+
+Clases [242](../classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md), [246](../classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md) y [370](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md); [laboratorio de noviembre de 2026](../labs/noviembre-2026-casos-reales/README.md) (ganchos `.pth`, secuestro de repositorios y verificación de correcciones). Evidencia: una compuerta que habría detenido uno de los casos y su falso positivo medido.
+
 ## 🧩 Proyecto integrador
 
 **"El camino seguro por defecto".** Toma un proyecto propio (o el repositorio vulnerable del

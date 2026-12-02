@@ -82,6 +82,7 @@ jobs:
         run: |
           python -m unittest discover -s labs/noviembre-2026-casos-reales/tests -v
           python scripts/cve_inventario.py verificar --mes 2026-11
+          python -m unittest discover -s labs/blue-team-soc/tests -v
 
       - name: Probar conciliación del caso de custodia digital
         run: python -m unittest discover -s labs/custodia-activos-digitales/tests -v

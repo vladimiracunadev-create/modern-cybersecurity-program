@@ -13,6 +13,10 @@ van separadas: ninguna orden modifica clases.
 * ``cobertura``    qué CVE detallados ya aparecen en cada clase (material
   existente) y propuesta por CWE para los no citados (sin red).
 
+* ``contrastar``   compara las fechas de publicación del inventario (NVD) con las del
+  registro oficial (volcado ``cvelistV5``) en los dos sentidos (sin red). El volcado
+  se descarga a mano en ``knowledge/cve/original/`` y **no se versiona**.
+
 Solo biblioteca estándar.
 
     python scripts/cve_inventario.py adquirir --mes 2026-11
@@ -26,14 +30,17 @@ import calendar
 import csv
 import datetime as dt
 import gzip
+import hashlib
 import io
 import json
 import re
+import shutil
 import sys
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import zipfile
 from collections import Counter
 from pathlib import Path
 
@@ -261,6 +268,94 @@ def verificar(mes: str) -> list[str]:
     return err
 
 
+def leer_volcado(ruta: Path):
+    """Recorre un volcado ``*_all_CVEs_at_midnight.zip`` y entrega (id, estado, fecha).
+
+    El ZIP publicado contiene otro ``cves.zip``: se extrae una vez junto al original.
+    """
+    with zipfile.ZipFile(ruta) as externo:
+        interno = ruta
+        if externo.namelist() == ["cves.zip"]:
+            # El nombre extraído depende del volcado: así otro volcado no reutiliza el anterior.
+            interno = ruta.with_name(f"{ruta.stem}-{externo.getinfo('cves.zip').CRC:08x}-cves.zip")
+            if not interno.exists():
+                parcial = interno.with_suffix(".parcial")
+                with externo.open("cves.zip") as origen, open(parcial, "wb") as destino:
+                    shutil.copyfileobj(origen, destino, 1 << 20)
+                parcial.replace(interno)
+    with zipfile.ZipFile(interno) as z:
+        for nombre in z.namelist():
+            base = nombre.rsplit("/", 1)[-1]
+            if not (base.startswith("CVE-") and base.endswith(".json")):
+                continue
+            meta = json.loads(z.read(nombre)).get("cveMetadata", {})
+            yield meta.get("cveId", base[:-5]), meta.get("state", ""), (meta.get("datePublished") or "")[:10]
+
+
+def cruzar(filas: list[dict], registros, mes: str) -> tuple[dict, list[dict]]:
+    """Cruza el inventario NVD del mes con los registros oficiales.
+
+    ``registros`` es un iterable de (id, estado, fecha_publicacion).
+    """
+    nvd = {f["cve"]: f for f in filas}
+    oficiales: dict[str, tuple[str, str]] = {}
+    del_mes: set[str] = set()
+    total = 0
+    for cid, estado, fecha in registros:
+        total += 1
+        if fecha.startswith(mes) and estado == "PUBLISHED":
+            del_mes.add(cid)
+        if cid in nvd or fecha.startswith(mes):
+            oficiales[cid] = (estado, fecha)
+    vigentes = {c for c, f in nvd.items() if f["estado_nvd"] != "Rejected"}
+    difs = []
+    for cid in sorted(vigentes - del_mes):
+        estado, fecha = oficiales.get(cid, ("(no está en el volcado)", ""))
+        motivo = ("rechazado-en-registro" if estado == "REJECTED" else
+                  "ausente-del-volcado" if not fecha else "fecha-cna-fuera-del-mes")
+        difs.append({"cve": cid, "fecha_nvd": nvd[cid]["publicado"], "fecha_cna": fecha,
+                     "estado_cna": estado, "motivo": motivo})
+    for cid in sorted(del_mes - vigentes):
+        difs.append({"cve": cid, "fecha_nvd": nvd.get(cid, {}).get("publicado", ""), "fecha_cna": oficiales[cid][1],
+                     "estado_cna": "PUBLISHED",
+                     "motivo": "rechazado-en-nvd" if cid in nvd else "nvd-lo-fecha-fuera-del-mes"})
+    comunes = vigentes & del_mes
+    resumen = {
+        "mes": mes,
+        "registros_en_el_volcado": total,
+        "publicados_en_el_mes_segun_registro": len(del_mes),
+        "publicados_en_el_mes_segun_nvd": len(vigentes),
+        "en_ambos": len(comunes),
+        "mismo_dia": sum(nvd[c]["publicado"] == oficiales[c][1] for c in comunes),
+        "por_motivo": dict(sorted(Counter(d["motivo"] for d in difs).items())),
+    }
+    return resumen, difs
+
+
+def contrastar(mes: str, volcado: Path) -> int:
+    d = carpeta(mes)
+    resumen, difs = cruzar(leer_csv(d / "inventario.csv.gz"), leer_volcado(volcado), mes)
+    huella = hashlib.sha256()
+    with open(volcado, "rb") as fh:
+        for bloque in iter(lambda: fh.read(1 << 20), b""):
+            huella.update(bloque)
+    resumen["volcado"] = {"archivo": volcado.name, "bytes": volcado.stat().st_size, "sha256": huella.hexdigest(),
+                          "origen": "https://github.com/CVEProject/cvelistV5/releases",
+                          "nota": "se conserva solo en local; no se versiona"}
+    (d / "contraste-cvelist.json").write_text(json.dumps(resumen, ensure_ascii=False, indent=1) + "\n",
+                                              encoding="utf-8", newline="\n")
+    campos = ["cve", "fecha_nvd", "fecha_cna", "estado_cna", "motivo"]
+    buf = io.StringIO()
+    w = csv.DictWriter(buf, fieldnames=campos, lineterminator="\n")
+    w.writeheader()
+    w.writerows(difs)
+    with open(d / "contraste-diferencias.csv.gz", "wb") as fh, gzip.GzipFile(filename="", mode="wb", fileobj=fh,
+                                                                              mtime=0) as gz:
+        gz.write(buf.getvalue().encode("utf-8"))
+    print(json.dumps(resumen, ensure_ascii=False, indent=1))
+    return 0
+
+
 def cobertura(mes: str) -> str:
     """Matriz CVE → clases que ya lo citan; propone clases por CWE para los no citados."""
     clases = clases_por_numero()
@@ -280,8 +375,9 @@ def cobertura(mes: str) -> str:
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("orden", choices=["adquirir", "estadisticas", "verificar", "cobertura"])
+    p.add_argument("orden", choices=["adquirir", "estadisticas", "verificar", "cobertura", "contrastar"])
     p.add_argument("--mes", required=True, help="AAAA-MM")
+    p.add_argument("--volcado", type=Path, help="ZIP de cvelistV5 (solo para contrastar)")
     a = p.parse_args(argv)
     if not re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", a.mes):
         p.error("--mes debe ser AAAA-MM")
@@ -293,6 +389,10 @@ def main(argv: list[str] | None = None) -> int:
         filas = leer_csv(carpeta(a.mes) / "inventario.csv.gz")
         print(json.dumps(resumir(filas, a.mes), ensure_ascii=False, indent=1))
         return 0
+    if a.orden == "contrastar":
+        if not a.volcado or not a.volcado.is_file():
+            p.error("contrastar necesita --volcado con un archivo existente")
+        return contrastar(a.mes, a.volcado)
     if a.orden == "cobertura":
         print(cobertura(a.mes))
         return 0

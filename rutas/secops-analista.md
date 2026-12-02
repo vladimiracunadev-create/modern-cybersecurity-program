@@ -275,6 +275,10 @@ Clases concretas por las que empezar:
   desviación, en la nube.
 - 🚩 [CTF de forense y redes](../ctf/README.md) — el músculo de reconstruir qué pasó.
 
+### Casos reales de noviembre de 2026
+
+Clases [216](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md) y [369](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md); [detecciones de noviembre en el laboratorio SOC](../labs/blue-team-soc/DETECCIONES-NOVIEMBRE-2026.md). Evidencia: investigación de una alerta distinguiendo hecho, inferencia y desconocido.
+
 ## 🧩 Proyecto integrador
 
 **"Un trimestre de operación en dos semanas".** Sobre una organización ficticia con un inventario

@@ -66,7 +66,7 @@ Es un ejemplo de OT cercano: el proceso físico es la temperatura de una cámara
 
 **Qué está documentado.** El 12 de octubre, CERT-FR alertó de **numerosos compromisos** de controladores de refrigeración a distancia (Danfoss AK-SC y AK-SM, Copeland XWEB y Dixell XWEB) con interfaces de gestión **expuestas a Internet**; cerró la alerta el 1 de diciembre aclarando que eso no significa el fin de la amenaza. El 5 de noviembre, CISA, FBI, HHS, USDA y DOT publicaron una nota conjunta: actores que pueden aprovechar elusión de autenticación, inyección de código o configuraciones débiles para **alterar consignas, forzar ciclos continuos de calentamiento y desescarche** y provocar **pérdida de visibilidad** de la temperatura.
 
-El 25 de noviembre entraron a KEV tres CVE de Danfoss AK-SM: `CVE-2023-25914` (lectura de archivos del sistema, autenticada), `CVE-2023-25915` (ejecución de órdenes, autenticada) y `CVE-2025-41450` (elusión de autenticación con privilegios, anterior a la versión 4.2).
+El 25 de noviembre entraron a KEV tres CVE de Danfoss AK-SM: `CVE-2023-25914` (lectura de archivos del sistema; el registro la da como autenticada y el investigador Synacktiv, como no autenticada), `CVE-2023-25915` (ejecución de órdenes, autenticada) y `CVE-2025-41450` (elusión de autenticación con privilegios, anterior a la versión 4.2).
 
 **Qué no está documentado:** ninguna de las fuentes oficiales consultadas afirma que esos CVE fueran el vector de los compromisos europeos. Coinciden en producto y en fechas; eso es una **hipótesis**, no una atribución. Para defender no hace falta resolverla: hay que sacar el equipo de Internet **y** actualizarlo.
 
@@ -84,6 +84,8 @@ El 25 de noviembre entraron a KEV tres CVE de Danfoss AK-SM: `CVE-2023-25914` (l
 **Si hubo compromiso:** además de aislar, revisar **toda** la configuración, incluida la programación de desescarches (puede quedar alterada sin que nada «falle»), antes de volver a servicio.
 
 **Práctica.** `cadena_frio.py` del [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md) genera un día de telemetría sintética de dos cámaras y aplica cuatro reglas (consigna fuera de rango, origen no autorizado, exceso de desescarches y hueco de lecturas). No habla ningún protocolo industrial ni se conecta a nada.
+
+**Fichas técnicas completas:** [CVE-2023-25914](../../../docs/casos-reales/2026-11/cve/CVE-2023-25914.md) · [CVE-2023-25915](../../../docs/casos-reales/2026-11/cve/CVE-2023-25915.md) · [CVE-2025-41450](../../../docs/casos-reales/2026-11/cve/CVE-2025-41450.md).
 
 ## 📔 Glosario operativo
 

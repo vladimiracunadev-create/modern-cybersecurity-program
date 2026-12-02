@@ -192,6 +192,10 @@ Clases concretas por las que empezar:
 - 🚩 [CTF de forense y redes](../ctf/README.md) — reconstruir qué pasó a partir de artefactos:
   exactamente el músculo de la investigación de una alerta de endpoint.
 
+### Casos reales de noviembre de 2026
+
+Clases [216](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md), [242](../classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md) y [332](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md); [detecciones de noviembre en el laboratorio SOC](../labs/blue-team-soc/DETECCIONES-NOVIEMBRE-2026.md). Evidencia: una fuente de registro incorporada y una regla probada contra un ejemplo benigno.
+
 ## CaaS e ingeniería de resiliencia DDoS
 
 Practica la ingeniería de controles con el [escenario DDoS](../labs/blue-team-soc/PLAYBOOK-DDOS.md):

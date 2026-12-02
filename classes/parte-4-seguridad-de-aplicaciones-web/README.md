@@ -144,29 +144,29 @@ flowchart TD
 - **[092 · Inyección SQL avanzada y ciega](092-inyeccion-sql-avanzada-y-ciega-blind/README.md)** · 130 min — Cuando no ves los resultados: preguntas de sí/no. Booleana, temporal, out-of-band y la traicionera de segundo orden.
 - **[093 · SQLMap](093-sqlmap/README.md)** · 100 min — Automatizar toda la clase anterior con criterio. `-r` con Burp, `--level`/`--risk` (cobertura vs. daño), volcado mínimo y el peligro de `--os-shell`.
 - **[094 · Inyección NoSQL](094-inyeccion-nosql/README.md)** · 90 min — El mismo fallo con operadores en vez de comillas. El `$ne` que rompe el login, la vía query string que sorprende, y la validación de tipos como defensa.
-- **[095 · Inyección de comandos del SO](095-inyeccion-de-comandos-del-sistema-operativo/README.md)** · 100 min — Del navegador a una shell del sistema. Metacaracteres, inyección ciega por tiempo y OOB, y la defensa: no invocar la shell (`shell=False`), no filtrar.
+- **[095 · Inyección de comandos del SO](095-inyeccion-de-comandos-del-sistema-operativo/README.md)** · 100 min — Del navegador a una shell del sistema. Metacaracteres, inyección ciega por tiempo y OOB, y la defensa: no invocar la shell (`shell=False`), no filtrar. Incluye la inyección en una herramienta MCP y cinco productos explotados en noviembre de 2026.
 
 ### 🕸️ Bloque 3 · Cross-site y falsificación — clases 096 a 099
 
 - **[096 · XSS reflejado](096-cross-site-scripting-xss-reflejado/README.md)** · 110 min — La inyección en el navegador de otra víctima. El contexto de inyección lo decide todo, el impacto (robo de sesión), y la defensa (output encoding + CSP).
 - **[097 · XSS almacenado y basado en DOM](097-xss-almacenado-y-basado-en-dom/README.md)** · 120 min — El payload que espera a las víctimas y el que vive solo en el cliente. Sources y sinks, los frameworks que ayudan pero no son magia, DOMPurify y Trusted Types.
 - **[098 · CSRF](098-cross-site-request-forgery-csrf/README.md)** · 90 min — El navegador manda tus cookies aunque la petición no la hagas tú. Las tres condiciones, los tokens anti-CSRF y `SameSite`, y por qué sigue vivo.
-- **[099 · SSRF](099-server-side-request-forgery-ssrf/README.md)** · 120 min — Convertir el servidor en tu proxy hacia dentro. La joya del metadata cloud (Capital One), la red interna, los esquemas alternativos, y por qué el blocklist falla.
+- **[099 · SSRF](099-server-side-request-forgery-ssrf/README.md)** · 120 min — Convertir el servidor en tu proxy hacia dentro. La joya del metadata cloud (Capital One), la red interna, los esquemas alternativos, y por qué el blocklist falla. Incluye SSRF en una «prueba de conexión» LDAP y en webhooks (noviembre de 2026).
 
 ### 🔐 Bloque 4 · Datos, autenticación y sesiones — clases 100 a 105
 
-- **[100 · XXE](100-xml-external-entities-xxe/README.md)** · 100 min — Una característica de XML usada para el mal. Lectura de ficheros, salto a SSRF, los formatos que llevan XML por dentro (DOCX, SVG, SAML), y la defensa de una línea.
-- **[101 · Fallos de autenticación y bypass](101-fallos-de-autenticacion-y-bypass/README.md)** · 120 min — La puerta de entrada y todas las formas de forzarla. Enumeración de usuarios, rate limiting y su evasión, recuperación de contraseña rota, y el ataque a la MFA.
+- **[100 · XXE](100-xml-external-entities-xxe/README.md)** · 100 min — Una característica de XML usada para el mal. Lectura de ficheros, salto a SSRF, los formatos que llevan XML por dentro (DOCX, SVG, SAML), y la defensa de una línea. Incluye BroadWorks y GeoServer (noviembre de 2026): valores por defecto y XInclude.
+- **[101 · Fallos de autenticación y bypass](101-fallos-de-autenticacion-y-bypass/README.md)** · 120 min — La puerta de entrada y todas las formas de forzarla. Enumeración de usuarios, rate limiting y su evasión, recuperación de contraseña rota, y el ataque a la MFA. Incluye cuatro confianzas mal puestas explotadas en noviembre de 2026.
 - **[102 · Gestión de sesiones](102-gestion-de-sesiones-y-ataques-asociados/README.md)** · 100 min — El session ID es tu contraseña durante la sesión. Entropía, flags de cookie, session fixation, y las dos reglas de oro (regenerar al login, invalidar de verdad).
 - **[103 · Ataques y seguridad de JWT](103-ataques-y-seguridad-de-jwt/README.md)** · 110 min — Un token con sus datos y su firma. `alg:none`, confusión de algoritmos, secretos débiles crackeables, y por qué el servidor fija el algoritmo, no el token.
 - **[104 · OAuth 2.0 y OpenID Connect](104-seguridad-de-oauth-2-0-y-openid-connect/README.md)** · 120 min — Delegar acceso sin dar la contraseña. Authorization Code + PKCE, los tres fallos clásicos (redirect_uri, state, confusión de tokens), y qué añade OIDC.
-- **[105 · Control de acceso roto: IDOR y path traversal](105-control-de-acceso-roto-idor-y-path-traversal/README.md)** · 110 min — El nº1 de OWASP y el más fácil de explotar. IDOR, forced browsing, path traversal, y la regla que lo cierra: denegar por defecto y autorizar por objeto en el servidor.
+- **[105 · Control de acceso roto: IDOR y path traversal](105-control-de-acceso-roto-idor-y-path-traversal/README.md)** · 110 min — El nº1 de OWASP y el más fácil de explotar. IDOR, forced browsing, path traversal, y la regla que lo cierra: denegar por defecto y autorizar por objeto en el servidor. Incluye el caso GeoServer de canonicalización y tres fallos de ruta y autorización de noviembre de 2026.
 
 ### ⚙️ Bloque 5 · Server-side avanzado — clases 106 a 109
 
-- **[106 · Deserialización insegura](106-deserializacion-insegura/README.md)** · 120 min — Convertir bytes en objetos ejecuta código. Gadget chains (no hace falta traer código, ya está), pickle/ysoserial, y la regla: no deserializar entrada no confiable.
+- **[106 · Deserialización insegura](106-deserializacion-insegura/README.md)** · 120 min — Convertir bytes en objetos ejecuta código. Gadget chains (no hace falta traer código, ya está), pickle/ysoserial, y la regla: no deserializar entrada no confiable. Incluye cuatro casos de noviembre de 2026 donde se deserializa antes de autenticar.
 - **[107 · SSTI](107-server-side-template-injection-ssti/README.md)** · 110 min — Cuando la plantilla trata tu entrada como código de plantilla. La sonda `{{7*7}}`, el fingerprint del motor, la escalada a RCE, y SSTI vs XSS.
-- **[108 · Carga de archivos](108-vulnerabilidades-en-carga-de-archivos/README.md)** · 100 min — Subir un fichero puede ser subir un programa. Las tres validaciones y cómo se saltan, el web shell, y la defensa (renombrar, aislar del entorno de ejecución).
+- **[108 · Carga de archivos](108-vulnerabilidades-en-carga-de-archivos/README.md)** · 100 min — Subir un fichero puede ser subir un programa. Las tres validaciones y cómo se saltan, el web shell, y la defensa (renombrar, aislar del entorno de ejecución). Incluye la subida previa a la autorización en Neos y la fuga de ruta de TYPO3 (noviembre de 2026).
 - **[109 · Lógica de negocio](109-vulnerabilidades-de-logica-de-negocio/README.md)** · 100 min — El fallo que ningún escáner encuentra. Manipular precios, saltarse pasos, race conditions, y la defensa: validar reglas y valores en el servidor.
 
 ### 🔌 Bloque 6 · APIs y protocolo — clases 110 a 113
@@ -179,7 +179,7 @@ flowchart TD
 ### 🎓 Bloque 7 · Cierre profesional — clases 114 a 115
 
 - **[114 · Bug bounty: metodología y plataformas](114-bug-bounty-metodologia-y-plataformas/README.md)** · 110 min — Cazar por recompensa dentro de las reglas. Leer el scope siempre primero, reconocimiento y priorización por retorno, el reporte que se paga, y la divulgación responsable.
-- **[115 · Secure coding y defensa de aplicaciones web](115-secure-coding-y-defensa-de-aplicaciones-web/README.md)** · 120 min — La síntesis: construir defendiendo, no parcheando. Las defensas por categoría, las cabeceras de seguridad, y SAST/DAST/SCA + OWASP ASVS para automatizar la seguridad.
+- **[115 · Secure coding y defensa de aplicaciones web](115-secure-coding-y-defensa-de-aplicaciones-web/README.md)** · 120 min — La síntesis: construir defendiendo, no parcheando. Las defensas por categoría, las cabeceras de seguridad, y SAST/DAST/SCA + OWASP ASVS para automatizar la seguridad. Incluye el caso Optimizely (noviembre de 2026): un script de terceros servido desde un CDN de confianza.
 
 ## 🧰 Qué tendrás al terminar
 

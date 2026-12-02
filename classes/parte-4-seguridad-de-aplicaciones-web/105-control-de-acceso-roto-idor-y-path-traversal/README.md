@@ -143,11 +143,13 @@ Aquí se juntan dos decisiones de diseño que esta clase ya señaló: **dos comp
 
 **Otros casos del mes, en KEV:**
 
-- `CVE-2026-133968` (**MONAI Label** < 0.8.6): el parámetro de imagen de `PUT /datastore/image` permite recorrer directorios y acaba en **ejecución de código** (CWE-24); el registro indica explotación desde septiembre de 2026. Un *path traversal* de **escritura** es de un orden de gravedad distinto al de lectura: decide qué archivos existen en el servidor.
+- `CVE-2026-133968` (**MONAI Label** < 0.8.6): el parámetro de imagen de `PUT /datastore/image` permite recorrer directorios y acaba en **ejecución de código** (CWE-24); el registro indica explotación desde septiembre de 2026. Amazon Threat Intelligence describe una campaña de unas 48 horas desde el 8 de septiembre contra universidades en la que **agentes autónomos** descubrieron el fallo como día cero y en unos 11 minutos pasaron de explorar la API a escribir archivos (atribución con confianza moderada). Un *path traversal* de **escritura** es de un orden de gravedad distinto al de lectura: decide qué archivos existen en el servidor.
 - `CVE-2026-90817` (**REDCap** 13.3.0 y posteriores sin parche): desde el enrutamiento público de encuestas se alcanzaba un controlador no previsto y, combinándolo con un parámetro de ruta manipulado en la importación, se lograba ejecución remota sin autenticar. Exige conocer el identificador de una encuesta pública, que por definición se reparte: no es un secreto.
-- `CVE-2026-123218` (**IBM Aspera Faspex** 5.0.0–5.0.19): un usuario autorizado construye un mensaje que elude la autorización y obtiene privilegios de administrador. Autenticado no significa autorizado.
+- `CVE-2026-123218` (**IBM Aspera Faspex** 5.0.0–5.0.19): según la descripción, un usuario autorizado construye un mensaje que elude la autorización y obtiene privilegios de administrador (el vector CVSS, en cambio, declara que no se requieren privilegios: anota la contradicción). Autenticado no significa autorizado.
 
 **Cómo probarlo en una auditoría autorizada.** Además de cambiar identificadores (IDOR), prueba variantes del **nombre del recurso o de la operación**: mayúsculas, prefijos con barra, codificaciones y barras finales. Si alguna variante llega a la misma función y no a la misma regla, tienes el hallazgo. Y revisa en el código si la función que autoriza y la que despacha **comparten** la normalización o la implementan dos veces.
+
+**Fichas técnicas completas:** [CVE-2026-123218](../../../docs/casos-reales/2026-11/cve/CVE-2026-123218.md) · [CVE-2026-129243](../../../docs/casos-reales/2026-11/cve/CVE-2026-129243.md) · [CVE-2026-133968](../../../docs/casos-reales/2026-11/cve/CVE-2026-133968.md) · [CVE-2026-90817](../../../docs/casos-reales/2026-11/cve/CVE-2026-90817.md).
 
 ## 📖 Definiciones y características
 

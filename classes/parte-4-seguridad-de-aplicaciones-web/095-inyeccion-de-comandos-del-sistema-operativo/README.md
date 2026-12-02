@@ -159,10 +159,12 @@ Obsérvalo con las preguntas de esta clase. La entrada no venía de un formulari
 Tres ideas que amplían lo visto:
 
 1. **El «intérprete» no siempre es un shell.** En UnrealIRCd es el protocolo entre servidores (CWE-140, delimitadores); en `CVE-2026-133303`, de MiCollab, es XML (CWE-91). La defensa conserva la forma: separar estructura de datos y escapar según el intérprete de destino.
-2. **Segundo orden.** En Barracuda el dato se guarda como configuración y se ejecuta más tarde: probar solo la respuesta inmediata no lo encuentra. El mismo aviso del fabricante cubre `CVE-2026-116606`, una importación de configuración sin autenticar; que ambas se encadenen es una **inferencia plausible**, no algo que los dos registros afirmen.
+2. **Segundo orden.** En Barracuda el dato se guarda como configuración y se ejecuta más tarde: probar solo la respuesta inmediata no lo encuentra. El mismo aviso del fabricante cubre `CVE-2026-116606`, una importación de configuración sin autenticar, y **Barracuda afirma que combinados podrían dar acceso root** en el ESG a quien alcance la interfaz de administración. Declara actividad de explotación contra un número reducido de organizaciones, sin decir cuál de los dos se vio en cada caso.
 3. **Elegir el manejador ya es ejecutar.** En FreeSWITCH no hace falta un metacarácter: el remitente selecciona qué código procesa su mensaje. La corrección es una lista cerrada de manejadores alcanzables desde fuera.
 
 **Práctica.** En el [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md), `interpretes.py` modela los dos mecanismos sin ejecutar nada: `peligros_en_linea` lleva el estado de las comillas y señala sustituciones y separadores activos; `argv_seguro` devuelve la lista de argumentos o `None`; `despachar_seguro` rechaza el manejador `api`. Un límite que las pruebas no ocultan: pasar la frase de paso en `argv` evita la inyección pero la deja visible en la lista de procesos, por eso la alternativa de biblioteca criptográfica es mejor.
+
+**Fichas técnicas completas:** [CVE-2026-103406](../../../docs/casos-reales/2026-11/cve/CVE-2026-103406.md) · [CVE-2026-111560](../../../docs/casos-reales/2026-11/cve/CVE-2026-111560.md) · [CVE-2026-114713](../../../docs/casos-reales/2026-11/cve/CVE-2026-114713.md) · [CVE-2026-116779](../../../docs/casos-reales/2026-11/cve/CVE-2026-116779.md) · [CVE-2026-133303](../../../docs/casos-reales/2026-11/cve/CVE-2026-133303.md) · [CVE-2026-133323](../../../docs/casos-reales/2026-11/cve/CVE-2026-133323.md).
 
 ## 📖 Definiciones y características
 
