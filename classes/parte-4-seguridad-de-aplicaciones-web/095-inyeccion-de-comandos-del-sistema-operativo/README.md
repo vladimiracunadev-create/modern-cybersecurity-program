@@ -33,6 +33,7 @@ Al finalizar, el alumno podrá:
 | 6 | Diferencias Linux/Windows | Sintaxis del shell varía |
 | 7 | Defensa: evitar system(), allowlists | Cierre del fallo |
 | 8 | Casos KEV de octubre de 2026: Ahsay, Collabora, SiteGuard | Cuatro productos, una misma familia y condiciones distintas |
+| 9 | Casos de noviembre de 2026: una herramienta MCP y cinco productos | El intérprete puede estar detrás de un agente, un campo de configuración o un protocolo |
 
 ## 🧠 Explicación en profundidad
 
@@ -133,6 +134,36 @@ Un caso más sirve de contraste temporal: `CVE-2016-3081` (Apache Struts, ejecuc
 
 **Detección y respuesta.** Si no se puede parchear de inmediato, las señales defendibles son procesos hijo inesperados de un servicio web o de aplicación (un servidor de réplica que lanza `sh`, `cmd.exe` o `powershell.exe`), conexiones salientes nuevas desde el servicio y archivos nuevos en directorios escribibles por él. Ninguna prueba por sí sola una intrusión, y los avisos de los fabricantes no publican indicadores de compromiso para estos CVE en los registros consultados: no los inventes. Con la inyección en KEV y privilegio alto, BOD 26-04 recomienda además un **triaje forense** del activo: parchear cierra la puerta, no demuestra que nadie haya entrado ya.
 
+<!-- noviembre-2026-095 -->
+### Casos reales de noviembre de 2026: el dato que llega al intérprete por una puerta nueva
+
+**El caso que conviene leer entero: la herramienta MCP de mittwald.** El proveedor alemán publicó el 2026-11-25 un análisis de su propio incidente. Su servidor MCP (la interfaz que permitía a asistentes de IA operar el panel de alojamiento; ver [clase 332](../../parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md)) tenía una herramienta que generaba claves SSH **construyendo una línea de shell con una plantilla** y ejecutándola con `execSync`. Dos argumentos de la llamada, `comment` y `passphrase`, entraban directamente en la línea. Según la empresa:
+
+- Las comillas dobles no protegían: el shell sigue evaluando la sustitución de órdenes dentro de ellas, y una comilla en el dato las cierra.
+- La función borraba la clave privada nada más crearla y devolvía solo la pública, así que no tenía utilidad real; su nombre sugiere código de prueba que llegó a producción.
+- La corrección que propone: `execFileSync` con una lista de argumentos (sin shell) o generar la clave con `crypto.generateKeyPairSync('ed25519')`.
+- Causas de proceso: el servidor se construyó en gran parte con agentes de programación, la revisión no detectó el fallo y no había una regla de análisis estático para `execSync` con variables interpoladas.
+
+Obsérvalo con las preguntas de esta clase. La entrada no venía de un formulario sino de **una llamada a herramienta**, que se parece a una API interna y por eso se revisó menos. Un argumento de herramienta es entrada no confiable exactamente igual que un parámetro HTTP, lo escriba una persona o un modelo.
+
+**La misma familia en otros productos del mes** (registros CVE consultados el 2026-12-02; todos en KEV):
+
+| CVE | Producto | Por dónde llega el dato | Condiciones según el registro |
+|---|---|---|---|
+| `CVE-2026-116779` | FreeSWITCH < 1.11.3 | el usuario de destino de un mensaje SIP se parte por `+` y la izquierda elige el «protocolo de chat»; elegir `api` ejecuta órdenes de FreeSWITCH, incluidas las del sistema | basta cualquier cuenta autenticada del perfil |
+| `CVE-2026-111560` | Barracuda (ESG, ADC, WAF, WSG) | metacaracteres en el campo de zona horaria, procesado **después**, como root | administrador autenticado |
+| `CVE-2026-103406` | Juniper Session Smart Conductor | un identificador de *minion* de Salt manipulado llega a una orden como root | remoto |
+| `CVE-2026-133323` | Mitel MiCollab (componente AWV) | parámetro sin sanear; inyección ciega | sin autenticar, CVSS 10 |
+| `CVE-2026-114713` | UnrealIRCd < 6.2.7.1 | una etiqueta IRCv3 devuelta sin escapar inyecta órdenes **entre servidores** | cualquier usuario en una red de dos o más servidores |
+
+Tres ideas que amplían lo visto:
+
+1. **El «intérprete» no siempre es un shell.** En UnrealIRCd es el protocolo entre servidores (CWE-140, delimitadores); en `CVE-2026-133303`, de MiCollab, es XML (CWE-91). La defensa conserva la forma: separar estructura de datos y escapar según el intérprete de destino.
+2. **Segundo orden.** En Barracuda el dato se guarda como configuración y se ejecuta más tarde: probar solo la respuesta inmediata no lo encuentra. El mismo aviso del fabricante cubre `CVE-2026-116606`, una importación de configuración sin autenticar; que ambas se encadenen es una **inferencia plausible**, no algo que los dos registros afirmen.
+3. **Elegir el manejador ya es ejecutar.** En FreeSWITCH no hace falta un metacarácter: el remitente selecciona qué código procesa su mensaje. La corrección es una lista cerrada de manejadores alcanzables desde fuera.
+
+**Práctica.** En el [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md), `interpretes.py` modela los dos mecanismos sin ejecutar nada: `peligros_en_linea` lleva el estado de las comillas y señala sustituciones y separadores activos; `argv_seguro` devuelve la lista de argumentos o `None`; `despachar_seguro` rechaza el manejador `api`. Un límite que las pruebas no ocultan: pasar la frase de paso en `argv` evita la inyección pero la deja visible en la lista de procesos, por eso la alternativa de biblioteca criptográfica es mejor.
+
 ## 📖 Definiciones y características
 
 - **OS command injection**: ejecución de comandos del sistema vía input no sanitizado. Característica: suele acabar en RCE.
@@ -160,6 +191,7 @@ Un caso más sirve de contraste temporal: `CVE-2016-3081` (Apache Struts, ejecuc
 | execFile / subprocess | APIs que separan programa y argumentos |
 | Allowlist | Lista de valores permitidos cuando hay que llamar a un programa |
 | No filtrar, no invocar | La defensa: evitar la shell, no perseguir metacaracteres |
+| Inyección de segundo orden | El dato se almacena sin efecto aparente y se interpreta más tarde, en otro proceso o con otra identidad. |
 
 ## 🧰 Herramientas y preparación
 
@@ -198,6 +230,7 @@ nc -lvnp 4444
 5. Escribe la versión segura en Python usando `subprocess` con lista de argumentos (sin `shell=True`).
 6. Diseña una allowlist para un campo que solo debe aceptar una IP.
 7. Casos de octubre de 2026. Ejecuta `python -m unittest discover -s labs/octubre-2026-casos-reales/tests -v` y localiza las pruebas de `Comandos`. (a) Añade un valor de entrada que `argv_seguro` acepte pero que consideres peligroso, o demuestra que no existe. (b) Explica por qué `SiteGuard` y `Collabora` comparten familia de CWE pero merecen respuestas distintas. (c) Redacta una regla de detección con solo señales de proceso hijo y di qué falso positivo esperas. *Solución razonada:* (a) con la lista blanca de nombres de host y el `--`, una entrada válida solo puede ser un nombre; el riesgo restante es lógico (por ejemplo, apuntar a un host interno), que es SSRF, no inyección. (b) la condición de alcance (Collabora solo en el camino de reinicio) y el privilegio (SiteGuard como root/SYSTEM) cambian la urgencia y el aislamiento, aunque la causa sea la misma. (c) «proceso `sh` hijo de un servicio de réplica»; el falso positivo típico es un script de mantenimiento legítimo, por eso se compara con una línea base.
+8. Noviembre de 2026. (a) Con `linea_vulnerable` y `peligros_en_linea`, encuentra un valor de `comentario` que no use `;`, `|` ni `&` y aun así sea peligroso. (b) ¿Por qué `argv_seguro` acepta una frase con `$(...)` y rechaza un comentario con lo mismo? (c) Escribe en una frase la regla de análisis estático que mittwald echó en falta y su falso positivo esperable. *Solución razonada:* (a) `$(id)` o una comilla invertida: la sustitución actúa dentro de comillas dobles. (b) sin shell la frase llega literal y puede contener cualquier carácter; el comentario se restringe además por lista blanca porque no necesita metacaracteres y porque no debe empezar por `-`. (c) «marca cualquier `exec`/`execSync` cuyo primer argumento sea una cadena con interpolación»; falso positivo típico: interpolar una constante del propio programa.
 
 ## 📝 Reto verificable
 
@@ -234,6 +267,13 @@ Es frágil. Mejor evitar el shell por completo y validar con allowlists estricta
 - CISA, *Known Exploited Vulnerabilities Catalog* (consulta del 2026-11-10) — <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> — fecha de incorporación y estado de explotación de los cinco CVE.
 - Collabora y Nextcloud, aviso del *Built-in CODE Server* — <https://github.com/CollaboraOnline/online/security/advisories/GHSA-g3vx-3m76-fghh> — condición de alcance (servidor CODE detenido) y versión corregida 26.4.303.
 - Ahsay, anuncio de parche de `CVE-2026-105133` y `CVE-2026-105134` — <https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update> — versiones corregidas.
+- mittwald, *Postmortem: Wie ein Angreifer über unseren MCP-Server und Neos eindrang* (2026-11-25) — <https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang> — mecanismo, corrección y causas de proceso.
+- CVE Program, registro `CVE-2026-116779` — <https://www.cve.org/CVERecord?id=CVE-2026-116779> — selección del protocolo `api` en FreeSWITCH.
+- CVE Program, registro `CVE-2026-111560` — <https://www.cve.org/CVERecord?id=CVE-2026-111560> — campo de zona horaria en productos Barracuda.
+- CVE Program, registro `CVE-2026-103406` — <https://www.cve.org/CVERecord?id=CVE-2026-103406> — identificador de minion en Juniper Session Smart.
+- CVE Program, registro `CVE-2026-133323` — <https://www.cve.org/CVERecord?id=CVE-2026-133323> — inyección ciega sin autenticar en MiCollab.
+- CVE Program, registro `CVE-2026-114713` — <https://www.cve.org/CVERecord?id=CVE-2026-114713> — inyección entre servidores en UnrealIRCd.
+- Node.js, `child_process` — <https://nodejs.org/api/child_process.html> — diferencia entre `execSync` y `execFileSync`.
 
 ## 📥 Material descargable
 

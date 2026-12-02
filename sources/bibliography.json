@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "verified_on": "2026-11-12",
+ "verified_on": "2026-12-02",
  "min_uso_declarado_pct": 66.0,
  "policy": "Toda afirmacion del programa se apoya en una entrada de este registro. Ninguna entrada se acepta sin localizador verificable: ISBN-13 para libros, DOI para articulos, URL https de la fuente primaria para normas y documentacion oficial. Lo que no se pudo comprobar queda como \"pendiente\" con el motivo, nunca borrado ni rellenado por intuicion.",
  "entries": [
@@ -2741,7 +2741,8 @@
    "accessed": "2026-08-19",
    "used_in": [
     "classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md",
-    "classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md"
+    "classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md"
    ],
    "authors": []
   },
@@ -4032,7 +4033,8 @@
    },
    "accessed": "2026-08-19",
    "used_in": [
-    "classes/parte-4-seguridad-de-aplicaciones-web/113-ataques-del-lado-del-cliente-cors-postmessage-y-prototype-pollution/README.md"
+    "classes/parte-4-seguridad-de-aplicaciones-web/113-ataques-del-lado-del-cliente-cors-postmessage-y-prototype-pollution/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md"
    ],
    "authors": []
   },
@@ -4578,6 +4580,8 @@
     "classes/parte-0-fundamentos-y-prerrequisitos/016-python-para-seguridad-sockets-y-programacion-de-red/README.md",
     "classes/parte-0-fundamentos-y-prerrequisitos/019-expresiones-regulares-para-analisis-de-logs-y-datos/README.md",
     "classes/parte-0-fundamentos-y-prerrequisitos/020-sistemas-de-numeracion-y-encoding-binario-hex-base64-y-url/README.md",
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md",
+    "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/363-familias-cwe-entradas-no-confiables/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md"
    ],
@@ -5335,8 +5339,11 @@
     "classes/parte-13-seguridad-movil-iot-e-inalambrica/269-radio-definida-por-software-sdr/README.md",
     "classes/parte-16-capstones-y-preparacion-de-certificaciones/308-capstone-campana-de-bug-bounty/README.md",
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md",
+    "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/100-xml-external-entities-xxe/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/204-forense-de-sistemas-de-archivos-ntfs-y-ext4/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/211-forense-movil/README.md"
    ],
@@ -8651,6 +8658,7 @@
    },
    "accessed": "2026-08-19",
    "used_in": [
+    "classes/parte-13-seguridad-movil-iot-e-inalambrica/273-seguridad-de-sistemas-de-control-industrial-ics-scada/README.md",
     "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md"
    ],
    "authors": []
@@ -9442,6 +9450,7 @@
     "classes/parte-1-redes-y-seguridad-de-redes/027-analisis-de-trafico-filtros-seguimiento-de-flujos-y-estadisticas/README.md",
     "classes/parte-1-redes-y-seguridad-de-redes/034-firewalls-tipos-iptables-y-nftables/README.md",
     "classes/parte-1-redes-y-seguridad-de-redes/037-proxies-nat-y-pivoting-de-red/README.md",
+    "classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md",
     "classes/parte-5-explotacion-de-sistemas-y-binarios/130-ingenieria-inversa-introduccion/README.md",
     "classes/parte-6-analisis-de-malware/154-malware-en-linux/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/206-analisis-de-artefactos-de-linux/README.md",
@@ -12543,6 +12552,7 @@
     "classes/parte-14-grc-riesgo-y-cumplimiento/283-continuidad-de-negocio-y-plan-de-recuperacion-ante-desastres/README.md",
     "classes/parte-14-grc-riesgo-y-cumplimiento/286-concienciacion-y-cultura-de-seguridad/README.md",
     "classes/parte-14-grc-riesgo-y-cumplimiento/288-seguros-ciberneticos/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md",
     "classes/parte-16-capstones-y-preparacion-de-certificaciones/310-plan-de-aprendizaje-continuo-y-comunidad/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/315-mfa-y-gestion-de-accesos-privilegiados-pam/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/319-analisis-avanzado-de-phishing-y-correo-malicioso/README.md",
@@ -12576,7 +12586,10 @@
     "classes/parte-0-fundamentos-y-prerrequisitos/002-el-panorama-de-amenazas-moderno-actores-motivaciones-y-cyber-kill-chain/README.md",
     "classes/parte-11-devsecops-y-seguridad-del-sdlc/240-sca-dependencias-y-riesgo-de-terceros/README.md",
     "classes/parte-11-devsecops-y-seguridad-del-sdlc/245-gestion-de-vulnerabilidades-a-escala/README.md",
+    "classes/parte-13-seguridad-movil-iot-e-inalambrica/273-seguridad-de-sistemas-de-control-industrial-ics-scada/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/318-gestion-del-programa-de-vulnerabilidades/README.md",
+    "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/362-del-sintoma-a-la-causa-raiz-mapeo-cwe/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/363-familias-cwe-entradas-no-confiables/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md",
@@ -12584,6 +12597,7 @@
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md",
+    "classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/087-owasp-top-10-panorama-general/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md"
@@ -12694,6 +12708,7 @@
     "classes/parte-17-profundizacion-para-certificaciones/318-gestion-del-programa-de-vulnerabilidades/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/321-comunicacion-y-reporte-para-analistas-de-seguridad/README.md",
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/338-generacion-de-informes-y-flujos-de-trabajo-con-ia/README.md",
+    "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
@@ -13423,6 +13438,7 @@
    "used_in": [
     "classes/parte-11-devsecops-y-seguridad-del-sdlc/238-sast-analisis-estatico-de-codigo/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/323-pruebas-de-seguridad-del-software-y-evaluacion/README.md",
+    "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/362-del-sintoma-a-la-causa-raiz-mapeo-cwe/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/363-familias-cwe-entradas-no-confiables/README.md",
@@ -13431,6 +13447,7 @@
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md",
+    "classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/087-owasp-top-10-panorama-general/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/099-server-side-request-forgery-ssrf/README.md",
@@ -14947,7 +14964,8 @@
    "used_in": [
     "classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md",
     "classes/parte-16-capstones-y-preparacion-de-certificaciones/310-plan-de-aprendizaje-continuo-y-comunidad/README.md",
-    "classes/parte-17-profundizacion-para-certificaciones/323-pruebas-de-seguridad-del-software-y-evaluacion/README.md"
+    "classes/parte-17-profundizacion-para-certificaciones/323-pruebas-de-seguridad-del-software-y-evaluacion/README.md",
+    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md"
    ],
    "authors": [],
    "vigencia": "vigente"
@@ -18187,13 +18205,24 @@
    "authors": [],
    "vigencia": "vigente",
    "used_in": [
+    "classes/parte-13-seguridad-movil-iot-e-inalambrica/273-seguridad-de-sistemas-de-control-industrial-ics-scada/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md",
+    "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/362-del-sintoma-a-la-causa-raiz-mapeo-cwe/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md",
+    "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/365-familias-cwe-memoria-enteros-concurrencia-recursos/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md",
+    "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
+    "classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/099-server-side-request-forgery-ssrf/README.md",
-    "classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md"
+    "classes/parte-4-seguridad-de-aplicaciones-web/100-xml-external-entities-xxe/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/106-deserializacion-insegura/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/108-vulnerabilidades-en-carga-de-archivos/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md"
    ]
   },
   {
@@ -19591,6 +19620,409 @@
    "used_in": [
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/375-trampas-romanticas-honey-trap-kompromat-y-estafas-de-romance/README.md",
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/381-caso-nvidia-y-analisis-comparado-capstone/README.md"
+   ]
+  },
+  {
+   "id": "aikido-wfx-loot-2026",
+   "type": "reference",
+   "title": "wfx-loot campaign pushes CI secret stealer to tens of thousands of repositories",
+   "authors": [
+    "Aikido Security"
+   ],
+   "locator": "https://www.aikido.dev/blog/compromised-github-accounts-push-ci-secret-stealer-to-tens-of-thousands-of-repositories",
+   "authority": "Aikido Security",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.aikido.dev/blog/compromised-github-accounts-push-ci-secret-stealer-to-tens-of-thousands-of-repositories"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md"
+   ]
+  },
+  {
+   "id": "1password-incidente-2026-11",
+   "type": "reference",
+   "title": "Update on a security incident involving 1Password's backend systems",
+   "authors": [
+    "1Password"
+   ],
+   "locator": "https://www.1password.com/blog/update-on-nov-2026-security-incident",
+   "authority": "1Password",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.1password.com/blog/update-on-nov-2026-security-incident"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md",
+    "classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md"
+   ]
+  },
+  {
+   "id": "stepsecurity-agent-framework-2026",
+   "type": "reference",
+   "title": "Microsoft agent-framework PyPI package compromised",
+   "authors": [
+    "StepSecurity"
+   ],
+   "locator": "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised",
+   "authority": "StepSecurity",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md"
+   ]
+  },
+  {
+   "id": "socket-agent-framework-2026",
+   "type": "reference",
+   "title": "agent-framework PyPI package compromised with credential stealer",
+   "authors": [
+    "Socket"
+   ],
+   "locator": "https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer",
+   "authority": "Socket",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md"
+   ]
+  },
+  {
+   "id": "sonatype-polinrider-2026",
+   "type": "reference",
+   "title": "PolinRider Loader Reappears in Hijacked npm Packages",
+   "authors": [
+    "Sonatype"
+   ],
+   "locator": "https://www.sonatype.com/blog/polinrider-loader-reappears-in-hijacked-npm-packages",
+   "authority": "Sonatype",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.sonatype.com/blog/polinrider-loader-reappears-in-hijacked-npm-packages"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md"
+   ]
+  },
+  {
+   "id": "certfr-2026-ale-012",
+   "type": "reference",
+   "title": "CERTFR-2026-ALE-012: incidente contra controladores de refrigeración a distancia",
+   "authors": [
+    "CERT-FR"
+   ],
+   "locator": "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/",
+   "authority": "CERT-FR",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-13-seguridad-movil-iot-e-inalambrica/273-seguridad-de-sistemas-de-control-industrial-ics-scada/README.md"
+   ]
+  },
+  {
+   "id": "x41-2026-001-litellm",
+   "type": "reference",
+   "title": "x41-2026-001: LiteLLM",
+   "authors": [
+    "X41 D-Sec"
+   ],
+   "locator": "https://www.x41-dsec.de/lab/advisories/x41-2026-001-litellm/",
+   "authority": "X41 D-Sec",
+   "status": "verificada",
+   "notes": "El localizador respondió 200 el 2026-12-02; el contenido citado se apoya en el registro CVE que lo enlaza.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.x41-dsec.de/lab/advisories/x41-2026-001-litellm"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md"
+   ]
+  },
+  {
+   "id": "mittwald-postmortem-mcp-2026",
+   "type": "reference",
+   "title": "Postmortem: Wie ein Angreifer über unseren MCP-Server und Neos eindrang",
+   "authors": [
+    "mittwald"
+   ],
+   "locator": "https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang",
+   "authority": "mittwald",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md",
+    "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/099-server-side-request-forgery-ssrf/README.md",
+    "classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md",
+    "classes/parte-9-forense-digital-y-respuesta-a-incidentes/217-analisis-de-causa-raiz/README.md"
+   ]
+  },
+  {
+   "id": "mittwald-aviso-mcp-2026",
+   "type": "reference",
+   "title": "Sicherheitsvorfall am MCP-Server",
+   "authors": [
+    "mittwald"
+   ],
+   "locator": "https://www.mittwald.de/blog/mittwald/sicherheitsvorfall-am-mcp-server",
+   "authority": "mittwald",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.mittwald.de/blog/mittwald/sicherheitsvorfall-am-mcp-server"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md"
+   ]
+  },
+  {
+   "id": "openssh-release-notes",
+   "type": "reference",
+   "title": "OpenSSH Release Notes",
+   "authors": [
+    "OpenSSH"
+   ],
+   "locator": "https://www.openssh.org/releasenotes.html",
+   "authority": "OpenSSH",
+   "status": "verificada",
+   "notes": "Sección de la versión 10.6p2 consultada el 2026-12-02.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.openssh.org/releasenotes.html"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md",
+    "classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md"
+   ]
+  },
+  {
+   "id": "drupal-sa-core-2026-017",
+   "type": "reference",
+   "title": "SA-CORE-2026-017",
+   "authors": [
+    "Drupal Security Team"
+   ],
+   "locator": "https://www.drupal.org/sa-core-2026-017",
+   "authority": "Drupal Security Team",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.drupal.org/sa-core-2026-017"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md"
+   ]
+  },
+  {
+   "id": "drupal-sa-core-2026-019",
+   "type": "reference",
+   "title": "SA-CORE-2026-019",
+   "authors": [
+    "Drupal Security Team"
+   ],
+   "locator": "https://www.drupal.org/sa-core-2026-019",
+   "authority": "Drupal Security Team",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.drupal.org/sa-core-2026-019"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md"
+   ]
+  },
+  {
+   "id": "checkpoint-sk1000362",
+   "type": "reference",
+   "title": "sk1000362",
+   "authors": [
+    "Check Point"
+   ],
+   "locator": "https://support.checkpoint.com/results/sk/sk1000362",
+   "authority": "Check Point",
+   "status": "verificada",
+   "notes": "El localizador respondió 200 el 2026-12-02; el contenido citado se apoya en el registro CVE que lo enlaza.",
+   "matches": {
+    "url_prefixes": [
+     "https://support.checkpoint.com/results/sk/sk1000362"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md"
+   ]
+  },
+  {
+   "id": "nodejs-child-process",
+   "type": "reference",
+   "title": "Child process",
+   "authors": [
+    "Node.js"
+   ],
+   "locator": "https://nodejs.org/api/child_process.html",
+   "authority": "Node.js",
+   "status": "verificada",
+   "notes": "Documentación oficial; el localizador respondió 200 el 2026-12-02.",
+   "matches": {
+    "url_prefixes": [
+     "https://nodejs.org/api/child_process.html"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md"
+   ]
+  },
+  {
+   "id": "neos-rce-2026-11",
+   "type": "reference",
+   "title": "Critical remote code execution vulnerabilities in Flow and Neos",
+   "authors": [
+    "Neos"
+   ],
+   "locator": "https://www.neos.io/blog/2026/security-advisory-critical-remote-code-execution-vulnerabilities-in-flow-and-neos.html",
+   "authority": "Neos",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.neos.io/blog/2026/security-advisory-critical-remote-code-execution-vulnerabilities-in-flow-and-neos.html"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-4-seguridad-de-aplicaciones-web/108-vulnerabilidades-en-carga-de-archivos/README.md"
+   ]
+  },
+  {
+   "id": "optimizely-estado-2026-11",
+   "type": "reference",
+   "title": "Web Experimentation Security Incident",
+   "authors": [
+    "Optimizely"
+   ],
+   "locator": "https://status.optimizely.com/incidents/ftw0fh9wx43z",
+   "authority": "Optimizely",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://status.optimizely.com/incidents/ftw0fh9wx43z"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md"
+   ]
+  },
+  {
+   "id": "zscaler-optimizely-2026",
+   "type": "reference",
+   "title": "Attackers exploit Optimizely flaw to inject malicious JavaScript",
+   "authors": [
+    "Zscaler ThreatLabz"
+   ],
+   "locator": "https://www.zscaler.com/blogs/security-research/attackers-exploit-optimizely-flaw-inject-malicious-javascript",
+   "authority": "Zscaler ThreatLabz",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.zscaler.com/blogs/security-research/attackers-exploit-optimizely-flaw-inject-malicious-javascript"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md"
+   ]
+  },
+  {
+   "id": "equinor-ciberataque-2026-11",
+   "type": "reference",
+   "title": "Cyber-attack stopped",
+   "authors": [
+    "Equinor"
+   ],
+   "locator": "https://www.equinor.com/news/20261711-equinor-detected-cyber-attack",
+   "authority": "Equinor",
+   "status": "verificada",
+   "notes": "Contenido consultado el 2026-12-02 para el caso de noviembre de 2026.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.equinor.com/news/20261711-equinor-detected-cyber-attack"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-02",
+   "used_in": [
+    "classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md"
    ]
   }
  ]

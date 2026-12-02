@@ -32,6 +32,7 @@ Al finalizar, el alumno podrá:
 | 5 | Aislamiento y sandboxing de herramientas | Contener el daño de una acción maliciosa |
 | 6 | Multi-tenancy en el vector store | Evitar fuga de datos entre clientes |
 | 7 | Human-in-the-loop y allowlists | Última barrera ante acciones peligrosas |
+| 8 | Casos de noviembre de 2026: la pasarela y la plataforma de modelos como código ejecutable | «Probar código» en un componente que guarda todas las claves |
 
 ## 🧠 Explicación en profundidad
 
@@ -65,6 +66,17 @@ Un agente es, además de una fuente de acciones, un **consumidor de inferencia c
 **Práctica adicional (local, sin red).** Con `secret_scan.evaluar_bind_ollama` del laboratorio, evalúa cuatro valores de `OLLAMA_HOST` (por defecto, `localhost`, `0.0.0.0:11434` y `0.0.0.0:11434` detrás de proxy autenticado) y justifica el nivel de riesgo de cada uno. No escanees ni pruebes servidores que no sean tuyos: buscar puertos abiertos en infraestructura ajena es una actividad que exige autorización.
 
 > ℹ️ **Edición del Top 10.** Esta clase usa la numeración 2023 (LLM07, LLM08). En la edición 2025 *Excessive Agency* es LLM06:2025. La equivalencia completa está en la clase 295.
+
+<!-- noviembre-2026-297 -->
+### Casos reales de noviembre de 2026: la infraestructura de IA entra en KEV
+
+Tres componentes que sostienen aplicaciones con modelos entraron al catálogo de explotación conocida en noviembre:
+
+- **LiteLLM, `CVE-2026-40217`** (versiones hasta el 2026-04-08; en KEV desde el 18 de noviembre): ejecución remota de código mediante reescritura de *bytecode* en `/guardrails/test_custom_code`. La función estaba pensada para **probar un guardarraíl**. Ejecutar código aportado por el usuario dentro del proceso que tiene las claves de todos los proveedores convierte cualquier escape de la restricción en el control de la pasarela. Una caja de arena dentro del propio intérprete de Python no es una frontera de seguridad: la frontera es otro proceso, sin secretos y sin red. El registro se publicó en abril: siete meses entre corrección disponible y alta en KEV.
+- **GPUStack, `CVE-2026-102895`**: la confianza en el origen *loopback* daba administración sin autenticar a un gestor de clústeres de GPU, con secretos de nube dentro ([clase 101](../../parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md)).
+- **MONAI Label, `CVE-2026-133968`**: un *path traversal* de escritura en un servidor de anotación de imagen médica con modelos acaba en ejecución de código ([clase 105](../../parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md)).
+
+La lección de arquitectura es que estos productos **no son accesorios del modelo**: son servidores web con vulnerabilidades web clásicas y con un botín mayor. Requieren el inventario, el parcheo y la segmentación de cualquier sistema de producción. Para el caso del servidor MCP comprometido en un proveedor de alojamiento, ver la [clase 332](../../parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md).
 
 ## 📔 Glosario operativo
 
@@ -128,6 +140,7 @@ Sobre un **RAG y un agente propios**, con herramientas simuladas/sandboxeadas.
 4. Explica el patrón "confused deputy" con un ejemplo de tu agente.
 5. Implementa el filtrado multi-tenant y demuestra que evita la fuga cruzada.
 6. Propón cuándo exigir human-in-the-loop y cuándo no, con criterio de riesgo.
+7. Noviembre de 2026. Diseña el aislamiento de una función «probar guardarraíl con código propio»: proceso, identidad, red, secretos, límites y registro. ¿Qué riesgo queda? *Solución razonada:* ejecutor separado y efímero, usuario sin privilegios, sistema de archivos de solo lectura, sin red saliente, sin variables con secretos, límites de CPU, memoria y tiempo, y registro del código enviado y de quién lo envió; disponible solo para administradores autenticados y desactivada si no se usa. Residual: escape del aislamiento del sistema operativo o abuso de recursos dentro de los límites.
 
 ## 📝 Reto verificable
 
@@ -172,6 +185,11 @@ Segmenta por tenant: colecciones separadas o filtro obligatorio por `tenant_id` 
 - Google Threat Intelligence Group, «The Rise of LLMJacking» (2 de noviembre de 2026; endpoints expuestos y gateways de LLM) — <https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/>
 - Sysdig Threat Research Team, «LLMjacking evolved» (17 de junio de 2026; Ollama expuesto) — <https://www.sysdig.com/blog/llmjacking-evolved-attackers-are-using-stolen-ai-compute-to-build-offensive-agentic-tools>
 - Ollama, FAQ (dirección de escucha y exposición) — <https://docs.ollama.com/faq>
+- CVE Program, registro `CVE-2026-40217` — <https://www.cve.org/CVERecord?id=CVE-2026-40217> — ejecución de código en el endpoint de prueba de LiteLLM.
+- X41 D-Sec, aviso x41-2026-001 — <https://www.x41-dsec.de/lab/advisories/x41-2026-001-litellm/> — detalle del investigador.
+- CVE Program, registro `CVE-2026-102895` — <https://www.cve.org/CVERecord?id=CVE-2026-102895> — autenticación en GPUStack.
+- CVE Program, registro `CVE-2026-133968` — <https://www.cve.org/CVERecord?id=CVE-2026-133968> — traversal en MONAI Label.
+- CISA, *Known Exploited Vulnerabilities Catalog* (versión 2026.11.30) — <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> — fecha de incorporación y explotación observada.
 
 ## 📥 Material descargable
 

@@ -32,6 +32,7 @@ Al finalizar, el alumno podrá:
 | 5 | Upload → XSS/SVG | Vectores alternativos |
 | 6 | Path traversal en el nombre | Sobrescritura de archivos |
 | 7 | Defensa: allowlist, renombrar, aislar | Cierre del fallo |
+| 8 | Casos de noviembre de 2026: la subida que ocurre antes del permiso | Neos, MiCollab, Openwave y TYPO3: orden de las comprobaciones y fugas de la ruta |
 
 ## 🧠 Explicación en profundidad
 
@@ -105,6 +106,21 @@ allowlist— convierte un vector crítico en un riesgo manejable, y es el patró
 
 La subida de archivos suele ser el primer eslabón de una **cadena**: `CWE-434` permite colocar un archivo, y otra debilidad (ejecución de la plantilla, `CWE-94`, o un recorrido de ruta, `CWE-22`) lo convierte en ejecución. Cuando dos CWE intervienen, el informe debe decir cuál es el eslabón raíz y cuál el siguiente: corregir la subida sin tocar la ejecución deja la segunda puerta abierta, y a la inversa. Esta idea de cadena se desarrolla en la [clase 365](../../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/365-familias-cwe-memoria-enteros-concurrencia-recursos/README.md).
 
+<!-- noviembre-2026-108 -->
+### Casos reales de noviembre de 2026: validar tarde, permitir por omisión y revelar la ruta
+
+**Neos y Flow: el archivo llega antes que la autorización.** El aviso del proyecto (2026-11-13, GHSA-7wrr-qcrp-4hhf; no figura un CVE en él) explica que la carga se **procesaba antes de aplicar la política de seguridad** de la acción, y que la lista de extensiones prohibidas tenía huecos. Una sola petición sin autenticar podía dejar un archivo en un directorio publicado; si el servidor web ejecuta guiones allí, es ejecución de código. Mittwald, que lo descubrió porque lo explotaron contra su propio sitio el 12 de noviembre, describe el archivo con extensión `.phar` y la webshell resultante. Corregido en Flow 8.3.22, 8.4.7, 9.0.10, 9.1.5 y 9.2.3.
+
+Lo que enseña el aviso sobre la respuesta: **actualizar no borra los archivos ya subidos**. Hay que revisar el directorio publicado y los registros de recursos, y, si no se puede actualizar, impedir que el servidor web ejecute guiones en esa ruta. Es exactamente el control de «defensa en profundidad» de esta clase, que habría convertido una ejecución de código en un archivo inerte.
+
+**Otras entradas a KEV del mes:**
+
+- `CVE-2026-133275` (Mitel MiCollab, componente AWV): subida **sin autenticar** por validación de tipo insuficiente (CWE-434).
+- `CVE-2026-111793` (Openwave Webtop Media Transcoder): las restricciones de tipo que define el administrador **no se aplican** en el servidor; un usuario autenticado que evite la interfaz de correo convierte documentos no previstos. CVSS 4,3 y aun así explotado: una restricción que solo vive en la interfaz no existe.
+- `CVE-2026-125160` (TYPO3): los archivos de un formulario se guardan en una carpeta **imposible de adivinar**, pero si el guardado fallaba (por ejemplo, un nombre demasiado largo para el sistema de archivos) **el mensaje de error mostraba la ruta**. Con ella se calcula la URL pública del archivo y, si el formulario admite tipos que el navegador ejecuta, se llega a XSS.
+
+El caso de TYPO3 desmonta una confianza habitual: un nombre aleatorio es un secreto, y los secretos se filtran por errores, registros y cabeceras. No sustituye a validar el tipo ni a servir las cargas desde un origen sin ejecución (fuentes en el [informe](../../../docs/casos-reales/2026-11/README.md)).
+
 ## 📖 Definiciones y características
 
 - **File upload inseguro**: aceptar archivos sin validar tipo, contenido o ubicación. Característica: puede llevar a RCE.
@@ -159,6 +175,7 @@ La subida de archivos suele ser el primer eslabón de una **cadena**: `CWE-434` 
 4. Usa `../` en el nombre para intentar sobrescribir un archivo.
 5. Explica por qué guardar fuera del webroot mitiga el RCE.
 6. Diseña una validación de upload robusta (allowlist + renombrado + escaneo).
+7. Noviembre de 2026. Escribe el orden correcto de comprobaciones para un endpoint de carga y explica qué falla de los casos Neos y TYPO3 habría evitado cada paso. *Solución razonada:* 1) autenticar y autorizar antes de leer el cuerpo (Neos); 2) límites de tamaño y de longitud de nombre; 3) lista de tipos permitidos verificada en el servidor (Openwave); 4) nombre generado por el servidor y almacenamiento fuera de la raíz web o sin ejecución (Neos); 5) errores genéricos hacia el usuario y detalle solo en registros (TYPO3).
 
 ## 📝 Reto verificable
 
@@ -192,6 +209,10 @@ Fuera del directorio web servible, con nombres generados, y sírvelos con Conten
 - OWASP File Upload Cheat Sheet.
 - PortSwigger File upload vulnerabilities: <https://portswigger.net/web-security/file-upload>
 - Li, *Bug Bounty Bootcamp*.
+- Neos, *Critical remote code execution vulnerabilities in Flow and Neos* (2026-11-13) — <https://www.neos.io/blog/2026/security-advisory-critical-remote-code-execution-vulnerabilities-in-flow-and-neos.html> — orden de las comprobaciones, versiones y limpieza.
+- CVE Program, registro `CVE-2026-133275` — <https://www.cve.org/CVERecord?id=CVE-2026-133275> — carga sin autenticar en MiCollab.
+- CVE Program, registro `CVE-2026-111793` — <https://www.cve.org/CVERecord?id=CVE-2026-111793> — restricción de tipos no aplicada en Openwave.
+- CVE Program, registro `CVE-2026-125160` — <https://www.cve.org/CVERecord?id=CVE-2026-125160> — ruta revelada por un error en TYPO3.
 
 ## 📥 Material descargable
 

@@ -32,6 +32,7 @@ Al finalizar, el alumno podrá:
 | 5 | ysoserial y herramientas | Automatizar la explotación |
 | 6 | Pickle en Python | Vector frecuente en ML/APIs |
 | 7 | Defensa: no deserializar input | Cierre del fallo |
+| 8 | Casos de noviembre de 2026: deserializar antes de autenticar | Roller, Axis, AntiCsrf y Puppet: el objeto se construye antes de que nadie pregunte quién eres |
 
 ## 🧠 Explicación en profundidad
 
@@ -105,6 +106,25 @@ dejar que datos externos se conviertan en código—.
 
 El registro de **CVE-2021-44228** (Log4Shell) es un buen ejemplo de que un CVE puede enlazar **varias debilidades** sin que exista «la» debilidad: el CNA de Apache lista `CWE-20`, `CWE-400` y `CWE-502`, y NVD añade `CWE-917` (inyección de lenguaje de expresiones). Nadie se equivoca necesariamente; cada fuente describe una faceta. Qué hacer con eso al clasificar se trata en la [clase 362](../../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/362-del-sintoma-a-la-causa-raiz-mapeo-cwe/README.md), y la sustitución de `pickle` por un formato de solo datos se verifica con una prueba en el laboratorio `appsec-code`.
 
+<!-- noviembre-2026-106 -->
+### Casos reales de noviembre de 2026: el momento en que se deserializa
+
+Cuatro entradas a KEV del mes comparten familia (CWE-502 o la afín CWE-470) y enseñan **cuándo** ocurre la deserialización:
+
+| CVE | Producto | Qué se deserializa o instancia | Antes de qué control |
+|---|---|---|---|
+| `CVE-2026-129448` | Apache Roller 4.0.0–6.1.4 | tipos de extensión del fabricante en XML-RPC | antes de autenticar |
+| `CVE-2026-90436` | Apache Axis 1.x (sin soporte) | la clase **nombrada por el remitente** en un *SOAP Fault* | antes de la cadena de manejadores del servicio |
+| `CVE-2026-131914` | Idunno.AntiCsrf (≤ 0.9.1 Beta) | datos usados al validar la cookie anti-CSRF | sin autenticación |
+| `CVE-2026-115731` | Puppet Enterprise (Puppet Server) | tipos de datos enriquecidos en un informe de agente | exige un certificado de agente firmado |
+
+- **Roller** deserializaba las extensiones mientras **analizaba** la petición, de modo que la comprobación de credenciales llegaba tarde. La mitigación que da el proyecto si no se puede actualizar a 6.1.6: `enabledForExtensions` a `false` o quitar el punto XML-RPC.
+- **Axis** carga la clase que indica `exceptionName` y, si hay un dato de texto, la instancia con su constructor de cadena **antes** de comprobar que sea una excepción de Axis; solo cargar ya ejecuta su inicializador estático. Y como el *fault* se analiza antes de resolver los manejadores del servicio, **los manejadores de autenticación configurados no protegen**. El producto está sin soporte: la corrección existe en el repositorio, pero la decisión profesional es sustituirlo.
+- **AntiCsrf** recuerda que una biblioteca de defensa es código que procesa entrada hostil: puede ser ella la vulnerabilidad.
+- **Puppet** muestra que «solo mis agentes pueden enviarlo» es una frontera tan fuerte como la emisión de certificados: el registro advierte que si la autoridad **autofirma** solicitudes sin verificación, un atacante sin autenticar consigue el certificado necesario.
+
+**Regla operativa.** Autenticar no sirve si el analizador ya construyó objetos. En una revisión, localiza en qué línea se deserializa y en qué línea se autentica; si la primera va antes, el hallazgo es crítico con independencia de la autenticación. La defensa sigue siendo la de esta clase: formatos de datos sin tipos ejecutables y listas cerradas de clases (contexto en el [informe del mes](../../../docs/casos-reales/2026-11/README.md)).
+
 ## 📖 Definiciones y características
 
 - **Serialización**: convertir un objeto en bytes/texto para almacenarlo o transmitirlo. Característica: reversible mediante deserialización.
@@ -164,6 +184,7 @@ java -jar ysoserial.jar CommonsCollections1 'curl http://tu-collab' | base64
 4. Describe por qué `pickle.loads` sobre datos externos es peligroso.
 5. Enumera magic methods relevantes en PHP, Java y Python.
 6. Propón alternativas seguras (JSON con validación de esquema, firmas).
+7. Noviembre de 2026. Ordena los cuatro casos de la tabla por la condición que necesita el atacante y explica qué control compensatorio aplicarías a cada uno antes de poder actualizar. *Solución razonada:* sin condiciones previas: Roller (con XML-RPC alcanzable), Axis (según clases disponibles) y AntiCsrf; Puppet exige un certificado firmado, salvo autofirma. Compensaciones: Roller, desactivar extensiones o bloquear el endpoint; Axis, filtrar el servicio en el perímetro y planificar la sustitución; AntiCsrf, retirar la biblioteca o restringir el acceso; Puppet, desactivar la autofirma sin validación, revisar certificados emitidos y limitar quién alcanza el servidor.
 
 ## 📝 Reto verificable
 
@@ -197,6 +218,11 @@ No deserialices datos no confiables. Si es inevitable, usa formatos de datos (no
 - OWASP Deserialization Cheat Sheet.
 - ysoserial: <https://github.com/frohoff/ysoserial>
 - PortSwigger Insecure deserialization: <https://portswigger.net/web-security/deserialization>
+- CVE Program, registro `CVE-2026-129448` — <https://www.cve.org/CVERecord?id=CVE-2026-129448> — deserialización previa a la autenticación en Roller y mitigaciones.
+- CVE Program, registro `CVE-2026-90436` — <https://www.cve.org/CVERecord?id=CVE-2026-90436> — instanciación de clases desde un SOAP Fault en Axis 1.x.
+- CVE Program, registro `CVE-2026-131914` — <https://www.cve.org/CVERecord?id=CVE-2026-131914> — deserialización en la validación anti-CSRF.
+- CVE Program, registro `CVE-2026-115731` — <https://www.cve.org/CVERecord?id=CVE-2026-115731> — informe de agente en Puppet Server y autofirma.
+- OWASP, *Deserialization Cheat Sheet* — <https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html> — alternativas y listas de clases permitidas.
 
 ## 📥 Material descargable
 

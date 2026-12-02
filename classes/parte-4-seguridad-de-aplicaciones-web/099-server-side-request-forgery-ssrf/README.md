@@ -33,6 +33,7 @@ Al finalizar, el alumno podrá:
 | 6 | Esquemas alternativos (file://, gopher://) | Amplían el impacto |
 | 7 | Defensa: allowlist, sin redirecciones | Cierre del fallo |
 | 8 | Caso Plex (octubre de 2026): cuatro CVE, tres lecciones | SSRF autenticado, parámetro `protocol` y escritura que acaba en ejecución |
+| 9 | Casos de noviembre de 2026: la «prueba de conexión» y el webhook | SSRF no necesita un parámetro llamado url ni hablar HTTP |
 
 ## 🧠 Explicación en profundidad
 
@@ -127,6 +128,20 @@ El 2026-10-20 CISA incorporó a KEV **cuatro CVE de Plex Media Server**, todos c
 
 **Qué no sabemos.** Los registros no indican qué datos se pudieron alcanzar con estos SSRF en instalaciones reales, ni si fueron encadenados en los ataques que motivaron la entrada a KEV. Cuando CISA incluye un CVE en KEV, indica que hay evidencia de explotación, no la técnica, la víctima ni el atacante. Aun con esas lagunas la prioridad es clara: servidor multimedia expuesto + actualización a `1.43.3.10861` + revisar quién puede iniciar sesión.
 
+<!-- noviembre-2026-099 -->
+### Casos reales de noviembre de 2026: funciones que conectan en tu nombre
+
+`CVE-2026-134624` (N-able MailAssure, versiones anteriores a 20261121.1943; en KEV desde el 2026-11-23) está en una función muy corriente: la **comprobación de conexión LDAP** que se ejecuta al configurar un *relay*. Según el registro, el destino no se restringe: un usuario autenticado de la API hace que el servidor conecte a hosts y puertos internos arbitrarios, averigüe cuáles responden y envíe datos manipulados a servicios internos.
+
+Dos matices que la sección de defensas ingenuas anticipaba:
+
+- **El protocolo es LDAP, no HTTP.** Una defensa que solo valide esquemas `http` en parámetros llamados `url` no mira aquí. El inventario de sumideros SSRF incluye «probar conexión», servidores SMTP, LDAP, bases de datos, orígenes de importación y webhooks.
+- **Saber qué responde ya es información.** Aunque la respuesta no se muestre, el tiempo y el tipo de error permiten cartografiar la red interna.
+
+**El segundo ejemplo es parte de una intrusión documentada.** En el incidente de mittwald (octubre-noviembre de 2026), tras entrar por otra vía, el atacante aprovechó además una debilidad en los **webhooks de extensiones**: cambió **más de 2 000 veces** la URL de uno para que la plataforma hiciera peticiones a direcciones internas. La empresa explica que intentó llegar así a sus sistemas internos y no lo consiguió: en algunos casos obtuvo metadatos de servicios (por ejemplo, la versión del plano de control de sus clústeres) y no tiene evidencia de que saliera información sensible. Atribuye ese límite a que sus servicios internos **exigen autenticación**: es la segunda capa que convierte un SSRF en reconocimiento y no en compromiso.
+
+**Defensa que cubre ambos casos.** Resolver el nombre y validar la dirección **resuelta** en cada conexión; permitir solo destinos y puertos de una lista cuando el caso de uso lo admita; ejecutar emisores de webhooks y pruebas de conexión en un segmento **sin ruta hacia la red interna**; y registrar quién cambia un destino y con qué frecuencia (miles de cambios de una URL son una señal clara). La función `validar_destino` del [laboratorio de octubre](../../../labs/octubre-2026-casos-reales/README.md) sirve de punto de partida; recuerda que valida esquemas HTTP y habría que adaptarla a otros protocolos.
+
 ## 📖 Definiciones y características
 
 - **SSRF**: el servidor hace una petición a una URL controlada por el atacante. Característica: usa la posición de red del servidor.
@@ -187,6 +202,7 @@ http://169.254.169.254/latest/meta-data/iam/security-credentials/
 5. Diferencia SSRF de CSRF con claridad.
 6. Diseña una defensa: allowlist de destinos + bloqueo de IPs privadas + no seguir redirecciones.
 7. Caso Plex. Con `validar_destino` del laboratorio: (a) explica por qué `http://rebind.test/` se rechaza aunque una de sus dos direcciones sea pública; (b) añade un destino de tu elección al diccionario DNS y comprueba el resultado; (c) justifica por qué una lista cerrada de hosts es más fuerte que bloquear rangos. *Solución razonada:* (a) basta una dirección privada para que la conexión pueda llegar al interior, y el cliente HTTP puede elegir cualquiera; (b) una dirección en `100.64.0.0/10` (CGNAT) es un buen caso: `ipaddress` la marca como `is_private` solo en versiones recientes, así que la regla debe comprobarse con tu intérprete; (c) los rangos prohíben lo que conoces, la lista permite solo lo que necesitas, y un destino nuevo queda bloqueado por omisión.
+8. Noviembre de 2026. Diseña el control para un botón «Probar conexión LDAP» de una aplicación multiinquilino: (a) qué valida, (b) dónde se ejecuta, (c) qué respuesta da al usuario y (d) qué señal alertarías. *Solución razonada:* (a) host resuelto fuera de rangos privados, de enlace local y de metadatos, y puerto en {389, 636}, comprobando la dirección que de verdad se usa (evita el reenlace de DNS); (b) en un trabajador de salida sin ruta a la red de gestión; (c) un resultado genérico, sin volcar banners ni distinguir en detalle «cerrado» de «filtrado»; (d) muchos destinos distintos o cambios repetidos desde una misma cuenta.
 
 ## 📝 Reto verificable
 
@@ -223,6 +239,8 @@ No. Los blocklists se evaden fácil. Usa allowlists de destinos y bloquea rangos
 - Plex, aviso de seguridad de Plex Media Server 1.43.2 y anteriores — <https://forums.plex.tv/t/important-security-update-for-plex-media-server-v1-43-2-and-earlier/942319> — versión corregida y alcance de los cuatro CVE.
 - CVE Program, registros de `CVE-2026-96652`, `CVE-2026-96654`, `CVE-2026-96655` y `CVE-2026-96656` — <https://www.cve.org/CVERecord?id=CVE-2026-96652> — descripciones, CWE, CVSS y fecha de publicación (2026-09-23).
 - FIRST, API de EPSS — <https://api.first.org/data/v1/epss> — probabilidades de explotación consultadas el 2026-11-10 (fecha del dato, no de hoy).
+- CVE Program, registro `CVE-2026-134624` — <https://www.cve.org/CVERecord?id=CVE-2026-134624> — prueba de conexión LDAP sin restricción de destino.
+- mittwald, *Postmortem* (2026-11-25) — <https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang> — cambios de webhook hacia direcciones internas y alcance observado.
 
 ## 📥 Material descargable
 

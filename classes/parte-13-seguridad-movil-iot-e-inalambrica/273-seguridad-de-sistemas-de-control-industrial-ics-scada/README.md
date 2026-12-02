@@ -33,6 +33,7 @@ Al finalizar, el alumno podrá:
 | 5 | Enumeración segura | Cómo mirar sin romper procesos |
 | 6 | Casos: Stuxnet, TRITON, Ukraine | Impacto real demostrado |
 | 7 | IEC 62443 y SP 800-82 | Marcos de defensa OT |
+| 8 | Caso de noviembre de 2026: controladores de refrigeración expuestos | Consignas, desescarches y pérdida de visibilidad en la cadena de frío |
 
 ## 🧠 Explicación en profundidad
 
@@ -58,6 +59,32 @@ Protocolos como Modbus/TCP fueron diseñados sin autenticación en muchos despli
 
 Una regla permite todo desde la estación de ingeniería porque «es de confianza». Su cuenta comprometida puede modificar múltiples PLC. El equipo limita destino, función y ventana, usa jump host con MFA, registra cambios y verifica backup. La segmentación reduce caminos; no convierte el endpoint privilegiado en confiable por ubicación.
 
+<!-- noviembre-2026-273 -->
+### Caso real de noviembre de 2026: refrigeración y cadena de frío
+
+Es un ejemplo de OT cercano: el proceso físico es la temperatura de una cámara, y el daño es mercancía perdida o un riesgo sanitario.
+
+**Qué está documentado.** El 12 de octubre, CERT-FR alertó de **numerosos compromisos** de controladores de refrigeración a distancia (Danfoss AK-SC y AK-SM, Copeland XWEB y Dixell XWEB) con interfaces de gestión **expuestas a Internet**; cerró la alerta el 1 de diciembre aclarando que eso no significa el fin de la amenaza. El 5 de noviembre, CISA, FBI, HHS, USDA y DOT publicaron una nota conjunta: actores que pueden aprovechar elusión de autenticación, inyección de código o configuraciones débiles para **alterar consignas, forzar ciclos continuos de calentamiento y desescarche** y provocar **pérdida de visibilidad** de la temperatura.
+
+El 25 de noviembre entraron a KEV tres CVE de Danfoss AK-SM: `CVE-2023-25914` (lectura de archivos del sistema, autenticada), `CVE-2023-25915` (ejecución de órdenes, autenticada) y `CVE-2025-41450` (elusión de autenticación con privilegios, anterior a la versión 4.2).
+
+**Qué no está documentado:** ninguna de las fuentes oficiales consultadas afirma que esos CVE fueran el vector de los compromisos europeos. Coinciden en producto y en fechas; eso es una **hipótesis**, no una atribución. Para defender no hace falta resolverla: hay que sacar el equipo de Internet **y** actualizarlo.
+
+**Aplicado al método de esta clase:**
+
+| Medida de las fuentes | En términos de zonas y conductos | Cuidado operativo |
+|---|---|---|
+| Quitar la exposición pública | ningún conducto directo Internet → controlador | coordinar antes con el mantenedor externo: puede perder su acceso y su monitorización |
+| Acceso remoto por VPN o red protegida | conducto autenticado y registrado | el filtrado por IP del mantenedor es solo un apaño de emergencia |
+| Cambiar credenciales por defecto, MFA donde se pueda | identidad en el conducto | si el equipo no admite MFA, se pone delante |
+| Actualizar firmware y retirar equipos sin soporte | reducir defectos conocidos | un restablecimiento de fábrica no basta si el equipo sigue expuesto y sin soporte |
+| Definir rangos admisibles de consigna y alertar desviaciones | vigilar el **proceso**, no solo la red | los límites los fija quien conoce el producto almacenado |
+| Registrar; si el equipo no puede, capturar el tráfico | evidencia | |
+
+**Si hubo compromiso:** además de aislar, revisar **toda** la configuración, incluida la programación de desescarches (puede quedar alterada sin que nada «falle»), antes de volver a servicio.
+
+**Práctica.** `cadena_frio.py` del [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md) genera un día de telemetría sintética de dos cámaras y aplica cuatro reglas (consigna fuera de rango, origen no autorizado, exceso de desescarches y hueco de lecturas). No habla ningún protocolo industrial ni se conecta a nada.
+
 ## 📔 Glosario operativo
 
 | Término | Definición útil |
@@ -67,6 +94,7 @@ Una regla permite todo desde la estación de ingeniería porque «es de confianz
 | Zona/conducto | Agrupación y comunicación controlada según riesgo y función. |
 | SIS | Sistema independiente destinado a llevar el proceso a estado seguro. |
 | Passive monitoring | Observación sin generar sondeo hacia activos OT. |
+| Desescarche (defrost) | Ciclo que calienta el evaporador para retirar hielo; forzado de forma continua, eleva la temperatura de la cámara. |
 
 ## ✅ Criterio de dominio
 
@@ -113,6 +141,7 @@ wireshark -k -i lo -f "tcp port 502"
 4. Descompón una transacción Modbus capturada indicando función y datos.
 5. Escribe un registro en tu simulador y describe el impacto en el proceso.
 6. Resume un incidente ICS real y los controles IEC 62443 que lo habrían mitigado.
+7. Noviembre de 2026. (a) Ejecuta `cadena_frio.py` y ordena las cuatro alertas por la que llega antes. (b) ¿Qué ataque no detectaría ninguna? (c) Redacta qué dirías a un supermercado cuyo instalador pide mantener el puerto web abierto «porque lo necesita». *Solución razonada:* (a) primero consigna y origen (minuto 600), después el exceso de desescarches y por último el hueco de lecturas: vigilar cambios es más temprano que vigilar efectos. (b) cambios dentro del rango admisible hechos desde la estación autorizada comprometida, o lecturas falseadas por el propio controlador; haría falta un sensor independiente. (c) que el acceso es necesario pero no tiene por qué ser público: VPN con credenciales propias del instalador, registro de sesiones y cierre del puerto; como transición breve, filtrado por su IP.
 
 ## 📝 Reto verificable
 
@@ -145,6 +174,12 @@ IEC 62443 (zonas y conductos, niveles de seguridad SL) y NIST SP 800-82 son las 
 - ISA/IEC 62443: <https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards>
 - MITRE ATT&CK for ICS: <https://attack.mitre.org/matrices/ics/>
 - Conpot: <https://github.com/mushorg/conpot> · GRFICS: <https://github.com/Fortiphyd/GRFICSv2>
+- CISA, FBI, HHS, USDA y DOT, *US Government Partners Urge Hardening Industrial Refrigeration and Cold Chain Monitoring Systems* (2026-11-05) — <https://www.ic3.gov/CSA/2026/261105.pdf> — actividad, efectos y mitigaciones.
+- CERT-FR, CERTFR-2026-ALE-012 — <https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/> — equipos afectados, exposición y respuesta.
+- CVE Program, registro `CVE-2025-41450` — <https://www.cve.org/CVERecord?id=CVE-2025-41450> — elusión de autenticación en Danfoss AK-SM.
+- CVE Program, registro `CVE-2023-25914` — <https://www.cve.org/CVERecord?id=CVE-2023-25914> — lectura de archivos en Danfoss AK-SM.
+- CVE Program, registro `CVE-2023-25915` — <https://www.cve.org/CVERecord?id=CVE-2023-25915> — ejecución de órdenes en Danfoss AK-SM.
+- CISA, *Known Exploited Vulnerabilities Catalog* (versión 2026.11.30) — <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> — fecha de incorporación y explotación observada.
 
 ## 📥 Material descargable
 

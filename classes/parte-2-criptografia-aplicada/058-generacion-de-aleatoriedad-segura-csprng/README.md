@@ -30,6 +30,7 @@ Al finalizar, el alumno podrá:
 | 5 | APIs seguras (`secrets`) | Uso correcto en código |
 | 6 | Fallos famosos | Aprender de desastres |
 | 7 | Pruebas de aleatoriedad | Detectar sesgos |
+| 8 | Caso de noviembre de 2026: HFS y `Math.random` | Una clave de sesión que se reconstruye a partir de lo que el propio servidor publica |
 
 ## 🧠 Explicación en profundidad
 
@@ -106,6 +107,24 @@ miles de unidades. La comprobación práctica es el laboratorio de esta clase: d
 por pruebas estadísticas una salida de `random` de una de `secrets`, y aprender que
 **parecer aleatorio y ser impredecible no son lo mismo**.
 
+<!-- noviembre-2026-058 -->
+### Caso real de noviembre de 2026: una clave de sesión que el servidor iba contando
+
+El 2026-11-30 CISA incorporó a KEV `CVE-2026-61500`, de **Rejetto HTTP File Server** (3.0.0 a 3.2.0, corregido en 3.2.1). El registro describe el fallo completo, y es casi un resumen de esta clase (datos del registro CVE, consultado el 2026-12-02; ver el [informe del mes](../../../docs/casos-reales/2026-11/README.md)):
+
+1. La clave que **firma** la cookie de sesión se derivaba de `Math.random()`, un generador no criptográfico.
+2. Durante el inicio de sesión, el servidor entregaba a clientes **sin autenticar** salidas del mismo generador.
+3. Con unas pocas respuestas se puede reconstruir el estado del generador, recalcular la clave y fabricar una cookie de administrador válida.
+4. Esa cookie permite, además, ejecutar código en el servidor mediante la opción de configuración `server_code`.
+
+Fíjate en lo que **no** falló: la cookie estaba firmada y la verificación de la firma era correcta. Un HMAC es tan secreto como su clave, y la clave no era secreta: era una función determinista de un estado que se podía observar. Es el mismo error de la sección anterior, «Los desastres», trasladado de la generación de claves de cifrado a la autenticación web.
+
+**Por qué «parece aleatorio» no sirve.** Un generador no criptográfico (Mersenne Twister en `random` de Python, o el de `Math.random()` en un motor de JavaScript) está diseñado para estadística y simulación: reparte bien los valores, pero su estado interno se puede deducir de sus salidas. Un CSPRNG garantiza lo contrario: ver cualquier cantidad de salidas no permite predecir la siguiente.
+
+**Demostración local.** En el [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md), `identidad.py` implementa `ServidorConPrngDebil`: publica 624 identificadores y firma sesiones con una clave sacada del mismo generador. `falsificar_firma` deshace la función de salida de MT19937, reconstruye el estado, avanza hasta el punto en que se creó la clave y firma como `admin`. `ServidorSeguro` cambia **una línea** (`secrets.token_bytes(32)`) y la misma falsificación deja de funcionar. El modelo usa el generador de Python, no el de JavaScript: el algoritmo concreto cambia, el principio no.
+
+**Qué hacer en un sistema real.** Actualizar a la versión corregida; **rotar la clave de firma** y cerrar las sesiones existentes (parchear no invalida una cookie ya falsificada); revisar la configuración en busca de `server_code` no reconocido; y, en tu código, buscar `Math.random`, `random.`, `rand()` o `srand(time` cerca de palabras como `token`, `secret`, `key`, `nonce` o `session`.
+
 ## 📖 Definiciones y características
 
 - **Entropía**: medida de imprevisibilidad. El SO la recolecta de eventos físicos (interrupciones, ruido de hardware).
@@ -135,6 +154,7 @@ por pruebas estadísticas una salida de `random` de una de `secrets`, y aprender
 | Nonce repetido | Consecuencia típica de un generador defectuoso |
 | Snapshot de VM | Restaurar estado del generador y repetir valores |
 | Pruebas de aleatoriedad | Baterías estadísticas que detectan sesgos |
+| PRNG no criptográfico | Generador rápido y estadísticamente uniforme cuyo estado puede deducirse de sus salidas; no sirve para secretos. |
 
 ## 🧰 Herramientas y preparación
 
@@ -174,6 +194,7 @@ Todo el trabajo es local y de análisis.
 4. Describe cómo el kernel recolecta entropía en el arranque.
 5. Demuestra que sembrar con `time()` produce salidas predecibles.
 6. Corre una prueba estadística sobre dos fuentes y compara resultados.
+7. Noviembre de 2026 (HFS). Ejecuta las pruebas `Aleatoriedad` del laboratorio de noviembre. (a) ¿Por qué `ServidorSeguro` resiste aunque siga publicando los 624 identificadores? (b) Un equipo propone sembrar `random` con `os.urandom` y seguir usándolo para tokens: ¿lo arregla? (c) Además de actualizar, ¿qué dos acciones exige una instalación que estuvo expuesta? *Solución razonada:* (a) la clave sale de otra fuente, así que reconstruir el generador público no dice nada de ella. (b) No: una semilla impredecible evita adivinar la secuencia desde el principio, pero 624 salidas siguen revelando el estado actual y todas las siguientes; hay que cambiar de generador. (c) rotar la clave e invalidar sesiones, y revisar configuración y registros buscando accesos de administrador y cambios en `server_code`.
 
 ## 📝 Reto verificable
 
@@ -206,6 +227,10 @@ Porque compromete claves y nonces de golpe; un CSPRNG débil hace inútil el mej
 - Aumasson, *Serious Cryptography*, cap. 2.
 - Heninger et al., "Mining Your Ps and Qs" — <https://factorable.net/>
 - Debian OpenSSL predictable PRNG (CVE-2008-0166).
+- CVE Program, registro `CVE-2026-61500` — <https://www.cve.org/CVERecord?id=CVE-2026-61500> — mecanismo, versiones afectadas, CWE-338 y CVSS.
+- Rejetto HFS, versión 3.2.1 — <https://github.com/rejetto/hfs/releases/tag/v3.2.1> — versión corregida.
+- Python, módulo `secrets` — <https://docs.python.org/3/library/secrets.html> — generador del sistema para tokens; contraste con `random`.
+- CISA, *Known Exploited Vulnerabilities Catalog* (versión 2026.11.30) — <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> — fecha de incorporación y explotación observada.
 
 ## 📥 Material descargable
 

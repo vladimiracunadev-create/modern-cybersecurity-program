@@ -213,6 +213,19 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 
 </details>
 
+**6. Un servidor firma sus cookies con HMAC-SHA256, pero la clave sale de un generador no criptográfico cuyas salidas también publica. ¿Qué falla?**
+
+- a) La clave se puede reconstruir, así que la firma deja de demostrar el origen
+- b) Falta cifrar la cookie además de firmarla
+- c) HMAC-SHA256 es demasiado débil para firmar cookies
+- d) La cookie debería usar un hash sin clave
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: a) La clave se puede reconstruir, así que la firma deja de demostrar el origen.** Caso HFS (CVE-2026-61500): el algoritmo de firma es correcto; la clave es predecible. Se usa un CSPRNG y se rota la clave.
+
+</details>
+
 ## Parte 3 — Hacking ético y pentesting: metodología
 
 **1. ¿Qué documento define el alcance y lo permitido en un pentest?**
@@ -277,6 +290,19 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 <details><summary>Ver respuesta</summary>
 
 **Correcta: b) El resumen ejecutivo y hallazgos priorizados por riesgo.** Debe permitir a negocio decidir y a los técnicos remediar.
+
+</details>
+
+**6. Un demonio que corre como root escucha en un socket Unix escribible por todos. ¿Qué control sigue protegiendo aunque alguien vuelva a abrir los permisos del archivo?**
+
+- a) Registrar las órdenes recibidas
+- b) Mover el socket a un directorio con un nombre difícil de adivinar
+- c) Escuchar en el mismo socket con un puerto alto
+- d) Que el servidor compruebe las credenciales del proceso conectado y autorice por UID
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: d) Que el servidor compruebe las credenciales del proceso conectado y autorice por UID.** SO_PEERCRED permite autorizar dentro del servidor (CVE-2026-123039). Ocultar el nombre no autentica y registrar solo detecta.
 
 </details>
 
@@ -396,6 +422,58 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 <details><summary>Ver respuesta</summary>
 
 **Correcta: c) Normalizar la ruta final y comprobar que sigue dentro del directorio base.** Las demás comprobaciones fallan ante codificaciones (`%2e%2e`, doble codificación), separadores alternativos o bytes nulos. Solo la ruta resuelta dice dónde se va a operar.
+
+</details>
+
+**10. Una aplicación detrás de un proxy inverso en el mismo host trata las peticiones desde 127.0.0.1 como administrador. ¿Qué ocurre?**
+
+- a) El proxy impide el problema porque cambia el puerto de origen
+- b) Solo puede entrar quien tenga consola en el servidor
+- c) Es seguro si además se desactiva la cabecera Server
+- d) Cualquier petición reenviada por el proxy llega como local y obtiene privilegios de administrador
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: d) Cualquier petición reenviada por el proxy llega como local y obtiene privilegios de administrador.** La conexión que ve la aplicación es la del proxy. La red no es identidad (CVE-2026-102895, GPUStack).
+
+</details>
+
+**11. Una cookie `j:{}` se convierte en un objeto vacío y el servidor autentica como el dueño del primer token. ¿Cuál es la corrección de raíz?**
+
+- a) Rechazar únicamente la cadena exacta `j:{}`
+- b) Exigir que el token sea una cadena antes de usarlo en ninguna búsqueda
+- c) Alargar los tokens a 256 bits
+- d) Añadir un límite de intentos por dirección IP
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: b) Exigir que el token sea una cadena antes de usarlo en ninguna búsqueda.** Es confusión de tipo (CVE-2026-133469). Bloquear un valor concreto deja pasar otros objetos; la longitud del token no interviene.
+
+</details>
+
+**12. La seguridad compara el nombre de servicio `x/WFS` con las reglas, pero el despachador ejecuta `WFS`. ¿Qué dos cambios lo cierran?**
+
+- a) Canonicalizar una sola vez antes de decidir y denegar lo que no tenga regla
+- b) Exigir HTTPS y rotar las contraseñas
+- c) Prohibir la barra en la URL y devolver siempre 200
+- d) Añadir una regla para `x/WFS`
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: a) Canonicalizar una sola vez antes de decidir y denegar lo que no tenga regla.** CVE-2026-129243 (GeoServer). Añadir reglas por variante no termina nunca: autorizar y despachar deben usar la misma representación.
+
+</details>
+
+**13. Una herramienta construye `ssh-keygen -C "{comentario}"` y la ejecuta en un shell. ¿Por qué las comillas dobles no bastan?**
+
+- a) Porque las comillas dobles solo funcionan en Windows
+- b) Porque ssh-keygen ignora las comillas
+- c) Dentro de ellas el shell sigue evaluando la sustitución de órdenes, y el dato puede cerrarlas
+- d) Sí bastan si el comentario es corto
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: c) Dentro de ellas el shell sigue evaluando la sustitución de órdenes, y el dato puede cerrarlas.** Es el defecto que describe mittwald en su servidor MCP. La defensa es no pasar por un shell: argumentos como lista o biblioteca criptográfica.
 
 </details>
 
@@ -812,6 +890,19 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 
 </details>
 
+**7. Un contenedor comprometido se recrea en un despliegue rutinario antes de que nadie detecte el ataque. ¿Qué control habría conservado la evidencia?**
+
+- a) Desactivar los despliegues automáticos para siempre
+- b) Guardar los registros en el propio sistema de archivos del contenedor
+- c) Aumentar la memoria del contenedor
+- d) Enviar los registros fuera del contenedor en el momento en que se generan
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: d) Enviar los registros fuera del contenedor en el momento en que se generan.** En el incidente de mittwald los registros anteriores al redespliegue se perdieron. La evidencia efímera debe salir en tiempo real.
+
+</details>
+
 ## Parte 10 — Seguridad en la nube y contenedores
 
 **1. El modelo de responsabilidad compartida dice que…**
@@ -969,6 +1060,32 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 <details><summary>Ver respuesta</summary>
 
 **Correcta: b) Rotar todos los secretos que estuvieron almacenados en la plataforma, empezando por los de mayor impacto.** Si no se puede saber qué secretos se vieron, se asume compromiso de todos los que pudieron verse. Recibir un aviso de revocación de un proveedor no prueba que tu clave fuera robada.
+
+</details>
+
+**7. Un workflow malicioso se añade, se ejecuta, se revierte y se borra en un minuto. ¿Qué debe darse por comprometido?**
+
+- a) Nada, porque el cambio se revirtió
+- b) Únicamente la rama temporal
+- c) Todos los secretos y tokens que ese flujo podía leer, y la credencial que lo subió
+- d) Solo los secretos que aparecen impresos en el registro
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: c) Todos los secretos y tokens que ese flujo podía leer, y la credencial que lo subió.** Campaña wfx-loot: la reversión borra rastro, no lo robado. La rotación se basa en lo accesible, no en lo observado.
+
+</details>
+
+**8. ¿Por qué `npm install --ignore-scripts` no protege de un paquete cuyo código malicioso está en el módulo principal?**
+
+- a) Sí protege: sin scripts no hay ejecución posible
+- b) Porque npm ejecuta el módulo principal durante la instalación
+- c) Porque ignore-scripts solo se aplica a paquetes privados
+- d) Porque el código corre cuando la aplicación carga el módulo, no al instalar
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: d) Porque el código corre cuando la aplicación carga el módulo, no al instalar.** Los paquetes de PolinRider (noviembre de 2026) no tenían guiones de instalación. Hay que fijar huellas, revisar versiones y filtrar la salida.
 
 </details>
 
@@ -1158,6 +1275,19 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 
 </details>
 
+**10. Un informe dice: «tres CVE de Danfoss entraron a KEV el mismo mes en que hubo compromisos de controladores Danfoss; por tanto fueron el vector». ¿Qué respondes?**
+
+- a) Es correcto, porque KEV solo incluye vectores de campañas en curso
+- b) Es falso, porque KEV no admite productos industriales
+- c) Es una hipótesis: coinciden producto y fecha, pero ninguna fuente oficial consultada atribuye los compromisos a esos CVE
+- d) Es correcto si el CVSS supera 8
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: c) Es una hipótesis: coinciden producto y fecha, pero ninguna fuente oficial consultada atribuye los compromisos a esos CVE.** Para defender no hace falta la atribución: se retira la exposición y además se actualiza.
+
+</details>
+
 ## Parte 14 — GRC, riesgo y cumplimiento
 
 **1. En términos simples, el riesgo se estima como…**
@@ -1341,6 +1471,19 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 <details><summary>Ver respuesta</summary>
 
 **Correcta: b) Puede denegar tráfico legítimo, incluso porque el atacante agote la cuota.** Un control preventivo tiene coste colateral: debe decidirse y aceptarse explícitamente.
+
+</details>
+
+**10. Unos agentes ofensivos roban claves de proveedores de modelos desde pasarelas expuestas y las usan para pagar su propia inferencia. ¿Qué control limita antes el daño económico?**
+
+- a) Bloquear las IP publicadas en el informe
+- b) Cambiar el nombre del modelo expuesto
+- c) Una alerta de presupuesto revisada a fin de mes
+- d) Un tope duro de gasto y cuotas por clave, además de la rotación
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: d) Un tope duro de gasto y cuotas por clave, además de la rotación.** La alerta tardía no detiene el consumo y las IP fechadas caducan. El tope y la cuota actúan sin intervención.
 
 </details>
 
@@ -1594,6 +1737,19 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 <details><summary>Ver respuesta</summary>
 
 **Correcta: b) Tratarlo como hipótesis y verificarlo con desensamblado, referencias cruzadas u observación aislada.** El agente propone y el analista verifica. Lo no verificado se marca como tal en el informe.
+
+</details>
+
+**8. La aplicación cliente pide aprobación humana antes de cada herramienta MCP. ¿Protege eso al servidor MCP de un atacante?**
+
+- a) Sí, porque toda llamada pasa por esa aprobación
+- b) No: el atacante puede llamar al servidor directamente; los controles tienen que estar en el servidor
+- c) Solo si las instrucciones del sistema son secretas
+- d) Sí, si el modelo rechaza órdenes peligrosas
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: b) No: el atacante puede llamar al servidor directamente; los controles tienen que estar en el servidor.** En el incidente de mittwald la herramienta se explotó como una API. La aprobación del cliente protege al usuario del agente, no al servidor.
 
 </details>
 
@@ -2118,6 +2274,58 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 <details><summary>Ver respuesta</summary>
 
 **Correcta: b) No: los registros no los vinculan; viven en capas distintas y compartir semana de KEV no es compartir causa.** Una cadena es una hipótesis que exige una fuente que la sostenga. Sin ella se estudian por separado, y se declara la incertidumbre.
+
+</details>
+
+**29. Un CVE no está en KEV, pero una organización afectada publica que lo explotaron contra sus clientes. ¿Cómo lo priorizas?**
+
+- a) Como explotación conocida, citando la fuente, y cruzándola con tu exposición
+- b) Como no explotado hasta que aparezca en KEV
+- c) Solo según su CVSS
+- d) Se descarta si el CVE tiene más de un año
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: a) Como explotación conocida, citando la fuente, y cruzándola con tu exposición.** Mittwald describió el uso de CVE-2023-5991 y CVE-2022-1386, ausentes de KEV a la fecha de corte. KEV no es exhaustivo.
+
+</details>
+
+**30. Un CVE antiguo lista como afectada solo la versión 6.1.5 y un registro posterior dice que es el mismo defecto en 4.0.0–6.1.4. Tienes la 6.1.0. ¿Qué concluyes?**
+
+- a) Son dos defectos distintos y solo importa el primero
+- b) No se puede saber sin un CVSS de NVD
+- c) Estás afectado: los datos de versiones pueden corregirse con un registro posterior
+- d) No estás afectado, porque vale el primer registro
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: c) Estás afectado: los datos de versiones pueden corregirse con un registro posterior.** Apache Roller: CVE-2026-82384 y CVE-2026-129448.
+
+</details>
+
+**31. Un proyecto publica un parche y, una semana después, un segundo aviso porque los sitios en estado incompleto seguían expuestos. ¿Qué prueba habría detectado el hueco?**
+
+- a) Comprobar el invariante de seguridad en todos los estados posibles del instalador
+- b) Ejecutar un escáner de puertos
+- c) Repetir la petición exacta del informe original
+- d) Verificar que el número de versión subió
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: a) Comprobar el invariante de seguridad en todos los estados posibles del instalador.** Drupal SA-CORE-2026-017 y 019. La prueba del caso reportado pasa con un parche parcial.
+
+</details>
+
+**32. NVD devuelve 17 750 registros publicados en un mes, 524 de ellos rechazados. ¿Qué afirmación es correcta?**
+
+- a) Todos los registros no rechazados están analizados por NVD
+- b) Los rechazados son vulnerabilidades sin parche
+- c) Hay 17 226 registros no rechazados, y aun así un registro no equivale siempre a un defecto único
+- d) Ese mes se descubrieron 17 750 vulnerabilidades
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: c) Hay 17 226 registros no rechazados, y aun así un registro no equivale siempre a un defecto único.** Hay duplicados y buena parte de los registros está sin analizar. Siempre se indica fuente, campo de fecha y estado.
 
 </details>
 

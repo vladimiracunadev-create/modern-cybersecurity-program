@@ -34,6 +34,7 @@ Al finalizar, el alumno podrá:
 | 5 | Pinning de acciones a SHA | Evita que un tag mutable inyecte código |
 | 6 | Aislamiento de runners | Efímeros, sin credenciales persistentes |
 | 7 | OIDC en vez de secretos long-lived | Credenciales cortas federadas a la nube |
+| 8 | Casos de noviembre de 2026: wfx-loot y 1Password | Una cuenta de GitHub con escritura es acceso a los secretos del pipeline |
 
 ## 🧠 Explicación en profundidad
 
@@ -67,6 +68,37 @@ Los runners efímeros reducen persistencia entre trabajos. Un runner autohospeda
 
 Un workflow usa `vendor/deploy@v2` con permiso de escritura y secreto cloud. Aunque la acción sea legítima hoy, el tag puede moverse o el repositorio comprometerse. El equipo revisa su procedencia, fija un SHA, limita permisos, mueve despliegue a un entorno protegido y sustituye la clave por OIDC con política de rama. También registra digest del artefacto para que el job de despliegue no reconstruya una salida distinta.
 
+<!-- noviembre-2026-242 -->
+### Casos reales de noviembre de 2026: del repositorio a la nube
+
+**La campaña «wfx-loot».** Aikido documentó el 2026-11-12 (actualizado el 24) una campaña que, desde el 10 de noviembre, usó **credenciales de GitHub robadas** con permiso de escritura. Cifras de la fuente: 4 837 cuentas abrieron solicitudes de sondeo en 61 764 repositorios y en al menos 1 806 hubo indicios de ejecución (el resumen de la misma fuente dice 1 835). No se aprovechó un fallo de GitHub: se usó el permiso que la cuenta ya tenía.
+
+```mermaid
+flowchart LR
+  A["Credencial con escritura"] --> B["Solicitud de sondeo"]
+  B --> C["Cambio en el flujo o gancho de instalación"]
+  C --> D["El runner entrega secretos y tokens OIDC"]
+  D --> E["Persistencia en IAM de la nube"]
+  C --> F["Reversión y borrado de la ejecución"]
+```
+
+El diagrama muestra por qué el daño no está en el repositorio sino a su derecha: el cambio vive alrededor de un minuto, se revierte y se borra la ejecución con sus registros, pero **los secretos ya salieron y la persistencia queda en la nube**. Según Aikido, el guion además pedía tokens OIDC para AWS, GCP y Azure, creaba claves, modificaba la confianza de roles y **falsificaba estados «success»** en commits para satisfacer la protección de ramas.
+
+**1Password** informó el 2026-11-25 de que un atacante accedió a la **cuenta corporativa de GitHub de un empleado**, leyó y copió código, introdujo código malicioso en servicios de backend, llegó al sistema CI/CD y descargó datos administrativos de un subconjunto de clientes. Afirma que las bóvedas no se vieron afectadas. Cómo se comprometió la cuenta no se ha publicado.
+
+**Controles que responden a cada flecha:**
+
+| Flecha | Control | Límite |
+|---|---|---|
+| Credencial con escritura | MFA resistente a phishing, tokens de corta duración y alcance mínimo, revisión de tokens activos | no evita el robo de una sesión válida |
+| Cambio en el flujo | revisión obligatoria para `.github/workflows/`, reglas de rama que apliquen también a administradores, alerta ante cambios en flujos | un push directo permitido la salta |
+| Secretos al runner | secretos por entorno con aprobadores, `permissions` mínimos para `GITHUB_TOKEN`, control de salida | el trabajo que necesita el secreto puede leerlo |
+| OIDC | condiciones de confianza que fijen repositorio, rama o entorno, no solo la organización | un cambio en la rama autorizada sigue valiendo |
+| Estados falsificados | exigir que las comprobaciones requeridas provengan de una aplicación concreta | protege la fusión, no los secretos |
+| Borrado | registros de auditoría y de ejecuciones exportados fuera de GitHub | detecta, no previene |
+
+**Detectar por comportamiento.** En el [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md), `cadena_suministro.py` compara dos reglas sobre eventos sintéticos. La que busca los nombres de rama y mensajes publicados genera un falso positivo con una rama legítima y queda **ciega** en cuanto el atacante cambia el texto; la que observa «modificar CI y revertir en minutos» sigue encontrando los tres casos. Los indicadores sirven para investigar el pasado; el comportamiento, para lo que viene.
+
 ## 📔 Glosario operativo
 
 | Término | Definición útil |
@@ -76,6 +108,7 @@ Un workflow usa `vendor/deploy@v2` con permiso de escritura y secreto cloud. Aun
 | Pinning | Fijación de una dependencia a una identidad inmutable, como SHA o digest. |
 | OIDC federation | Intercambio de identidad verificable por credenciales breves del proveedor. |
 | Procedencia | Evidencia de qué proceso e insumos produjeron un artefacto. |
+| Estado de commit falsificado | Marca de «comprobación superada» publicada con las credenciales del atacante, no por el sistema de CI. |
 
 ## ✅ Criterio de dominio
 
@@ -168,6 +201,7 @@ jobs:
 4. Explica cómo `pull_request_target` puede filtrar secretos y cómo evitarlo.
 5. Configura OIDC para desplegar a AWS/GCP sin secretos de larga vida.
 6. Añade harden-runner y provoca/detecta un egress no esperado.
+7. Noviembre de 2026. Descubres en el registro de auditoría un workflow añadido y borrado en 40 segundos por una cuenta de tu equipo. (a) ¿Qué das por comprometido? (b) ¿Qué buscas en la nube? (c) ¿Por qué la protección de ramas no basta como conclusión de que no pasó nada? *Solución razonada:* (a) todo secreto y token disponible para ese flujo, y la credencial de la cuenta: se rota todo, no se deduce del tiempo de vida del cambio; (b) claves nuevas, cambios en políticas de confianza de roles, credenciales federadas añadidas y actividad desde direcciones nuevas; (c) el robo ocurre al ejecutarse el flujo en una rama cualquiera, antes y al margen de la fusión, y además los estados pueden falsificarse.
 
 ## 📝 Reto verificable
 
@@ -209,6 +243,9 @@ No. Los workflows cambian y aparecen nuevas técnicas. Corre zizmor/actionlint e
 - GitHub Actions Security Hardening — <https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions>
 - StepSecurity Harden-Runner — <https://github.com/step-security/harden-runner>
 - Julien Vehent, *Securing DevOps*, Manning 2018.
+- Aikido Security, *wfx-loot campaign pushes CI secret stealer to tens of thousands of repositories* (2026-11-12) — <https://www.aikido.dev/blog/compromised-github-accounts-push-ci-secret-stealer-to-tens-of-thousands-of-repositories> — mecanismo, cifras, indicadores y mitigación.
+- 1Password, actualización del incidente (2026-11-25) — <https://www.1password.com/blog/update-on-nov-2026-security-incident> — secuencia desde la cuenta de GitHub y respuesta.
+- GitHub Docs, *Security hardening for GitHub Actions* — <https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions> — permisos mínimos, entornos y fijación de acciones.
 
 ## 📥 Material descargable
 

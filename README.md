@@ -78,16 +78,16 @@ Eso también permite detectar cuándo una norma deja de estar vigente, que es cu
 |---|---|---:|
 | [MITRE ATT&CK: Adversarial Tactics, Techniques and Common…](https://attack.mitre.org/) | MITRE ATT&CK v19.2 | 15 (0, 1, 3, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 21) |
 | [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | OWASP Cheat Sheet Series | 8 (0, 2, 3, 4, 10, 11, 17, 20) |
+| [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/) | MITRE CWE 5.0 | 7 (2, 3, 4, 5, 11, 17, 20) |
 | [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) | OWASP WSTG v4.2 | 8 (1, 3, 4, 11, 12, 16, 17, 18) |
-| [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/) | MITRE CWE 5.0 | 5 (4, 5, 11, 17, 20) |
-| [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | CISA KEV Catalog | 5 (0, 4, 11, 17, 20) |
-| [Common Vulnerability Scoring System (CVSS)](https://www.first.org/cvss) | FIRST CVSS | 6 (3, 4, 16, 17, 18, 20) |
+| [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | CISA KEV Catalog | 9 (0, 2, 3, 4, 11, 13, 15, 17, 20) |
+| [CVE Program: glosario y formato de registro](https://www.cve.org/ResourcesSupport/Glossary) | CVE Program | 6 (2, 3, 4, 13, 15, 20) |
+| [Common Vulnerability Scoring System (CVSS)](https://www.first.org/cvss) | FIRST CVSS | 7 (2, 3, 4, 16, 17, 18, 20) |
+| [CISA: avisos, catálogos y recursos de ciberseguridad](https://www.cisa.gov/) | CISA | 8 (0, 9, 12, 13, 14, 15, 16, 17) |
 | [Security and Privacy Controls for Information Systems and…](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) | NIST SP 800-53 Rev. 5 | 8 (7, 8, 9, 13, 14, 16, 17, 21) |
 | [Computer Security Incident Handling Guide](https://csrc.nist.gov/pubs/sp/800/61/r2/final) | NIST SP 800-61 Rev. 2 — **retirada** | 7 (7, 8, 9, 10, 16, 17, 21) |
-| [CISA: avisos, catálogos y recursos de ciberseguridad](https://www.cisa.gov/) | CISA | 7 (0, 9, 12, 13, 14, 16, 17) |
 | [MITRE ATLAS: Adversarial Threat Landscape for…](https://atlas.mitre.org/) | MITRE ATLAS v2026.07 | 3 (4, 15, 18) |
 | [Incident Response Recommendations and Considerations for…](https://doi.org/10.6028/NIST.SP.800-61r3) | NIST SP 800-61 Rev. 3 | 5 (7, 8, 9, 10, 21) |
-| [OWASP Community: fichas de ataques y vulnerabilidades](https://owasp.org/www-community/) | OWASP Community | 5 (0, 1, 4, 5, 11) |
 
 ### Normas citadas que ya no están vigentes
 
@@ -108,7 +108,7 @@ Detectado al construir el registro: el organismo que las publica las ha retirado
 | [RFC 7489](https://www.rfc-editor.org/rfc/rfc7489) | obsoleta | 1 |
 | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) | obsoleta | 1 |
 
-Las 820 obras que usa el programa — 61 libros, 25 artículos, 175 normas y 559 documentaciones oficiales — están en [`sources/bibliography.json`](sources/bibliography.json), cada una con su localizador. Comprobado por última vez el 2026-11-12 con [`scripts/verify-sources`](scripts/verify-sources), que corre en CI.
+Las 838 obras que usa el programa — 61 libros, 25 artículos, 175 normas y 577 documentaciones oficiales — están en [`sources/bibliography.json`](sources/bibliography.json), cada una con su localizador. Comprobado por última vez el 2026-12-02 con [`scripts/verify-sources`](scripts/verify-sources), que corre en CI.
 
 <!-- fuentes:fin -->
 
@@ -188,6 +188,7 @@ comando, más una colección de retos tipo CTF:
 - 📣 **[Lanzamientos virales y memecoins](labs/lanzamientos-virales/README.md)** — caso offline ficticio: video viral, token/sitio/cuentas/airdrop falsos, account takeover, autorización maliciosa, drainer, seed theft, clipboard y rug pull, con analizador y tests · Partes 4, 6, 9, 12 y 14; [auditoría curricular](docs/caso-lanzamientos-virales.md).
 - 🔑 **[LLMjacking: detectar y contener abuso de recursos de IA](labs/llmjacking-defense/README.md)** — simulación local y determinista de ocho escenarios (clave expuesta, validación mínima, consumo anómalo, Ollama sin autenticación, privilegios excesivos, contención y ráfaga legítima), detector con señales explicables, métricas y comparación de controles · Parte 15 (con conexiones a las Partes 8–11, 14 y 18).
 - 🗓️ **[Octubre de 2026: casos reales de CVE e incidentes](labs/octubre-2026-casos-reales/README.md)** — validación de destinos (SSRF), rutas y argumentos con su versión vulnerable y corregida, reglas de detección sobre identidades de aplicación, supervivencia de copias de seguridad y triaje de los 36 CVE incorporados a KEV en el mes; informe en [`docs/casos-reales/2026-10`](docs/casos-reales/2026-10/README.md) · Partes 4, 8, 9, 10 y 20
+- 🗓️ **[Noviembre de 2026: casos reales de CVE e incidentes](labs/noviembre-2026-casos-reales/README.md)** — herramientas que arman líneas de shell, cuatro confianzas mal puestas (origen de red, tipo del token, canonicalización y aleatoriedad), ganchos `.pth` y secuestro de repositorios, verificación de correcciones y vigilancia de cadena de frío; inventario de 17 226 CVE y 44 de KEV en [`docs/casos-reales/2026-11`](docs/casos-reales/2026-11/README.md) · Partes 2, 3, 4, 9, 11, 13, 15, 18 y 20
 - 🔎 **[Ingeniería inversa: triaje y comparación de versiones](labs/ingenieria-inversa-triage/README.md)** — práctica ejecutable y sin riesgo (binarios ELF sintéticos): estructura, símbolos, entropía, diff de versiones, artefactos como dato y cuaderno de hipótesis con evidencia · Parte 5, con notas en las Partes 6, 11 y 18.
 - 🔩 **[Manipulación física de hardware](labs/hardware-tamper-defense/README.md)** — caso ficticio inspirado en el implante confirmado por Ledger en octubre de 2026: un secure element auténtico no prueba integridad física ni custodia. Comparación de placa, bus simulado, consumo, cadena de custodia e informe · Partes 7 y 13, con notas en las Partes 9, 11, 14 y 17.
 - 🌐 **[Escaneo de red (nmap)](labs/redes-nmap/README.md)** · 💥 **[Explotación de binarios (pwn)](labs/pwn-binarios/README.md)** · ☁️ **[Auditoría cloud (CSPM)](labs/cloud-security/README.md)** — Partes 1, 5 y 10.
@@ -206,7 +207,7 @@ comando, más una colección de retos tipo CTF:
 - 🧭 **[Rutas guiadas por rol](rutas/README.md)** — recorridos ordenados para pentester, red team, SOC/blue, **analista SecOps**, DFIR, **Threat Intelligence / CTI**, **responsable de divulgación coordinada (Responsible Disclosure)**, **investigador/a de seguridad**, **gestión de vulnerabilidades**, AppSec, **analista DevSecOps**, **ingeniero DevSecOps**, cloud, GRC, **Game Security / Anti-Cheat Engineer**, **Game Integrity / Anti-Cheat Analyst**, **analista de ciberseguridad (institución regulada)**, **analista de seguridad ofensiva**, **ingeniero SecOps / security engineer**, **seguridad de infraestructura**, **operación de plataformas (MSSP/DLP)**, **jefe de seguridad**, **jefe de infraestructura y ciberseguridad**, **CISO / director de seguridad de la información**, **arquitecto de ciberseguridad IT/OT** y **cooperación/alianzas técnicas** — más el **[ecosistema CISO](rutas/ecosistema-ciso.md)** con seis rutas propias alrededor del cargo: **Field CISO**, **vCISO**, **BISO**, **Product CISO**, **AI CISO** y **OT CISO**.
 - 🎮 **[Modelo operativo de Game Security](docs/modelo-operativo-game-security.md)** — separa ingeniería, investigación, sanción, apelación, privacidad y respuesta a incidentes; define evidencia y límites de práctica.
 - 🗺️ **[Matriz de roles SecOps y DevSecOps](docs/matriz-roles-secops-devsecops.md)** — SOC, SecOps, DevSecOps, AppSec, Cloud Security y DFIR comparados por misión, decisiones, entregables, métricas, clases y progresión, con el diagrama del ciclo desarrollo → pipeline → nube → producción → monitoreo → incidente → aprendizaje.
-- 📝 **[Autoevaluaciones](autoevaluaciones/README.md)** — 153 preguntas (una batería por parte). Versión interactiva con puntuación: [quiz](https://vladimiracunadev-create.github.io/modern-cybersecurity-program/autoevaluaciones/quiz.html).
+- 📝 **[Autoevaluaciones](autoevaluaciones/README.md)** — 187 preguntas (una batería por parte). Versión interactiva con puntuación: [quiz](https://vladimiracunadev-create.github.io/modern-cybersecurity-program/autoevaluaciones/quiz.html).
 - ✅ **[Seguimiento de progreso](https://vladimiracunadev-create.github.io/modern-cybersecurity-program/autoevaluaciones/progreso.html)** — marca las 381 clases (se guarda en tu navegador).
 - 🔑 **[Soluciones a los retos](soluciones/README.md)** — claves de referencia de los ejercicios y retos (Parte 2 completa; resto por lotes).
 - 🎓 **[Certificaciones](certificaciones/README.md)** — mapeo del programa a Security+, PenTest+, CySA+, OSCP, CISSP, BTL1 y SANS con **% de cobertura ponderado por dominio**.

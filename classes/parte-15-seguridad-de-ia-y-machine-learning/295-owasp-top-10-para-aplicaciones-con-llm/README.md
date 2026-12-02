@@ -40,6 +40,7 @@ Al finalizar, el alumno podrá:
 | 12 | Controles preventivos, detectivos, correctivos y compensatorios | Ninguno basta solo; la posición en la cadena fija el coste |
 | 13 | Alertas de presupuesto frente a límites de gasto | Una alerta informa; un límite en línea detiene |
 | 14 | Detección explicable y diferencia entre anomalía y atribución | Evita acusar y evita ignorar |
+| 15 | Caso de noviembre de 2026: agentes que roban claves para pagarse la inferencia | LLMjacking automatizado contra pasarelas y constructores de aplicaciones de IA |
 
 ## 🧠 Explicación en profundidad
 
@@ -140,6 +141,24 @@ Léelo de izquierda a derecha como una cadena donde cada fase *depende* de la an
 
 Una clave de servicio queda publicada en un repositorio. **Final A:** el escáner de secretos del pipeline la marca en minutos; se revoca antes de que nadie la use; coste: cero. **Final B:** nadie la ve; un barrido de validación con `max_tokens=1` pasa desapercibido porque cuesta céntimos; luego llega el consumo masivo con el modelo más caro; la alerta de presupuesto llega ocho horas después. La diferencia entre A y B no es el atacante: es en qué fase actuó un control. En la práctica de esta clase reproduces B y mides cuánto habría cambiado cada control (laboratorio [`llmjacking-defense`](../../../labs/llmjacking-defense/README.md)).
 
+<!-- noviembre-2026-295 -->
+### Caso real de noviembre de 2026: el LLMjacking que se financia solo
+
+Amazon Threat Intelligence publicó el 2026-11-13 lo que sus sensores señuelo recogieron entre el **3 de octubre y el 5 de noviembre**: peticiones de agentes que, creyendo hablar con un modelo, enviaban su **memoria operativa**. La campaña principal buscaba aplicaciones de IA expuestas, extraía las claves de proveedor que guardaban, las validaba y las **incorporaba a la pasarela del propio marco de ataque**, donde pagaban la inferencia de los agentes que seguían buscando claves.
+
+Los objetivos explican el criterio: pasarelas y proxies (LiteLLM, One API, New API…) y constructores de aplicaciones (Dify, Langflow, RAGFlow, Open WebUI, Ollama…), porque **concentran claves**. Según Amazon, el manual de los agentes mapeaba cada producto a debilidades corrientes: instalaciones sin inicializar, endpoints de administración anónimos, credenciales por defecto (como la clave maestra de ejemplo de LiteLLM), CVE conocidos sin parchear, SSRF hacia los metadatos de la nube y secretos en JavaScript del cliente, *source maps* o archivos de entorno.
+
+**Cuánto sabemos.** Amazon **no observó los ataques mientras ocurrían** ni puede verificar los resultados que los agentes declaran, y atribuye a grupos con nexo chino con **confianza moderada**. Una segunda campaña intentó superar con *deepfakes* la verificación de identidad de dos plataformas de criptomonedas; en todos los intentos registrados, el veredicto del servidor del proveedor rechazó el vídeo falso. El 30 de noviembre, CISA avisó de que había respondido a «numerosos incidentes» con marcos agénticos ofensivos y subrayó que **no cambian las técnicas ni las vulnerabilidades**: aumentan velocidad y escala.
+
+**Consecuencias para los controles ya vistos:**
+
+- El tiempo entre exponer un secreto y que se use se acorta: la rotación automática y el **tope duro** de gasto pesan más que la revisión mensual de facturas.
+- La pasarela de modelos es un activo crítico: autenticación, sin claves por defecto, administración no expuesta, claves de proveedor con alcance y cuota propios.
+- Detecta **volumen y secuencia** (muchas validaciones de claves, enumeración de modelos), no solo geografía.
+- Para la verificación de identidad, la decisión que cuenta está **en el servidor**, no en el cliente que el atacante controla.
+
+Los indicadores publicados son direcciones IP fechadas: sirven para buscar en registros de esas fechas, no como lista de bloqueo permanente (resumen en el [informe](../../../docs/casos-reales/2026-11/README.md)).
+
 ## 📔 Glosario operativo
 
 | Término | Definición |
@@ -154,6 +173,7 @@ Una clave de servicio queda publicada en un repositorio. **Final A:** el escáne
 | LLM Mixer | Intermediario que agrupa claves robadas y revende acceso ocultando el origen (término de GTIG). |
 | Z robusto | Desviación respecto de la mediana medida en unidades de σ = 1,4826·MAD; resiste valores extremos. |
 | Control compensatorio | Medida alternativa que reduce un riesgo cuando el control ideal no es viable. |
+| Marco agéntico ofensivo | Sistema que usa modelos de lenguaje para encadenar de forma autónoma etapas de un ataque (reconocimiento, explotación, robo). |
 
 ## ✅ Criterio de dominio
 
@@ -228,6 +248,7 @@ Trabaja en local; el laboratorio no usa red, claves reales ni modelos.
 9. Clasifica en preventivo, detectivo, correctivo o compensatorio: rotar una clave, un límite de gasto por clave, un proxy autenticado delante de Ollama, un registro de invocaciones.
 10. Redacta tres hipótesis alternativas (no maliciosas) para un pico de consumo y la evidencia que descartaría cada una.
 11. Un compañero afirma «la IP es de otro país, es un ataque». Redacta una respuesta de dos frases que corrija el razonamiento.
+12. Noviembre de 2026. Una pasarela de modelos interna quedó accesible desde Internet durante un fin de semana con su clave maestra de ejemplo. Enumera, en orden, qué haces y qué señal confirmaría que se usaron las claves de proveedor. *Solución razonada:* retirar la exposición conservando registros; cambiar la clave maestra y **rotar todas las claves de proveedor** que la pasarela podía mostrar (no solo la maestra); revocar claves virtuales y usuarios creados; revisar configuración (proveedores o rutas nuevas) y facturación por modelo. Señal: consumo en la cuenta del proveedor que no aparece en los registros de la pasarela, o desde direcciones ajenas: significa que la clave se usa fuera de ella.
 
 ## 📝 Reto verificable
 
@@ -291,6 +312,8 @@ Es un marco técnico, no una norma. Combínalo con NIST AI RMF e ISO/IEC 42001 (
 - AWS, «Managing your costs with AWS Budgets» (frecuencia de actualización y retraso de notificaciones) — <https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html>
 - Chema Alonso, «LLMJacking: cómo los cibercriminales…» (9 de noviembre de 2026; divulgación, fuente secundaria) — <https://www.elladodelmal.com/2026/11/llmjacking-como-los-cibercriminales.html>
 - Laboratorio local [`llmjacking-defense`](../../../labs/llmjacking-defense/README.md) — datos sintéticos propios del programa (no son evidencia de incidentes reales).
+- Amazon Threat Intelligence, *Threat actors running cybercrime campaigns with ARTEX AI agents* (2026-11-13) — <https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/> — campañas, objetivos, debilidades usadas, indicadores y límites de la observación.
+- CISA, *Defending Against Malicious Use of Agentic Offensive Frameworks* (2026-11-30) — <https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks> — actividad observada y mitigaciones.
 
 ## 📥 Material descargable
 

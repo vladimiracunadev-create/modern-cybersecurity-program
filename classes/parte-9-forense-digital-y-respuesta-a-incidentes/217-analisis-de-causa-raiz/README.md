@@ -31,6 +31,7 @@ Al finalizar, el alumno podrá:
 | 6 | Acciones correctivas | Prevenir la recurrencia |
 | 7 | Métricas post-incidente | MTTD, MTTR |
 | 8 | Lecciones aprendidas | Cerrar el ciclo NIST |
+| 9 | Caso de noviembre de 2026: la causa raíz según el propio afectado | Leer un postmortem real separando defecto, proceso, arquitectura y detección |
 
 ## 🧠 Explicación en profundidad
 
@@ -65,6 +66,26 @@ Un postmortem sin culpa no elimina responsabilidad profesional. Busca entender d
 Cada acción se vincula a una causa, tiene dueño, plazo, prioridad y prueba de eficacia. «Implementar MFA resistente al phishing para administradores y simular un inicio con credencial robada» es verificable; «mejorar MFA» no. También se revisan efectos secundarios y cobertura: un control puede reducir una ruta pero dejar cuentas de servicio o recuperación fuera.
 
 MTTD y MTTR requieren definición de inicio, fin, población e incidentes excluidos. Un promedio que mezcla severidades o solo casos detectados puede ocultar deterioro. Se complementan con distribución, cobertura, tiempo por fase y reincidencia de condiciones causales.
+
+<!-- noviembre-2026-217 -->
+### Caso real de noviembre de 2026: un postmortem que no se detiene en el primer defecto
+
+El análisis que mittwald publicó el 2026-11-25 sobre la entrada por su servidor MCP es un buen material para practicar porque identifica factores en capas distintas. Reordenados con el método de esta clase:
+
+| Capa | Factor que describe la empresa | Acción que demuestra reducción de riesgo |
+|---|---|---|
+| Defecto | línea de shell construida con datos de la llamada (`execSync`) | ejecutar sin shell o usar la biblioteca criptográfica; prueba con metacaracteres |
+| Proceso de desarrollo | código en gran parte generado con agentes; la revisión no lo detectó; sin regla de análisis estático | regla que bloquee la fusión y se pruebe contra el ejemplo histórico |
+| Alcance del código | función de prueba sin utilidad real en producción | inventario de herramientas expuestas con dueño y propósito |
+| Arquitectura | almacén de sesiones legible desde el contenedor, permisos amplios, sistema de archivos escribible, salida de red sin restricción | separar el almacén, reducir alcances, solo lectura y salida filtrada |
+| Detección | el servidor no estaba conectado al registro ni al SIEM habituales | fuente incorporada y alerta que se dispare en un ejercicio |
+| Respuesta | no existía un corte por proyecto o función, y hubo que desactivar accesos de todos, también de quienes no estaban afectados | mecanismo de aislamiento por proyecto ensayado |
+
+Un postmortem útil registra también **qué barreras funcionaron**, porque son las que no conviene romper al corregir: la empresa destaca la separación de red hacia su infraestructura, la caducidad de los tokens, el MFA de las cuentas internas y el aislamiento entre cuentas de alojamiento.
+
+Fíjate en lo que **no** es causa raíz. «El atacante probablemente usó IA» describe al adversario (la empresa lo infiere de la velocidad y no lo da por probado); no es algo que la organización pueda corregir. «Un empleado perdió su contraseña» seguía **en investigación**: ponerlo como causa sería rellenar un hueco. Un buen análisis deja escrito qué falta por saber.
+
+Compara con 1Password: a la fecha de corte solo hay comunicado y el análisis de causa raíz está **anunciado**. Con esa información se puede reconstruir la secuencia (cuenta de GitHub → código y backend → datos), pero no por qué la cuenta cayó (detalles en el [informe](../../../docs/casos-reales/2026-11/README.md)).
 
 ## 📔 Glosario
 
@@ -128,6 +149,7 @@ Dominas la clase cuando transformas una timeline en un modelo causal con múltip
 4. Formula tres acciones correctivas verificables.
 5. Calcula MTTD y MTTR de una timeline dada.
 6. Reescribe un post-mortem con culpas en versión blameless.
+7. Noviembre de 2026. Elige una fila de la tabla y escribe su cadena de «por qué» hasta un factor organizativo, marcando qué eslabones sostiene la fuente y cuáles son hipótesis tuyas. Propón una métrica que muestre si la acción funcionó. *Solución razonada:* ejemplo con detección: no se alertó → el contenedor no enviaba registros (fuente) → se desplegó fuera del proceso estándar de incorporación (hipótesis) → no hay una compuerta que impida publicar un servicio sin fuente de registro (hipótesis organizativa). Métrica: porcentaje de servicios expuestos con registros recibidos en las últimas 24 horas, comprobado contra el inventario.
 
 ## 📝 Reto verificable
 
@@ -165,6 +187,7 @@ Miden la eficacia del programa de respuesta y permiten fijar objetivos de mejora
 - **Google SRE — Postmortem Culture:** <https://sre.google/sre-book/postmortem-culture/> — práctica publicada para postmortems orientados al aprendizaje; debe adaptarse a obligaciones laborales y regulatorias.
 - **MITRE ATT&CK:** <https://attack.mitre.org/> — vocabulario para reconstruir comportamientos; no constituye por sí mismo un análisis causal organizacional.
 - **NIST Cybersecurity Framework 2.0:** <https://www.nist.gov/cyberframework> — marco oficial para relacionar hallazgos con gobierno, identificación, protección, detección, respuesta y recuperación.
+- mittwald, *Postmortem: Wie ein Angreifer über unseren MCP-Server und Neos eindrang* (2026-11-25) — <https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang> — factores contribuyentes y cuestiones aún abiertas.
 
 ## 🔬 Aplicación transversal
 

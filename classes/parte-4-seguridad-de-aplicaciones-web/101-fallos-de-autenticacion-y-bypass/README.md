@@ -33,6 +33,7 @@ Al finalizar, el alumno podrá:
 | 6 | Lógica de login rota | Bypass sin adivinar credenciales |
 | 7 | Defensa en profundidad | Cierre del fallo |
 | 8 | Casos KEV de octubre de 2026: Ivanti, BeyondTrust, Ahsay, Zammad | Autenticación, autorización y escalada de privilegios no son lo mismo |
+| 9 | Casos de noviembre de 2026: en qué creyó el servidor | Origen de red, tipo del token, código de retorno y camino alterno: cuatro confianzas mal puestas |
 
 ## 🧠 Explicación en profundidad
 
@@ -133,6 +134,30 @@ Cuando alguien dice «bypass de autenticación» suele mezclar tres preguntas: *
 
 Para la urgencia, el modelo de BOD 26-04 (clase [369](../../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md)) dará 3 días y triaje forense a `CVE-2026-104935` si el activo está expuesto, porque CISA lo marca como automatizable con impacto técnico total: un VPN es, por definición, un activo expuesto.
 
+<!-- noviembre-2026-101 -->
+### Casos reales de noviembre de 2026: cuatro respuestas equivocadas a «¿quién eres?»
+
+Todos estos casos entraron a KEV en noviembre. Más que memorizarlos, conviene preguntar **qué dio el servidor por cierto y quién lo controlaba**:
+
+| CVE | Producto | Lo que se creyó | Invariante roto |
+|---|---|---|---|
+| `CVE-2026-102895` | GPUStack < 2.2.0 | «si la petición viene de 127.0.0.1, es el administrador» | la red no es identidad |
+| `CVE-2026-133469` | Xen Orchestra < 6.9.2 / 6.10.1 | «lo que llega como token es una cadena» | validar el tipo antes de usarlo |
+| `CVE-2026-123158` | OpenSSH < 10.6p2, en Linux con musl y sin PAM | «la cadena devuelta es un hash de contraseña» | ante un resultado inesperado, denegar |
+| `CVE-2026-19868` | SonicWall SonicOS SSLVPN | «todo método de acceso exige lo mismo que SAML» | un camino alterno es otra puerta |
+
+**GPUStack: el proxy convierte Internet en «local».** La función que identificaba al usuario trataba un origen de *loopback* como el administrador incorporado cuando `force_auth_localhost` era falso, que era el valor **por defecto**. Pero detrás de un proxy inverso en la misma máquina, la conexión que ve la aplicación **siempre** es local; y además se aceptaba una cabecera del cliente (`X-GPUStack-Real-IP`) con valor de *loopback*. Resultado según el registro: acceso de administrador sin autenticar, creación de claves persistentes, lectura de secretos de la nube y ejecución de código. Dos errores independientes (identidad por red; confiar en una cabecera reenviada), y arreglar solo la cabecera deja el primero.
+
+**Xen Orchestra: un objeto donde se esperaba texto.** La cookie `authenticationToken=j:%7B%7D` se convertía en el objeto vacío `{}`. El proveedor de tokens lo recibía sin exigir que fuera una cadena y lo trataba como una búsqueda **sin filtro**: devolvía el primer token y autenticaba como su dueño. No hay contraseña débil ni fuerza bruta: hay una confusión de tipo. Cualquier marco que convierta parámetros o cookies en objetos obliga a validar el tipo (CWE-1287, junto a CWE-287).
+
+**OpenSSH: fallar abierto.** En sistemas con la biblioteca C **musl** compilados **sin PAM** (el registro pone Alpine Linux como ejemplo), para algunas configuraciones de cuentas **cualquier contraseña de 256 a 1024 caracteres** era aceptada: el programa interpretaba mal si una cadena devuelta pretendía ser un hash (CWE-394). El código fuente era el mismo que en otras plataformas; cambiaba la biblioteca. La mitigación de configuración es desactivar la autenticación por contraseña y usar claves, además de actualizar ([clase 366](../../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md)).
+
+**SonicWall: el factor fuerte no cubre el camino débil.** Un usuario con credenciales válidas de **un método alterno** podía eludir los controles de SAML y, con ellos, el MFA que SAML imponía. «Tenemos MFA» es una afirmación sobre un camino; la auditoría pregunta cuántos caminos de autenticación existen y qué exige cada uno.
+
+Otros del mes: `CVE-2026-123890` (VMware vCenter, elusión de autenticación en el servicio de directorio), `CVE-2026-76466` (Cisco Expressway: cookies persistentes y certificados de cliente sin validar en la agrupación) `CVE-2026-133311` / `CVE-2026-133324` (Mitel MiCollab) y `CVE-2026-116606` (Barracuda ESG: la función que importa una configuración se podía invocar sin autenticar, un camino alterno hacia la configuración global).
+
+**Práctica.** En el [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md), `identidad.py` tiene los pares `usuario_vulnerable`/`usuario_seguro` y `autenticar_vulnerable`/`autenticar_seguro`. La prueba `test_proxy_en_el_mismo_host_convierte_a_todos_en_admin` muestra el fallo sin ninguna cabecera falsificada.
+
 ## 📖 Definiciones y características
 
 - **Enumeración de usuarios**: determinar qué cuentas existen por diferencias en las respuestas. Característica: habilita ataques dirigidos.
@@ -160,6 +185,8 @@ Para la urgencia, el modelo de BOD 26-04 (clase [369](../../parte-20-debilidades
 | MFA | Segundo factor; la defensa decisiva pero no infalible |
 | Fatiga de MFA | Bombardear con push hasta que la víctima acepte |
 | FIDO2 / passkeys | Factores resistentes a phishing |
+| Falla abierta (fail-open) | Ante un error o un valor inesperado, el control permite en lugar de denegar. |
+| Confusión de tipo en autenticación | El código recibe una estructura donde esperaba texto y la usa como filtro o comodín. |
 
 ## 🧰 Herramientas y preparación
 
@@ -188,6 +215,7 @@ Para la urgencia, el modelo de BOD 26-04 (clase [369](../../parte-20-debilidades
 5. Explica por qué los mensajes de error deben ser genéricos.
 6. Diseña una política de rate limiting sensata (por cuenta y por IP).
 7. Casos de octubre de 2026. Clasifica en una tabla de tres columnas (autenticación, autorización, privilegio del proceso) los CVE `CVE-2026-104935`, `CVE-2026-102764`, `CVE-2026-102489`, `CVE-2026-102490` y `CVE-2026-114625`, y para cada uno escribe la prueba de regresión que demostraría la corrección. *Solución razonada:* 104935 y 102489 → autenticación/sesión (probar que una identidad suplantada o una sesión previa ya no se acepta); 102764 → validación de origen de mensajes internos (probar que un mensaje con origen no autorizado se descarta); 114625 → autorización (probar que una cuenta autenticada de bajo privilegio recibe denegación al invocar una función de operador); 102490 → privilegio del proceso (probar que ningún proceso con privilegios ejecuta archivos escribibles por la cuenta del servicio).
+8. Noviembre de 2026. (a) Tu aplicación está detrás de Nginx en la misma máquina y permite `/admin` solo si la IP es `127.0.0.1`: ¿qué ocurre y cómo lo corriges? (b) En `autenticar_seguro`, ¿por qué se comprueba el tipo antes de comparar? (c) Diseña la prueba que habría detectado el problema de SonicWall en tu propio servicio de acceso. *Solución razonada:* (a) toda petición reenviada llega desde 127.0.0.1, así que cualquiera es admin; se exige autenticación en la aplicación y, si se usa la IP como restricción adicional, se toma la reenviada solo cuando la conexión viene del proxy declarado. (b) porque un objeto o una lista pueden alterar la semántica de la búsqueda; además `compare_digest` necesita bytes. (c) una matriz método × usuario × política que intente entrar por cada método habilitado y exija que todos apliquen el segundo factor.
 
 ## 📝 Reto verificable
 
@@ -224,6 +252,13 @@ Puede provocar denegación de servicio. Mejor combinar rate limiting, MFA y dete
 - CVE Program, registros de `CVE-2026-104935`, `CVE-2026-102764`, `CVE-2026-105133`, `CVE-2026-102489`, `CVE-2026-102490`, `CVE-2026-114625` y `CVE-2026-111357` — <https://www.cve.org/CVERecord?id=CVE-2026-104935> — descripciones, versiones afectadas y corregidas, CWE.
 - BeyondTrust, boletín BT26-05 — <https://www.beyondtrust.com/trust-center/security-advisories/bt26-05> — versión corregida de Remote Support (26.2.3).
 - Ivanti, aviso de seguridad de Connect Secure `CVE-2026-104935` — <https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-CVE-2026-104935> — referencia compartida por tres CVE de Ivanti en KEV.
+- CVE Program, registro `CVE-2026-102895` — <https://www.cve.org/CVERecord?id=CVE-2026-102895> — confianza en loopback y cabecera de cliente en GPUStack.
+- CVE Program, registro `CVE-2026-133469` — <https://www.cve.org/CVERecord?id=CVE-2026-133469> — token como objeto vacío en Xen Orchestra.
+- CVE Program, registro `CVE-2026-123158` — <https://www.cve.org/CVERecord?id=CVE-2026-123158> — elusión de contraseña en OpenSSH con musl sin PAM.
+- OpenSSH, notas de la versión 10.6p2 — <https://www.openssh.org/releasenotes.html#10.6p2> — condiciones y corrección.
+- CVE Program, registro `CVE-2026-19868` — <https://www.cve.org/CVERecord?id=CVE-2026-19868> — método alterno que elude SAML y MFA en SonicOS.
+- CVE Program, registro `CVE-2026-123890` — <https://www.cve.org/CVERecord?id=CVE-2026-123890> — elusión de autenticación en vCenter.
+- CISA, *Known Exploited Vulnerabilities Catalog* (versión 2026.11.30) — <https://www.cisa.gov/known-exploited-vulnerabilities-catalog> — fecha de incorporación y explotación observada.
 
 ## 📥 Material descargable
 

@@ -30,6 +30,7 @@ Al finalizar, el alumno podrá:
 | 5 | Gestión segura de secretos y dependencias | A02, A06 |
 | 6 | SAST/DAST/SCA en CI/CD | Automatizar la seguridad |
 | 7 | OWASP ASVS como checklist | Verificación estructurada |
+| 8 | Caso de noviembre de 2026: Optimizely y el script de terceros | El código que tu página carga de otro es parte de tu aplicación |
 
 ## 🧠 Explicación en profundidad
 
@@ -100,6 +101,21 @@ El secure coding se puede leer como la traducción a prácticas de las mitigacio
 
 Un matiz que la validación de entrada suele ocultar: `CWE-20` (*validación de entrada incorrecta*) es una clase que MITRE **desaconseja** para mapear, porque casi cualquier debilidad puede describirse como «no se validó algo». La validación por lista de permitidos es un complemento valioso, pero **no sustituye** a la corrección en el punto de uso (la consulta parametrizada, la codificación de salida). Apoyarse solo en la validación produce una falsa sensación de seguridad. Cierra el ciclo en la [clase 370](../../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md): el control se demuestra con una prueba que falla antes y pasa después.
 
+<!-- noviembre-2026-115 -->
+### Caso real de noviembre de 2026: cuando el CDN de confianza sirve código ajeno
+
+El 16 de noviembre de 2026 alguien explotó un fallo en el alta de cuentas de **Optimizely Web Experimentation** (`CVE-2026-132224`, en KEV desde el 24) para suplantar a usuarios de clientes e insertar JavaScript en el campo de código del proyecto (*Project JavaScript*). Ese código se entrega con el *snippet* que los sitios cargan desde el CDN del proveedor, así que llegó a los visitantes de esos sitios sin tocar sus servidores. El proveedor afirma que cortó la entrega en las tres horas siguientes a detectarlo, que no fue un robo de credenciales y que afectó a menos del 5 % de sus clientes. Zscaler, que analizó el código, describe sustitución de direcciones de criptomonedas, captura de campos de tarjeta, robo de cookies no marcadas `HttpOnly` y entrega de exploits para iOS.
+
+Lo que importa para quien defiende una aplicación web:
+
+- **Un `<script>` de terceros tiene los mismos poderes que el tuyo.** Lee el DOM, intercepta formularios y llama a donde quiera.
+- **Una CSP que permite el dominio del proveedor no distingue** su código legítimo del insertado en ese mismo dominio. Lo que sí puede limitar es **a dónde envía datos**: `connect-src`, `img-src` y `form-action` estrictos dificultan la exfiltración y las cargas de segunda fase.
+- **La integridad de subrecursos (SRI) no encaja** con un *snippet* diseñado para cambiar: fijar su huella lo rompería en cada publicación. Es una decisión de riesgo, no un control disponible aquí.
+- **Aislar lo sensible sí funcionó:** según Zscaler, el código no podía leer los campos que vivían en marcos de **otro origen**, como los de proveedores de pago.
+- `HttpOnly` mantuvo fuera del alcance del guion las cookies que lo llevaban ([clase 102](../102-gestion-de-sesiones-y-ataques-asociados/README.md)).
+
+**Respuesta.** Revisar el código del proyecto y el historial de cambios y de accesos, rotar *tokens* y sesiones, exigir MFA en el gestor de etiquetas, y mantener un **inventario de guiones de terceros** con responsable y motivo. En páginas de pago o de acceso, la pregunta de revisión es sencilla: ¿hace falta este guion **aquí**? (Contexto y fuentes en el [informe](../../../docs/casos-reales/2026-11/README.md).)
+
 ## 📖 Definiciones y características
 
 - **Secure coding**: prácticas de programación que previenen vulnerabilidades. Característica: es más barato prevenir que parchear.
@@ -161,6 +177,7 @@ semgrep --config=auto ./tu-proyecto
 4. Corrige un IDOR añadiendo autorización a nivel de objeto.
 5. Añade validación de entrada con allowlist en un endpoint.
 6. Mapea 10 controles de secure coding a las categorías del OWASP Top 10.
+7. Noviembre de 2026. Una tienda carga cinco guiones de terceros en la página de pago. Redacta una política concreta (qué se retira, qué directivas CSP, qué se aísla, qué se vigila) y di qué riesgo queda. *Solución razonada:* retirar de esa página lo que no sea imprescindible para cobrar; campos de tarjeta en un marco del proveedor de pago; CSP en modo de aplicación con `script-src` mínimo y `connect-src`/`form-action` limitados a destinos propios y de pago, con informes; inventario y alerta ante cambios en el contenido de los guiones. Riesgo residual: un proveedor permitido comprometido aún puede alterar la parte de la página que no está aislada (por ejemplo, mostrar un formulario falso).
 
 ## 📝 Reto verificable
 
@@ -194,6 +211,10 @@ Nivel 1 como mínimo para cualquier app; niveles 2–3 para aplicaciones sensibl
 - OWASP Cheat Sheet Series: <https://cheatsheetseries.owasp.org/>
 - OWASP Proactive Controls: <https://owasp.org/www-project-proactive-controls/>
 - OWASP Top 10:2025 — <https://top10.owasp.org/2025/0x00_2025-Introduction/> — categorías vigentes (la edición 2021 queda como referencia histórica).
+- Optimizely, *Web Experimentation Security Incident* (página de estado) — <https://status.optimizely.com/incidents/ftw0fh9wx43z> — cronología y alcance declarado por el proveedor.
+- Zscaler ThreatLabz, análisis del 2026-11-18 — <https://www.zscaler.com/blogs/security-research/attackers-exploit-optimizely-flaw-inject-malicious-javascript> — comportamiento del código inyectado y sus límites.
+- CVE Program, registro `CVE-2026-132224` — <https://www.cve.org/CVERecord?id=CVE-2026-132224> — fallo del alta de cuentas.
+- MDN, *Content Security Policy* — <https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP> — alcance de cada directiva.
 
 ## 📥 Material descargable
 

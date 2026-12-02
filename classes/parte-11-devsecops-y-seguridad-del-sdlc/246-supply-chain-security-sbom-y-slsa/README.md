@@ -34,6 +34,7 @@ Al finalizar, el alumno podrá:
 | 5 | SLSA v1.2: Build L1–L3 | Garantías crecientes de procedencia y protección del build |
 | 6 | Procedencia y atestaciones | Cómo se construyó, firmado y verificable |
 | 7 | Firma y verificación (cosign) | Confianza criptográfica del artefacto |
+| 8 | Casos de noviembre de 2026: agent-framework y npm sin guiones de instalación | El código malicioso puede correr sin importar el paquete y sin postinstall |
 
 ## 🧠 Explicación en profundidad
 
@@ -71,6 +72,31 @@ La SBOM debe generarse desde el artefacto final cuando sea posible, conservar ve
 
 El pipeline construye dos veces: una para escanear y otra para publicar. La primera genera una SBOM limpia; la segunda descarga una dependencia más reciente por no usar lockfile. El registro almacena artefacto y SBOM, pero sus digests no coinciden. La solución es construir una sola vez, promover el mismo digest y adjuntar SBOM, firma y procedencia a esa identidad. La trazabilidad corrige el proceso, no solo el documento.
 
+<!-- noviembre-2026-246 -->
+### Casos reales de noviembre de 2026: dos formas de ejecutar sin que lo pidas
+
+**`agent-framework` en PyPI (17 de noviembre).** Se publicaron las versiones maliciosas 1.26.1 (20:35 UTC) y 1.26.2 (21:08 UTC) del paquete de agentes de Microsoft; ambas quedaron en cuarentena en menos de una hora, y 1.26.0 es la última limpia según StepSecurity. El mecanismo es un archivo **`.pth`**: al arrancar, Python ejecuta cada línea de esos archivos que empieza por `import`. Así, el recolector se ejecutaba **en cada arranque del intérprete**, aunque el programa nunca importara el paquete. Recogía variables de entorno y archivos de credenciales e intentaba obtener tokens de identidad federada (GitHub Actions en 1.26.2, Azure DevOps) y de identidad administrada. La fuente es explícita en lo que no sabe: cómo consiguió el atacante publicar, y si la exfiltración o los tokens llegaron a usarse.
+
+Señales que una política de admisión puede usar: las versiones maliciosas se subieron **sin atestación de procedencia** y solo como *wheel*. No son pruebas de malicia por sí solas, pero sí motivos para detener una actualización automática.
+
+**Paquetes npm secuestrados (4 de noviembre).** Sonatype describe 12 versiones maliciosas de 10 paquetes, sobre todo del ámbito `@adminide-stack`. **No tenían guiones de instalación**: el código corría al cargar el módulo, así que `--ignore-scripts` no protegía. Y no llevaban un dominio fijo: el cargador leía **transacciones de una cartera de Ethereum** para obtener la dirección del servidor, un buzón muerto que no se puede retirar como un dominio.
+
+**Qué cambia en tu control de dependencias:**
+
+1. Fijar versiones **con huellas** (`pip install --require-hashes`, archivo de bloqueo en npm) para que una versión nueva no entre sola.
+2. Retrasar la adopción de versiones recién publicadas: los dos casos de PyPI duraron menos de una hora en línea.
+3. Revisar qué se ejecuta al **arrancar** y al **importar**, no solo al instalar.
+4. Restringir la salida de red del entorno de compilación y del proceso en producción.
+5. Ante exposición: aislar antes de volver a ejecutar Python, reconstruir desde una base limpia y rotar lo que el proceso podía leer.
+
+**Práctica.** `cadena_suministro.py` del [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md) incluye `auditar_pth`, de solo lectura: apúntalo a tu `site-packages`. Marcará también ganchos legítimos (muchas herramientas los usan); el trabajo es atribuir cada uno a un paquete.
+
+```bash
+python labs/noviembre-2026-casos-reales/cadena_suministro.py "$(python -c 'import site; print(site.getsitepackages()[-1])')"
+```
+
+El incidente de Optimizely, otra cadena de suministro en el navegador, se analiza en la [clase 115](../../parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md).
+
 ## 📔 Glosario operativo
 
 | Término | Definición útil |
@@ -80,6 +106,8 @@ El pipeline construye dos veces: una para escanear y otra para publicar. La prim
 | Provenance | Evidencia de materiales, builder y pasos que produjeron un artefacto. |
 | SLSA track | Conjunto de garantías y niveles para un aspecto de la cadena. |
 | VEX | Estado razonado de afectación frente a una vulnerabilidad. |
+| Archivo .pth | Archivo de configuración de rutas de `site-packages`; las líneas que empiezan por `import` se ejecutan al arrancar Python. |
+| Buzón muerto (dead drop) | Lugar público y legítimo donde el atacante publica la dirección de su infraestructura para que el malware la lea. |
 
 ## ✅ Criterio de dominio
 
@@ -153,6 +181,7 @@ cosign verify-attestation --type cyclonedx miregistry/miapp@sha256:<digest> \
 4. Configura la generación de provenance SLSA en un pipeline.
 5. Verifica que un artefacto proviene del commit y pipeline esperados.
 6. Autoevalúa el nivel SLSA de tu pipeline y define un plan para subir uno.
+7. Noviembre de 2026. Tu SBOM dice que un servicio incluye `agent-framework` 1.26.2. (a) ¿Basta con actualizar? (b) ¿Qué demuestra y qué no demuestra el SBOM? (c) ¿Por qué `--ignore-scripts` no habría protegido del caso npm? *Solución razonada:* (a) no: el gancho pudo ejecutarse en cada arranque; hay que aislar, reconstruir y rotar credenciales accesibles. (b) demuestra que esa versión forma parte del artefacto descrito; no demuestra que se ejecutara ni que la exfiltración tuviera éxito, y tampoco que el artefacto desplegado sea el del SBOM sin su huella. (c) el código no estaba en un guion de instalación, sino en el módulo que la aplicación carga.
 
 ## 📝 Reto verificable
 
@@ -198,6 +227,10 @@ No lo previene por sí solo. Reduce el tiempo de inventario y ayuda a investigar
 - CycloneDX — <https://cyclonedx.org/>
 - SPDX — <https://spdx.dev/>
 - Syft & Grype (Anchore) — <https://github.com/anchore/syft>
+- StepSecurity, *Microsoft agent-framework PyPI package compromised* (2026-11-18) — <https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised> — cronología, mecanismo, indicadores y lo no establecido.
+- Socket, análisis del 2026-11-17 — <https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer> — contraste del comportamiento.
+- Sonatype, *PolinRider Loader Reappears in Hijacked npm Packages* (2026-11-04) — <https://www.sonatype.com/blog/polinrider-loader-reappears-in-hijacked-npm-packages> — paquetes, ausencia de guiones y resolución vía Ethereum.
+- Python, módulo `site` — <https://docs.python.org/3/library/site.html> — semántica de los archivos `.pth`.
 
 ## 📥 Material descargable
 

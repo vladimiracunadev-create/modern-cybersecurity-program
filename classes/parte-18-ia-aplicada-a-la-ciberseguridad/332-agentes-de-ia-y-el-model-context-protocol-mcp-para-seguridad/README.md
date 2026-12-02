@@ -33,6 +33,7 @@ Al finalizar, el alumno podrá:
 | 5 | Riesgos del agente con herramientas | Acción destructiva, prompt injection, exfiltración. |
 | 6 | Permisos y aprobación | Mínimo privilegio y aprobación humana de acciones sensibles. |
 | 7 | Caso aplicado: ingeniería inversa asistida por agentes | Qué se automatiza, qué exige criterio humano y qué hace un artefacto hostil. |
+| 8 | Caso real de noviembre de 2026: un servidor MCP como puerta de entrada | Qué debe tener un servidor MCP para que un fallo en una herramienta no sea el fallo de todo |
 
 ## 🧠 Explicación en profundidad
 
@@ -103,6 +104,42 @@ reconocibles?), qué referencias cruzadas salen hacia funciones de red, y, si ha
 entorno aislado y sin conectividad real. Si la evidencia no aparece, el informe dice «no verificado» en lugar
 de repetir la frase del agente.
 
+<!-- noviembre-2026-332 -->
+### Caso real de noviembre de 2026: el servidor MCP de un proveedor de alojamiento
+
+Mittwald ofrecía un servidor MCP para que asistentes de IA operaran su panel de alojamiento. Su postmortem (2026-11-25) permite seguir la cadena completa. Es una cadena **documentada por el afectado**, no un ejercicio hipotético:
+
+```mermaid
+flowchart TD
+  A["Cuenta registrada por el atacante"] --> B["Herramienta MCP con inyeccion de shell"]
+  B --> C["Shell dentro del contenedor MCP"]
+  C --> D["Lectura del almacen de sesiones"]
+  D --> E["Tokens de usuarios"]
+  E --> F["Volumenes vecinos y copia de credenciales"]
+  E --> G["Tokens de API y usuarios SSH nuevos"]
+  E --> H["Intento de SSRF mediante webhooks de extensiones"]
+```
+
+El diagrama se lee de arriba abajo: **un solo defecto de código** (B) importa porque el proceso que lo contiene (C) puede leer las sesiones de todos (D). A partir de E el atacante ya no «explota» nada: usa tokens legítimos. Fechas de la empresa: primera prueba el 21 de octubre, explotación dirigida el 27, detección el 4 de noviembre; informa de **56 proyectos comprometidos**. El fallo de B se analiza en la [clase 095](../../parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md).
+
+**Lo que limitó el daño, según la misma empresa:** la separación de red entre proyectos de clientes e infraestructura interna resistió, y como los tokens caducaban, la mayoría de los varios miles copiados ya no servía cuando el atacante quiso usarlos. Pasaron **8 días** hasta la detección porque actuaba por la API habitual con tokens válidos y sus operaciones, una a una, parecían uso normal.
+
+**Lectura con las fronteras de esta clase.** Una herramienta MCP es una API expuesta. Que la llame un modelo no la hace interna: aquí la usó directamente una persona o un programa del atacante, sin modelo de por medio que «decidiera» nada. Por tanto, ni las instrucciones del sistema ni la aprobación humana del cliente protegen al **servidor**: sus controles tienen que estar en él.
+
+| Control en el servidor | Qué flecha corta | Qué falló según la empresa |
+|---|---|---|
+| Argumentos validados y ejecución sin shell | A → C | línea de shell con datos de la llamada |
+| Solo herramientas con propósito y dueño | A → B | una función de prueba sin utilidad real en producción |
+| El proceso de herramientas no puede leer el almacén de sesiones | C → D | almacén legible desde el contenedor |
+| Tokens de alcance estrecho y vida corta | E → F, G, H | alcances amplios |
+| Sistema de archivos de solo lectura y salida filtrada | persistencia y túnel | escritura y salida sin restricción (se abrió un túnel inverso) |
+| Registros fuera del contenedor y en el SIEM | detección | sin registro centralizado; un redespliegue borró los anteriores |
+| Revisión y análisis estático del código, también del generado por agentes | B | no se detectó |
+
+La empresa dice que el servidor solo volverá con una arquitectura distinta, sin dar fecha. También señala que la velocidad de los pasos **sugiere** el uso de herramientas de IA por el atacante: es una inferencia suya, no un hecho probado.
+
+**Práctica.** `interpretes.py::argv_seguro` del [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md) es el primer control de la tabla. Los demás son de diseño: dibújalos para tu propio servidor antes de exponer la primera herramienta.
+
 ## 📔 Glosario operativo
 
 | Término | Definición |
@@ -110,6 +147,7 @@ de repetir la frase del agente.
 | Capability | Operación concreta que un componente ofrece bajo permisos. |
 | Guardrail | Capa que reduce una capacidad o detecta su uso; no garantía absoluta. |
 | Audit trail | Registro ordenado de solicitudes, decisiones, ejecuciones y resultados. |
+| Alcance de un token | Conjunto de operaciones y recursos que permite; cuanto más amplio, más daño causa su robo. |
 
 ## ✅ Criterio de dominio
 
@@ -153,6 +191,7 @@ y experimentar con un servidor MCP sencillo si lo tienes disponible.
 3. Da un ejemplo concreto de prompt injection contra un agente de recon.
 4. Diseña la regla de aprobación para una tool que ejecuta `sqlmap`.
 5. ¿Por qué "mínimo privilegio" aplica también a las herramientas de un agente?
+6. Noviembre de 2026. Toma tu diseño del reto de esta clase y responde: si una herramienta cualquiera permite ejecutar órdenes en el servidor, ¿qué puede leer, a dónde puede conectarse y quién se entera? Cambia el diseño hasta que las tres respuestas sean aceptables. *Solución razonada:* un diseño aceptable: la herramienta corre en un proceso efímero sin acceso al almacén de sesiones; recibe solo un token de la operación solicitada, de vida corta; salida de red limitada a la API que necesita; sistema de archivos de solo lectura; registros enviados fuera en tiempo real con alerta ante procesos hijo inesperados. La aprobación humana del cliente se mantiene, pero no cuenta como defensa del servidor.
 
 ## 📝 Reto verificable
 
@@ -195,6 +234,9 @@ al agente para que haga algo fuera de alcance.
 - [kali-mcp (MIT)](https://github.com/pabpereza/kali-mcp) — caso de estudio de la clase siguiente.
 - [REA — Reverse Engineer Anything (morluto/rea)](https://github.com/morluto/rea) — servidor MCP y CLI de
   ingeniería inversa: respalda lo dicho sobre motores, requisitos, licencia MIT, ausencia de *sandbox* y alcance de uso.
+- mittwald, *Postmortem: Wie ein Angreifer über unseren MCP-Server und Neos eindrang* (2026-11-25) — <https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang> — cadena completa, causa en el código, factores de arquitectura y medidas.
+- mittwald, aviso inicial (2026-11-07) — <https://www.mittwald.de/blog/mittwald/sicherheitsvorfall-am-mcp-server> — cronología y alcance.
+- OWASP, *MCP Top 10* — <https://owasp.org/www-project-mcp-top-10/> — categoría de inyección y ejecución de órdenes en servidores MCP.
 
 ## 📥 Material descargable
 

@@ -32,6 +32,7 @@ Al finalizar, el alumno podrá:
 | 5 | XXE ciega y OOB con DTD externo | Exfiltración sin salida |
 | 6 | XXE en SAML, DOCX, SVG | Superficie oculta |
 | 7 | Defensa: deshabilitar DTD/entidades | Cierre del fallo |
+| 8 | Casos de noviembre de 2026: BroadWorks y GeoServer | Entidades activadas por defecto y XInclude: apagar el DTD no basta |
 
 ## 🧠 Explicación en profundidad
 
@@ -102,6 +103,21 @@ El catálogo nombra el XXE como `CWE-611` (*restricción incorrecta de una refer
 
 Un detalle que evita errores de clasificación: la expansión recursiva de entidades para agotar memoria (el *billion laughs*) no es `CWE-611` sino `CWE-776` (*restricción incorrecta de referencias recursivas de entidades en DTD*), una debilidad distinta cuyos padres son el consumo asimétrico de recursos y la recursión incontrolada. El mismo analizador mal configurado puede dar dos CWE, y el informe debe separarlos porque su impacto (lectura de archivos frente a denegación de servicio) y su prioridad difieren. La configuración segura de analizadores se recoge en la [clase 366](../../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md).
 
+<!-- noviembre-2026-100 -->
+### Casos reales de noviembre de 2026: el valor por defecto y el XML que se concatena
+
+**Cisco BroadWorks, `CVE-2026-20320`.** El analizador de la interfaz de aprovisionamiento (OCI-P) resolvía **entidades externas por defecto**: un mensaje XML manipulado, **sin autenticar**, permitía leer archivos con los privilegios del usuario de BroadWorks. Es el XXE de manual. El registro se publicó el 2026-08-19 y entró a KEV el 2026-11-10: casi tres meses en los que existía la corrección y alguien seguía sin aplicarla.
+
+**GeoServer, `CVE-2026-120705`.** Este es más instructivo porque combina dos errores. La consulta almacenada `GetFeatureById`, expuesta en la operación pública `GetFeature`, **insertaba el parámetro ID dentro de una plantilla XML sin escaparlo** y después analizaba el resultado sin el resolutor de entidades de GeoServer. Quien llamaba, sin autenticar, podía inyectar XML, incluido un `xi:include`. Está corregido en `gs-wfs-core` 2.27.7, 2.28.6 y 3.0.2 y en `gt-metadata` 33.7, 34.6 y 35.2 (en KEV desde el 2026-11-27, antes incluso de que el registro CVE figurara como publicado, el 2026-11-30).
+
+Lo que añade a la defensa de esta clase:
+
+1. **XInclude es otra característica, con otro interruptor.** No necesita un DOCTYPE: prohibir DTD y entidades externas no lo desactiva. Hay que comprobar qué funciones de inclusión habilita tu analizador y apagarlas.
+2. **El XML construido por concatenación es inyección** (CWE-91), la misma familia que SQL concatenado. Se construye con una API que escapa los valores, no con plantillas de texto.
+3. **La configuración segura se pierde en los caminos secundarios.** El producto tenía un resolutor controlado, pero este camino analizaba sin él. La prueba de regresión debe recorrer **cada punto donde se crea un analizador**, no solo el principal.
+
+El CWE que registra el CNA para GeoServer es el 91; la entrada KEV añade 611 (XXE) y 918 (SSRF), porque la inclusión también puede provocar peticiones salientes (véase la [clase 367](../../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md) sobre discrepancias entre fuentes, y el [informe del mes](../../../docs/casos-reales/2026-11/README.md)).
+
 ## 📖 Definiciones y características
 
 - **XXE**: abuso de entidades externas en un parser XML. Característica: permite leer archivos y hacer SSRF.
@@ -129,6 +145,7 @@ Un detalle que evita errores de clasificación: la expansión recursiva de entid
 | Parser XML | Componente que procesa el XML; suele traer entidades activas |
 | defusedxml | Librería Python segura frente a XXE |
 | Deshabilitar DTD | La defensa: apagar entidades externas y DOCTYPE |
+| XInclude | Mecanismo de XML que incorpora el contenido de otro recurso mediante `xi:include`, sin necesidad de DTD. |
 
 ## 🧰 Herramientas y preparación
 
@@ -163,6 +180,7 @@ Un detalle que evita errores de clasificación: la expansión recursiva de entid
 4. Investiga cómo un SVG subido puede desencadenar XXE.
 5. Escribe la configuración segura de un parser en Java/Python que deshabilite DTD.
 6. Explica por qué SAML es históricamente vulnerable a XXE.
+7. Noviembre de 2026. Un equipo corrigió un XXE prohibiendo DOCTYPE y da el asunto por cerrado. (a) Nombra dos situaciones de los casos del mes que ese cambio no cubre. (b) Escribe las pruebas de regresión que pedirías. *Solución razonada:* (a) un `xi:include` no requiere DOCTYPE; un segundo analizador creado en otro camino puede no heredar la configuración; además, la concatenación sigue permitiendo alterar la estructura del documento. (b) para cada fábrica de analizadores del código: documento con DTD rechazado, `xi:include` sin efecto, y un ID con `<` y `"` que llega escapado como texto.
 
 ## 📝 Reto verificable
 
@@ -196,6 +214,10 @@ Deshabilitar el procesamiento de DTD y entidades externas en la configuración d
 - OWASP XXE: <https://owasp.org/www-community/vulnerabilities/XML_External_Entity_(XXE)_Processing>
 - OWASP XXE Prevention Cheat Sheet.
 - PortSwigger XXE: <https://portswigger.net/web-security/xxe>
+- CVE Program, registro `CVE-2026-20320` — <https://www.cve.org/CVERecord?id=CVE-2026-20320> — entidades externas habilitadas por defecto en BroadWorks.
+- CVE Program, registro `CVE-2026-120705` — <https://www.cve.org/CVERecord?id=CVE-2026-120705> — inyección XML y `xi:include` en GeoServer.
+- GeoServer, aviso GHSA-39mw-5chv-jh47 — <https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47> — versiones corregidas.
+- OWASP, *XML External Entity Prevention Cheat Sheet* — <https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html> — configuración segura por analizador, XInclude incluido.
 
 ## 📥 Material descargable
 

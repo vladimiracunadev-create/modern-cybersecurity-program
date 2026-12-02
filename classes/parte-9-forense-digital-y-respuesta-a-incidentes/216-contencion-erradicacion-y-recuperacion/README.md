@@ -32,6 +32,7 @@ Al finalizar, el alumno podrá:
 | 7 | Recuperación monitorizada | Detectar reinfección |
 | 8 | Validación de erradicación | Criterio para cerrar |
 | 9 | Recuperación tras ransomware en la nube: IDC Frontier (octubre de 2026) | Respaldos que sobreviven al compromiso del plano de gestión |
+| 10 | Casos de noviembre de 2026: revocar, conservar evidencia y no dar por limpio | Un redespliegue puede borrar registros y un parche no retira lo que el atacante dejó |
 
 ## 🧠 Explicación en profundidad
 
@@ -83,6 +84,17 @@ El laboratorio ([README](../../../labs/octubre-2026-casos-reales/README.md), `re
 **Límite de este estudio de caso.** No se pudo consultar el aviso original del proveedor, solo coberturas secundarias (BleepingComputer, entre otras); por eso las cifras de clientes recuperables se dan como un rango y se marcan como no confirmadas. Una conclusión sobre **cómo** entraron los atacantes no existe en las fuentes y no se debe inferir.
 
 **Segundo caso, otro eje: secretos y rotación (Railway).** El 21 de octubre de 2026 Railway informó de acceso no autorizado a sistemas que almacenan variables de entorno de clientes; su informe preliminar sitúa la ventana entre el 20 de octubre a las 13:58 UTC y el 22 a las 03:32 UTC, e indica que el atacante extrajo secretos cifrados, obtuvo credenciales de CI y descifró un subconjunto de variables. Como máximo el 1,85 % de los espacios de trabajo (unos 100 000) pudo verse afectado, aunque la empresa pidió rotar las claves almacenadas antes del 21 de octubre a todos los usuarios y avisó a los proveedores para que revocaran claves. Es un ejemplo de **erradicación por rotación**: cuando no se sabe qué claves se vieron, se asume compromiso de todas las que pudieron verse. La explicación del tratamiento de los secretos está en la clase [241](../../parte-11-devsecops-y-seguridad-del-sdlc/241-secretos-en-el-codigo-y-pre-commit-hooks/README.md).
+
+<!-- noviembre-2026-216 -->
+### Casos reales de noviembre de 2026: tres cosas que la contención olvida
+
+**La evidencia efímera desaparece sola.** En el incidente de mittwald, el contenedor del servidor comprometido se **recreó el 2 de noviembre en un despliegue rutinario**, antes de la detección, y los registros anteriores se perdieron. En entornos con contenedores, el registro local no es evidencia: tiene que salir del contenedor en el momento en que se genera, y el procedimiento de contención debe decidir **qué se captura antes de reiniciar** (registros, sistema de archivos escribible, memoria si procede).
+
+**Contener identidades es revocar en bloque lo que se pudo leer.** El atacante había leído el almacén de sesiones. Tras detectarlo el 4 de noviembre, la empresa apagó el servidor afectado y **revocó todos los tokens de acceso y de actualización**. Revocar solo los usuarios «con actividad sospechosa» presupone saber qué se copió, y normalmente no se sabe. 1Password, en un incidente distinto del mismo mes (acceso a la cuenta de GitHub de un empleado), informa de que además **rotó las credenciales internas, incluidos los secretos de CI/CD**.
+
+**Parchear no es erradicar.** El aviso de Neos advierte que actualizar **no elimina los archivos ya subidos**. Drupal, tras sus dos avisos de noviembre, pide revisar registros y cambios hechos por la cuenta número 1 ([clase 370](../../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md)). La secuencia correcta es: cerrar la puerta, buscar lo que entró por ella y solo entonces declarar el sistema recuperado.
+
+**Comunicar sin exceder la evidencia.** Equinor informó el 17 de noviembre de un ataque en curso, dijo que «no había indicios» de robo de datos y el 20 lo dio por detenido, sin publicar el vector. «Sin indicios» no es «confirmado que no ocurrió»: el informe debe conservar esa diferencia (registro completo en el [informe del mes](../../../docs/casos-reales/2026-11/README.md)).
 
 ## 📔 Glosario
 
@@ -150,6 +162,7 @@ Dominas la clase cuando comparas opciones de contención por riesgo, reversión 
 5. Define los criterios de validación de erradicación.
 6. Explica cómo contener sin perder la memoria del equipo.
 7. IDCF y Railway (octubre de 2026). (a) Con `evaluar_respaldos`, construye un inventario realista de tu organización y calcula qué sobrevive si se pierde el control de tu nube principal; (b) en el caso Railway, ordena por riesgo las tres claves siguientes que un cliente tendría almacenadas: token de GitHub, clave de un proveedor de IA y contraseña de base de datos expuesta públicamente, e indica el orden de rotación. *Solución razonada:* (a) debe aparecer al menos una copia inmutable y fuera de banda con restauración probada; si no, la conclusión es «no recuperable». (b) el orden depende del daño y de lo que el atacante puede hacer sin esperar: una clave de proveedor de IA tiene coste inmediato (clase 295), el token de GitHub da acceso a código y a nuevas credenciales, y una base de datos públicamente accesible cambia el cálculo; el criterio —no el orden concreto— es lo evaluable.
+8. Noviembre de 2026. Redacta los seis primeros pasos de contención para un contenedor que expone una API de herramientas y del que sospechas que han leído su almacén de sesiones, indicando qué evidencia preservas antes de cada acción destructiva. *Solución razonada:* 1) bloquear la salida de red y la entrada pública sin destruir el contenedor; 2) exportar registros y capturar el sistema de archivos escribible (y memoria si hay capacidad); 3) revocar todos los tokens emitidos, no solo los sospechosos; 4) rotar secretos que el contenedor podía leer; 5) buscar persistencia fuera de él (usuarios SSH, tokens nuevos, webhooks cambiados, volúmenes vecinos montados); 6) reconstruir desde una imagen conocida con registros centralizados antes de reabrir.
 
 ## 📝 Reto verificable
 
@@ -191,6 +204,9 @@ Con monitoreo reforzado durante un periodo y criterios objetivos: cero IOCs acti
 - **CISA Incident Response Playbook:** <https://www.cisa.gov/sites/default/files/publications/Cybersecurity_Incident_Vulnerability_Response_Playbooks_508C.pdf> — ejemplo oficial de acciones y coordinación; adaptar autoridad y criterios al entorno.
 - BleepingComputer, *Ransomware attack disrupts Japan's IDCF Cloud used by govt clients* — <https://www.bleepingcomputer.com/news/security/ransomware-attack-disrupts-japans-idcf-cloud-used-by-govt-clients/> — fecha, zonas, número de clientes y cifras no confirmadas del atacante (fuente secundaria).
 - Railway, *Preliminary Report: Oct 21st Security Incident* — <https://blog.railway.com/p/preliminary-report-october-security-incident> — cronología en UTC, qué se accedió, qué se desconoce y guía de rotación.
+- mittwald, *Postmortem: Wie ein Angreifer über unseren MCP-Server und Neos eindrang* (2026-11-25) — <https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang> — pérdida de registros, revocación de tokens y persistencias halladas.
+- 1Password, actualización del incidente (2026-11-25) — <https://www.1password.com/blog/update-on-nov-2026-security-incident> — revocación y rotación aplicadas.
+- Equinor, *Cyber-attack stopped* (2026-11-17 a 20) — <https://www.equinor.com/news/20261711-equinor-detected-cyber-attack> — comunicación progresiva de lo conocido.
 
 ## 📥 Material descargable
 

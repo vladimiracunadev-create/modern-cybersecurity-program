@@ -33,6 +33,7 @@ Al finalizar, el alumno podrá:
 | 6 | Métodos y verbos HTTP | Bypass por verbo |
 | 7 | Defensa: authz por objeto | Cierre del fallo |
 | 8 | Casos KEV de octubre de 2026: Fortinet, Cisco, Atlassian, Plex | Lectura, escritura y carga de archivos fuera de lugar |
+| 9 | Casos de noviembre de 2026: autorizar un nombre y ejecutar otro | Canonicalizar una vez y decidir sobre lo que de verdad se va a ejecutar |
 
 ## 🧠 Explicación en profundidad
 
@@ -133,6 +134,21 @@ Seis CVE de KEV de octubre de 2026 pertenecen a esta familia, y los registros pe
 
 **Qué dice la edad de otros dos casos.** `CVE-2021-3199` (ONLYOFFICE, 2021, CVSS 9,8 y EPSS ≈ 30 %) y `CVE-2015-3306` (ProFTPD `mod_copy`, 2015, CVSS 10,0 y EPSS ≈ 99,5 %) entraron a KEV el mismo día, 2026-10-08. Un ejemplo de que el inventario de software antiguo —servicios FTP o editores documentales olvidados— es una superficie real.
 
+<!-- noviembre-2026-105 -->
+### Casos reales de noviembre de 2026: el control miró una cosa y se ejecutó otra
+
+**GeoServer, `CVE-2026-129243`.** Con un parámetro como `service=x/WFS`, el despachador resolvía el nombre al servicio **WFS**, pero la seguridad por servicio consultaba el nombre **sin resolver**, `x/WFS`. Ninguna regla coincidía, así que las operaciones restringidas se ejecutaban sin comprobar el rol: la configuración por defecto limita crear y borrar consultas almacenadas a administradores, y un anónimo podía hacerlo. Corregido en `gs-ows` 2.27.7, 2.28.6 y 3.0.2.
+
+Aquí se juntan dos decisiones de diseño que esta clase ya señaló: **dos componentes interpretan el mismo dato de forma distinta** y **la ausencia de regla equivale a permiso**. La corrección robusta ataca las dos: canonicalizar una sola vez, decidir sobre ese resultado y **denegar lo que no tiene regla**. En el [laboratorio](../../../labs/noviembre-2026-casos-reales/README.md), `autorizar_vulnerable` y `autorizar_seguro` reproducen la diferencia sin GeoServer.
+
+**Otros casos del mes, en KEV:**
+
+- `CVE-2026-133968` (**MONAI Label** < 0.8.6): el parámetro de imagen de `PUT /datastore/image` permite recorrer directorios y acaba en **ejecución de código** (CWE-24); el registro indica explotación desde septiembre de 2026. Un *path traversal* de **escritura** es de un orden de gravedad distinto al de lectura: decide qué archivos existen en el servidor.
+- `CVE-2026-90817` (**REDCap** 13.3.0 y posteriores sin parche): desde el enrutamiento público de encuestas se alcanzaba un controlador no previsto y, combinándolo con un parámetro de ruta manipulado en la importación, se lograba ejecución remota sin autenticar. Exige conocer el identificador de una encuesta pública, que por definición se reparte: no es un secreto.
+- `CVE-2026-123218` (**IBM Aspera Faspex** 5.0.0–5.0.19): un usuario autorizado construye un mensaje que elude la autorización y obtiene privilegios de administrador. Autenticado no significa autorizado.
+
+**Cómo probarlo en una auditoría autorizada.** Además de cambiar identificadores (IDOR), prueba variantes del **nombre del recurso o de la operación**: mayúsculas, prefijos con barra, codificaciones y barras finales. Si alguna variante llega a la misma función y no a la misma regla, tienes el hallazgo. Y revisa en el código si la función que autoriza y la que despacha **comparten** la normalización o la implementan dos veces.
+
 ## 📖 Definiciones y características
 
 - **Broken Access Control**: la app no verifica que el usuario pueda hacer/ver lo solicitado. Característica: categoría A01, la más frecuente.
@@ -160,6 +176,7 @@ Seis CVE de KEV de octubre de 2026 pertenecen a esta familia, y los registros pe
 | Denegar por defecto | El acceso se concede explícitamente, nunca se asume |
 | Verificación por objeto | Comprobar el permiso sobre el recurso concreto |
 | Control en el servidor | La autorización no se delega al cliente |
+| Canonicalización | Reducir las distintas formas de un nombre o ruta a una única representación antes de decidir sobre ella. |
 
 ## 🧰 Herramientas y preparación
 
@@ -193,6 +210,7 @@ GET /download?file=../../../../etc/passwd
 5. Prueba cambiar el verbo HTTP (GET→POST/PUT) para saltar un control.
 6. Escribe el control de acceso correcto a nivel de objeto (comprobar propietario).
 7. Casos de octubre de 2026. (a) Con `ruta_segura`, demuestra que `a/../b.txt` es legítimo y `%252e%252e/x` no; (b) explica por qué comprobar solo que la cadena no contiene `..` fracasa; (c) para `CVE-2026-96656` (Plex) indica qué tres controles evitarían que una opción de configuración llegue a ejecutarse. *Solución razonada:* (b) porque hay codificaciones (`%2e%2e`, doble codificación), separadores alternativos y bytes nulos que producen `..` solo tras decodificar; la única comprobación robusta es sobre la ruta **resuelta**; (c) entrada de configuración validada (lista de opciones permitidas), directorio de carga no escribible por el proceso que escribe preferencias, y verificación de firma de las bibliotecas que se cargan.
+8. Noviembre de 2026. (a) Propón otras dos variantes de `service` que probarías contra `autorizar_vulnerable` y explica cuáles evaden. (b) ¿Por qué `autorizar_seguro` rechaza a un administrador que pide una operación sin regla, y qué coste tiene? (c) Distingue en MONAI Label y REDCap qué parte es control de acceso y qué parte es manejo de rutas. *Solución razonada:* (a) por ejemplo `a/b/WFS` o `./wfs`: evaden porque la regla compara la cadena completa y el despachador toma el último segmento; `wfs` en minúsculas no evade porque ambos normalizan mayúsculas. (b) denegar por defecto: el coste es tener que declarar cada operación nueva, y a cambio un olvido produce un error visible en vez de un agujero. (c) MONAI: la ruta se sale de la carpeta (manejo de rutas); REDCap: llegar desde un contexto público a un controlador interno es control de acceso, y el parámetro de ruta en la importación, manejo de archivos.
 
 ## 📝 Reto verificable
 
@@ -229,6 +247,11 @@ Leer es lo básico; combinado con upload o LFI puede escalar a ejecución de có
 - Atlassian, aviso de `CVE-2026-21589` — <https://confluence.atlassian.com/security/cve-2026-21589-arbitrary-file-access-vulnerability-impacts-multiple-products-1870495748.html> — productos, versiones introducidas y corregidas.
 - Fortinet PSIRT, `FG-IR-26-175` (FortiMail) — <https://fortiguard.fortinet.com/psirt/FG-IR-26-175> — versiones afectadas y corregidas de `CVE-2026-104286`.
 - Cisco, *cisco-sa-esa-afw-zqYJkjxp* — <https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-afw-zqYJkjxp> — escritura de archivos en Secure Email Gateway.
+- CVE Program, registro `CVE-2026-129243` — <https://www.cve.org/CVERecord?id=CVE-2026-129243> — nombre de servicio sin resolver en GeoServer.
+- GeoServer, aviso GHSA-rv5g-g2r9-58rj — <https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj> — versiones corregidas.
+- CVE Program, registro `CVE-2026-133968` — <https://www.cve.org/CVERecord?id=CVE-2026-133968> — traversal en MONAI Label y versión corregida.
+- CVE Program, registro `CVE-2026-90817` — <https://www.cve.org/CVERecord?id=CVE-2026-90817> — enrutamiento público y manejo de archivos en REDCap.
+- CVE Program, registro `CVE-2026-123218` — <https://www.cve.org/CVERecord?id=CVE-2026-123218> — elusión de autorización en Aspera Faspex.
 
 ## 📥 Material descargable
 

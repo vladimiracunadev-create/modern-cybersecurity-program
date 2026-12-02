@@ -52,6 +52,7 @@ export const DIAGRAMAS = {
   "1e8cdd49d8497c88": { fuente: require('../../assets/diagramas/1e8cdd49d8497c88.png'), proporcion: 0.6601 },
   "1efb05fa46368e5f": { fuente: require('../../assets/diagramas/1efb05fa46368e5f.png'), proporcion: 0.1756 },
   "1fe8e43579029526": { fuente: require('../../assets/diagramas/1fe8e43579029526.png'), proporcion: 1.2904 },
+  "2009894a233adedc": { fuente: require('../../assets/diagramas/2009894a233adedc.png'), proporcion: 1.3754 },
   "201fe0b00acdf44d": { fuente: require('../../assets/diagramas/201fe0b00acdf44d.png'), proporcion: 0.0689 },
   "2088b8266722338b": { fuente: require('../../assets/diagramas/2088b8266722338b.png'), proporcion: 0.108 },
   "210eb4d17723e7bf": { fuente: require('../../assets/diagramas/210eb4d17723e7bf.png'), proporcion: 0.0644 },
@@ -310,6 +311,7 @@ export const DIAGRAMAS = {
   "be2ef20948cfd2f0": { fuente: require('../../assets/diagramas/be2ef20948cfd2f0.png'), proporcion: 0.0993 },
   "bf791b98cbebae3c": { fuente: require('../../assets/diagramas/bf791b98cbebae3c.png'), proporcion: 0.0411 },
   "c07ebffbcbdeac0c": { fuente: require('../../assets/diagramas/c07ebffbcbdeac0c.png'), proporcion: 0.1016 },
+  "c094f3ba76ffc8ee": { fuente: require('../../assets/diagramas/c094f3ba76ffc8ee.png'), proporcion: 0.7924 },
   "c1b0ef604f4d1dda": { fuente: require('../../assets/diagramas/c1b0ef604f4d1dda.png'), proporcion: 0.2156 },
   "c269cfcec6e38171": { fuente: require('../../assets/diagramas/c269cfcec6e38171.png'), proporcion: 0.2432 },
   "c306db86c5d337c3": { fuente: require('../../assets/diagramas/c306db86c5d337c3.png'), proporcion: 1.7577 },
@@ -321,6 +323,7 @@ export const DIAGRAMAS = {
   "c75ab0bfbb33840f": { fuente: require('../../assets/diagramas/c75ab0bfbb33840f.png'), proporcion: 0.3473 },
   "c79f8122280b5171": { fuente: require('../../assets/diagramas/c79f8122280b5171.png'), proporcion: 0.5246 },
   "c806053b1a881e63": { fuente: require('../../assets/diagramas/c806053b1a881e63.png'), proporcion: 0.6701 },
+  "c8b62a339b9d4aad": { fuente: require('../../assets/diagramas/c8b62a339b9d4aad.png'), proporcion: 0.1556 },
   "c90f555152fa0b3b": { fuente: require('../../assets/diagramas/c90f555152fa0b3b.png'), proporcion: 0.0589 },
   "c9e6c3b1a5d33768": { fuente: require('../../assets/diagramas/c9e6c3b1a5d33768.png'), proporcion: 0.1016 },
   "ca7b1c4895feec8a": { fuente: require('../../assets/diagramas/ca7b1c4895feec8a.png'), proporcion: 2.5725 },
@@ -432,4 +435,4 @@ export const DIAGRAMAS = {
 
 export const diagramaPorId = (id) => (id ? DIAGRAMAS[id] : undefined);
 
-export const TOTAL_DIAGRAMAS = 417;
+export const TOTAL_DIAGRAMAS = 420;

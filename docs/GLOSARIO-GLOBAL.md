@@ -8,7 +8,7 @@ el generador; la modalidad y disponibilidad pueden cambiar en sus sitios oficial
 > **Archivo generado.** No lo edites a mano. Ejecuta
 > `python scripts/generar_glosario_global.py` y valida con `--check`.
 
-**Cobertura:** 2710 términos consolidados · 366 clases con glosario.
+**Cobertura:** 2724 términos consolidados · 366 clases con glosario.
 
 ## Cómo usarlo
 
@@ -420,6 +420,12 @@ Frontera organizativa, tecnológica y física del SGSI.
 Conjunto de sistemas y acciones permitidos por escrito
 
 **Aparece en 1 clase(s):** [Clase 33 — Enumeración de servicios de red](../classes/parte-1-redes-y-seguridad-de-redes/033-enumeracion-de-servicios-de-red/README.md).
+
+### Alcance de un token
+
+Conjunto de operaciones y recursos que permite; cuanto más amplio, más daño causa su robo.
+
+**Aparece en 1 clase(s):** [Clase 332 — Agentes de IA y el Model Context Protocol (MCP) para seguridad](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md).
 
 ### Alcance (scope)
 
@@ -848,6 +854,12 @@ Identificador usado para prioridad y significado, no identidad segura.
 Fichero señuelo para probar el riesgo sin datos reales
 
 **Aparece en 1 clase(s):** [Clase 83 — Exfiltración de datos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/083-exfiltracion-de-datos/README.md).
+
+### Archivo .pth
+
+Archivo de configuración de rutas de `site-packages`; las líneas que empiezan por `import` se ejecutan al arrancar Python.
+
+**Aparece en 1 clase(s):** [Clase 246 — Supply chain security: SBOM y SLSA](../classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md).
 
 ### Arena
 
@@ -1793,6 +1805,12 @@ Acota el carácter con comparaciones `>`/`<`
 
 **Aparece en 1 clase(s):** [Clase 92 — Inyección SQL avanzada y ciega (blind)](../classes/parte-4-seguridad-de-aplicaciones-web/092-inyeccion-sql-avanzada-y-ciega-blind/README.md).
 
+### Buzón muerto (dead drop)
+
+Lugar público y legítimo donde el atacante publica la dirección de su infraestructura para que el malware la lea.
+
+**Aparece en 1 clase(s):** [Clase 246 — Supply chain security: SBOM y SLSA](../classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md).
+
 ### BYOVD
 
 Cargar un driver vulnerable firmado y explotarlo
@@ -2148,6 +2166,12 @@ Los logs del servidor del atacante reciben el dato
 Centinela que detecta overflow de pila
 
 **Aparece en 1 clase(s):** [Clase 24 — Arquitectura de computadores: CPU, registros y memoria](../classes/parte-0-fundamentos-y-prerrequisitos/024-arquitectura-de-computadores-cpu-registros-y-memoria/README.md).
+
+### Canonicalización
+
+Reducir las distintas formas de un nombre o ruta a una única representación antes de decidir sobre ella.
+
+**Aparece en 1 clase(s):** [Clase 105 — Control de acceso roto: IDOR y path traversal](../classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md).
 
 ### Canonicalización de ruta
 
@@ -3054,6 +3078,12 @@ Firmar HS256 con la clave pública RS256 como secreto
 Enviar un objeto donde se espera una cadena
 
 **Aparece en 1 clase(s):** [Clase 94 — Inyección NoSQL](../classes/parte-4-seguridad-de-aplicaciones-web/094-inyeccion-nosql/README.md).
+
+### Confusión de tipo en autenticación
+
+El código recibe una estructura donde esperaba texto y la usa como filtro o comodín.
+
+**Aparece en 1 clase(s):** [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md).
 
 ### Confusión de tokens/scopes
 
@@ -4288,6 +4318,12 @@ Reconstruir objetos en memoria a partir de bytes o texto
 Reconstruir datos del usuario que ejecutan código
 
 **Aparece en 1 clase(s):** [Clase 106 — Deserialización insegura](../classes/parte-4-seguridad-de-aplicaciones-web/106-deserializacion-insegura/README.md).
+
+### Desescarche (defrost)
+
+Ciclo que calienta el evaporador para retirar hielo; forzado de forma continua, eleva la temperatura de la cámara.
+
+**Aparece en 1 clase(s):** [Clase 273 — Seguridad de sistemas de control industrial (ICS/SCADA)](../classes/parte-13-seguridad-movil-iot-e-inalambrica/273-seguridad-de-sistemas-de-control-industrial-ics-scada/README.md).
 
 ### DESFire
 
@@ -5565,6 +5601,12 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 **Aparece en 2 clase(s):** [Clase 343 — Taxonomía técnica de cheats](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/343-taxonomia-tecnica-cheats/README.md), [Clase 344 — Estado del juego, memoria y manipulación controlada](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/344-estado-juego-memoria-manipulacion-controlada/README.md).
 
+### Estado de commit falsificado
+
+Marca de «comprobación superada» publicada con las credenciales del atacante, no por el sistema de CI.
+
+**Aparece en 1 clase(s):** [Clase 242 — Seguridad en pipelines CI/CD](../classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md).
+
 ### Estado de madurez
 
 Stable, Draft, Incomplete o Deprecated: cuánto está desarrollada la ficha
@@ -5946,6 +5988,12 @@ Parámetro que encarece cada intento; se sube con el tiempo
 Comportamiento que niega la operación cuando falta validación.
 
 **Aparece en 1 clase(s):** [Clase 339 — Riesgos, guardrails, OPSEC y ética del hacking con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md).
+
+### Falla abierta (fail-open)
+
+Ante un error o un valor inesperado, el control permite en lugar de denegar.
+
+**Aparece en 1 clase(s):** [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md).
 
 ### Fallo de lógica
 
@@ -7711,6 +7759,12 @@ El logout debe anular el ID, no solo borrar la cookie
 
 **Aparece en 1 clase(s):** [Clase 102 — Gestión de sesiones y ataques asociados](../classes/parte-4-seguridad-de-aplicaciones-web/102-gestion-de-sesiones-y-ataques-asociados/README.md).
 
+### Invariante de seguridad
+
+Propiedad que debe cumplirse en todos los estados del sistema, no solo en el escenario probado.
+
+**Aparece en 1 clase(s):** [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
+
 ### Invariants
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
@@ -7770,6 +7824,12 @@ Entrada del usuario ejecutada como comando del sistema
 Interpolar entrada de terceros dentro de un script de shell de un workflow
 
 **Aparece en 1 clase(s):** [Clase 366 — Familias CWE (4): configuración, dependencias, contenedores, APIs, nube y sistemas operativos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md).
+
+### Inyección de segundo orden
+
+El dato se almacena sin efecto aparente y se interpreta más tarde, en otro proceso o con otra identidad.
+
+**Aparece en 1 clase(s):** [Clase 95 — Inyección de comandos del sistema operativo](../classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md).
 
 ### Inyección indirecta
 
@@ -8808,6 +8868,12 @@ Prueba de que la firma existía antes de una fecha
 Resultado preparado que prueba la acción sin acceder a datos reales.
 
 **Aparece en 1 clase(s):** [Clase 177 — Red teaming físico](../classes/parte-7-red-team-y-operaciones-ofensivas/177-red-teaming-fisico/README.md).
+
+### Marco agéntico ofensivo
+
+Sistema que usa modelos de lenguaje para encadenar de forma autónoma etapas de un ataque (reconocimiento, explotación, robo).
+
+**Aparece en 1 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
 
 ### Marco (stack frame)
 
@@ -11426,6 +11492,12 @@ Generador determinista; parece aleatorio pero es predecible
 Generador de números aleatorios apto para valores impredecibles
 
 **Aparece en 1 clase(s):** [Clase 364 — Familias CWE (2): identidad, acceso, criptografía y exposición de información](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md).
+
+### PRNG no criptográfico
+
+Generador rápido y estadísticamente uniforme cuyo estado puede deducirse de sus salidas; no sirve para secretos.
+
+**Aparece en 1 clase(s):** [Clase 58 — Generación de aleatoriedad segura (CSPRNG)](../classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md).
 
 ### Probe
 
@@ -14189,6 +14261,12 @@ Deteccion; si la expresion se evalua, hay SSTI
 
 **Aparece en 1 clase(s):** [Clase 91 — Inyección SQL: fundamentos](../classes/parte-4-seguridad-de-aplicaciones-web/091-inyeccion-sql-fundamentos/README.md).
 
+### SOPEERCRED
+
+Opción de Linux que entrega al servidor el PID, UID y GID del proceso conectado a un socket Unix.
+
+**Aparece en 1 clase(s):** [Clase 76 — Escalada de privilegios en Linux](../classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md).
+
 ### Source
 
 Dato controlable por el atacante (`location.hash`, referrer)
@@ -16316,6 +16394,12 @@ Variante con nonce de 192 bits; seguro elegirlo al azar
 Variante con nonce de 192 bits; seguro al azar
 
 **Aparece en 1 clase(s):** [Clase 59 — Cifrado autenticado (AEAD)](../classes/parte-2-criptografia-aplicada/059-cifrado-autenticado-aead/README.md).
+
+### XInclude
+
+Mecanismo de XML que incorpora el contenido de otro recurso mediante `xi:include`, sin necesidad de DTD.
+
+**Aparece en 1 clase(s):** [Clase 100 — XML External Entities (XXE)](../classes/parte-4-seguridad-de-aplicaciones-web/100-xml-external-entities-xxe/README.md).
 
 ### XOR
 
