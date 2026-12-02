@@ -1,0 +1,95 @@
+{
+ "mes": "2026-11",
+ "registros_devueltos": 17750,
+ "rechazados": 524,
+ "publicados_vigentes": 17226,
+ "disputados": 0,
+ "por_anio_del_identificador": {
+  "2010": 1,
+  "2011": 1,
+  "2012": 2,
+  "2015": 2,
+  "2016": 2,
+  "2017": 2,
+  "2018": 3,
+  "2019": 6,
+  "2020": 2,
+  "2021": 7,
+  "2022": 14,
+  "2023": 10,
+  "2024": 22,
+  "2025": 96,
+  "2026": 17056
+ },
+ "por_estado_nvd": {
+  "Deferred": 5978,
+  "Received": 4040,
+  "Awaiting Analysis": 4034,
+  "Analyzed": 2583,
+  "Undergoing Analysis": 537,
+  "Modified": 54
+ },
+ "por_severidad": {
+  "HIGH": 6607,
+  "MEDIUM": 6586,
+  "(sin dato)": 1607,
+  "CRITICAL": 1352,
+  "LOW": 1071,
+  "NONE": 3
+ },
+ "por_version_cvss": {
+  "3.1": 9493,
+  "4.0": 5942,
+  "(sin dato)": 1607,
+  "3.0": 184
+ },
+ "sin_cwe": 1903,
+ "cwe_mas_frecuentes": {
+  "CWE-79": 1623,
+  "CWE-862": 1063,
+  "CWE-416": 645,
+  "CWE-863": 620,
+  "CWE-284": 521,
+  "CWE-639": 500,
+  "CWE-22": 489,
+  "CWE-122": 440,
+  "CWE-200": 440,
+  "CWE-89": 439,
+  "CWE-125": 424,
+  "CWE-787": 374,
+  "CWE-918": 368,
+  "CWE-306": 334,
+  "CWE-78": 311,
+  "CWE-287": 265,
+  "CWE-770": 247,
+  "CWE-400": 230,
+  "CWE-94": 228,
+  "CWE-20": 220,
+  "CWE-119": 206,
+  "CWE-121": 193,
+  "CWE-74": 191,
+  "CWE-269": 182,
+  "CWE-476": 178
+ },
+ "ssvc_explotacion": {
+  "none": 12799,
+  "(sin dato)": 2277,
+  "poc": 2119,
+  "active": 31
+ },
+ "epss": {
+  "con_dato": 17226,
+  "mayor_o_igual_0_1": 36,
+  "mayor_o_igual_0_5": 10
+ },
+ "publicados_en_el_mes_y_en_kev": 31,
+ "publicados_en_el_mes_e_incorporados_a_kev_en_el_mes": 30,
+ "consulta": {
+  "fecha_utc": "2026-12-02T15:41:14Z",
+  "nvd": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+  "nvd_total_results": 17750,
+  "criterio_de_fecha": "campo published de NVD, en UTC",
+  "kev_version": "2026.11.30",
+  "epss_fecha": "2026-12-02"
+ }
+}

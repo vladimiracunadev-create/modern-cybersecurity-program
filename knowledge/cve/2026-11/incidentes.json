@@ -1,0 +1,341 @@
+{
+ "mes": "2026-11",
+ "version": 1,
+ "fecha_verificacion": "2026-12-02",
+ "aviso": "Incidentes sin CVE propio o con CVE que no explican por sí solos el incidente. Los identificadores INC son internos del programa. 'pendiente-de-validacion' no se usa en ninguna clase.",
+ "incidentes": [
+  {
+   "id": "INC-2026-11-MITTWALD",
+   "organizacion": "mittwald (alojamiento, Alemania)",
+   "sector": "proveedor de alojamiento",
+   "estado": "documentado",
+   "clases": [
+    332,
+    95,
+    217,
+    216,
+    108,
+    99
+   ],
+   "cve_asociados": [
+    "CVE-2023-5991",
+    "CVE-2022-1386"
+   ],
+   "estado_vector": "inyección de shell en una herramienta de su servidor MCP; en una segunda fase, complementos de WordPress y una subida sin autenticar en Neos",
+   "hechos_observados": [
+    "Primera prueba del fallo el 21 de octubre y explotación dirigida el 27 de octubre de 2026; detección el 4 de noviembre.",
+    "La herramienta que generaba claves SSH construía una línea de shell con dos argumentos del cliente.",
+    "El atacante leyó el almacén de sesiones, montó volúmenes vecinos y creó tokens y usuarios SSH; intentó además llegar a sistemas internos por una debilidad en los webhooks de extensiones, sin conseguirlo (obtuvo metadatos en casos aislados).",
+    "La empresa informa de 56 proyectos comprometidos y revocó todos los tokens de acceso y actualización.",
+    "La noche del 12 de noviembre se explotó una vulnerabilidad no pública de Neos (aviso GHSA-7wrr-qcrp-4hhf del 13)."
+   ],
+   "no_confirmado": [
+    "Cómo se obtuvo la contraseña de la cuenta de un empleado (en investigación según la empresa).",
+    "Uso de herramientas de IA por el atacante: la empresa lo infiere por la velocidad; no está probado.",
+    "Qué datos salieron efectivamente de los proyectos afectados."
+   ],
+   "fuentes": [
+    "https://www.mittwald.de/blog/mittwald/postmortem-wie-ein-angreifer-ueber-unseren-mcp-server-und-neos-eindrang",
+    "https://www.mittwald.de/blog/mittwald/sicherheitsvorfall-am-mcp-server",
+    "https://www.neos.io/blog/2026/security-advisory-critical-remote-code-execution-vulnerabilities-in-flow-and-neos.html"
+   ],
+   "incertidumbre": "baja para el mecanismo (postmortem del propio afectado); abierta para el alcance de la exfiltración"
+  },
+  {
+   "id": "INC-2026-11-1PASSWORD",
+   "organizacion": "1Password",
+   "sector": "software de seguridad",
+   "estado": "documentado",
+   "clases": [
+    242,
+    216
+   ],
+   "cve_asociados": [],
+   "estado_vector": "acceso a la cuenta corporativa de GitHub de un empleado; cómo se comprometió no se ha publicado",
+   "hechos_observados": [
+    "La investigación comenzó el 19 de noviembre y se publicó el 25.",
+    "El atacante leyó y copió código fuente, introdujo código malicioso en servicios de backend, accedió al sistema CI/CD y descargó datos administrativos de un subconjunto de clientes.",
+    "La empresa afirma que no se accedió al contenido de las bóvedas ni a sus claves."
+   ],
+   "no_confirmado": [
+    "El vector de compromiso de la cuenta y el análisis de causa raíz (anunciado para las semanas siguientes).",
+    "El número de clientes afectados."
+   ],
+   "fuentes": [
+    "https://www.1password.com/blog/update-on-nov-2026-security-incident"
+   ],
+   "incertidumbre": "media: comunicado del afectado, sin análisis de causa raíz todavía"
+  },
+  {
+   "id": "INC-2026-11-AGENT-FRAMEWORK",
+   "organizacion": "Paquete agent-framework de Microsoft en PyPI",
+   "sector": "cadena de suministro / IA",
+   "estado": "documentado",
+   "clases": [
+    246,
+    242,
+    295
+   ],
+   "cve_asociados": [],
+   "estado_vector": "publicación de dos versiones maliciosas; el acceso inicial no está establecido",
+   "hechos_observados": [
+    "El 17 de noviembre se subieron 1.26.1 (20:35 UTC) y 1.26.2 (21:08 UTC); ambas quedaron en cuarentena en menos de una hora.",
+    "Un archivo .pth ejecutaba un recolector de credenciales en cada arranque de Python, sin necesidad de importar el paquete.",
+    "El código intentaba obtener tokens de identidad federada (GitHub Actions, Azure DevOps) y de identidad administrada."
+   ],
+   "no_confirmado": [
+    "Cómo consiguió el atacante permiso de publicación.",
+    "Si la exfiltración se completó o algún token se llegó a usar."
+   ],
+   "fuentes": [
+    "https://www.stepsecurity.io/blog/microsoft-agent-framework-pypi-package-compromised",
+    "https://socket.dev/blog/agent-framework-pypi-package-compromised-with-credential-stealer"
+   ],
+   "incertidumbre": "media: análisis de terceros; no se localizó el comunicado de Microsoft"
+  },
+  {
+   "id": "INC-2026-11-WFX-LOOT",
+   "organizacion": "Repositorios de GitHub (campaña wfx-loot)",
+   "sector": "cadena de suministro / CI/CD",
+   "estado": "documentado",
+   "clases": [
+    242
+   ],
+   "cve_asociados": [],
+   "estado_vector": "credenciales de GitHub robadas con permiso de escritura",
+   "hechos_observados": [
+    "Desde el 10 de noviembre, 4 837 cuentas comprometidas abrieron solicitudes de sondeo en 61 764 repositorios.",
+    "En al menos 1 806 repositorios hubo indicios de ejecución (el resumen de la fuente dice 1 835).",
+    "El guion recogía secretos del flujo, pedía tokens OIDC para la nube, añadía persistencia en IAM y borraba la ejecución y sus registros."
+   ],
+   "no_confirmado": [
+    "Cómo se robaron las credenciales de cada cuenta.",
+    "El alcance en repositorios privados."
+   ],
+   "fuentes": [
+    "https://www.aikido.dev/blog/compromised-github-accounts-push-ci-secret-stealer-to-tens-of-thousands-of-repositories"
+   ],
+   "incertidumbre": "media: investigación de un tercero; la propia fuente da dos cifras"
+  },
+  {
+   "id": "INC-2026-11-POLINRIDER-NPM",
+   "organizacion": "Paquetes npm secuestrados (@adminide-stack y otros)",
+   "sector": "cadena de suministro",
+   "estado": "documentado",
+   "clases": [
+    246
+   ],
+   "cve_asociados": [],
+   "estado_vector": "publicación de versiones maliciosas en paquetes existentes",
+   "hechos_observados": [
+    "Sonatype documenta 12 versiones maliciosas de 10 paquetes (2026-11-04).",
+    "No había guiones de instalación: el código corría al cargar el módulo.",
+    "El cargador obtenía la dirección del servidor leyendo transacciones de una cartera de Ethereum."
+   ],
+   "no_confirmado": [
+    "Que una entrada en un lockfile implique ejecución.",
+    "Que el operador sea el mismo de campañas anteriores."
+   ],
+   "fuentes": [
+    "https://www.sonatype.com/blog/polinrider-loader-reappears-in-hijacked-npm-packages"
+   ],
+   "incertidumbre": "media: investigación de un tercero"
+  },
+  {
+   "id": "INC-2026-11-ARTEX",
+   "organizacion": "Operaciones con marcos agénticos ofensivos (ARTEX y otros)",
+   "sector": "multisectorial / IA",
+   "estado": "documentado",
+   "clases": [
+    295,
+    297
+   ],
+   "cve_asociados": [],
+   "estado_vector": "aplicaciones de IA expuestas con credenciales por defecto, endpoints sin autenticar y secretos publicados",
+   "hechos_observados": [
+    "Amazon observó entre el 3 de octubre y el 5 de noviembre registros operativos de agentes contra sensores señuelo.",
+    "Una campaña robaba claves de proveedores de modelos y las usaba para pagar la propia inferencia de los agentes.",
+    "CISA avisó el 30 de noviembre de que había respondido a numerosos incidentes con marcos agénticos ofensivos."
+   ],
+   "no_confirmado": [
+    "Amazon no observó los ataques directamente ni puede verificar los resultados que los agentes declaran.",
+    "La atribución a grupos con nexo chino es de confianza moderada."
+   ],
+   "fuentes": [
+    "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/",
+    "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+   ],
+   "incertidumbre": "media: telemetría de señuelos y alerta sin cifras"
+  },
+  {
+   "id": "INC-2026-11-OPTIMIZELY",
+   "organizacion": "Optimizely Web Experimentation y los sitios que cargaban su script",
+   "sector": "SaaS / cadena de suministro web",
+   "estado": "documentado",
+   "clases": [
+    115,
+    246
+   ],
+   "cve_asociados": [
+    "CVE-2026-132224"
+   ],
+   "estado_vector": "fallo en el alta de cuentas que permitió suplantar usuarios de clientes e insertar JavaScript",
+   "hechos_observados": [
+    "El 16 de noviembre se insertó código en proyectos de clientes, entregado desde el CDN del proveedor.",
+    "La empresa afirma que bloqueó la entrega en las tres horas siguientes a la detección y que afectó a menos del 5 % de sus clientes.",
+    "Zscaler describe sustitución de direcciones de criptomonedas, captura de tarjetas y cookies y entrega de exploits para iOS."
+   ],
+   "no_confirmado": [
+    "El número de visitantes afectados.",
+    "Las dos fuentes describen el mecanismo de acceso con distinto detalle."
+   ],
+   "fuentes": [
+    "https://status.optimizely.com/incidents/ftw0fh9wx43z",
+    "https://www.zscaler.com/blogs/security-research/attackers-exploit-optimizely-flaw-inject-malicious-javascript"
+   ],
+   "incertidumbre": "baja para el hecho; media para el alcance"
+  },
+  {
+   "id": "INC-2026-11-REFRIGERACION",
+   "organizacion": "Controladores de refrigeración comercial e industrial",
+   "sector": "OT / alimentación y cadena de frío",
+   "estado": "documentado",
+   "clases": [
+    273
+   ],
+   "cve_asociados": [],
+   "estado_vector": "interfaces de gestión expuestas a Internet; ninguna fuente oficial asigna un CVE a los compromisos",
+   "hechos_observados": [
+    "CERT-FR alertó desde el 12 de octubre de múltiples compromisos (Danfoss AK-SC y AK-SM, Copeland y Dixell XWEB) y cerró la alerta el 1 de diciembre sin dar por terminada la amenaza.",
+    "El 5 de noviembre CISA, FBI, HHS, USDA y DOT publicaron una nota conjunta sobre cambios de temperatura y desescarche forzado.",
+    "El 25 de noviembre tres CVE de Danfoss AK-SM entraron a KEV."
+   ],
+   "no_confirmado": [
+    "Que esos tres CVE fueran el vector de los compromisos europeos.",
+    "Actor, número de equipos afectados e indicadores."
+   ],
+   "fuentes": [
+    "https://www.ic3.gov/CSA/2026/261105.pdf",
+    "https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-012/"
+   ],
+   "incertidumbre": "baja para la actividad; alta para el vector concreto"
+  },
+  {
+   "id": "INC-2026-11-EQUINOR",
+   "organizacion": "Equinor (energía, Noruega)",
+   "sector": "energía",
+   "estado": "documentado",
+   "clases": [
+    216
+   ],
+   "cve_asociados": [],
+   "estado_vector": "no divulgado",
+   "hechos_observados": [
+    "El 17 de noviembre informó de un ataque en curso contra algunos sistemas de TI; el 20 lo dio por detenido.",
+    "La producción no se vio afectada y la empresa no halló indicios de robo o alteración de datos."
+   ],
+   "no_confirmado": [
+    "Vector, actor y sistemas afectados."
+   ],
+   "fuentes": [
+    "https://www.equinor.com/news/20261711-equinor-detected-cyber-attack"
+   ],
+   "incertidumbre": "alta sobre la técnica: la empresa no la publica"
+  },
+  {
+   "id": "INC-2026-11-FIFA",
+   "organizacion": "FIFA",
+   "sector": "deporte",
+   "estado": "documentado",
+   "clases": [],
+   "cve_asociados": [],
+   "estado_vector": "no divulgado",
+   "hechos_observados": [
+    "FIFA reconoció un acceso no autorizado a un conjunto limitado de información personal y de negocio (según The Record, 2026-11-25)."
+   ],
+   "no_confirmado": [
+    "Las afirmaciones del grupo que publicó datos (volumen, tipos de documentos, entorno comprometido)."
+   ],
+   "fuentes": [
+    "https://therecord.media/fifa-data-breach-limited"
+   ],
+   "incertidumbre": "alta: solo una fuente secundaria"
+  },
+  {
+   "id": "INC-2026-11-HOSPITAL-UCHILE",
+   "organizacion": "Hospital Clínico de la Universidad de Chile",
+   "sector": "salud",
+   "estado": "documentado",
+   "clases": [],
+   "cve_asociados": [],
+   "estado_vector": "no divulgado",
+   "hechos_observados": [
+    "Desde el 14 de noviembre el hospital informó de un ciberataque a sus servidores; la reserva de horas web y telefónica quedó fuera de servicio y la atención continuó con dificultades (según NIVEL4, que cita el comunicado)."
+   ],
+   "no_confirmado": [
+    "Fuga de datos, vector, actor y fecha de restauración."
+   ],
+   "fuentes": [
+    "https://blog.nivel4.com/ciberataque/ciberataque-hospital-clinico-universidad-chile"
+   ],
+   "incertidumbre": "alta: no se pudo leer el comunicado original"
+  },
+  {
+   "id": "INC-2026-11-BELL",
+   "organizacion": "Bell Canada",
+   "sector": "telecomunicaciones",
+   "estado": "pendiente-de-validacion",
+   "clases": [],
+   "cve_asociados": [],
+   "estado_vector": "no verificado",
+   "hechos_observados": [
+    "Un agregador afirma una intrusión asistida por IA el 17 de noviembre."
+   ],
+   "no_confirmado": [
+    "Todo: no se halló comunicado de la empresa ni medio identificable."
+   ],
+   "fuentes": [
+    "https://www.cm-alliance.com/cybersecurity-blog/cyber-attacks-breaches-ransomware-november-2026"
+   ],
+   "incertidumbre": "máxima: no incorporado al currículo"
+  },
+  {
+   "id": "INC-2026-11-PROVEEDOR-PAGOS",
+   "organizacion": "Tercero de JPMorgan, Visa y Mastercard (grupo n0n)",
+   "sector": "finanzas",
+   "estado": "pendiente-de-validacion",
+   "clases": [],
+   "cve_asociados": [],
+   "estado_vector": "no verificado",
+   "hechos_observados": [
+    "Agregadores informan de archivos publicados el 16 de noviembre y de confirmaciones el 19."
+   ],
+   "no_confirmado": [
+    "No se leyó ninguna confirmación de las empresas."
+   ],
+   "fuentes": [
+    "https://www.cm-alliance.com/cybersecurity-blog/cyber-attacks-breaches-ransomware-november-2026"
+   ],
+   "incertidumbre": "máxima: no incorporado al currículo"
+  },
+  {
+   "id": "INC-2026-11-PREMISE-HEALTH",
+   "organizacion": "Premise Health",
+   "sector": "salud",
+   "estado": "pendiente-de-validacion",
+   "clases": [],
+   "cve_asociados": [],
+   "estado_vector": "no verificado",
+   "hechos_observados": [
+    "Un agregador informa de sustracción de datos por personal interno."
+   ],
+   "no_confirmado": [
+    "No se leyó la notificación original."
+   ],
+   "fuentes": [
+    "https://strobes.co/blog/top-data-breaches-november-2026"
+   ],
+   "incertidumbre": "máxima: no incorporado al currículo"
+  }
+ ]
+}

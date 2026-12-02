@@ -1,0 +1,805 @@
+{
+ "mes": "2026-11",
+ "version": 1,
+ "aviso": "Mapa de trabajo del programa: asigna cada CVE a la clase que lo desarrolla. La asignación es una decisión pedagógica; los datos del CVE provienen de instantanea.json.",
+ "casos": [
+  {
+   "cve": "CVE-2026-119977",
+   "fabricante": "WordPress",
+   "producto": "WordPress Core",
+   "familia": "carrera",
+   "cwe_registro": [
+    "CWE-367"
+   ],
+   "cwe_kev": [
+    "CWE-367"
+   ],
+   "clase_canonica": 365,
+   "clases_relacionadas": [
+    367,
+    369
+   ],
+   "laboratorio": "",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "WordPress: rutas de preparación predecibles durante la actualización (TOCTOU)"
+  },
+  {
+   "cve": "CVE-2024-27834",
+   "fabricante": "Apple",
+   "producto": "Multiple Products",
+   "familia": "memoria",
+   "cwe_registro": [
+    "CWE-287"
+   ],
+   "cwe_kev": [
+    "CWE-287"
+   ],
+   "clase_canonica": 365,
+   "clases_relacionadas": [
+    369
+   ],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Apple: elusión de Pointer Authentication partiendo de lectura/escritura arbitraria"
+  },
+  {
+   "cve": "CVE-2026-19868",
+   "fabricante": "SonicWall",
+   "producto": "SonicOS SSLVPN",
+   "familia": "autenticacion",
+   "cwe_registro": [
+    "CWE-308"
+   ],
+   "cwe_kev": [
+    "CWE-308"
+   ],
+   "clase_canonica": 101,
+   "clases_relacionadas": [
+    369
+   ],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "SonicOS SSLVPN: método alterno elude SAML y su MFA"
+  },
+  {
+   "cve": "CVE-2026-102895",
+   "fabricante": "GPUStack",
+   "producto": "GPUStack",
+   "familia": "autenticacion",
+   "cwe_registro": [
+    "CWE-287",
+    "CWE-290",
+    "CWE-346"
+   ],
+   "cwe_kev": [
+    "CWE-287",
+    "CWE-290",
+    "CWE-346"
+   ],
+   "clase_canonica": 101,
+   "clases_relacionadas": [
+    297
+   ],
+   "laboratorio": "labs/noviembre-2026-casos-reales/identidad.py::usuario_seguro",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "GPUStack: confianza en el origen loopback detrás de un proxy"
+  },
+  {
+   "cve": "CVE-2026-116779",
+   "fabricante": "SignalWire",
+   "producto": "FreeSwitch",
+   "familia": "inyeccion-de-comandos",
+   "cwe_registro": [
+    "CWE-749",
+    "CWE-77",
+    "CWE-78"
+   ],
+   "cwe_kev": [
+    "CWE-77",
+    "CWE-78",
+    "CWE-749"
+   ],
+   "clase_canonica": 95,
+   "clases_relacionadas": [],
+   "laboratorio": "labs/noviembre-2026-casos-reales/interpretes.py::despachar_seguro",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "FreeSWITCH: el remitente elige el manejador api"
+  },
+  {
+   "cve": "CVE-2026-123158",
+   "fabricante": "OpenBSD",
+   "producto": "OpenSSH",
+   "familia": "autenticacion",
+   "cwe_registro": [
+    "CWE-394"
+   ],
+   "cwe_kev": [
+    "CWE-394"
+   ],
+   "clase_canonica": 101,
+   "clases_relacionadas": [
+    366
+   ],
+   "laboratorio": "",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "OpenSSH en musl sin PAM: fallo abierto al interpretar un hash"
+  },
+  {
+   "cve": "CVE-2026-123218",
+   "fabricante": "IBM",
+   "producto": "Aspera Faspex",
+   "familia": "control-de-acceso",
+   "cwe_registro": [
+    "CWE-863"
+   ],
+   "cwe_kev": [
+    "CWE-863"
+   ],
+   "clase_canonica": 105,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "IBM Aspera Faspex: elevación a administrador por autorización incorrecta"
+  },
+  {
+   "cve": "CVE-2026-111560",
+   "fabricante": "Barracuda Networks",
+   "producto": "Multiple Products",
+   "familia": "inyeccion-de-comandos",
+   "cwe_registro": [
+    "CWE-78"
+   ],
+   "cwe_kev": [
+    "CWE-78"
+   ],
+   "clase_canonica": 95,
+   "clases_relacionadas": [
+    369
+   ],
+   "laboratorio": "labs/noviembre-2026-casos-reales/interpretes.py::argv_seguro",
+   "evaluacion": "",
+   "nota": "Barracuda: campo de zona horaria ejecutado como root"
+  },
+  {
+   "cve": "CVE-2026-111793",
+   "fabricante": "Openwave Messaging Limited",
+   "producto": "Webtop Media Transcoder",
+   "familia": "carga-de-archivos",
+   "cwe_registro": [
+    "CWE-669"
+   ],
+   "cwe_kev": [
+    "CWE-669"
+   ],
+   "clase_canonica": 108,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Openwave: restricción de tipos de archivo no aplicada en el servidor"
+  },
+  {
+   "cve": "CVE-2026-116606",
+   "fabricante": "Barracuda Networks",
+   "producto": "Barracuda Email Security Gateway (ESG)",
+   "familia": "autenticacion",
+   "cwe_registro": [
+    "CWE-288"
+   ],
+   "cwe_kev": [
+    "CWE-288"
+   ],
+   "clase_canonica": 101,
+   "clases_relacionadas": [
+    105
+   ],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Barracuda ESG: importar configuración por un canal sin autenticación"
+  },
+  {
+   "cve": "CVE-2026-124194",
+   "fabricante": "Microsoft",
+   "producto": "Office",
+   "familia": "suplantacion",
+   "cwe_registro": [
+    "CWE-356"
+   ],
+   "cwe_kev": [
+    "CWE-356"
+   ],
+   "clase_canonica": 369,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Outlook: falta de aviso al usuario; explotación con CVSS 6,5"
+  },
+  {
+   "cve": "CVE-2026-125350",
+   "fabricante": "Google",
+   "producto": "Chromium",
+   "familia": "memoria",
+   "cwe_registro": [
+    "CWE-416"
+   ],
+   "cwe_kev": [
+    "CWE-416"
+   ],
+   "clase_canonica": 365,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Chromium: uso tras liberar en XML dentro del sandbox"
+  },
+  {
+   "cve": "CVE-2026-20320",
+   "fabricante": "Cisco",
+   "producto": "BroadWorks",
+   "familia": "xxe",
+   "cwe_registro": [
+    "CWE-611"
+   ],
+   "cwe_kev": [
+    "CWE-611"
+   ],
+   "clase_canonica": 100,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "Cisco BroadWorks: entidades externas habilitadas por defecto"
+  },
+  {
+   "cve": "CVE-2026-114713",
+   "fabricante": "UnrealIRCd",
+   "producto": "UnrealIRCd",
+   "familia": "inyeccion-de-protocolo",
+   "cwe_registro": [
+    "CWE-140"
+   ],
+   "cwe_kev": [
+    "CWE-140"
+   ],
+   "clase_canonica": 95,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "UnrealIRCd: etiqueta sin escapar inyecta órdenes entre servidores"
+  },
+  {
+   "cve": "CVE-2026-123039",
+   "fabricante": "Check Point",
+   "producto": "Multiple Products",
+   "familia": "escalada-local",
+   "cwe_registro": [
+    "CWE-732",
+    "CWE-862"
+   ],
+   "cwe_kev": [
+    "CWE-732",
+    "CWE-862"
+   ],
+   "clase_canonica": 76,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "Check Point: socket de control escribible por todos y sin autenticar"
+  },
+  {
+   "cve": "CVE-2026-115731",
+   "fabricante": "Perforce",
+   "producto": "Puppet Enterprise",
+   "familia": "deserializacion",
+   "cwe_registro": [
+    "CWE-502",
+    "CWE-94"
+   ],
+   "cwe_kev": [
+    "CWE-502",
+    "CWE-94"
+   ],
+   "clase_canonica": 106,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Puppet Server: informe de un agente con certificado ejecuta código"
+  },
+  {
+   "cve": "CVE-2024-10441",
+   "fabricante": "Synology",
+   "producto": "DiskStation Manager (DSM)",
+   "familia": "inyeccion",
+   "cwe_registro": [
+    "CWE-116"
+   ],
+   "cwe_kev": [
+    "CWE-116"
+   ],
+   "clase_canonica": 369,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Synology DSM: CWE-116; el único con uso conocido en ransomware del mes"
+  },
+  {
+   "cve": "CVE-2026-40217",
+   "fabricante": "BerriAI",
+   "producto": "LiteLLM",
+   "familia": "inyeccion-de-codigo",
+   "cwe_registro": [
+    "CWE-420",
+    "CWE-94"
+   ],
+   "cwe_kev": [
+    "CWE-420"
+   ],
+   "clase_canonica": 297,
+   "clases_relacionadas": [
+    369
+   ],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "LiteLLM: ejecución de código en el endpoint de prueba de guardarraíles"
+  },
+  {
+   "cve": "CVE-2026-90436",
+   "fabricante": "Apache",
+   "producto": "Axis",
+   "familia": "deserializacion",
+   "cwe_registro": [
+    "CWE-470"
+   ],
+   "cwe_kev": [
+    "CWE-470"
+   ],
+   "clase_canonica": 106,
+   "clases_relacionadas": [],
+   "laboratorio": "labs/noviembre-2026-casos-reales/interpretes.py::despachar_seguro",
+   "evaluacion": "",
+   "nota": "Apache Axis 1.x (EOL): instanciación de la clase que nombra el SOAP Fault"
+  },
+  {
+   "cve": "CVE-2026-90817",
+   "fabricante": "Vanderbilt University",
+   "producto": "Research Electronic Data Capture (REDCap)",
+   "familia": "control-de-acceso",
+   "cwe_registro": [
+    "CWE-73",
+    "CWE-94"
+   ],
+   "cwe_kev": [
+    "CWE-73",
+    "CWE-94"
+   ],
+   "clase_canonica": 105,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "REDCap: ruta pública alcanza un controlador no previsto"
+  },
+  {
+   "cve": "CVE-2025-42884",
+   "fabricante": "SAP",
+   "producto": "NetWeaver",
+   "familia": "inyeccion",
+   "cwe_registro": [
+    "CWE-943"
+   ],
+   "cwe_kev": [
+    "CWE-943"
+   ],
+   "clase_canonica": 369,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "SAP NetWeaver: JNDI; entra a KEV un año después de publicarse"
+  },
+  {
+   "cve": "CVE-2026-123890",
+   "fabricante": "Broadcom",
+   "producto": "VMware vCenter",
+   "familia": "autenticacion",
+   "cwe_registro": [
+    "CWE-288"
+   ],
+   "cwe_kev": [
+    "CWE-288"
+   ],
+   "clase_canonica": 101,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "VMware vCenter: elusión de autenticación en el servicio de directorio"
+  },
+  {
+   "cve": "CVE-2026-129448",
+   "fabricante": "Apache",
+   "producto": "Roller",
+   "familia": "deserializacion",
+   "cwe_registro": [
+    "CWE-502"
+   ],
+   "cwe_kev": [
+    "CWE-502"
+   ],
+   "clase_canonica": 106,
+   "clases_relacionadas": [
+    367
+   ],
+   "laboratorio": "",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "Apache Roller: mismo defecto que CVE-2026-82384 con el rango corregido"
+  },
+  {
+   "cve": "CVE-2026-76466",
+   "fabricante": "Cisco",
+   "producto": "Expressway Series",
+   "familia": "credenciales-fijas",
+   "cwe_registro": [
+    "CWE-798"
+   ],
+   "cwe_kev": [
+    "CWE-798"
+   ],
+   "clase_canonica": 101,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Cisco Expressway: cookies persistentes y certificado de cliente sin validar"
+  },
+  {
+   "cve": "CVE-2026-133968",
+   "fabricante": "Project MONAI",
+   "producto": "MONAI Label",
+   "familia": "path-traversal",
+   "cwe_registro": [
+    "CWE-24"
+   ],
+   "cwe_kev": [
+    "CWE-24"
+   ],
+   "clase_canonica": 105,
+   "clases_relacionadas": [
+    297
+   ],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "MONAI Label: traversal en el nombre de imagen que acaba en ejecución"
+  },
+  {
+   "cve": "CVE-2026-134624",
+   "fabricante": "N-able",
+   "producto": "MailAssure",
+   "familia": "ssrf",
+   "cwe_registro": [
+    "CWE-918"
+   ],
+   "cwe_kev": [
+    "CWE-918"
+   ],
+   "clase_canonica": 99,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "N-able MailAssure: la prueba de conexión LDAP alcanza la red interna"
+  },
+  {
+   "cve": "CVE-2026-131914",
+   "fabricante": "Idunno",
+   "producto": "AntiCsrf",
+   "familia": "deserializacion",
+   "cwe_registro": [
+    "CWE-502"
+   ],
+   "cwe_kev": [
+    "CWE-502"
+   ],
+   "clase_canonica": 106,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Idunno.AntiCsrf: la propia defensa anti-CSRF deserializa datos del cliente"
+  },
+  {
+   "cve": "CVE-2026-132165",
+   "fabricante": "Drupal",
+   "producto": "Core",
+   "familia": "autenticacion",
+   "cwe_registro": [
+    "CWE-306"
+   ],
+   "cwe_kev": [
+    "CWE-636"
+   ],
+   "clase_canonica": 370,
+   "clases_relacionadas": [
+    367
+   ],
+   "laboratorio": "labs/noviembre-2026-casos-reales/verificacion.py::permite_v2",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "Drupal: reinstalación por install.php (SA-CORE-2026-017)"
+  },
+  {
+   "cve": "CVE-2026-132224",
+   "fabricante": "Optimizely",
+   "producto": "Web Experimentation",
+   "familia": "cadena-de-suministro",
+   "cwe_registro": [
+    "CWE-642"
+   ],
+   "cwe_kev": [
+    "CWE-642"
+   ],
+   "clase_canonica": 115,
+   "clases_relacionadas": [
+    246
+   ],
+   "laboratorio": "",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "Optimizely: código ajeno servido desde un CDN de confianza"
+  },
+  {
+   "cve": "CVE-2023-25914",
+   "fabricante": "Danfoss",
+   "producto": "AK-SM 800A Series",
+   "familia": "path-traversal",
+   "cwe_registro": [
+    "CWE-22"
+   ],
+   "cwe_kev": [
+    "CWE-22"
+   ],
+   "clase_canonica": 273,
+   "clases_relacionadas": [],
+   "laboratorio": "labs/noviembre-2026-casos-reales/cadena_frio.py::detectar",
+   "evaluacion": "",
+   "nota": "Danfoss AK-SM 800A: lectura autenticada de archivos del sistema"
+  },
+  {
+   "cve": "CVE-2023-25915",
+   "fabricante": "Danfoss",
+   "producto": "AK-SM 800A Series",
+   "familia": "inyeccion-de-comandos",
+   "cwe_registro": [
+    "CWE-20"
+   ],
+   "cwe_kev": [
+    "CWE-20"
+   ],
+   "clase_canonica": 273,
+   "clases_relacionadas": [],
+   "laboratorio": "labs/noviembre-2026-casos-reales/cadena_frio.py::detectar",
+   "evaluacion": "",
+   "nota": "Danfoss AK-SM 800A: ejecución autenticada de órdenes"
+  },
+  {
+   "cve": "CVE-2025-41450",
+   "fabricante": "Danfoss",
+   "producto": "AK-SM 800A Series",
+   "familia": "autenticacion",
+   "cwe_registro": [
+    "CWE-305"
+   ],
+   "cwe_kev": [
+    "CWE-305"
+   ],
+   "clase_canonica": 273,
+   "clases_relacionadas": [
+    101
+   ],
+   "laboratorio": "labs/noviembre-2026-casos-reales/cadena_frio.py::detectar",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "Danfoss AK-SM 8xxA: elusión de autenticación con privilegios"
+  },
+  {
+   "cve": "CVE-2026-103406",
+   "fabricante": "Hewlett Packard Enterprise (HPE)",
+   "producto": "Juniper Session Smart Conductor and Session Smart Router",
+   "familia": "inyeccion-de-comandos",
+   "cwe_registro": [
+    "CWE-78"
+   ],
+   "cwe_kev": [
+    "CWE-78"
+   ],
+   "clase_canonica": 95,
+   "clases_relacionadas": [],
+   "laboratorio": "labs/noviembre-2026-casos-reales/interpretes.py::argv_seguro",
+   "evaluacion": "",
+   "nota": "Juniper SSR: el identificador del minion llega a una orden como root"
+  },
+  {
+   "cve": "CVE-2026-133275",
+   "fabricante": "Mitel",
+   "producto": "MiCollab",
+   "familia": "carga-de-archivos",
+   "cwe_registro": [
+    "CWE-434"
+   ],
+   "cwe_kev": [
+    "CWE-434"
+   ],
+   "clase_canonica": 108,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Mitel MiCollab: subida sin autenticar con validación de tipo insuficiente"
+  },
+  {
+   "cve": "CVE-2026-133303",
+   "fabricante": "Mitel",
+   "producto": "MiCollab",
+   "familia": "inyeccion",
+   "cwe_registro": [
+    "CWE-91"
+   ],
+   "cwe_kev": [
+    "CWE-91"
+   ],
+   "clase_canonica": 95,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Mitel MiCollab: inyección XML con contenido previamente colocado"
+  },
+  {
+   "cve": "CVE-2026-133311",
+   "fabricante": "Mitel",
+   "producto": "MiCollab",
+   "familia": "autenticacion",
+   "cwe_registro": [
+    "CWE-1390"
+   ],
+   "cwe_kev": [
+    "CWE-1390"
+   ],
+   "clase_canonica": 101,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Mitel MiCollab: autenticación débil"
+  },
+  {
+   "cve": "CVE-2026-133323",
+   "fabricante": "Mitel",
+   "producto": "MiCollab",
+   "familia": "inyeccion-de-comandos",
+   "cwe_registro": [
+    "CWE-78"
+   ],
+   "cwe_kev": [
+    "CWE-78"
+   ],
+   "clase_canonica": 95,
+   "clases_relacionadas": [],
+   "laboratorio": "labs/noviembre-2026-casos-reales/interpretes.py::argv_seguro",
+   "evaluacion": "",
+   "nota": "Mitel MiCollab: inyección ciega de órdenes sin autenticar"
+  },
+  {
+   "cve": "CVE-2026-133324",
+   "fabricante": "Mitel",
+   "producto": "MiCollab",
+   "familia": "autenticacion",
+   "cwe_registro": [
+    "CWE-636"
+   ],
+   "cwe_kev": [
+    "CWE-636"
+   ],
+   "clase_canonica": 101,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "Mitel MiCollab: no falla de forma segura"
+  },
+  {
+   "cve": "CVE-2026-133469",
+   "fabricante": "Vates",
+   "producto": "Xen Orchestra",
+   "familia": "confusion-de-tipo",
+   "cwe_registro": [
+    "CWE-1287",
+    "CWE-287"
+   ],
+   "cwe_kev": [
+    "CWE-287",
+    "CWE-1287"
+   ],
+   "clase_canonica": 101,
+   "clases_relacionadas": [],
+   "laboratorio": "labs/noviembre-2026-casos-reales/identidad.py::autenticar_seguro",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "Xen Orchestra: un objeto vacío actúa como token"
+  },
+  {
+   "cve": "CVE-2026-120705",
+   "fabricante": "OSGeo",
+   "producto": "GeoServer",
+   "familia": "inyeccion-xml",
+   "cwe_registro": [
+    "CWE-91"
+   ],
+   "cwe_kev": [
+    "CWE-91",
+    "CWE-611",
+    "CWE-918"
+   ],
+   "clase_canonica": 100,
+   "clases_relacionadas": [
+    105
+   ],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "GeoServer: XML interpolado en una plantilla admite xi:include"
+  },
+  {
+   "cve": "CVE-2026-129243",
+   "fabricante": "OSGeo",
+   "producto": "GeoServer",
+   "familia": "control-de-acceso",
+   "cwe_registro": [
+    "CWE-863"
+   ],
+   "cwe_kev": [
+    "CWE-863"
+   ],
+   "clase_canonica": 105,
+   "clases_relacionadas": [],
+   "laboratorio": "labs/noviembre-2026-casos-reales/identidad.py::autorizar_seguro",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "GeoServer: autoriza el nombre crudo y despacha el resuelto"
+  },
+  {
+   "cve": "CVE-2026-136716",
+   "fabricante": "Drupal",
+   "producto": "Core",
+   "familia": "estado-inesperado",
+   "cwe_registro": [
+    "CWE-754"
+   ],
+   "cwe_kev": [
+    "CWE-754"
+   ],
+   "clase_canonica": 370,
+   "clases_relacionadas": [],
+   "laboratorio": "labs/noviembre-2026-casos-reales/verificacion.py::permite_v2",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "Drupal: la primera corrección no cubría estados de instalación incompletos"
+  },
+  {
+   "cve": "CVE-2026-125160",
+   "fabricante": "TYPO3",
+   "producto": "TYPO3 CMS",
+   "familia": "exposicion-de-informacion",
+   "cwe_registro": [
+    "CWE-209"
+   ],
+   "cwe_kev": [
+    "CWE-209"
+   ],
+   "clase_canonica": 108,
+   "clases_relacionadas": [],
+   "laboratorio": "",
+   "evaluacion": "",
+   "nota": "TYPO3: el error de guardado revela la ruta del archivo subido"
+  },
+  {
+   "cve": "CVE-2026-61500",
+   "fabricante": "Rejetto",
+   "producto": "HTTP File Server (HFS)",
+   "familia": "aleatoriedad",
+   "cwe_registro": [
+    "CWE-338"
+   ],
+   "cwe_kev": [
+    "CWE-338"
+   ],
+   "clase_canonica": 58,
+   "clases_relacionadas": [
+    101
+   ],
+   "laboratorio": "labs/noviembre-2026-casos-reales/identidad.py::ServidorSeguro",
+   "evaluacion": "autoevaluaciones/preguntas.json (Noviembre 2026)",
+   "nota": "HFS: clave de sesión derivada de Math.random"
+  }
+ ]
+}

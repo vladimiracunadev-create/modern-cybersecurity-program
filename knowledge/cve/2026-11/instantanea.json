@@ -1,0 +1,3882 @@
+{
+ "mes": "2026-11",
+ "generado": "2026-12-02T15:38:22Z",
+ "fuentes": {
+  "kev": "https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.json",
+  "kev_version": "2026.11.30",
+  "kev_publicado": "2026-11-30T19:44:39.2733Z",
+  "registro_cve": "https://cveawg.mitre.org/api/cve/{id}",
+  "epss": "https://api.first.org/data/v1/epss?cve={ids}"
+ },
+ "kev_incorporados_en_el_mes": 44,
+ "cves": [
+  {
+   "cve": "CVE-2023-25914",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "DIVD",
+    "reservado": "2023-02-16T14:22:41.966Z",
+    "publicado": "2023-08-21T20:30:03.122Z",
+    "actualizado": "2026-12-01T19:37:24.796Z",
+    "titulo": "Authneticated Path Traversal in Danfoss AK-SM800A",
+    "descripcion": "Due to improper restriction, authenticated attackers could retrieve and read system files of the underlying server through the XML interface. The information that can be read can lead to a full system compromise.",
+    "cwe_registro": [
+     "CWE-22"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Danfoss",
+      "producto": "AK-SM800A",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "< 3.3"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 8.8,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://csirt.divd.nl/CVE-2023-25914",
+     "https://csirt.divd.nl/DIVD-2023-00025"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-11-28",
+    "nombre": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+    "fabricante": "Danfoss",
+    "producto": "AK-SM 800A Series",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-22"
+    ],
+    "notas": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2023-25914"
+   },
+   "epss": {
+    "probabilidad": 0.02184,
+    "percentil": 0.82928,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2023-25915",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "DIVD",
+    "reservado": "2023-02-16T14:22:41.966Z",
+    "publicado": "2023-08-21T20:30:02.375Z",
+    "actualizado": "2026-12-01T19:37:24.956Z",
+    "titulo": "Authenticated Remote Command Execution in Danfoss AK-SM800A",
+    "descripcion": "Due to improper input validation, an authenticated remote attacker could execute arbitrary commands on the target system.",
+    "cwe_registro": [
+     "CWE-20"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Danfoss",
+      "producto": "AK-SM800A",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "< 3.3"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.9,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://csirt.divd.nl/CVE-2023-25915",
+     "https://csirt.divd.nl/DIVD-2023-00025"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-11-28",
+    "nombre": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+    "fabricante": "Danfoss",
+    "producto": "AK-SM 800A Series",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-20"
+    ],
+    "notas": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2023-08-01 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2023-25915"
+   },
+   "epss": {
+    "probabilidad": 0.0294,
+    "percentil": 0.87504,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2024-10441",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "synology",
+    "reservado": "2024-10-28T02:22:16.500Z",
+    "publicado": "2025-03-19T02:09:56.387Z",
+    "actualizado": "2026-11-21T04:55:19.999Z",
+    "titulo": null,
+    "descripcion": "Improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) before 1.1-65374 and Synology DiskStation Manager (DSM) before 7.2-64570-4, 7.2.1-69057-6 and 7.2.2-72806-1 allows remote attackers to execute arbitrary code via unspecified vectors.",
+    "cwe_registro": [
+     "CWE-116"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Synology",
+      "producto": "DiskStation Manager (DSM)",
+      "versiones": [
+       {
+        "version": "7.2.2",
+        "status": "affected",
+        "lessThan": "7.2.2-72806-1",
+        "versionType": "semver"
+       },
+       {
+        "version": "7.2.1",
+        "status": "affected",
+        "lessThan": "7.2.1-69057-6",
+        "versionType": "semver"
+       },
+       {
+        "version": "7.2",
+        "status": "affected",
+        "lessThan": "7.2-64570-4",
+        "versionType": "semver"
+       },
+       {
+        "version": "7.1",
+        "status": "affected",
+        "lessThan": "7.1.1-42962-7",
+        "versionType": "semver"
+       },
+       {
+        "version": "0",
+        "status": "unknown",
+        "lessThan": "7.0",
+        "versionType": "semver"
+       }
+      ]
+     },
+     {
+      "fabricante": "Synology",
+      "producto": "BeeStation OS (BSM)",
+      "versiones": [
+       {
+        "version": "1.1",
+        "status": "affected",
+        "lessThan": "1.1-65374",
+        "versionType": "semver"
+       },
+       {
+        "version": "1.0",
+        "status": "affected",
+        "lessThan": "1.1-65374",
+        "versionType": "semver"
+       },
+       {
+        "version": "0",
+        "status": "unknown",
+        "lessThan": "1.0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.synology.com/en-global/security/advisory/Synology_SA_24_20",
+     "https://www.synology.com/en-global/security/advisory/Synology_SA_24_23"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-18",
+    "plazo_federal": "2026-11-21",
+    "nombre": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
+    "fabricante": "Synology",
+    "producto": "DiskStation Manager (DSM)",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Known",
+    "cwe_kev": [
+     "CWE-116"
+    ],
+    "notas": "https://www.synology.com/zh-tw/security/advisory/Synology_SA_24_20 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-10441"
+   },
+   "epss": {
+    "probabilidad": 0.0309,
+    "percentil": 0.88079,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2024-27834",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "apple",
+    "reservado": "2024-02-26T15:32:28.527Z",
+    "publicado": "2024-05-13T23:00:50.836Z",
+    "actualizado": "2026-11-05T04:56:43.814Z",
+    "titulo": null,
+    "descripcion": "The issue was addressed with improved checks. This issue is fixed in Safari 17.5, iOS 16.7.8 and iPadOS 16.7.8, iOS 17.5 and iPadOS 17.5, macOS Sonoma 14.5, tvOS 17.5, watchOS 10.5. An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication.",
+    "cwe_registro": [
+     "CWE-287"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Apple",
+      "producto": "Safari",
+      "versiones": [
+       {
+        "version": "0",
+        "status": "affected",
+        "lessThan": "17.5",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "Apple",
+      "producto": "iOS and iPadOS",
+      "versiones": [
+       {
+        "version": "0",
+        "status": "affected",
+        "lessThan": "16.7.8",
+        "versionType": "custom"
+       },
+       {
+        "version": "0",
+        "status": "affected",
+        "lessThan": "17.5",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "Apple",
+      "producto": "macOS",
+      "versiones": [
+       {
+        "version": "0",
+        "status": "affected",
+        "lessThan": "14.5",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "Apple",
+      "producto": "tvOS",
+      "versiones": [
+       {
+        "version": "0",
+        "status": "affected",
+        "lessThan": "17.5",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "Apple",
+      "producto": "watchOS",
+      "versiones": [
+       {
+        "version": "0",
+        "status": "affected",
+        "lessThan": "10.5",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 5.5,
+      "severidad": "MEDIUM",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "fuente": "CISA-ADP"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://support.apple.com/en-us/120896",
+     "https://support.apple.com/en-us/120898",
+     "https://support.apple.com/en-us/120901",
+     "https://support.apple.com/en-us/120902",
+     "https://support.apple.com/en-us/120903",
+     "https://support.apple.com/en-us/120905"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-04",
+    "plazo_federal": "2026-11-18",
+    "nombre": "Apple Multiple Products Improper Authentication Vulnerability",
+    "fabricante": "Apple",
+    "producto": "Multiple Products",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-287"
+    ],
+    "notas": "https://support.apple.com/en-us/120896 ; https://support.apple.com/en-us/120898 ; https://support.apple.com/en-us/120901 ; https://support.apple.com/en-us/120902 ; https://support.apple.com/en-us/120903 ; https://support.apple.com/en-us/120905 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-27834"
+   },
+   "epss": {
+    "probabilidad": 0.01032,
+    "percentil": 0.64742,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2025-41450",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "Danfoss",
+    "reservado": "2025-04-16T10:32:42.818Z",
+    "publicado": "2025-05-08T09:41:20.881Z",
+    "actualizado": "2026-12-01T19:37:24.601Z",
+    "titulo": "Authentication bypass with privileged access in Danfoss AK-SM 8xxA Series prior to version 4.2",
+    "descripcion": "Improper Authentication vulnerability in Danfoss AKSM8xxA Series.This issue affects Danfoss AK-SM 8xxA Series prior to version 4.2",
+    "cwe_registro": [
+     "CWE-305"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Danfoss",
+      "producto": "AK-SM 8xxA Series",
+      "versiones": [
+       {
+        "lessThan": "4.2",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 8.2,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:L/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2025-03-01/"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-12-09",
+    "nombre": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+    "fabricante": "Danfoss",
+    "producto": "AK-SM 800A Series",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-305"
+    ],
+    "notas": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2025-03-01 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-41450"
+   },
+   "epss": {
+    "probabilidad": 0.05092,
+    "percentil": 0.92551,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2025-42884",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "sap",
+    "reservado": "2025-04-16T13:25:19.826Z",
+    "publicado": "2025-11-11T00:14:02.774Z",
+    "actualizado": "2026-11-21T04:55:22.428Z",
+    "titulo": "JNDI Injection vulnerability in SAP NetWeaver Enterprise Portal",
+    "descripcion": "SAP NetWeaver Enterprise Portal allows an unauthenticated attacker to inject JNDI environment properties or pass a URL used during JNDI lookup operations, enabling access to an unintended JNDI provider.�This could further lead to disclosure or modification of information about the server. There is no impact on availability.",
+    "cwe_registro": [
+     "CWE-943"
+    ],
+    "afectados": [
+     {
+      "fabricante": "SAP_SE",
+      "producto": "SAP NetWeaver Enterprise Portal",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "EP-BASIS 7.50"
+       },
+       {
+        "status": "affected",
+        "version": "EP-RUNTIME 7.50"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 6.5,
+      "severidad": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://me.sap.com/notes/3660969",
+     "https://url.sap/sapsecuritypatchday"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-20",
+    "plazo_federal": "2026-11-23",
+    "nombre": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+    "fabricante": "SAP",
+    "producto": "NetWeaver",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-943"
+    ],
+    "notas": "https://support.sap.com/en/my-support/knowledge-base/security-notes-news/bulletin-2025.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-42884"
+   },
+   "epss": {
+    "probabilidad": 0.01102,
+    "percentil": 0.66681,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-102895",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "GitHub_M",
+    "reservado": "2026-09-29T17:34:42.743Z",
+    "publicado": "2026-11-04T21:16:59.842Z",
+    "actualizado": "2026-11-10T04:55:56.196Z",
+    "titulo": "GPUStack: Authentication bypass via trusted loopback source (reverse-proxy TCP peer or X-GPUStack-Real-IP header) grants unauthenticated admin",
+    "descripcion": "GPUStack is an open-source GPU cluster manager for AI model serving and GPU instance provisioning. Prior to 2.2.0, get_current_user in gpustack/api/auth.py treated a loopback request source as the built-in administrator when force_auth_localhost was false, which was the default. A remote request could appear to originate from 127.0.0.1 because client_ip_getter accepted a same-host reverse proxy peer or a client-supplied X-GPUStack-Real-IP loopback value. The bypass allowed unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/inference-backends/from-yaml. Exploitation was observed in the wild against a 2.1.1 deployment. This issue is fixed in version 2.2.0.",
+    "cwe_registro": [
+     "CWE-287",
+     "CWE-290",
+     "CWE-346"
+    ],
+    "afectados": [
+     {
+      "fabricante": "gpustack",
+      "producto": "gpustack",
+      "versiones": [
+       {
+        "version": "< 2.2.0",
+        "status": "affected"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr",
+     "https://github.com/gpustack/gpustack/pull/5346",
+     "https://github.com/gpustack/gpustack/commit/53f42a6a553542974396d16a4ff6b12bcbedb48d",
+     "https://github.com/gpustack/gpustack/releases/tag/v2.2.0"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-09",
+    "plazo_federal": "2026-11-12",
+    "nombre": "GPUStack Improper Authentication Vulnerability",
+    "fabricante": "GPUStack",
+    "producto": "GPUStack",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-287",
+     "CWE-290",
+     "CWE-346"
+    ],
+    "notas": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-102895"
+   },
+   "epss": {
+    "probabilidad": 0.2014,
+    "percentil": 0.97518,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-103406",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "juniper",
+    "reservado": "2026-09-30T14:33:03.168Z",
+    "publicado": "2026-10-28T16:35:53.323Z",
+    "actualizado": "2026-12-01T19:37:22.859Z",
+    "titulo": "Session Smart Conductor: An unauthenticated attacker causes arbitrary command execution during key management.",
+    "descripcion": "An Improper Neutralization of Special Elements used in an OS Command vulnerability in the AutomatedProvisioner in Juniper Networks Session Smart Conductor allows a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
+    "cwe_registro": [
+     "CWE-78"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Juniper Networks",
+      "producto": "Session Smart Conductor",
+      "versiones": [
+       {
+        "lessThan": "7.0.5",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "7.1.7",
+        "status": "affected",
+        "version": "7.1.0",
+        "versionType": "custom"
+       },
+       {
+        "lessThan": "7.2.3",
+        "status": "affected",
+        "version": "7.2.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://supportportal.juniper.net/JSA112183"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-11-28",
+    "nombre": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+    "fabricante": "Hewlett Packard Enterprise (HPE)",
+    "producto": "Juniper Session Smart Conductor and Session Smart Router",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-78"
+    ],
+    "notas": "https://supportportal.juniper.net/s/article/2026-10-On-Demand-Security-Bulletin-Session-Smart-Router-and-Session-Smart-Conductor-Multiple-internally-discovered-vulnerabilities-resolved ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
+   },
+   "epss": {
+    "probabilidad": 0.01822,
+    "percentil": 0.79426,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-111560",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "Mandiant",
+    "reservado": "2026-10-16T11:21:46.292Z",
+    "publicado": "2026-11-02T12:59:03.673Z",
+    "actualizado": "2026-11-11T04:55:25.691Z",
+    "titulo": "OS Command Injection in Barracuda Appliances",
+    "descripcion": "Improper neutralization of shell metacharacters in the timezone configuration field in certain Barracuda appliance products using common Barracuda code allows an authenticated administrator to inject OS commands that execute with root privileges when the crafted timezone value is subsequently processed.",
+    "cwe_registro": [
+     "CWE-78"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Barracuda Networks",
+      "producto": "Barracuda Email Security Gateway (ESG)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "9.4.0.27",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "Barracuda Networks",
+      "producto": "Barracuda Load Balancer Application Delivery Controller (ADC)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "6.4.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "Barracuda Networks",
+      "producto": "Barracuda Web Application Firewall (WAF)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "11.0.1",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "Barracuda Networks",
+      "producto": "Barracuda Web Security Gateway (WSG)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "16.1.100.100",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "Barracuda Networks",
+      "producto": "Barracuda Message Archiver (BMA)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "5.5.4.0",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "Barracuda Networks",
+      "producto": "Barracuda WAF Control Center (WCC)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "2.2.1",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "4.0",
+      "puntuacion": 8.6,
+      "severidad": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0041.md",
+     "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-10",
+    "plazo_federal": "2026-11-13",
+    "nombre": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
+    "fabricante": "Barracuda Networks",
+    "producto": "Multiple Products",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-78"
+    ],
+    "notas": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection ; https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0041.md ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-111560"
+   },
+   "epss": {
+    "probabilidad": 0.66465,
+    "percentil": 0.99297,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-111793",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-10-16T18:28:09.751Z",
+    "publicado": "2026-10-16T18:28:10.170Z",
+    "actualizado": "2026-11-11T04:55:54.627Z",
+    "titulo": null,
+    "descripcion": "Openwave Webtop Media Transcoder does not enforce administrator-defined file type restrictions to restrict the file-types to be converted. This may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience.",
+    "cwe_registro": [
+     "CWE-669"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Openwave Messaging (Ireland) Limited",
+      "producto": "Webtop Media Transcoder",
+      "versiones": [
+       {
+        "lessThan": "1.1.22.0",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 4.3,
+      "severidad": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://openwave.ai",
+     "https://github.com/GISOpenwave/security-advisories-public/blob/main/CAN-2026-2032674.md"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-10",
+    "plazo_federal": "2026-11-24",
+    "nombre": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
+    "fabricante": "Openwave Messaging Limited",
+    "producto": "Webtop Media Transcoder",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-669"
+    ],
+    "notas": "https://github.com/GISOpenwave/security-advisories-public/blob/main/CAN-2026-2032674.md ; https://jvn.jp/en/vu/JVNVU93403064/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-111793"
+   },
+   "epss": {
+    "probabilidad": 0.01316,
+    "percentil": 0.71653,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-114713",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-10-22T00:56:41.381Z",
+    "publicado": "2026-11-08T02:31:48.387Z",
+    "actualizado": "2026-11-23T12:07:21.654Z",
+    "titulo": null,
+    "descripcion": "The labeled-response module in UnrealIRCd 6.0.0 before 6.2.7.1 does not escape the IRCv3 \"label\" message tag when echoing it into replies, which allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
+    "cwe_registro": [
+     "CWE-140"
+    ],
+    "afectados": [
+     {
+      "fabricante": "UnrealIRCd",
+      "producto": "UnrealIRCd",
+      "versiones": [
+       {
+        "lessThan": "6.2.7.1",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 8.6,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.unrealircd.org/",
+     "https://www.unrealircd.org/index/news",
+     "https://forums.unrealircd.org/viewtopic.php?t=9487"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-13",
+    "plazo_federal": "2026-11-16",
+    "nombre": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
+    "fabricante": "UnrealIRCd",
+    "producto": "UnrealIRCd",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-140"
+    ],
+    "notas": "https://forums.unrealircd.org/viewtopic.php?t=9487 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-114713"
+   },
+   "epss": {
+    "probabilidad": 0.10202,
+    "percentil": 0.95782,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-115731",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "Perforce",
+    "reservado": "2026-10-23T11:46:21.022Z",
+    "publicado": "2026-11-03T20:40:10.100Z",
+    "actualizado": "2026-11-18T04:55:49.142Z",
+    "titulo": "Report Deserialization Code Execution",
+    "descripcion": "Deserialization of untrusted data in the report-processing code of Puppet, as used by Puppet Server, in the affected releases, allows a client that holds any CA-signed agent certificate to execute arbitrary code on the Puppet Server as its service user by submitting a report containing a crafted rich-data type via PUT request. Where the certificate authority autosigns requests without strong verification, an unauthenticated network attacker can obtain such a certificate.",
+    "cwe_registro": [
+     "CWE-502",
+     "CWE-94"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Perforce",
+      "producto": "Puppet Enterprise",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "2023.8.0",
+        "lessThan": "2023.8.13",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "2025.0.0",
+        "lessThan": "2025.12.1",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "2026.0.0",
+        "lessThan": "2026.0.1",
+        "versionType": "custom"
+       },
+       {
+        "status": "unaffected",
+        "version": "2023.8.13"
+       },
+       {
+        "status": "unaffected",
+        "version": "2025.12.1"
+       },
+       {
+        "status": "unaffected",
+        "version": "2026.0.1"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "4.0",
+      "puntuacion": 9.4,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://portal.perforce.com/s/cve/a91Qi000003IaHpIAK/report-deserialization-code-execution"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-17",
+    "plazo_federal": "2026-12-01",
+    "nombre": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
+    "fabricante": "Perforce",
+    "producto": "Puppet Enterprise",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-502",
+     "CWE-94"
+    ],
+    "notas": "https://portal.perforce.com/s/cve/a91Qi000003IaHpIAK/report-deserialization-code-execution ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-115731"
+   },
+   "epss": {
+    "probabilidad": 0.12579,
+    "percentil": 0.96339,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-116606",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "Mandiant",
+    "reservado": "2026-10-26T16:04:54.772Z",
+    "publicado": "2026-11-02T12:59:11.278Z",
+    "actualizado": "2026-11-16T17:19:56.177Z",
+    "titulo": "Authentication Bypass Allows Global Configuration Restore in Barracuda Email Security Gateway",
+    "descripcion": "An authentication bypass in Barracuda Email Security Gateway versions earlier than 9.4.0.030 allows an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration.",
+    "cwe_registro": [
+     "CWE-288"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Barracuda Networks",
+      "producto": "Barracuda Email Security Gateway (ESG)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThan": "9.4.0.030",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "4.0",
+      "puntuacion": 9.3,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0042.md",
+     "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-10",
+    "plazo_federal": "2026-11-13",
+    "nombre": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "fabricante": "Barracuda Networks",
+    "producto": "Barracuda Email Security Gateway (ESG)",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-288"
+    ],
+    "notas": "https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection ; https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0042.md ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-116606"
+   },
+   "epss": {
+    "probabilidad": 0.77091,
+    "percentil": 0.99558,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-116779",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "GitHub_M",
+    "reservado": "2026-10-26T21:53:35.166Z",
+    "publicado": "2026-11-05T19:30:25.492Z",
+    "actualizado": "2026-11-10T04:55:57.375Z",
+    "titulo": "FreeSWITCH: Inbound SIP MESSAGE can select the api chat proto and run FreeSWITCH API commands",
+    "descripcion": "FreeSWITCH is a Software Defined Telecom Stack enabling the digital transformation from proprietary telecom switches to a software implementation that runs on any commodity hardware. Prior to 1.11.3, sofia_presence_handle_sip_i_message() split the To user of an inbound SIP MESSAGE on a plus sign and treated the left side as a chat protocol selector. Selecting the api chat proto reached switch_api_execute(), allowing a peer whose MESSAGE was accepted to run FreeSWITCH API commands, including operating-system command sinks, with the daemon's privileges. Inbound chat is enabled on the stock internal and external profiles, and any authenticated profile account is sufficient; stock directory users without password material can also remove that barrier in affected configurations. The flaw permits configuration and credential disclosure, arbitrary call control, and command execution, and exploitation has been observed in the wild. This issue is fixed in version 1.11.3.",
+    "cwe_registro": [
+     "CWE-749",
+     "CWE-77",
+     "CWE-78"
+    ],
+    "afectados": [
+     {
+      "fabricante": "signalwire",
+      "producto": "freeswitch",
+      "versiones": [
+       {
+        "version": "< 1.11.3",
+        "status": "affected"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p",
+     "https://github.com/signalwire/freeswitch/pull/3135",
+     "https://github.com/signalwire/freeswitch/commit/7015f6a73ab3d67fed5fbfc277ecfb88a74c2a86",
+     "https://github.com/signalwire/freeswitch/releases/tag/v1.11.3"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-09",
+    "plazo_federal": "2026-11-12",
+    "nombre": "SignalWire FreeSwitch Code Injection Vulnerability",
+    "fabricante": "SignalWire",
+    "producto": "FreeSwitch",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-77",
+     "CWE-78",
+     "CWE-749"
+    ],
+    "notas": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://github.com/signalwire/freeswitch/security/advisories/GHSA-mg63-h38w-8p9p ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-116779"
+   },
+   "epss": {
+    "probabilidad": 0.43693,
+    "percentil": 0.98768,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-119977",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "Wordfence",
+    "reservado": "2026-10-30T17:17:35.145Z",
+    "publicado": "2026-10-31T05:33:07.059Z",
+    "actualizado": "2026-11-04T04:56:31.158Z",
+    "titulo": "WordPress Core 4.7.0 - 7.1.3 - Unauthenticated Upgrade-Window Staged-Installer Remote Code Execution",
+    "descripcion": "WordPress Core is vulnerable to Remote Code Execution in versions 4.7 through 7.1.3. This is due to predictable, web-accessible staging paths used during full-package core upgrades. This makes it possible for unauthenticated attackers to execute code on the server during the upgrade window.",
+    "cwe_registro": [
+     "CWE-367"
+    ],
+    "afectados": [
+     {
+      "fabricante": "WordPress Foundation",
+      "producto": "WordPress",
+      "versiones": [
+       {
+        "version": "4.7.0",
+        "status": "affected",
+        "lessThanOrEqual": "4.7.38",
+        "versionType": "semver"
+       },
+       {
+        "version": "4.8.0",
+        "status": "affected",
+        "lessThanOrEqual": "4.8.33",
+        "versionType": "semver"
+       },
+       {
+        "version": "4.9.0",
+        "status": "affected",
+        "lessThanOrEqual": "4.9.34",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.0.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.0.30",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.1.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.1.27",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.2.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.2.29",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.3.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.3.26",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.4.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.4.24",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.5.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.5.23",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.6.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.6.22",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.7.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.7.20",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.8.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.8.18",
+        "versionType": "semver"
+       },
+       {
+        "version": "5.9.0",
+        "status": "affected",
+        "lessThanOrEqual": "5.9.19",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.0.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.0.17",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.1.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.1.15",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.2.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.2.14",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.3.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.3.13",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.4.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.4.13",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.5.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.5.13",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.6.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.6.10",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.7.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.7.10",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.8.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.8.11",
+        "versionType": "semver"
+       },
+       {
+        "version": "6.9.0",
+        "status": "affected",
+        "lessThanOrEqual": "6.9.10",
+        "versionType": "semver"
+       },
+       {
+        "version": "7.0.0",
+        "status": "affected",
+        "lessThanOrEqual": "7.0.7",
+        "versionType": "semver"
+       },
+       {
+        "version": "7.1.0",
+        "status": "affected",
+        "lessThanOrEqual": "7.1.3",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 8.1,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.wordfence.com/threat-intel/vulnerabilities/id/4b4da0cf-d9f4-47c4-a0e8-6c4dc5a6f250?source=cve",
+     "https://core.trac.wordpress.org/browser/tags/7.1.3/src/wp-admin/includes/class-wp-upgrader.php#L378",
+     "https://core.trac.wordpress.org/browser/tags/7.1.3/src/wp-admin/includes/class-core-upgrader.php#L162",
+     "https://core.trac.wordpress.org/browser/tags/7.1.3/src/wp-admin/includes/update-core.php#L1549",
+     "https://core.trac.wordpress.org/browser/tags/7.1.3/src/wp-admin/setup-config.php#L282",
+     "https://core.trac.wordpress.org/browser/tags/7.1.4/src/wp-admin/includes/class-wp-upgrader.php#L346",
+     "https://core.trac.wordpress.org/browser/tags/7.1.4/src/wp-admin/includes/update-core.php#L1545",
+     "https://wordpress.org/news/2026/10/wordpress-7-1-4/"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-03",
+    "plazo_federal": "2026-11-06",
+    "nombre": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
+    "fabricante": "WordPress",
+    "producto": "WordPress Core",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-367"
+    ],
+    "notas": "https://wordpress.org/news/2026/10/wordpress-7-1-4 ; https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-core/wordpress-core-470-713-unauthenticated-upgrade-window-staged-installer-remote-code-execution ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-119977"
+   },
+   "epss": {
+    "probabilidad": 0.57072,
+    "percentil": 0.99085,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-120705",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "GitHub_M",
+    "reservado": "2026-11-02T19:50:36.444Z",
+    "publicado": "2026-11-30T17:39:13.427Z",
+    "actualizado": "2026-11-30T17:49:49.345Z",
+    "titulo": "GeoServer: Unauthenticated WFS GetFeatureById XML injection",
+    "descripcion": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2.",
+    "cwe_registro": [
+     "CWE-91"
+    ],
+    "afectados": [
+     {
+      "fabricante": "geoserver",
+      "producto": "geoserver",
+      "versiones": [
+       {
+        "version": "< 33.7",
+        "status": "affected"
+       },
+       {
+        "version": ">= 34.0, < 34.6",
+        "status": "affected"
+       },
+       {
+        "version": ">= 35.0, < 35.2",
+        "status": "affected"
+       },
+       {
+        "version": "< 2.27.7",
+        "status": "affected"
+       },
+       {
+        "version": ">= 2.28.0, < 2.28.6",
+        "status": "affected"
+       },
+       {
+        "version": ">= 3.0.0, < 3.0.2",
+        "status": "affected"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 8.6,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47",
+     "https://github.com/geoserver/geoserver/pull/9928",
+     "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
+     "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
+     "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
+     "https://osgeo-org.atlassian.net/jira/browse/GEOS-12199",
+     "https://osgeo-org.atlassian.net/jira/browse/GEOT-7938"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-27",
+    "plazo_federal": "2026-11-30",
+    "nombre": "OSGeo GeoServer XML Injection Vulnerability",
+    "fabricante": "OSGeo",
+    "producto": "GeoServer",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-91",
+     "CWE-611",
+     "CWE-918"
+    ],
+    "notas": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html ; https://github.com/geoserver/geoserver/security/advisories/GHSA-39mw-5chv-jh47 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+   },
+   "epss": {
+    "probabilidad": 0.22743,
+    "percentil": 0.97777,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-123039",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "checkpoint",
+    "reservado": "2026-11-05T07:30:18.138Z",
+    "publicado": "2026-11-12T14:02:13.665Z",
+    "actualizado": "2026-11-14T04:56:46.064Z",
+    "titulo": "Local privilege escalation to root in the DynamicCLI daemon via local world-writable control socket",
+    "descripcion": "The Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket (/tmp/dynamic_socket) without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.",
+    "cwe_registro": [
+     "CWE-732",
+     "CWE-862"
+    ],
+    "afectados": [
+     {
+      "fabricante": "checkpoint",
+      "producto": "Quantum Security Gateway",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "R82.10 with Jumbo Hotfix Take 50 or below"
+       },
+       {
+        "status": "affected",
+        "version": "R82.20 with Jumbo Hotfix Take 10 or below"
+       },
+       {
+        "status": "affected",
+        "version": "R82 with Jumbo Hotfix Take 130 or below"
+       },
+       {
+        "status": "affected",
+        "version": "R81.20 with Jumbo Hotfix Take 173 or below"
+       }
+      ]
+     },
+     {
+      "fabricante": "checkpoint",
+      "producto": "Quantum Security Management",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "R82.10 with Jumbo Hotfix Take 50 or below"
+       },
+       {
+        "status": "affected",
+        "version": "R82.20 with Jumbo Hotfix Take 10 or below"
+       },
+       {
+        "status": "affected",
+        "version": "R82 with Jumbo Hotfix Take 130 or below"
+       },
+       {
+        "status": "affected",
+        "version": "R81.20 with Jumbo Hotfix Take 173 or below"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 7.8,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://support.checkpoint.com/results/sk/sk1000362"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-13",
+    "plazo_federal": "2026-11-16",
+    "nombre": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
+    "fabricante": "Check Point",
+    "producto": "Multiple Products",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-732",
+     "CWE-862"
+    ],
+    "notas": "https://support.checkpoint.com/results/sk/sk1000362 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123039"
+   },
+   "epss": {
+    "probabilidad": 0.03269,
+    "percentil": 0.88747,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-123158",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-11-05T15:46:25.881Z",
+    "publicado": "2026-11-05T15:46:26.488Z",
+    "actualizado": "2026-11-10T04:55:54.758Z",
+    "titulo": null,
+    "descripcion": "sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux.",
+    "cwe_registro": [
+     "CWE-394"
+    ],
+    "afectados": [
+     {
+      "fabricante": "OpenBSD",
+      "producto": "OpenSSH",
+      "versiones": [
+       {
+        "lessThan": "10.6p2",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 8.1,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.openssh.org/releasenotes.html#10.6p2",
+     "https://github.com/openssh/openssh-portable/commit/4353fdc43ef646c43a8dda7025cc1a898caf1482",
+     "https://news.ycombinator.com/item?id=50377976",
+     "https://news.ycombinator.com/item?id=50378228",
+     "https://marc.info/?l=openssh-unix-dev&m=179388064263131&w=2",
+     "https://hachyderm.io/@damienmiller/117563026759098135",
+     "https://github.com/predkambrij/sshhole-repro",
+     "https://github.com/leonjza/sshhole-lab"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-09",
+    "plazo_federal": "2026-11-12",
+    "nombre": "OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability",
+    "fabricante": "OpenBSD",
+    "producto": "OpenSSH",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-394"
+    ],
+    "notas": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://www.openssh.org/releasenotes.html ; https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/ ; https://github.com/openssh/openssh-portable/commit/4353fdc43ef646c43a8dda7025cc1a898caf1482 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123158"
+   },
+   "epss": {
+    "probabilidad": 0.89631,
+    "percentil": 0.99787,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-123218",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "ibm",
+    "reservado": "2026-11-05T18:08:35.127Z",
+    "publicado": "2026-11-07T03:47:19.566Z",
+    "actualizado": "2026-11-10T04:56:17.187Z",
+    "titulo": "IBM Aspera Faspex Authorization Bypass",
+    "descripcion": "IBM Aspera Faspex 5.0.0 through 5.0.19 could allow an authorized user to craft a specific message to bypass user authorization and gain full administrative privileges.",
+    "cwe_registro": [
+     "CWE-863"
+    ],
+    "afectados": [
+     {
+      "fabricante": "IBM",
+      "producto": "Aspera Faspex",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "5.0.0",
+        "lessThanOrEqual": "5.0.19",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.ibm.com/support/pages/node/7295921"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-09",
+    "plazo_federal": "2026-11-12",
+    "nombre": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
+    "fabricante": "IBM",
+    "producto": "Aspera Faspex",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-863"
+    ],
+    "notas": "https://www.ibm.com/support/pages/node/7295921 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123218"
+   },
+   "epss": {
+    "probabilidad": 0.01014,
+    "percentil": 0.64254,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-123890",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "vmware",
+    "reservado": "2026-11-06T17:05:23.475Z",
+    "publicado": "2026-11-19T14:02:38.017Z",
+    "actualizado": "2026-11-21T04:55:21.214Z",
+    "titulo": "vCenter authentication-bypass vulnerability",
+    "descripcion": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.\nAffected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).\nTelco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).",
+    "cwe_registro": [
+     "CWE-288"
+    ],
+    "afectados": [
+     {
+      "fabricante": "VMware",
+      "producto": "VMware vCenter",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "9.1.x",
+        "lessThan": "9.1.1.0200",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "9.0.x",
+        "lessThan": "9.0.2.0200",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "8.0",
+        "lessThan": "8.0 U3m",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "5.x",
+        "lessThan": "5.2.5",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "VMware",
+      "producto": "Telco Cloud Platform",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "3.0",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "4.x",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "5.0.x",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "5.1.x",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "5.2",
+        "versionType": "custom"
+       }
+      ]
+     },
+     {
+      "fabricante": "VMware",
+      "producto": "Telco Cloud Infrastructure",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "3.0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-20",
+    "plazo_federal": "2026-11-23",
+    "nombre": "VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+    "fabricante": "Broadcom",
+    "producto": "VMware vCenter",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-288"
+    ],
+    "notas": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123890"
+   },
+   "epss": {
+    "probabilidad": 0.0493,
+    "percentil": 0.92333,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-124194",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "microsoft",
+    "reservado": "2026-11-06T22:09:21.493Z",
+    "publicado": "2026-11-10T18:22:22.493Z",
+    "actualizado": "2026-11-30T16:14:56.328Z",
+    "titulo": "Microsoft Outlook Spoofing Vulnerability",
+    "descripcion": "Product ui does not warn user of unsafe actions in Microsoft Office Outlook allows an unauthorized attacker to perform spoofing over a network.",
+    "cwe_registro": [
+     "CWE-356"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Microsoft",
+      "producto": "Microsoft 365 Apps for Enterprise",
+      "versiones": [
+       {
+        "version": "16.0.1",
+        "lessThan": "https://aka.ms/OfficeSecurityReleases",
+        "versionType": "custom",
+        "status": "affected"
+       }
+      ]
+     },
+     {
+      "fabricante": "Microsoft",
+      "producto": "Microsoft Office LTSC 2021",
+      "versiones": [
+       {
+        "version": "16.0.1",
+        "lessThan": "16.0.14334.21048",
+        "versionType": "custom",
+        "status": "affected"
+       }
+      ]
+     },
+     {
+      "fabricante": "Microsoft",
+      "producto": "Microsoft Office LTSC 2024",
+      "versiones": [
+       {
+        "version": "16.0.0",
+        "lessThan": "16.0.17932.21140",
+        "versionType": "custom",
+        "status": "affected"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 6.5,
+      "severidad": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:H/RL:O/RC:C",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124194"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-10",
+    "plazo_federal": "2026-11-24",
+    "nombre": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
+    "fabricante": "Microsoft",
+    "producto": "Office",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-356"
+    ],
+    "notas": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-124194 ; https://nvd.nist.gov/vuln/detail/CVE-2026-124194"
+   },
+   "epss": {
+    "probabilidad": 0.24894,
+    "percentil": 0.97952,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-125160",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "TYPO3",
+    "reservado": "2026-11-09T18:09:27.637Z",
+    "publicado": "2026-11-17T11:11:10.151Z",
+    "actualizado": "2026-12-01T19:38:34.627Z",
+    "titulo": "TYPO3 CMS - Information Disclosure in Form Framework",
+    "descripcion": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's temporary upload directory. With this information, attackers could determine the public URL of files they upload through the form.\n\nIf a form allows uploading files that browsers can execute, such as HTML documents, this could lead to Cross-Site Scripting on web servers that do not apply the Content-Security-Policy recommended by TYPO3 to the form upload target folder. This vulnerability is known to be actively exploited.",
+    "cwe_registro": [
+     "CWE-209"
+    ],
+    "afectados": [
+     {
+      "fabricante": "TYPO3",
+      "producto": "TYPO3 CMS",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "14.0.0",
+        "lessThan": "14.3.12",
+        "versionType": "semver"
+       },
+       {
+        "status": "affected",
+        "version": "13.0.0",
+        "lessThan": "13.4.40",
+        "versionType": "semver"
+       },
+       {
+        "status": "affected",
+        "version": "12.0.0",
+        "lessThan": "12.4.52",
+        "versionType": "semver"
+       },
+       {
+        "status": "affected",
+        "version": "11.0.0",
+        "lessThan": "11.5.57",
+        "versionType": "semver"
+       },
+       {
+        "status": "affected",
+        "version": "10.0.0",
+        "lessThan": "10.4.63",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "4.0",
+      "puntuacion": 6.3,
+      "severidad": "MEDIUM",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029",
+     "https://github.com/TYPO3/typo3/commit/9a6ee621672ab2b5cdf49dd9f32ff83dc69b941e",
+     "https://github.com/TYPO3/typo3/commit/a85657b507e3f4c6fb62a94c1a41ad13441af655",
+     "https://github.com/TYPO3/typo3/commit/aecfd9afaffdb9c924df7b62ef39aacd26a34c3c"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-30",
+    "plazo_federal": "2026-12-14",
+    "nombre": "TYPO3 CMS Information Disclosure Vulnerability",
+    "fabricante": "TYPO3",
+    "producto": "TYPO3 CMS",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-209"
+    ],
+    "notas": "https://news.typo3.com/security/advisory/typo3-core-sa-2026-029 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+   },
+   "epss": {
+    "probabilidad": 0.00857,
+    "percentil": 0.59551,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-125350",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "Chrome",
+    "reservado": "2026-11-09T21:43:19.223Z",
+    "publicado": "2026-11-10T17:20:21.161Z",
+    "actualizado": "2026-11-11T04:55:45.890Z",
+    "titulo": null,
+    "descripcion": "Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+    "cwe_registro": [
+     "CWE-416"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Google",
+      "producto": "Chrome",
+      "versiones": [
+       {
+        "version": "157.0.8103.50",
+        "status": "affected",
+        "lessThan": "157.0.8103.50",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 8.8,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "fuente": "CISA-ADP"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html",
+     "https://issues.chromium.org/issues/582442907"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-10",
+    "plazo_federal": "2026-11-24",
+    "nombre": "Google Chromium Use-After-Free Vulnerability",
+    "fabricante": "Google",
+    "producto": "Chromium",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-416"
+    ],
+    "notas": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125350"
+   },
+   "epss": {
+    "probabilidad": 0.068,
+    "percentil": 0.94145,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-129243",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "GitHub_M",
+    "reservado": "2026-11-13T19:21:46.635Z",
+    "publicado": "2026-11-30T17:39:27.112Z",
+    "actualizado": "2026-11-30T17:51:46.232Z",
+    "titulo": "GeoServer: Service security rules bypassed with a prefixed service name such as x/WFS",
+    "descripcion": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2.",
+    "cwe_registro": [
+     "CWE-863"
+    ],
+    "afectados": [
+     {
+      "fabricante": "geoserver",
+      "producto": "geoserver",
+      "versiones": [
+       {
+        "version": "< 2.27.7",
+        "status": "affected"
+       },
+       {
+        "version": ">= 2.28.0, < 2.28.6",
+        "status": "affected"
+       },
+       {
+        "version": ">= 3.0.0, < 3.0.2",
+        "status": "affected"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "4.0",
+      "puntuacion": 8.8,
+      "severidad": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj",
+     "https://github.com/geoserver/geoserver/releases/tag/2.27.7",
+     "https://github.com/geoserver/geoserver/releases/tag/2.28.6",
+     "https://github.com/geoserver/geoserver/releases/tag/3.0.2",
+     "https://osgeo-org.atlassian.net/jira/browse/GEOS-12195"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-27",
+    "plazo_federal": "2026-11-30",
+    "nombre": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+    "fabricante": "OSGeo",
+    "producto": "GeoServer",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-863"
+    ],
+    "notas": "https://geoserver.org/vulnerability/2026/11/23/cve-update.html ; https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+   },
+   "epss": {
+    "probabilidad": 0.71195,
+    "percentil": 0.99417,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-129448",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "apache",
+    "reservado": "2026-11-14T17:50:14.370Z",
+    "publicado": "2026-11-17T11:03:49.685Z",
+    "actualizado": "2026-11-21T04:55:18.815Z",
+    "titulo": "Apache Roller: Unauthenticated deserialization in the XML-RPC endpoint (releases before 6.1.5)",
+    "descripcion": "Deserialization of Untrusted Data in Apache Roller versions 4.0.0 through 6.1.4 allows an unauthenticated remote attacker to execute arbitrary code. The XML-RPC endpoint accepts vendor extension types and deserializes them before authenticating the requester.\n\nThis is the same vulnerability as CVE-2026-82384, which listed only Apache Roller 6.1.5 as affected. This issue is being actively exploited.\n\nUsers are recommended to upgrade to Apache Roller 6.1.6 or later, which disables the extension types and rejects XML-RPC requests when the XML-RPC feature is disabled.\n\nUsers who cannot upgrade right away should set \"enabledForExtensions\" to \"false\" in WEB-INF/web.xml, or remove the \"/roller-services/xmlrpc\" servlet mapping, and restart Roller. Disabling XML-RPC in the administration UI is not enough, because older versions deserialize the request before checking that setting.",
+    "cwe_registro": [
+     "CWE-502"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Apache Software Foundation",
+      "producto": "Apache Roller",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "4.0.0",
+        "lessThan": "6.1.5",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/apache/roller/pull/171",
+     "https://lists.apache.org/thread/cc0jck13nb9vvcmzxzwotr6n16mx28z9",
+     "https://www.cve.org/CVERecord?id=CVE-2026-82384",
+     "https://lists.apache.org/thread.html/lnz4s26tv6hdo03wngtdbpfj4hg4gtds"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-20",
+    "plazo_federal": "2026-11-23",
+    "nombre": "Apache Roller Deserialization of Untrusted Data Vulnerability",
+    "fabricante": "Apache",
+    "producto": "Roller",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-502"
+    ],
+    "notas": "https://lists.apache.org/thread/cc0jck13nb9vvcmzxzwotr6n16mx28z9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-129448"
+   },
+   "epss": {
+    "probabilidad": 0.51769,
+    "percentil": 0.9897,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-131914",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "Mandiant",
+    "reservado": "2026-11-18T05:18:41.677Z",
+    "publicado": "2026-11-19T01:29:12.970Z",
+    "actualizado": "2026-11-25T04:56:50.583Z",
+    "titulo": "Deserialization of untrusted data in CodePlex AntiCSRF",
+    "descripcion": "Deserialization of untrusted data in double-submit cookie vs. form field validation in Idunno.AntiCsrf versions through 0.9.1 Beta on ASP.NET allows remote unauthenticated attackers to execute code via object injection",
+    "cwe_registro": [
+     "CWE-502"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Idunno",
+      "producto": "AntiCsrf",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "0.9.1.0",
+        "versionType": "custom"
+       },
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "0.9.1 Beta",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "4.0",
+      "puntuacion": 9.3,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md",
+     "https://codeplexarchive.org/project/AntiCSRF"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-24",
+    "plazo_federal": "2026-11-27",
+    "nombre": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
+    "fabricante": "Idunno",
+    "producto": "AntiCsrf",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-502"
+    ],
+    "notas": "This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-131914"
+   },
+   "epss": {
+    "probabilidad": 0.04238,
+    "percentil": 0.91266,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-132165",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "drupal",
+    "reservado": "2026-11-18T14:47:55.478Z",
+    "publicado": "2026-11-26T00:44:41.628Z",
+    "actualizado": "2026-11-27T14:06:01.827Z",
+    "titulo": "Drupal core - Highly critical - Remote code execution - SA-CORE-2026-017",
+    "descripcion": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+    "cwe_registro": [
+     "CWE-306"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Drupal",
+      "producto": "Drupal core",
+      "versiones": [
+       {
+        "lessThan": "10.6.22",
+        "status": "affected",
+        "version": "0.0.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.3.22",
+        "status": "affected",
+        "version": "11.0.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.4.13",
+        "status": "affected",
+        "version": "11.4.0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 8.1,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CISA-ADP"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.drupal.org/sa-core-2026-017"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-24",
+    "plazo_federal": "2026-11-27",
+    "nombre": "Drupal Core Remote Code Execution Vulnerability",
+    "fabricante": "Drupal",
+    "producto": "Core",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-636"
+    ],
+    "notas": "https://www.drupal.org/sa-core-2026-017 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-132165"
+   },
+   "epss": {
+    "probabilidad": 0.13979,
+    "percentil": 0.96639,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-132224",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-11-18T15:50:16.686Z",
+    "publicado": "2026-11-18T15:50:17.080Z",
+    "actualizado": "2026-11-25T04:56:49.347Z",
+    "titulo": null,
+    "descripcion": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
+    "cwe_registro": [
+     "CWE-642"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Optimizely",
+      "producto": "Web Experimentation",
+      "versiones": [
+       {
+        "lessThan": "2026-11-17",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "4.0",
+      "puntuacion": 7.1,
+      "severidad": "HIGH",
+      "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf",
+     "https://status.optimizely.com/incidents/ftw0fh9wx43z",
+     "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
+     "https://scotthelme.co.uk/reflecting-on-the-optimizely-incident-and-why-we-keep-failing/",
+     "https://github.com/brave/adblock-resources/pull/355",
+     "https://news.ycombinator.com/item?id=50524767",
+     "https://www.thatprivacyguy.com/blog/optimizely-bbc-cnn-consent/",
+     "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+     "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/",
+     "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
+     "https://therecord.media/optimizely-malicious-code-customer-sites"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-24",
+    "plazo_federal": "2026-11-27",
+    "nombre": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
+    "fabricante": "Optimizely",
+    "producto": "Web Experimentation",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-642"
+    ],
+    "notas": "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf ; https://status.optimizely.com/incidents/ftw0fh9wx43z ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-132224"
+   },
+   "epss": {
+    "probabilidad": 0.01055,
+    "percentil": 0.65399,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-133275",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-11-19T16:09:45.299Z",
+    "publicado": "2026-11-19T16:09:46.386Z",
+    "actualizado": "2026-12-01T19:37:25.392Z",
+    "titulo": null,
+    "descripcion": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861.",
+    "cwe_registro": [
+     "CWE-434"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Mitel",
+      "producto": "MiCollab",
+      "versiones": [
+       {
+        "lessThanOrEqual": "10.3 (10.3.0.18)",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 5.3,
+      "severidad": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-11-28",
+    "nombre": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+    "fabricante": "Mitel",
+    "producto": "MiCollab",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-434"
+    ],
+    "notas": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
+   },
+   "epss": {
+    "probabilidad": 0.00903,
+    "percentil": 0.60855,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-133303",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-11-19T16:16:02.598Z",
+    "publicado": "2026-11-19T16:16:03.391Z",
+    "actualizado": "2026-12-01T19:37:25.784Z",
+    "titulo": null,
+    "descripcion": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862.",
+    "cwe_registro": [
+     "CWE-91"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Mitel",
+      "producto": "MiCollab",
+      "versiones": [
+       {
+        "lessThanOrEqual": "10.3 (10.3.0.18)",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-11-28",
+    "nombre": "Mitel MiCollab XML Injection Vulnerability",
+    "fabricante": "Mitel",
+    "producto": "MiCollab",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-91"
+    ],
+    "notas": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133303"
+   },
+   "epss": {
+    "probabilidad": 0.01551,
+    "percentil": 0.75866,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-133311",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-11-19T16:22:21.952Z",
+    "publicado": "2026-11-19T16:22:22.848Z",
+    "actualizado": "2026-12-01T19:37:25.583Z",
+    "titulo": null,
+    "descripcion": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863.",
+    "cwe_registro": [
+     "CWE-1390"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Mitel",
+      "producto": "MiCollab",
+      "versiones": [
+       {
+        "lessThanOrEqual": "10.3 (10.3.0.18)",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 5.9,
+      "severidad": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-12-09",
+    "nombre": "Mitel MiCollab Weak Authentication Vulnerability",
+    "fabricante": "Mitel",
+    "producto": "MiCollab",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-1390"
+    ],
+    "notas": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133311"
+   },
+   "epss": {
+    "probabilidad": 0.01128,
+    "percentil": 0.67306,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-133323",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-11-19T16:27:09.273Z",
+    "publicado": "2026-11-19T16:27:10.095Z",
+    "actualizado": "2026-12-01T19:37:25.947Z",
+    "titulo": null,
+    "descripcion": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.",
+    "cwe_registro": [
+     "CWE-78"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Mitel",
+      "producto": "MiCollab",
+      "versiones": [
+       {
+        "lessThanOrEqual": "10.3 (10.3.0.18)",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 10,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-11-28",
+    "nombre": "Mitel MiCollab OS Command Injection Vulnerability",
+    "fabricante": "Mitel",
+    "producto": "MiCollab",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-78"
+    ],
+    "notas": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133323"
+   },
+   "epss": {
+    "probabilidad": 0.12422,
+    "percentil": 0.9631,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-133324",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-11-19T16:31:37.269Z",
+    "publicado": "2026-11-19T16:31:38.088Z",
+    "actualizado": "2026-12-01T19:37:25.149Z",
+    "titulo": null,
+    "descripcion": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877.",
+    "cwe_registro": [
+     "CWE-636"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Mitel",
+      "producto": "MiCollab",
+      "versiones": [
+       {
+        "lessThanOrEqual": "10.3 (10.3.0.18)",
+        "status": "affected",
+        "version": "0",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 5.3,
+      "severidad": "MEDIUM",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-11-28",
+    "nombre": "Mitel MiCollab Not Failing Securely Vulnerability",
+    "fabricante": "Mitel",
+    "producto": "MiCollab",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-636"
+    ],
+    "notas": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133324"
+   },
+   "epss": {
+    "probabilidad": 0.00973,
+    "percentil": 0.63098,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-133469",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "GitHub_M",
+    "reservado": "2026-11-19T20:59:23.974Z",
+    "publicado": "2026-11-23T17:07:16.240Z",
+    "actualizado": "2026-12-01T19:37:24.420Z",
+    "titulo": "Xen Orchestra: Empty-object login token",
+    "descripcion": "XO (Xen Orchestra) is a solution to visualize, manage, backup and delegate your XCP-ng (or XenServer) infrastructure. Prior to 6.9.2 and 6.10.1, REST cookie parsing turns authenticationToken=j:%7B%7D into {}. REST authentication passes that object to the XO token provider without requiring a string. The token collection treats {} as an unfiltered lookup and returns its first token; the provider authenticates as that token's owner if it is unexpired. The authenticated /rest/v0/users/me/authentication_tokens route then returns reusable login token IDs. This vulnerability is actively exploited in the wild. This vulnerability is fixed in 6.9.2 and 6.10.1.",
+    "cwe_registro": [
+     "CWE-1287",
+     "CWE-287"
+    ],
+    "afectados": [
+     {
+      "fabricante": "vatesfr",
+      "producto": "xen-orchestra",
+      "versiones": [
+       {
+        "version": "< 6.9.2",
+        "status": "affected"
+       },
+       {
+        "version": ">= 6.10.0, < 6.10.1",
+        "status": "affected"
+       }
+      ]
+     },
+     {
+      "fabricante": "xen-orchestra",
+      "producto": "xo-server",
+      "versiones": [
+       {
+        "version": "< 5.211.2",
+        "status": "affected"
+       },
+       {
+        "version": ">= 5.213.0, < 5.213.1",
+        "status": "affected"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-2r3w-c2vx-fv5g",
+     "https://github.com/vatesfr/xen-orchestra/pull/10748",
+     "https://github.com/vatesfr/xen-orchestra/commit/50166fe3a49c02069d35ba9046ca4a1f77f4e11d",
+     "https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-25",
+    "plazo_federal": "2026-11-28",
+    "nombre": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+    "fabricante": "Vates",
+    "producto": "Xen Orchestra",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-287",
+     "CWE-1287"
+    ],
+    "notas": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://docs.vates.tech/security-advisories/advisories/2026/vates-sa-2026-062/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+   },
+   "epss": {
+    "probabilidad": 0.33324,
+    "percentil": 0.98405,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-133968",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-11-20T18:31:37.434Z",
+    "publicado": "2026-11-20T18:31:38.363Z",
+    "actualizado": "2026-11-24T14:43:54.642Z",
+    "titulo": null,
+    "descripcion": "monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image endpoint, as exploited in the wild starting in September 2026.",
+    "cwe_registro": [
+     "CWE-24"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Project-MONIA",
+      "producto": "MONAI Label",
+      "versiones": [
+       {
+        "lessThan": "0.8.6",
+        "status": "affected",
+        "version": "0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
+     "https://github.com/Project-MONAI/MONAILabel/releases/tag/0.8.6",
+     "https://github.com/Project-MONAI/MONAILabel/pull/1915",
+     "https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-23",
+    "plazo_federal": "2026-11-26",
+    "nombre": "Project MONAI MONAI Label Path Traversal Vulnerability",
+    "fabricante": "Project MONAI",
+    "producto": "MONAI Label",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-24"
+    ],
+    "notas": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94 ; https://github.com/Project-MONAI/MONAILabel/pull/1915 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133968"
+   },
+   "epss": {
+    "probabilidad": 0.6275,
+    "percentil": 0.99212,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-134624",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "N-able",
+    "reservado": "2026-11-21T16:32:15.893Z",
+    "publicado": "2026-11-22T19:10:45.282Z",
+    "actualizado": "2026-11-24T14:44:15.714Z",
+    "titulo": "MailAssure / SpamExperts: Server-Side Request Forgery in relay LDAP synchronisation connection check",
+    "descripcion": "N-able MailAssure (SpamExperts) before 20261121.1943 does not restrict the destination of the LDAP synchronisation connection check performed when a relay is configured. An authenticated API user can cause the server to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to internal services.",
+    "cwe_registro": [
+     "CWE-918"
+    ],
+    "afectados": [
+     {
+      "fabricante": "N-able",
+      "producto": "MailAssure",
+      "versiones": [
+       {
+        "version": "0",
+        "lessThan": "20261121.1943",
+        "status": "affected",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "4.0",
+      "puntuacion": 9.3,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-23",
+    "plazo_federal": "2026-11-26",
+    "nombre": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
+    "fabricante": "N-able",
+    "producto": "MailAssure",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-918"
+    ],
+    "notas": "https://me.n-able.com/s/security-advisory/aArVy0000002mrlKAA ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-134624"
+   },
+   "epss": {
+    "probabilidad": 0.0186,
+    "percentil": 0.79873,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-136716",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "drupal",
+    "reservado": "2026-11-25T08:03:29.957Z",
+    "publicado": "2026-11-26T00:44:43.920Z",
+    "actualizado": "2026-12-01T19:37:29.725Z",
+    "titulo": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
+    "descripcion": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.",
+    "cwe_registro": [
+     "CWE-754"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Drupal",
+      "producto": "Drupal core",
+      "versiones": [
+       {
+        "lessThan": "10.6.23",
+        "status": "affected",
+        "version": "0.0.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.3.23",
+        "status": "affected",
+        "version": "11.0.0",
+        "versionType": "semver"
+       },
+       {
+        "lessThan": "11.4.14",
+        "status": "affected",
+        "version": "11.4.0",
+        "versionType": "semver"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CISA-ADP"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.drupal.org/sa-core-2026-019"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-27",
+    "plazo_federal": "2026-11-30",
+    "nombre": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+    "fabricante": "Drupal",
+    "producto": "Core",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-754"
+    ],
+    "notas": "https://www.drupal.org/sa-core-2026-019 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+   },
+   "epss": {
+    "probabilidad": 0.05559,
+    "percentil": 0.93036,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-19868",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "sonicwall",
+    "reservado": "2026-08-14T11:22:12.231Z",
+    "publicado": "2026-11-06T19:03:00.616Z",
+    "actualizado": "2026-11-07T04:55:51.743Z",
+    "titulo": null,
+    "descripcion": "An authentication enforcement vulnerability in SonicOS SSLVPN service may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
+    "cwe_registro": [
+     "CWE-308"
+    ],
+    "afectados": [
+     {
+      "fabricante": "SonicWall",
+      "producto": "SonicOS",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "7.3.3-7015 and older versions"
+       },
+       {
+        "status": "affected",
+        "version": "8.2.2-8015 and older versions"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 7.5,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N",
+      "fuente": "CISA-ADP"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-06",
+    "plazo_federal": "2026-11-20",
+    "nombre": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
+    "fabricante": "SonicWall",
+    "producto": "SonicOS SSLVPN",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-308"
+    ],
+    "notas": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0014 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-19868"
+   },
+   "epss": {
+    "probabilidad": 0.0804,
+    "percentil": 0.94916,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-20320",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "cisco",
+    "reservado": "2025-10-08T11:59:15.411Z",
+    "publicado": "2026-08-19T16:39:04.920Z",
+    "actualizado": "2026-11-13T20:49:01.482Z",
+    "titulo": null,
+    "descripcion": "A vulnerability in the Open Client Interface (OCI) XML Parser of Cisco BroadWorks could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system. \r\n\r This vulnerability exists because XML entries are improperly parsed due to external entity resolution being allowed by default. An attacker could exploit this vulnerability by sending a crafted XML message to the Open Client Interface &ndash; Provisioning (OCI-P) service. A successful exploit could allow the attacker to view sensitive files from the filesystem with the privileges of the Cisco BroadWorks user.",
+    "cwe_registro": [
+     "CWE-611"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Cisco",
+      "producto": "Cisco BroadWorks",
+      "versiones": [
+       {
+        "version": "N/A",
+        "status": "affected"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 7.5,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "partial"
+    },
+    "referencias": [
+     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-10",
+    "plazo_federal": "2026-11-24",
+    "nombre": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
+    "fabricante": "Cisco",
+    "producto": "BroadWorks",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-611"
+    ],
+    "notas": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-20320"
+   },
+   "epss": {
+    "probabilidad": 0.02678,
+    "percentil": 0.86238,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-40217",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "mitre",
+    "reservado": "2026-04-10T13:43:22.641Z",
+    "publicado": "2026-04-10T13:43:23.147Z",
+    "actualizado": "2026-11-19T16:45:39.567Z",
+    "titulo": null,
+    "descripcion": "LiteLLM through 2026-04-08 allows remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
+    "cwe_registro": [
+     "CWE-420",
+     "CWE-94"
+    ],
+    "afectados": [
+     {
+      "fabricante": "BerriAI",
+      "producto": "LiteLLM",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "bb0639701796218a3447160e55c0f1097446e4e6085df7dfd39f476d4143743f",
+        "versionType": "custom"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 8.8,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     },
+     {
+      "version": "3.1",
+      "puntuacion": 8.8,
+      "severidad": "HIGH",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "redhat-SADP"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "no",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.x41-dsec.de/lab/advisories/x41-2026-001-litellm/"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-18",
+    "plazo_federal": "2026-12-02",
+    "nombre": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
+    "fabricante": "BerriAI",
+    "producto": "LiteLLM",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-420"
+    ],
+    "notas": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
+   },
+   "epss": {
+    "probabilidad": 0.83124,
+    "percentil": 0.99678,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-61500",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "VulnCheck",
+    "reservado": "2026-07-10T15:43:36.625Z",
+    "publicado": "2026-07-13T17:21:55.747Z",
+    "actualizado": "2026-12-01T19:38:34.840Z",
+    "titulo": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key",
+    "descripcion": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
+    "cwe_registro": [
+     "CWE-338"
+    ],
+    "afectados": [
+     {
+      "fabricante": "rejetto",
+      "producto": "hfs",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "3.0.0",
+        "versionType": "semver",
+        "lessThan": "3.2.1"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "4.0",
+      "puntuacion": 9.3,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "fuente": "CNA"
+     },
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/rejetto/hfs/releases/tag/v3.2.1",
+     "https://www.vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-key"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-30",
+    "plazo_federal": "2026-12-03",
+    "nombre": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+    "fabricante": "Rejetto",
+    "producto": "HTTP File Server (HFS)",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-338"
+    ],
+    "notas": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: https://github.com/rejetto/hfs/releases/tag/v3.2.1 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+   },
+   "epss": {
+    "probabilidad": 0.06452,
+    "percentil": 0.93883,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-76466",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "cisco",
+    "reservado": "2026-08-19T12:02:03.638Z",
+    "publicado": "2026-10-21T16:14:19.225Z",
+    "actualizado": "2026-11-23T22:41:19.035Z",
+    "titulo": "Cisco Expressway Series Remote Code Execution Vulnerability",
+    "descripcion": "A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&nbsp;root.\r\n\r\nThis vulnerability is due to the use of persistent cookies. Additionally, there is insufficient validation of client certificates when the TLS Verify Mode is set to Enabled for clustering, which means that client certificates are not validated. An attacker with possession of the cookies could exploit this vulnerability by connecting to the database service and invoking specific remote procedure call (RPC) commands. A successful exploit could allow the attacker to execute arbitrary commands as root on the underlying operating system of an affected device.\r\nNote: Cisco Expressway Series refers to Cisco Expressway Core (Expressway-C) devices and Cisco Expressway Edge (Expressway-E) devices.",
+    "cwe_registro": [
+     "CWE-798"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Cisco",
+      "producto": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+      "versiones": [
+       {
+        "version": "X8.11.2",
+        "status": "affected"
+       },
+       {
+        "version": "X8.6",
+        "status": "affected"
+       },
+       {
+        "version": "X8.11.3",
+        "status": "affected"
+       },
+       {
+        "version": "X8.2.2",
+        "status": "affected"
+       },
+       {
+        "version": "X8.8.3",
+        "status": "affected"
+       },
+       {
+        "version": "X8.11.0",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.2",
+        "status": "affected"
+       },
+       {
+        "version": "X8.1.1",
+        "status": "affected"
+       },
+       {
+        "version": "X8.9",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.1",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.6",
+        "status": "affected"
+       },
+       {
+        "version": "X8.7.3",
+        "status": "affected"
+       },
+       {
+        "version": "X12.6.0",
+        "status": "affected"
+       },
+       {
+        "version": "X8.11.1",
+        "status": "affected"
+       },
+       {
+        "version": "X8.5",
+        "status": "affected"
+       },
+       {
+        "version": "X8.9.1",
+        "status": "affected"
+       },
+       {
+        "version": "X8.10.2",
+        "status": "affected"
+       },
+       {
+        "version": "X8.8.2",
+        "status": "affected"
+       },
+       {
+        "version": "X8.5.3",
+        "status": "affected"
+       },
+       {
+        "version": "X8.1",
+        "status": "affected"
+       },
+       {
+        "version": "X8.9.2",
+        "status": "affected"
+       },
+       {
+        "version": "X8.11.4",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.4",
+        "status": "affected"
+       },
+       {
+        "version": "X8.8.1",
+        "status": "affected"
+       },
+       {
+        "version": "X8.2.1",
+        "status": "affected"
+       },
+       {
+        "version": "X8.5.1",
+        "status": "affected"
+       },
+       {
+        "version": "X8.6.1",
+        "status": "affected"
+       },
+       {
+        "version": "X8.1.2",
+        "status": "affected"
+       },
+       {
+        "version": "X8.8",
+        "status": "affected"
+       },
+       {
+        "version": "X8.10.0",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.3",
+        "status": "affected"
+       },
+       {
+        "version": "X8.10.1",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.7",
+        "status": "affected"
+       },
+       {
+        "version": "X8.10.3",
+        "status": "affected"
+       },
+       {
+        "version": "X8.7.1",
+        "status": "affected"
+       },
+       {
+        "version": "X8.2",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.8",
+        "status": "affected"
+       },
+       {
+        "version": "X8.7",
+        "status": "affected"
+       },
+       {
+        "version": "X8.5.2",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.9",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.0",
+        "status": "affected"
+       },
+       {
+        "version": "X8.10.4",
+        "status": "affected"
+       },
+       {
+        "version": "X8.7.2",
+        "status": "affected"
+       },
+       {
+        "version": "X12.5.5",
+        "status": "affected"
+       },
+       {
+        "version": "X12.6.1",
+        "status": "affected"
+       },
+       {
+        "version": "X12.6.2",
+        "status": "affected"
+       },
+       {
+        "version": "X12.6.3",
+        "status": "affected"
+       },
+       {
+        "version": "X12.6.4",
+        "status": "affected"
+       },
+       {
+        "version": "X12.7.0",
+        "status": "affected"
+       },
+       {
+        "version": "X12.7.1",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.0",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.1",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.2",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.3",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.4",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.5",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.6",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.7",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.8",
+        "status": "affected"
+       },
+       {
+        "version": "X14.2.0",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.9",
+        "status": "affected"
+       },
+       {
+        "version": "X14.2.1",
+        "status": "affected"
+       },
+       {
+        "version": "X14.2.2",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.11",
+        "status": "affected"
+       },
+       {
+        "version": "X14.2.5",
+        "status": "affected"
+       },
+       {
+        "version": "X14.0.10",
+        "status": "affected"
+       },
+       {
+        "version": "X14.2.6",
+        "status": "affected"
+       },
+       {
+        "version": "X14.2.7",
+        "status": "affected"
+       },
+       {
+        "version": "X14.3.0",
+        "status": "affected"
+       },
+       {
+        "version": "X14.3.1",
+        "status": "affected"
+       },
+       {
+        "version": "X14.3.2",
+        "status": "affected"
+       },
+       {
+        "version": "X14.3.3",
+        "status": "affected"
+       },
+       {
+        "version": "X15.0.0",
+        "status": "affected"
+       },
+       {
+        "version": "X14.3.4",
+        "status": "affected"
+       },
+       {
+        "version": "X14.3.5",
+        "status": "affected"
+       },
+       {
+        "version": "X15.0.1",
+        "status": "affected"
+       },
+       {
+        "version": "X15.0.2",
+        "status": "affected"
+       },
+       {
+        "version": "X15.0.3",
+        "status": "affected"
+       },
+       {
+        "version": "X14.3.6",
+        "status": "affected"
+       },
+       {
+        "version": "X15.2.0",
+        "status": "affected"
+       },
+       {
+        "version": "X15.2.1",
+        "status": "affected"
+       },
+       {
+        "version": "X15.2.2",
+        "status": "affected"
+       },
+       {
+        "version": "X15.2.3",
+        "status": "affected"
+       },
+       {
+        "version": "X14.3.7",
+        "status": "affected"
+       },
+       {
+        "version": "X15.2.4.",
+        "status": "affected"
+       },
+       {
+        "version": "X15.2.4",
+        "status": "affected"
+       },
+       {
+        "version": "X15.3.0",
+        "status": "affected"
+       },
+       {
+        "version": "X15.3.1",
+        "status": "affected"
+       },
+       {
+        "version": "X15.3.2",
+        "status": "affected"
+       },
+       {
+        "version": "X15.4.0",
+        "status": "affected"
+       },
+       {
+        "version": "X15.5.0",
+        "status": "affected"
+       },
+       {
+        "version": "X15.5.1",
+        "status": "affected"
+       },
+       {
+        "version": "X15.5.2",
+        "status": "affected"
+       },
+       {
+        "version": "X15.5.3",
+        "status": "affected"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-20",
+    "plazo_federal": "2026-11-23",
+    "nombre": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+    "fabricante": "Cisco",
+    "producto": "Expressway Series",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-798"
+    ],
+    "notas": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-76466"
+   },
+   "epss": {
+    "probabilidad": 0.02697,
+    "percentil": 0.86343,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-90436",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "apache",
+    "reservado": "2026-09-11T19:51:53.432Z",
+    "publicado": "2026-11-06T15:37:55.374Z",
+    "actualizado": "2026-11-19T04:55:17.293Z",
+    "titulo": "Apache Axis 1.x (EOL): unauthenticated remote class instantiation via SOAP fault exceptionName",
+    "descripcion": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP <Fault> carries a <detail><exceptionName> element, Axis loads the named class and, if a String <data> element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication handlers configured on a service do not protect against it. This affects all Apache Axis 1.x versions through 1.4.\n\n\n\nAs Axis 1 has been EOL we recommend you migrate to a different SOAP engine, such as Apache Axis 2/Java. Alternatively you could use a build of Axis with the patch from https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd applied. The Apache Axis project does not expect to create an Axis 1.x release fixing this problem.",
+    "cwe_registro": [
+     "CWE-470"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Apache Software Foundation",
+      "producto": "Apache Axis 1.x (EOL)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "1.4",
+        "versionType": "maven"
+       }
+      ]
+     },
+     {
+      "fabricante": "Apache Software Foundation",
+      "producto": "Apache Axis 1.x (EOL)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "0",
+        "lessThanOrEqual": "1.4",
+        "versionType": "maven"
+       }
+      ]
+     },
+     {
+      "fabricante": "Apache Software Foundation",
+      "producto": "Apache Axis 1.x (EOL)",
+      "versiones": [
+       {
+        "status": "affected",
+        "version": "aac718c6035435d96b39d6aebb9c078a13af7cc8",
+        "lessThan": "41f3b4e8d04e310ca81f86b92630ab2c11d608bd",
+        "versionType": "git"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CISA-ADP"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://github.com/apache/axis-axis1-java/commit/41f3b4e8d04e310ca81f86b92630ab2c11d608bd",
+     "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-18",
+    "plazo_federal": "2026-11-21",
+    "nombre": "Apache Axis Unsafe Reflection Vulnerability",
+    "fabricante": "Apache",
+    "producto": "Axis",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-470"
+    ],
+    "notas": "This vulnerability could affect an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://lists.apache.org/thread/8slf0j9gz35z56t0glt5h0ncwlbn4bdz ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-90436"
+   },
+   "epss": {
+    "probabilidad": 0.6022,
+    "percentil": 0.99155,
+    "fecha": "2026-12-02"
+   }
+  },
+  {
+   "cve": "CVE-2026-90817",
+   "registro": {
+    "estado": "PUBLISHED",
+    "cna": "Securifera",
+    "reservado": "2026-09-13T17:35:41.413Z",
+    "publicado": "2026-09-20T12:05:32.698Z",
+    "actualizado": "2026-11-19T16:45:03.576Z",
+    "titulo": null,
+    "descripcion": "An unauthenticated Remote Code Execution vulnerability was found in the survey passthrough routing and Data Import processing logic, in which a malicious user could potentially exploit it by manipulating HTTP requests to access an unintended controller route from a public survey context and by supplying a crafted file-path/stream parameter during import handling. If successfully exploited, this could allow the attacker to remotely execute arbitrary code on the REDCap server. The attacker does not have to be authenticated in order to exploit this, but exploitation requires knowledge of a valid public survey hash. This vulnerability exists in REDCap 13.3.0 and higher.",
+    "cwe_registro": [
+     "CWE-73",
+     "CWE-94"
+    ],
+    "afectados": [
+     {
+      "fabricante": "Vanderbilt University",
+      "producto": "REDCap",
+      "versiones": [
+       {
+        "version": "13.3.0",
+        "status": "affected"
+       },
+       {
+        "version": "16.0.49",
+        "status": "unaffected"
+       },
+       {
+        "version": "17.3.10",
+        "status": "unaffected"
+       },
+       {
+        "version": "17.4.4",
+        "status": "unaffected"
+       }
+      ]
+     }
+    ],
+    "cvss": [
+     {
+      "version": "3.1",
+      "puntuacion": 9.8,
+      "severidad": "CRITICAL",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "fuente": "CNA"
+     }
+    ],
+    "ssvc_cisa": {
+     "Exploitation": "active",
+     "Automatable": "yes",
+     "Technical Impact": "total"
+    },
+    "referencias": [
+     "https://www.securifera.com/advisories/"
+    ]
+   },
+   "kev": {
+    "fecha_incorporacion": "2026-11-18",
+    "plazo_federal": "2026-11-21",
+    "nombre": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
+    "fabricante": "Vanderbilt University",
+    "producto": "Research Electronic Data Capture (REDCap)",
+    "accion_requerida": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "ransomware": "Unknown",
+    "cwe_kev": [
+     "CWE-73",
+     "CWE-94"
+    ],
+    "notas": "https://projectredcap.org/resources/community ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-90817"
+   },
+   "epss": {
+    "probabilidad": 0.37584,
+    "percentil": 0.98567,
+    "fecha": "2026-12-02"
+   }
+  }
+ ]
+}
