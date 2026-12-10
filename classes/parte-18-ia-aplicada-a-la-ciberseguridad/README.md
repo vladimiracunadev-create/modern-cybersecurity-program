@@ -103,7 +103,8 @@ Las clases 331–333 construyen límites del modelo y la arquitectura de agentes
 
 - kali-mcp (MIT) — <https://github.com/pabpereza/kali-mcp>
 - Model Context Protocol — <https://modelcontextprotocol.io/>
-- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/) · [MITRE ATLAS](https://atlas.mitre.org/)
+- [OWASP Top 10 for LLM Applications](https://genai.owasp.org/) · [MITRE ATLAS](https://atlas.mitre.org/) ([base local del programa](../../knowledge/mitre-atlas/README.md))
+- Para modelar y defender los agentes que aquí se usan como herramienta: [Parte 22](../parte-22-defensa-avanzada-de-ia-con-mitre-atlas/README.md)
 
 ## ▶️ Empezar
 

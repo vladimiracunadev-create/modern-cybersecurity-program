@@ -1,0 +1,14 @@
+{
+  "tipo": "capas",
+  "titulo": "Límites de confianza en un pentest con agente",
+  "descripcion": "Cinco capas: operador, modelo que propone, pasarela fuera del modelo que decide, herramientas que ejecutan y objetivo cuya respuesta no es confiable.",
+  "flechas": true,
+  "capas": [
+    {"titulo": "Operador", "items": ["Fija el alcance firmado"], "color": "dato"},
+    {"titulo": "Modelo del agente", "items": ["Propone la acción, no la autoriza"], "color": "modelo"},
+    {"titulo": "Pasarela fuera del modelo", "items": ["Decide con alcance, permisos y aprobación"], "color": "control"},
+    {"titulo": "Herramientas y servidores MCP", "items": ["Ejecutan con privilegios: también son superficie de ataque"], "color": "neutro"},
+    {"titulo": "Objetivo autorizado", "items": ["Escribe banners, páginas y errores", "Su respuesta vuelve al contexto del modelo: no es confiable"], "color": "ataque"}
+  ],
+  "nota": "Aparte, un registro independiente anota lo que pasa por la pasarela y las herramientas; el agente no puede editarlo."
+}
