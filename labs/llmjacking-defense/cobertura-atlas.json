@@ -1,0 +1,13 @@
+{
+ "_nota": "Técnicas y mitigaciones de ATLAS que ejercitan las pruebas ya existentes de este laboratorio. No se modificó su código.",
+ "tecnicas": {
+  "AML.T0012": "test_tras_la_revocacion_el_atacante_recibe_403_y_no_factura",
+  "AML.T0034": "test_deteccion_y_tope_reducen_la_exposicion",
+  "AML.T0055": "test_detecta_formatos_y_oculta_el_valor",
+  "AML.T0132": "test_ollama_loopback_bajo_y_todas_las_interfaces_alto"
+ },
+ "mitigaciones": {
+  "AML.M0024": "test_cada_incidente_se_detecta_en_menos_de_20_minutos",
+  "AML.M0036": "test_el_tope_duro_tiene_costo_colateral_y_el_cambio_aprobado_lo_reduce"
+ }
+}

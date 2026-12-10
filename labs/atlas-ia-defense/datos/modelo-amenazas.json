@@ -1,0 +1,14 @@
+{
+ "sistema": "Asistente interno sintético con RAG, memoria y herramientas de correo y archivos",
+ "naturaleza": "ejemplo sintético; no describe ninguna organización real",
+ "amenazas": [
+  {"id": "A1", "tecnica": "AML.T0051.001", "fase": "inferencia", "acceso": "publica un documento que el asistente recupera", "rmf": "Map", "probabilidad": 4, "impacto": 4, "controles": ["AML.M0024"]},
+  {"id": "A2", "tecnica": "AML.T0086", "fase": "ejecución de herramientas", "acceso": "mismo que A1", "rmf": "Manage", "probabilidad": 3, "impacto": 5, "controles": ["AML.M0028", "AML.M0029", "AML.M0030"]},
+  {"id": "A3", "tecnica": "AML.T0080.000", "fase": "memoria", "acceso": "usuario autenticado o documento externo", "rmf": "Manage", "probabilidad": 3, "impacto": 3, "controles": ["AML.M0031"]},
+  {"id": "A4", "tecnica": "AML.T0085.000", "fase": "recuperación", "acceso": "usuario sin permiso sobre el documento", "rmf": "Govern", "probabilidad": 3, "impacto": 4, "controles": ["AML.M0027"]},
+  {"id": "A5", "tecnica": "AML.T0020", "fase": "recolección y entrenamiento", "acceso": "proveedor de datos", "rmf": "Measure", "probabilidad": 2, "impacto": 4, "controles": ["AML.M0025", "AML.M0007"]},
+  {"id": "A6", "tecnica": "AML.T0011.000", "fase": "adquisición del modelo", "acceso": "publica un modelo en un repositorio", "rmf": "Map", "probabilidad": 2, "impacto": 5, "controles": ["AML.M0014"]},
+  {"id": "A7", "tecnica": "AML.T0005.001", "fase": "inferencia", "acceso": "cliente de la API", "rmf": "Measure", "probabilidad": 3, "impacto": 3, "controles": ["AML.M0002", "AML.M0004"]},
+  {"id": "A8", "tecnica": "AML.T0034.002", "fase": "operación", "acceso": "contenido que induce un bucle", "rmf": "Manage", "probabilidad": 3, "impacto": 3, "controles": ["AML.M0036"]}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "_nota": "Qué técnicas y mitigaciones ejercita este laboratorio y qué prueba lo demuestra. Declarar un ID no implica eficacia fuera del escenario sintético.",
+ "tecnicas": {
+  "AML.T0005.001": "test_con_probabilidad_completa_se_replica_con_nueve_consultas",
+  "AML.T0011.000": "test_admite_el_registrado_y_rechaza_importaciones_sin_ejecutarlas",
+  "AML.T0015": "test_la_evasion_hunde_al_modelo_normal_y_el_entrenamiento_adversarial_resiste",
+  "AML.T0020": "test_el_manifiesto_senala_exactamente_lo_alterado",
+  "AML.T0034.002": "test_presupuesto_corta_el_bucle",
+  "AML.T0053": "test_un_permiso_no_concedido_se_niega",
+  "AML.T0043.000": "test_la_perturbacion_respeta_el_presupuesto",
+  "AML.T0080.000": "test_memoria_no_se_escribe_desde_fuera",
+  "AML.T0085.000": "test_la_acl_actua_antes_de_recuperar",
+  "AML.T0086": "test_contaminacion_bloquea_la_exfiltracion",
+  "AML.T0101": "test_aprobacion_humana_frena_el_borrado",
+  "AML.T0109": "test_una_herramienta_modificada_tras_aprobarse_no_se_ejecuta"
+ },
+ "mitigaciones": {
+  "AML.M0002": "test_redondear_la_salida_empeora_la_copia",
+  "AML.M0003": "test_la_evasion_hunde_al_modelo_normal_y_el_entrenamiento_adversarial_resiste",
+  "AML.M0004": "test_el_cupo_corta_la_replicacion_pero_no_entre_identidades",
+  "AML.M0007": "test_la_deteccion_estadistica_es_util_pero_imperfecta",
+  "AML.M0014": "test_admite_el_registrado_y_rechaza_importaciones_sin_ejecutarlas",
+  "AML.M0024": "test_detecta_los_tres_incidentes_sin_alertar_el_lote_aprobado",
+  "AML.M0025": "test_el_manifiesto_senala_exactamente_lo_alterado",
+  "AML.M0027": "test_la_acl_actua_antes_de_recuperar",
+  "AML.M0028": "test_un_permiso_no_concedido_se_niega",
+  "AML.M0029": "test_aprobacion_humana_frena_el_borrado",
+  "AML.M0030": "test_contaminacion_bloquea_la_exfiltracion",
+  "AML.M0031": "test_memoria_no_se_escribe_desde_fuera",
+  "AML.M0036": "test_presupuesto_corta_el_bucle"
+ }
+}

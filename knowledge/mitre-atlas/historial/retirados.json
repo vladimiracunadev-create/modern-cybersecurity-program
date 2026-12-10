@@ -1,0 +1,64 @@
+{
+ "retirados": {
+  "AML.T0018.002": {
+   "evidencia": "el CHANGELOG oficial no declara reemplazo",
+   "nombre": "Embed Malware",
+   "reemplazo": null,
+   "retirado_entre": [
+    "2026.07",
+    "2026.11"
+   ],
+   "version": null
+  },
+  "AML.T0024.000": {
+   "evidencia": "moved from \"Exfiltration via AI Inference API: Infer Training Data Membership\" (AML.T0024.000)",
+   "nombre": "Infer Training Data Membership",
+   "reemplazo": "AML.T0137.000",
+   "retirado_entre": [
+    "2026.07",
+    "2026.11"
+   ],
+   "version": "2026.10"
+  },
+  "AML.T0024.001": {
+   "evidencia": "moved from \"Exfiltration via AI Inference API: Invert AI Model\" (AML.T0024.001)",
+   "nombre": "Invert AI Model",
+   "reemplazo": "AML.T0137.002",
+   "retirado_entre": [
+    "2026.07",
+    "2026.11"
+   ],
+   "version": "2026.10"
+  },
+  "AML.T0024.002": {
+   "evidencia": "el CHANGELOG oficial no declara reemplazo",
+   "nombre": "Extract AI Model",
+   "reemplazo": null,
+   "retirado_entre": [
+    "2026.07",
+    "2026.11"
+   ],
+   "version": null
+  },
+  "AML.T0056": {
+   "evidencia": "moved from \"Extract LLM System Prompt\" (AML.T0056)",
+   "nombre": "Extract LLM System Prompt",
+   "reemplazo": "AML.T0085.003",
+   "retirado_entre": [
+    "2026.07",
+    "2026.11"
+   ],
+   "version": "2026.10"
+  },
+  "AML.T0057": {
+   "evidencia": "moved from \"LLM Data Leakage\" (AML.T0057)",
+   "nombre": "LLM Data Leakage",
+   "reemplazo": "AML.T0085.002",
+   "retirado_entre": [
+    "2026.07",
+    "2026.11"
+   ],
+   "version": "2026.10"
+  }
+ }
+}

@@ -1,0 +1,46 @@
+name: ATLAS update check
+
+# Avisa de una publicacion nueva de MITRE ATLAS. Es de SOLO LECTURA a proposito:
+# no confirma ni abre cambios. Una persona revisa el informe, ejecuta la
+# importacion en local y corrige lo que `atlas_kb.py verificar` senale.
+on:
+  schedule:
+    - cron: "30 11 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    name: Comparar con la publicación oficial
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Instalar PyYAML
+        run: python -m pip install "pyyaml==6.0.3"
+
+      - name: Comprobar la última publicación estable
+        run: |
+          python scripts/atlas_kb.py estado | tee estado.txt
+          python scripts/atlas_kb.py comprobar --salida cambios-atlas.md | tee comprobacion.txt
+          { echo '### MITRE ATLAS'; echo; echo '```text'; cat estado.txt comprobacion.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if [ -f cambios-atlas.md ]; then
+            cat cambios-atlas.md >> "$GITHUB_STEP_SUMMARY"
+            echo "::warning::Hay una publicación de ATLAS más reciente que la instantánea; revisar el informe."
+          fi
+
+      - name: Guardar el informe para revisión humana
+        uses: actions/upload-artifact@v7
+        with:
+          name: cambios-atlas
+          path: cambios-atlas.md
+          if-no-files-found: ignore
+          retention-days: 60

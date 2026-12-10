@@ -1,0 +1,26 @@
+{
+ "commit": "1d789c03d4a76db50bad63c0cd7a1a7e79e23e0e",
+ "consultado": "2026-12-10",
+ "conteos": {
+  "casos": 85,
+  "entidades": 50,
+  "mitigaciones": 44,
+  "software": 39,
+  "subtecnicas": 98,
+  "tacticas": 16,
+  "tecnicas": 137
+ },
+ "esquema": 1,
+ "etiqueta": "v2026.11",
+ "fecha_publicacion": "2026-11-27",
+ "formato": "6.2.0",
+ "huellas": {
+  "atlas.json": "440bd6ea0b0dcd30e8eaf2e4191ba9d0638981536482934500165e46fef086bc",
+  "indices.json": "5a907f18930bc2eeaa480b0a509ed4dda545b1f58fbb039a744213c7a0f6b594"
+ },
+ "licencia": "Apache-2.0 (ver LICENCIA-ATLAS.md)",
+ "repositorio": "https://github.com/mitre-atlas/atlas-data",
+ "sha256_yaml": "e35c866d6a8758643a81c0bb78b83516d96d60eb4f0a7044379ea9e4d500d3ce",
+ "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/v2026.11/dist/v6/ATLAS-2026.11.yaml",
+ "version": "2026.11"
+}

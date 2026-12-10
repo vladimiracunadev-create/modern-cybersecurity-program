@@ -1,0 +1,273 @@
+{
+ "_nota": "Relaciones EDUCATIVAS del programa, no publicadas por MITRE. Las referencias oficiales a ATT&CK viven en el campo `attack` de la instantánea. No hay correspondencia uno a uno entre marcos: cada fila es una relación parcial.",
+ "_revisado": "2026-12-10",
+ "_revision_humana": "pendiente",
+ "relaciones": [
+  {
+   "atlas": "AML.T0051",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM01:2025 Prompt Injection",
+   "confianza": "alta",
+   "justificacion": "El riesgo y la técnica describen la misma manipulación de instrucciones; OWASP la nombra como riesgo de la aplicación y ATLAS como acción del adversario."
+  },
+  {
+   "atlas": "AML.T0054",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM01:2025 Prompt Injection",
+   "confianza": "media",
+   "justificacion": "OWASP trata el jailbreak como forma de inyección; ATLAS lo cataloga como técnica propia."
+  },
+  {
+   "atlas": "AML.T0085.002",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM02:2025 Sensitive Information Disclosure",
+   "confianza": "media",
+   "justificacion": "Obtener contexto y memoria de la conversación es una vía de divulgación; el riesgo OWASP abarca más vías."
+  },
+  {
+   "atlas": "AML.T0137.003",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM02:2025 Sensitive Information Disclosure",
+   "confianza": "alta",
+   "justificacion": "Extraer datos memorizados revela información sensible presente en el entrenamiento."
+  },
+  {
+   "atlas": "AML.T0010",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM03:2025 Supply Chain",
+   "confianza": "alta",
+   "justificacion": "Ambos tratan componentes de terceros comprometidos: datos, modelos, software y plataformas."
+  },
+  {
+   "atlas": "AML.T0020",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM04:2025 Data and Model Poisoning",
+   "confianza": "alta",
+   "justificacion": "Envenenar datos de entrenamiento es el caso central del riesgo."
+  },
+  {
+   "atlas": "AML.T0147",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM04:2025 Data and Model Poisoning",
+   "confianza": "alta",
+   "justificacion": "Envenenar el modelo es la segunda mitad del riesgo OWASP."
+  },
+  {
+   "atlas": "AML.T0077",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM05:2025 Improper Output Handling",
+   "confianza": "media",
+   "justificacion": "El renderizado de la respuesta es un efecto posible cuando la salida no se valida; el riesgo OWASP incluye además ejecución en sistemas posteriores."
+  },
+  {
+   "atlas": "AML.T0053",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM06:2025 Excessive Agency",
+   "confianza": "media",
+   "justificacion": "La invocación de herramientas es la acción; la agencia excesiva es la condición de diseño que la vuelve dañina."
+  },
+  {
+   "atlas": "AML.T0069.002",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM07:2025 System Prompt Leakage",
+   "confianza": "alta",
+   "justificacion": "Descubrir el prompt de sistema es el comportamiento que materializa la fuga."
+  },
+  {
+   "atlas": "AML.T0085.003",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM07:2025 System Prompt Leakage",
+   "confianza": "alta",
+   "justificacion": "Recolectar las instrucciones del sistema desde el servicio materializa el mismo riesgo."
+  },
+  {
+   "atlas": "AML.T0070",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM08:2025 Vector and Embedding Weaknesses",
+   "confianza": "media",
+   "justificacion": "El envenenamiento de RAG explota una de las debilidades que agrupa el riesgo."
+  },
+  {
+   "atlas": "AML.T0062",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM09:2025 Misinformation",
+   "confianza": "baja",
+   "justificacion": "Descubrir alucinaciones sirve al atacante para explotarlas; la desinformación no requiere adversario."
+  },
+  {
+   "atlas": "AML.T0034",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM10:2025 Unbounded Consumption",
+   "confianza": "alta",
+   "justificacion": "El consumo de costes es la expresión adversarial del consumo sin límites."
+  },
+  {
+   "atlas": "AML.T0029",
+   "marco": "OWASP Top 10 for LLM Applications 2025",
+   "destino": "LLM10:2025 Unbounded Consumption",
+   "confianza": "media",
+   "justificacion": "La denegación del servicio de IA es una consecuencia del consumo sin límites, entre otras causas."
+  },
+  {
+   "atlas": "AML.T0051.001",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI01 Agent Goal Hijack",
+   "confianza": "media",
+   "justificacion": "La inyección indirecta es una vía principal para secuestrar el objetivo de un agente, no la única."
+  },
+  {
+   "atlas": "AML.T0053",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI02 Tool Misuse and Exploitation",
+   "confianza": "alta",
+   "justificacion": "Ambos describen el uso dañino de herramientas legítimas del agente."
+  },
+  {
+   "atlas": "AML.T0098",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI03 Identity and Privilege Abuse",
+   "confianza": "media",
+   "justificacion": "Recolectar credenciales con las herramientas del agente habilita el abuso de identidad."
+  },
+  {
+   "atlas": "AML.T0010.005",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI04 Agentic Supply Chain Vulnerabilities",
+   "confianza": "alta",
+   "justificacion": "Compromiso de herramientas de agente distribuidas por terceros."
+  },
+  {
+   "atlas": "AML.T0110",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI04 Agentic Supply Chain Vulnerabilities",
+   "confianza": "media",
+   "justificacion": "El envenenamiento de herramientas puede ocurrir en la cadena de suministro o después."
+  },
+  {
+   "atlas": "AML.T0050",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI05 Unexpected Code Execution",
+   "confianza": "media",
+   "justificacion": "El intérprete es el medio habitual por el que una instrucción acaba en ejecución de código."
+  },
+  {
+   "atlas": "AML.T0080",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI06 Memory & Context Poisoning",
+   "confianza": "alta",
+   "justificacion": "La técnica y el riesgo describen la contaminación persistente de memoria o contexto."
+  },
+  {
+   "atlas": "AML.T0118",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI07 Insecure Inter-Agent Communication",
+   "confianza": "baja",
+   "justificacion": "ATLAS describe al adversario comunicando agentes; el riesgo OWASP es la falta de autenticidad e integridad en ese canal."
+  },
+  {
+   "atlas": "AML.T0143",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI08 Cascading Failures",
+   "confianza": "baja",
+   "justificacion": "La propagación de prompts es una de las causas posibles de un fallo en cascada."
+  },
+  {
+   "atlas": "AML.T0067",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI09 Human-Agent Trust Exploitation",
+   "confianza": "media",
+   "justificacion": "Manipular fuentes, enlaces o resúmenes explota la confianza de la persona en la respuesta."
+  },
+  {
+   "atlas": "AML.T0103",
+   "marco": "OWASP Top 10 for Agentic Applications 2026",
+   "destino": "ASI10 Rogue Agents",
+   "confianza": "baja",
+   "justificacion": "Desplegar un agente adversario no equivale a que un agente propio se desvíe; la relación es solo temática."
+  },
+  {
+   "atlas": "AML.T0051",
+   "marco": "CWE",
+   "destino": "CWE-1427",
+   "confianza": "alta",
+   "justificacion": "CWE-1427 nombra la debilidad (entrada al prompt sin neutralizar) que la técnica explota."
+  },
+  {
+   "atlas": "AML.T0077",
+   "marco": "CWE",
+   "destino": "CWE-1426",
+   "confianza": "media",
+   "justificacion": "Validar la salida generativa corta una de las rutas hacia el renderizado dañino."
+  },
+  {
+   "atlas": "AML.T0011.000",
+   "marco": "CWE",
+   "destino": "CWE-502",
+   "confianza": "alta",
+   "justificacion": "Muchos formatos de modelo ejecutan código al deserializarse."
+  },
+  {
+   "atlas": "AML.T0010.001",
+   "marco": "CWE",
+   "destino": "CWE-494",
+   "confianza": "media",
+   "justificacion": "Descargar componentes sin verificar integridad facilita el compromiso."
+  },
+  {
+   "atlas": "AML.T0055",
+   "marco": "CWE",
+   "destino": "CWE-522",
+   "confianza": "alta",
+   "justificacion": "Credenciales insuficientemente protegidas son la condición que la técnica aprovecha."
+  },
+  {
+   "atlas": "AML.T0055",
+   "marco": "CWE",
+   "destino": "CWE-798",
+   "confianza": "media",
+   "justificacion": "Una credencial embebida es un caso frecuente, no el único."
+  },
+  {
+   "atlas": "AML.T0034",
+   "marco": "CWE",
+   "destino": "CWE-770",
+   "confianza": "media",
+   "justificacion": "La asignación sin límites permite que el abuso se convierta en coste."
+  },
+  {
+   "atlas": "AML.T0132",
+   "marco": "CWE",
+   "destino": "CWE-306",
+   "confianza": "media",
+   "justificacion": "Un servicio expuesto sin autenticación es una de las malas configuraciones que describe la técnica."
+  },
+  {
+   "atlas": "AML.M0023",
+   "marco": "NIST CSF 2.0",
+   "destino": "ID.AM (gestión de activos)",
+   "confianza": "media",
+   "justificacion": "El AI-BOM es un inventario de activos."
+  },
+  {
+   "atlas": "AML.M0024",
+   "marco": "NIST CSF 2.0",
+   "destino": "DE.CM (monitorización continua)",
+   "confianza": "media",
+   "justificacion": "La telemetría de IA alimenta la monitorización."
+  },
+  {
+   "atlas": "AML.M0026",
+   "marco": "NIST CSF 2.0",
+   "destino": "PR.AA (identidades y control de acceso)",
+   "confianza": "media",
+   "justificacion": "Gestiona permisos de la identidad de servicio del agente."
+  },
+  {
+   "atlas": "AML.M0014",
+   "marco": "NIST CSF 2.0",
+   "destino": "PR.DS (seguridad de los datos)",
+   "confianza": "baja",
+   "justificacion": "La verificación de artefactos protege integridad; CSF no la nombra expresamente."
+  }
+ ]
+}
