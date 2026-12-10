@@ -1,0 +1,13 @@
+{
+  "tipo": "capas",
+  "titulo": "Dónde se observa una aplicación de IA",
+  "descripcion": "Cuatro bandas: entrada, ejecución, recogida de telemetría y uso por detecciones e investigación.",
+  "flechas": true,
+  "capas": [
+    {"titulo": "Entrada", "items": ["Usuarios y servicios", "Pasarela de IA: identidad y cupos"], "color": "dato"},
+    {"titulo": "Ejecución", "items": ["Orquestador y modelo", "Recuperación y memoria", "Punto de política: qué se autorizó", "Herramientas y servicios: qué ocurrió"], "color": "modelo"},
+    {"titulo": "Recogida", "items": ["Colector: recibe de pasarela, recuperación, política y herramientas", "Almacén de acceso restringido e integridad verificable"], "color": "control"},
+    {"titulo": "Uso", "items": ["Detecciones y SIEM", "Evidencia para investigar"], "color": "neutro"}
+  ],
+  "nota": "Lo que el modelo dice que hizo no se usa como registro de acciones."
+}

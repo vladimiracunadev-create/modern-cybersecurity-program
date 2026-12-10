@@ -1,0 +1,13 @@
+{
+  "tipo": "barras",
+  "titulo": "Delegar multiplica las ejecuciones",
+  "descripcion": "Máximo de ejecuciones con tres subagentes por agente: 1 sin delegación, 4 con un nivel, 13 con dos y 40 con tres.",
+  "subtitulo": "Máximo de ejecuciones si cada agente puede crear 3 subagentes.",
+  "barras": [
+    {"etiqueta": "Sin delegación (d = 0)", "valor": 1, "color": "aviso"},
+    {"etiqueta": "Un nivel (d = 1)", "valor": 4, "color": "aviso"},
+    {"etiqueta": "Dos niveles (d = 2)", "valor": 13, "color": "aviso"},
+    {"etiqueta": "Tres niveles (d = 3)", "valor": 40, "color": "aviso"}
+  ],
+  "nota": "Con 6 pasos y 2 reintentos, las 40 ejecuciones admiten 720 llamadas por una sola petición. Cifras ficticias."
+}

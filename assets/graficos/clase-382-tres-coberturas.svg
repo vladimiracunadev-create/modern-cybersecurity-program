@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="309" viewBox="0 0 680 309" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Tres coberturas, tres preguntas distintas</title>
+<desc>Comparación de cobertura pedagógica, cobertura técnica y eficacia operacional: qué cuenta cada una y cuál es su límite.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="308" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Tres coberturas, tres preguntas distintas</text>
+<rect x="20" y="50" width="205" height="237" rx="10" fill="#ffffff" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="50" width="205" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="32" y="73" font-size="15" fill="#17202a" font-weight="700">Pedagógica: ¿se</text>
+<text x="32" y="93" font-size="15" fill="#17202a" font-weight="700">enseña?</text>
+<text x="31" y="130" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="42" y="130" font-size="13.5" fill="#4a5560">Cuenta IDs presentes en</text>
+<text x="42" y="148" font-size="13.5" fill="#4a5560">clases, práctica o</text>
+<text x="42" y="166" font-size="13.5" fill="#4a5560">laboratorio</text>
+<text x="31" y="192" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="42" y="192" font-size="13.5" fill="#4a5560">Denominador: 235</text>
+<text x="42" y="210" font-size="13.5" fill="#4a5560">técnicas</text>
+<text x="31" y="236" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="42" y="236" font-size="13.5" fill="#4a5560">Límite: solo detecta que</text>
+<text x="42" y="254" font-size="13.5" fill="#4a5560">el identificador aparece</text>
+<rect x="237" y="50" width="205" height="237" rx="10" fill="#ffffff" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="237" y="50" width="205" height="58" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="249" y="73" font-size="15" fill="#17202a" font-weight="700">Técnica: ¿hay algo</text>
+<text x="249" y="93" font-size="15" fill="#17202a" font-weight="700">puesto?</text>
+<text x="248" y="130" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="259" y="130" font-size="13.5" fill="#4a5560">Mitigaciones implantadas</text>
+<text x="259" y="148" font-size="13.5" fill="#4a5560">entre las que ATLAS</text>
+<text x="259" y="166" font-size="13.5" fill="#4a5560">asocia</text>
+<text x="248" y="192" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="259" y="192" font-size="13.5" fill="#4a5560">Sin mitigación asociada:</text>
+<text x="259" y="210" font-size="13.5" fill="#4a5560">«sin dato»</text>
+<text x="248" y="236" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="259" y="236" font-size="13.5" fill="#4a5560">Límite: no dice si el</text>
+<text x="259" y="254" font-size="13.5" fill="#4a5560">control funciona</text>
+<rect x="455" y="50" width="205" height="237" rx="10" fill="#ffffff" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="455" y="50" width="205" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="467" y="73" font-size="15" fill="#17202a" font-weight="700">Eficacia: ¿funciona?</text>
+<text x="466" y="130" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="477" y="130" font-size="13.5" fill="#4a5560">Se ejecuta: éxito del</text>
+<text x="477" y="148" font-size="13.5" fill="#4a5560">adversario (ASR) y</text>
+<text x="477" y="166" font-size="13.5" fill="#4a5560">ablación</text>
+<text x="466" y="192" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="477" y="192" font-size="13.5" fill="#4a5560">Laboratorio: de 100 %</text>
+<text x="477" y="210" font-size="13.5" fill="#4a5560">sin controles a 0 % con</text>
+<text x="477" y="228" font-size="13.5" fill="#4a5560">todos</text>
+<text x="466" y="254" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="477" y="254" font-size="13.5" fill="#4a5560">Límite: solo vale para los</text>
+<text x="477" y="272" font-size="13.5" fill="#4a5560">7 escenarios probados</text>
+</svg>

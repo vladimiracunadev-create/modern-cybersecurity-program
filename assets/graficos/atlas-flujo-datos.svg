@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="530" viewBox="0 0 680 530" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>De la publicación oficial al material del programa</title>
+<desc>Importación de ATLAS: YAML oficial, normalización, verificación de integridad y citas, cobertura medida y revisión humana.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="529" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">De la publicación oficial al material del programa</text>
+<rect x="60" y="50" width="600" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="72" y="74" font-size="15" fill="#17202a" font-weight="700">Publicación de MITRE</text>
+<text x="72" y="93" font-size="13.5" fill="#4a5560">ATLAS.yaml con versión, commit y huella SHA-256.</text>
+<circle cx="35" cy="72" r="14" fill="#1f5fbf"/>
+<text x="35" y="77" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<line x1="35" y1="88" x2="35" y2="128" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="124" width="600" height="58" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="72" y="148" font-size="15" fill="#17202a" font-weight="700">Importación</text>
+<text x="72" y="167" font-size="13.5" fill="#4a5560">Valida antes de escribir; si algo falla, la base anterior queda intacta.</text>
+<circle cx="35" cy="146" r="14" fill="#57606a"/>
+<text x="35" y="151" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<line x1="35" y1="162" x2="35" y2="202" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="198" width="600" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="72" y="222" font-size="15" fill="#17202a" font-weight="700">Instantánea local</text>
+<text x="72" y="241" font-size="13.5" fill="#4a5560">Original comprimido, datos normalizados y procedencia. Se consulta sin red.</text>
+<circle cx="35" cy="220" r="14" fill="#1f5fbf"/>
+<text x="35" y="226" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<line x1="35" y1="236" x2="35" y2="277" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="273" width="600" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="72" y="297" font-size="15" fill="#17202a" font-weight="700">Verificación</text>
+<text x="72" y="315" font-size="13.5" fill="#4a5560">Integridad, reconstrucción y que cada ID citado en el programa exista.</text>
+<circle cx="35" cy="295" r="14" fill="#1f6f47"/>
+<text x="35" y="300" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<line x1="35" y1="311" x2="35" y2="351" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="347" width="600" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="72" y="371" font-size="15" fill="#17202a" font-weight="700">Cobertura e informe de cambios</text>
+<text x="72" y="389" font-size="13.5" fill="#4a5560">Qué se menciona, se explica, se practica y se prueba.</text>
+<circle cx="35" cy="369" r="14" fill="#6b3fa0"/>
+<text x="35" y="374" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<line x1="35" y1="385" x2="35" y2="425" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="421" width="600" height="58" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="72" y="445" font-size="15" fill="#17202a" font-weight="700">Revisión humana</text>
+<text x="72" y="464" font-size="13.5" fill="#4a5560">Una persona decide qué cambia en las clases y en las traducciones.</text>
+<circle cx="35" cy="443" r="14" fill="#9a6700"/>
+<text x="35" y="448" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<text x="20" y="512" font-size="12.5" fill="#4a5560">Los datos oficiales no se editan: traducciones e interpretaciones viven aparte, en pedagogico/.</text>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "tipo": "cadena",
+  "titulo": "LLMjacking: dónde se puede cortar la cadena",
+  "descripcion": "Cinco pasos del caso AML.CS0030 frente a controles propuestos por el programa: parchear, credenciales temporales, correlación, alerta de sondeo y topes.",
+  "encabezados": ["Paso del caso AML.CS0030", "Corte propuesto por el programa"],
+  "filas": [
+    {"ataque": {"titulo": "S00", "texto": "Explota una aplicación expuesta."}, "control": {"texto": "Parchear lo expuesto."}},
+    {"ataque": {"titulo": "S01", "texto": "Encuentra credenciales sin proteger."}, "control": {"texto": "Sustituir claves estáticas por credenciales temporales de mínimo privilegio."}},
+    {"ataque": {"titulo": "S03", "texto": "Usa cuentas válidas en la nube."}, "control": {"texto": "Correlacionar identidad, origen e historial."}},
+    {"ataque": {"titulo": "S05", "texto": "Descubre modelos y cuotas."}, "control": {"texto": "Registrar invocaciones; alertar del sondeo y de consultas a la configuración de registro."}},
+    {"ataque": {"titulo": "S08", "texto": "Daño financiero al titular."}, "control": {"texto": "Cuotas y topes: la detección llega después del primer uso."}}
+  ],
+  "nota": "No se muestran S02 (compromiso de cuentas) ni la preparación propia del adversario (S04, S06 y S07)."
+}

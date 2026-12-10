@@ -1,0 +1,38 @@
+{
+  "tipo": "flujo",
+  "titulo": "De la publicación oficial al material del programa",
+  "descripcion": "Importación de ATLAS: YAML oficial, normalización, verificación de integridad y citas, cobertura medida y revisión humana.",
+  "pasos": [
+    {
+      "titulo": "Publicación de MITRE",
+      "texto": "ATLAS.yaml con versión, commit y huella SHA-256.",
+      "color": "dato"
+    },
+    {
+      "titulo": "Importación",
+      "texto": "Valida antes de escribir; si algo falla, la base anterior queda intacta.",
+      "color": "neutro"
+    },
+    {
+      "titulo": "Instantánea local",
+      "texto": "Original comprimido, datos normalizados y procedencia. Se consulta sin red.",
+      "color": "dato"
+    },
+    {
+      "titulo": "Verificación",
+      "texto": "Integridad, reconstrucción y que cada ID citado en el programa exista.",
+      "color": "control"
+    },
+    {
+      "titulo": "Cobertura e informe de cambios",
+      "texto": "Qué se menciona, se explica, se practica y se prueba.",
+      "color": "modelo"
+    },
+    {
+      "titulo": "Revisión humana",
+      "texto": "Una persona decide qué cambia en las clases y en las traducciones.",
+      "color": "aviso"
+    }
+  ],
+  "nota": "Los datos oficiales no se editan: traducciones e interpretaciones viven aparte, en pedagogico/."
+}

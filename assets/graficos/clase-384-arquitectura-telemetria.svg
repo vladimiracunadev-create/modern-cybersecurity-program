@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="500" viewBox="0 0 680 500" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Dónde se observa una aplicación de IA</title>
+<desc>Cuatro bandas: entrada, ejecución, recogida de telemetría y uso por detecciones e investigación.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="499" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Dónde se observa una aplicación de IA</text>
+<rect x="20" y="50" width="640" height="66" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="66" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">Entrada</text>
+<text x="224" y="74" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Usuarios y servicios</text>
+<text x="224" y="96" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="96" font-size="13.5" fill="#4a5560">Pasarela de IA: identidad y cupos</text>
+<line x1="340" y1="117" x2="340" y2="135" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="138" width="640" height="110" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="138" width="7" height="110" rx="3" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="163" font-size="15" fill="#17202a" font-weight="700">Ejecución</text>
+<text x="224" y="162" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="162" font-size="13.5" fill="#4a5560">Orquestador y modelo</text>
+<text x="224" y="184" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="184" font-size="13.5" fill="#4a5560">Recuperación y memoria</text>
+<text x="224" y="206" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="206" font-size="13.5" fill="#4a5560">Punto de política: qué se autorizó</text>
+<text x="224" y="228" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="228" font-size="13.5" fill="#4a5560">Herramientas y servicios: qué ocurrió</text>
+<line x1="340" y1="250" x2="340" y2="268" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="271" width="640" height="84" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="271" width="7" height="84" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="296" font-size="15" fill="#17202a" font-weight="700">Recogida</text>
+<text x="224" y="294" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="294" font-size="13.5" fill="#4a5560">Colector: recibe de pasarela, recuperación, política y</text>
+<text x="236" y="312" font-size="13.5" fill="#4a5560">herramientas</text>
+<text x="224" y="334" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="334" font-size="13.5" fill="#4a5560">Almacén de acceso restringido e integridad verificable</text>
+<line x1="340" y1="356" x2="340" y2="374" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="377" width="640" height="66" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<rect x="20" y="377" width="7" height="66" rx="3" fill="#57606a" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="402" font-size="15" fill="#17202a" font-weight="700">Uso</text>
+<text x="224" y="400" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="236" y="400" font-size="13.5" fill="#4a5560">Detecciones y SIEM</text>
+<text x="224" y="423" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="236" y="423" font-size="13.5" fill="#4a5560">Evidencia para investigar</text>
+<text x="20" y="482" font-size="12.5" fill="#4a5560">Lo que el modelo dice que hizo no se usa como registro de acciones.</text>
+</svg>

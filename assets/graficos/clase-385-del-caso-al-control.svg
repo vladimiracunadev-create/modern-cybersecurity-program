@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="530" viewBox="0 0 680 530" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Del paso de un caso a algo comprobable</title>
+<desc>Seis preguntas en orden: paso del caso, aplicabilidad, observable, telemetría, detección y control, y prueba controlada.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="529" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Del paso de un caso a algo comprobable</text>
+<rect x="60" y="50" width="600" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="72" y="74" font-size="15" fill="#17202a" font-weight="700">Paso del caso</text>
+<text x="72" y="93" font-size="13.5" fill="#4a5560">Qué hizo, o pudo hacer, el adversario.</text>
+<circle cx="35" cy="72" r="14" fill="#b3261e"/>
+<text x="35" y="77" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<line x1="35" y1="88" x2="35" y2="128" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="124" width="600" height="58" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="72" y="148" font-size="15" fill="#17202a" font-weight="700">¿Aplica?</text>
+<text x="72" y="167" font-size="13.5" fill="#4a5560">Activo, versión y acceso. Si no, registrar el motivo y la fecha de revisión.</text>
+<circle cx="35" cy="146" r="14" fill="#9a6700"/>
+<text x="35" y="151" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<line x1="35" y1="162" x2="35" y2="202" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="198" width="600" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="72" y="222" font-size="15" fill="#17202a" font-weight="700">Observable</text>
+<text x="72" y="241" font-size="13.5" fill="#4a5560">Qué cambia en el sistema: una llamada, una escritura, una versión nueva.</text>
+<circle cx="35" cy="220" r="14" fill="#1f5fbf"/>
+<text x="35" y="226" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<line x1="35" y1="236" x2="35" y2="277" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="273" width="600" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="72" y="297" font-size="15" fill="#17202a" font-weight="700">Telemetría</text>
+<text x="72" y="315" font-size="13.5" fill="#4a5560">Qué lo registra hoy. Si nada, se declara un hueco de visibilidad.</text>
+<circle cx="35" cy="295" r="14" fill="#1f5fbf"/>
+<text x="35" y="300" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<line x1="35" y1="311" x2="35" y2="351" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="347" width="600" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="72" y="371" font-size="15" fill="#17202a" font-weight="700">Detección y control</text>
+<text x="72" y="389" font-size="13.5" fill="#4a5560">Regla con sus falsos positivos y control preventivo o de contención.</text>
+<circle cx="35" cy="369" r="14" fill="#1f6f47"/>
+<text x="35" y="374" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<line x1="35" y1="385" x2="35" y2="425" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="421" width="600" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="72" y="445" font-size="15" fill="#17202a" font-weight="700">Prueba controlada</text>
+<text x="72" y="464" font-size="13.5" fill="#4a5560">Debe disparar la regla y ejercitar el control. Sin ella solo hay una afirmación.</text>
+<circle cx="35" cy="443" r="14" fill="#1f6f47"/>
+<text x="35" y="448" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<text x="20" y="512" font-size="12.5" fill="#4a5560">Con un hueco de telemetría no hay regla todavía, pero sí puede haber un control, y también se prueba.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="256" viewBox="0 0 680 256" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Delegar multiplica las ejecuciones</title>
+<desc>Máximo de ejecuciones con tres subagentes por agente: 1 sin delegación, 4 con un nivel, 13 con dos y 40 con tres.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="255" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Delegar multiplica las ejecuciones</text>
+<text x="20" y="52" font-size="13.5" fill="#4a5560">Máximo de ejecuciones si cada agente puede crear 3 subagentes.</text>
+<text x="20" y="85" font-size="13.5" fill="#17202a">Sin delegación (d = 0)</text>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="71" width="8" height="18" rx="4" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="580" y="85" font-size="13.5" fill="#17202a" font-weight="700">1</text>
+<text x="20" y="119" font-size="13.5" fill="#17202a">Un nivel (d = 1)</text>
+<rect x="250" y="105" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="105" width="32" height="18" rx="4" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="580" y="119" font-size="13.5" fill="#17202a" font-weight="700">4</text>
+<text x="20" y="153" font-size="13.5" fill="#17202a">Dos niveles (d = 2)</text>
+<rect x="250" y="139" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="139" width="104" height="18" rx="4" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="580" y="153" font-size="13.5" fill="#17202a" font-weight="700">13</text>
+<text x="20" y="187" font-size="13.5" fill="#17202a">Tres niveles (d = 3)</text>
+<rect x="250" y="173" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="173" width="320" height="18" rx="4" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="580" y="187" font-size="13.5" fill="#17202a" font-weight="700">40</text>
+<text x="20" y="221" font-size="12.5" fill="#4a5560">Con 6 pasos y 2 reintentos, las 40 ejecuciones admiten 720 llamadas por una sola petición. Cifras</text>
+<text x="20" y="237" font-size="12.5" fill="#4a5560">ficticias.</text>
+</svg>

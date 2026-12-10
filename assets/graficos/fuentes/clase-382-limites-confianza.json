@@ -1,0 +1,12 @@
+{
+  "tipo": "capas",
+  "titulo": "Flujos y límites de confianza del asistente ficticio",
+  "descripcion": "Tres zonas: actores externos que entregan datos, modelos o peticiones; la plataforma del asistente; y los sistemas con autoridad, correo y archivos.",
+  "flechas": true,
+  "capas": [
+    {"titulo": "Fuera de la organización", "items": ["Proveedor de datos → orquestador y modelo", "Repositorio de modelos → orquestador y modelo", "Autor de correos y documentos → ingesta e índice, sin autenticarse nunca", "Cliente de la API → API de inferencia"], "color": "ataque"},
+    {"titulo": "Plataforma del asistente", "items": ["Ingesta y API → orquestador y modelo", "Modelo ↔ memoria: lo escrito hoy se lee mañana", "Modelo → pasarela de herramientas"], "color": "dato"},
+    {"titulo": "Sistemas con autoridad", "items": ["Pasarela → correo y archivos: aquí una frase se convierte en un efecto"], "color": "aviso"}
+  ],
+  "nota": "El empleado pregunta directamente al orquestador y modelo."
+}

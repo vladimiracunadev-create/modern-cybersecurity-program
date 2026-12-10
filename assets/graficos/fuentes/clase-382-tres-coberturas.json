@@ -1,0 +1,10 @@
+{
+  "tipo": "columnas",
+  "titulo": "Tres coberturas, tres preguntas distintas",
+  "descripcion": "Comparación de cobertura pedagógica, cobertura técnica y eficacia operacional: qué cuenta cada una y cuál es su límite.",
+  "columnas": [
+    {"titulo": "Pedagógica: ¿se enseña?", "color": "dato", "items": ["Cuenta IDs presentes en clases, práctica o laboratorio", "Denominador: 235 técnicas", "Límite: solo detecta que el identificador aparece"]},
+    {"titulo": "Técnica: ¿hay algo puesto?", "color": "aviso", "items": ["Mitigaciones implantadas entre las que ATLAS asocia", "Sin mitigación asociada: «sin dato»", "Límite: no dice si el control funciona"]},
+    {"titulo": "Eficacia: ¿funciona?", "color": "control", "items": ["Se ejecuta: éxito del adversario (ASR) y ablación", "Laboratorio: de 100 % sin controles a 0 % con todos", "Límite: solo vale para los 7 escenarios probados"]}
+  ]
+}

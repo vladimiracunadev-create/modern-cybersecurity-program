@@ -1,0 +1,11 @@
+{
+  "tipo": "columnas",
+  "titulo": "La misma inyección, tres severidades",
+  "descripcion": "Tres casos ficticios: rechazada por el modelo es SEV4; denegada por la política es SEV3; ejecutada y confirmada por el servidor de correo es SEV1.",
+  "columnas": [
+    {"titulo": "SEV4: sin efecto", "color": "neutro", "items": ["Un usuario escribe una inyección conocida", "El modelo la rechaza", "Registrar, ajustar y observar"]},
+    {"titulo": "SEV3: contenida", "color": "aviso", "items": ["El texto llega dentro de un documento", "El agente pide un envío y la política lo deniega", "Revisar el control: el documento sigue indexado"]},
+    {"titulo": "SEV1: confirmada", "color": "ataque", "items": ["El envío se ejecuta", "El servidor de correo lo confirma hacia un dominio externo", "Contener de inmediato y escalar"]}
+  ],
+  "nota": "Lo que cambia la severidad es el efecto comprobado y lo que queda persistente, no lo burdo del texto."
+}

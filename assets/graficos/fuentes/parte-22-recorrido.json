@@ -1,0 +1,28 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 22",
+  "descripcion": "Cuatro clases en orden: modelo de amenazas, agentes y MCP, detección y respuesta, inteligencia y casos.",
+  "pasos": [
+    {
+      "titulo": "382 · Modelo de amenazas y cobertura",
+      "texto": "Qué técnicas aplican a un sistema concreto y qué significa «cubrirlas».",
+      "color": "modelo"
+    },
+    {
+      "titulo": "383 · Agentes, multiagente y MCP",
+      "texto": "Dónde entra texto no confiable y qué controles limitan la acción.",
+      "color": "ataque"
+    },
+    {
+      "titulo": "384 · Detección y respuesta",
+      "texto": "Telemetría, reglas, contención y evidencia de un incidente de IA.",
+      "color": "control"
+    },
+    {
+      "titulo": "385 · Inteligencia y casos oficiales",
+      "texto": "Separar hecho, interpretación y control propuesto.",
+      "color": "dato"
+    }
+  ],
+  "nota": "El recorrido se cierra en bucle: lo que enseñan los casos de la 385 modifica el modelo de amenazas de la 382."
+}

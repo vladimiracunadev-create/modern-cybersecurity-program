@@ -1,0 +1,14 @@
+{
+  "tipo": "flujo",
+  "titulo": "Del paso de un caso a algo comprobable",
+  "descripcion": "Seis preguntas en orden: paso del caso, aplicabilidad, observable, telemetría, detección y control, y prueba controlada.",
+  "pasos": [
+    {"titulo": "Paso del caso", "texto": "Qué hizo, o pudo hacer, el adversario.", "color": "ataque"},
+    {"titulo": "¿Aplica?", "texto": "Activo, versión y acceso. Si no, registrar el motivo y la fecha de revisión.", "color": "aviso"},
+    {"titulo": "Observable", "texto": "Qué cambia en el sistema: una llamada, una escritura, una versión nueva.", "color": "dato"},
+    {"titulo": "Telemetría", "texto": "Qué lo registra hoy. Si nada, se declara un hueco de visibilidad.", "color": "dato"},
+    {"titulo": "Detección y control", "texto": "Regla con sus falsos positivos y control preventivo o de contención.", "color": "control"},
+    {"titulo": "Prueba controlada", "texto": "Debe disparar la regla y ejercitar el control. Sin ella solo hay una afirmación.", "color": "control"}
+  ],
+  "nota": "Con un hueco de telemetría no hay regla todavía, pero sí puede haber un control, y también se prueba."
+}

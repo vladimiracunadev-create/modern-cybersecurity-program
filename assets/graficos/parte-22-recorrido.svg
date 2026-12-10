@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="398" viewBox="0 0 680 398" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 22</title>
+<desc>Cuatro clases en orden: modelo de amenazas, agentes y MCP, detección y respuesta, inteligencia y casos.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="397" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 22</text>
+<rect x="60" y="50" width="600" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="72" y="74" font-size="15" fill="#17202a" font-weight="700">382 · Modelo de amenazas y cobertura</text>
+<text x="72" y="93" font-size="13.5" fill="#4a5560">Qué técnicas aplican a un sistema concreto y qué significa «cubrirlas».</text>
+<circle cx="35" cy="72" r="14" fill="#6b3fa0"/>
+<text x="35" y="77" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<line x1="35" y1="88" x2="35" y2="128" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="124" width="600" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="72" y="148" font-size="15" fill="#17202a" font-weight="700">383 · Agentes, multiagente y MCP</text>
+<text x="72" y="167" font-size="13.5" fill="#4a5560">Dónde entra texto no confiable y qué controles limitan la acción.</text>
+<circle cx="35" cy="146" r="14" fill="#b3261e"/>
+<text x="35" y="151" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<line x1="35" y1="162" x2="35" y2="202" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="198" width="600" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="72" y="222" font-size="15" fill="#17202a" font-weight="700">384 · Detección y respuesta</text>
+<text x="72" y="241" font-size="13.5" fill="#4a5560">Telemetría, reglas, contención y evidencia de un incidente de IA.</text>
+<circle cx="35" cy="220" r="14" fill="#1f6f47"/>
+<text x="35" y="226" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<line x1="35" y1="236" x2="35" y2="277" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="273" width="600" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="72" y="297" font-size="15" fill="#17202a" font-weight="700">385 · Inteligencia y casos oficiales</text>
+<text x="72" y="315" font-size="13.5" fill="#4a5560">Separar hecho, interpretación y control propuesto.</text>
+<circle cx="35" cy="295" r="14" fill="#1f5fbf"/>
+<text x="35" y="300" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="20" y="363" font-size="12.5" fill="#4a5560">El recorrido se cierra en bucle: lo que enseñan los casos de la 385 modifica el modelo de amenazas de la</text>
+<text x="20" y="380" font-size="12.5" fill="#4a5560">382.</text>
+</svg>

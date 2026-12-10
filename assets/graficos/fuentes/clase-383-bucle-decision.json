@@ -1,0 +1,13 @@
+{
+  "tipo": "flujo",
+  "titulo": "El modelo propone, otro decide",
+  "descripcion": "Cinco pasos de un agente: entra la tarea, el modelo propone, un componente externo decide, la herramienta ejecuta y un registro independiente anota.",
+  "pasos": [
+    {"titulo": "Entra la tarea", "texto": "El usuario o evento autorizado trae autoridad. El correo, web o ticket entran al mismo bucle sin ella.", "color": "dato"},
+    {"titulo": "El modelo propone", "texto": "Con ese contexto sugiere la siguiente acción.", "color": "modelo"},
+    {"titulo": "Un componente externo decide", "texto": "Permite, deniega o pide aprobación humana. El modelo no puede modificarlo.", "color": "control"},
+    {"titulo": "La herramienta ejecuta", "texto": "Usa una credencial acotada, produce el efecto y devuelve el resultado al bucle.", "color": "aviso"},
+    {"titulo": "El registro cuenta lo ocurrido", "texto": "Anota la decisión y la ejecución. El agente no lo controla.", "color": "neutro"}
+  ],
+  "nota": "Tras una denegación o un resultado, el bucle vuelve al paso 2 hasta que algo lo detiene."
+}
