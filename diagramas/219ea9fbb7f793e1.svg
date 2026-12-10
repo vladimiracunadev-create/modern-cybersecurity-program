@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="375" viewBox="0 0 680 375" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Flujos del sistema de custodia</title>
+<desc>Petición y autorización, firma, registros, conciliación y SIEM.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="374" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Flujos del sistema de custodia</text>
+<rect x="20" y="50" width="640" height="62" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="62" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">Petición y</text>
+<text x="38" y="95" font-size="15" fill="#17202a" font-weight="700">autorización</text>
+<text x="224" y="74" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Cliente → IAM → Política → Aprobación → Wallet</text>
+<rect x="20" y="122" width="640" height="44" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="122" width="7" height="44" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="147" font-size="15" fill="#17202a" font-weight="700">Firma y cadena</text>
+<text x="224" y="146" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="146" font-size="13.5" fill="#4a5560">Wallet → Custodia → Blockchain</text>
+<rect x="20" y="176" width="640" height="66" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="176" width="7" height="66" rx="3" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="201" font-size="15" fill="#17202a" font-weight="700">Registros</text>
+<text x="224" y="200" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="200" font-size="13.5" fill="#4a5560">Ledger: escrito desde IAM</text>
+<text x="224" y="222" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="222" font-size="13.5" fill="#4a5560">Auditoría: recibe de IAM y de Custodia</text>
+<rect x="20" y="253" width="640" height="44" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="253" width="7" height="44" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="278" font-size="15" fill="#17202a" font-weight="700">Conciliación</text>
+<text x="224" y="276" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="276" font-size="13.5" fill="#4a5560">Compara Exchange, Blockchain y Ledger</text>
+<rect x="20" y="307" width="640" height="44" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="307" width="7" height="44" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="332" font-size="15" fill="#17202a" font-weight="700">SIEM</text>
+<text x="224" y="330" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="330" font-size="13.5" fill="#4a5560">Recibe la conciliación y la auditoría</text>
+</svg>

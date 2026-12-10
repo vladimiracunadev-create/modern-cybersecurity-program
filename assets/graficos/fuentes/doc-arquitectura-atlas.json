@@ -1,0 +1,136 @@
+{
+  "tipo": "grafo",
+  "titulo": "Arquitectura de la base ATLAS",
+  "descripcion": "La publicación oficial se importa a una instantánea; la capa pedagógica y las citas del programa se consultan junto a ella.",
+  "columnas": 4,
+  "nodos": [
+    {
+      "id": "r",
+      "fila": 0,
+      "col": 0,
+      "ancho": 4,
+      "titulo": "Publicación oficial",
+      "texto": "mitre-atlas/atlas-data",
+      "color": "dato"
+    },
+    {
+      "id": "i",
+      "fila": 1,
+      "col": 0,
+      "ancho": 4,
+      "titulo": "atlas_kb.py importar",
+      "texto": "Valida, calcula huellas y compara",
+      "color": "control"
+    },
+    {
+      "id": "h",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "historial/",
+      "texto": "Cambios y retirados",
+      "color": "neutro"
+    },
+    {
+      "id": "p",
+      "fila": 2,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "pedagogico/",
+      "texto": "Traducciones y relaciones",
+      "color": "modelo"
+    },
+    {
+      "id": "s",
+      "fila": 2,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "instantanea/",
+      "texto": "YAML original y JSON",
+      "color": "dato"
+    },
+    {
+      "id": "c",
+      "fila": 2,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "classes/ y labs/",
+      "texto": "Citas y declaraciones",
+      "color": "modelo"
+    },
+    {
+      "id": "k",
+      "fila": 3,
+      "col": 0,
+      "ancho": 4,
+      "titulo": "atlas_kb.py",
+      "texto": "Consulta y cobertura",
+      "color": "control"
+    },
+    {
+      "id": "m",
+      "fila": 4,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Matriz de cobertura",
+      "texto": "",
+      "color": "neutro"
+    },
+    {
+      "id": "w",
+      "fila": 4,
+      "col": 1,
+      "ancho": 2,
+      "titulo": "Explorador web",
+      "texto": "",
+      "color": "neutro"
+    },
+    {
+      "id": "ci",
+      "fila": 4,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "CI: verificar",
+      "texto": "",
+      "color": "neutro"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "r",
+      "a": "i"
+    },
+    {
+      "de": "i",
+      "a": "h"
+    },
+    {
+      "de": "i",
+      "a": "s"
+    },
+    {
+      "de": "p",
+      "a": "k"
+    },
+    {
+      "de": "s",
+      "a": "k"
+    },
+    {
+      "de": "c",
+      "a": "k"
+    },
+    {
+      "de": "k",
+      "a": "m"
+    },
+    {
+      "de": "k",
+      "a": "w"
+    },
+    {
+      "de": "k",
+      "a": "ci"
+    }
+  ]
+}

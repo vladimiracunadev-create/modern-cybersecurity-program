@@ -1,0 +1,42 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 19",
+  "descripcion": "De los fundamentos al capstone de seguridad de videojuegos.",
+  "pasos": [
+    {
+      "titulo": "Fundamentos",
+      "texto": "341–343",
+      "color": "dato"
+    },
+    {
+      "titulo": "Cliente e información",
+      "texto": "344–347",
+      "color": "ataque"
+    },
+    {
+      "titulo": "Automatización",
+      "texto": "348–350",
+      "color": "ataque"
+    },
+    {
+      "titulo": "Autoridad y red",
+      "texto": "351–352",
+      "color": "modelo"
+    },
+    {
+      "titulo": "Anti-cheat y datos",
+      "texto": "353–356",
+      "color": "control"
+    },
+    {
+      "titulo": "Analítica y gobernanza",
+      "texto": "357–359",
+      "color": "control"
+    },
+    {
+      "titulo": "Capstone",
+      "texto": "360",
+      "color": "aviso"
+    }
+  ]
+}

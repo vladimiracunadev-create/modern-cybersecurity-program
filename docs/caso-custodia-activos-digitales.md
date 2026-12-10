@@ -37,15 +37,7 @@ teórica, sino un artefacto que obligara a usarlos juntos. El catálogo vigente 
 
 ## Modelo de las tres verdades
 
-```mermaid
-flowchart LR
-    L[Verdad contable\nledger, ERP, balances] --> R[Motor de conciliación]
-    O[Verdad operacional\nretiros, exchange, wallet manager] --> R
-    B[Verdad criptográfica\nTXID, bloque, dirección, importe] --> R
-    R --> D{¿Coinciden entidad, activo,\nimporte, estado y tiempo?}
-    D -->|sí| C[Cierre con evidencia]
-    D -->|no| I[Incidente o excepción documentada]
-```
+![Las verdades contable, operacional y criptográfica se concilian; si no coinciden hay incidente o excepción documentada.](../assets/graficos/doc-custodia-tres-verdades.svg)
 
 El diagrama no afirma que la blockchain sea una contabilidad completa. La cadena
 confirma transacciones válidas para su propio protocolo; no conoce por sí sola al
@@ -73,30 +65,10 @@ investigación; no prueba intención ni autoría.**
 
 ## Arquitectura objetivo
 
-```mermaid
-flowchart LR
-    C[Cliente] --> G[API Gateway]
-    G --> I[IAM]
-    I --> T[Transaction Service]
-    T --> P[Policy Engine]
-    P --> K[Risk Engine]
-    K --> A[Approval Workflow]
-    A --> W[Wallet Service]
-    W --> H[MPC o HSM]
-    H --> B[Blockchain]
-    T --> Q[Immutable audit]
-    A --> Q
-    W --> Q
-    B --> R[Reconciliation engine]
-    T --> R
-    Q --> S[SIEM / SOC]
-    R --> S
-    M[Secrets manager + PAM] -. acceso JIT .-> I
-    M -. credenciales rotadas .-> W
-```
+![Entrada, decisión, ejecución, evidencia y conciliación de un servicio de custodia, con gestión de secretos aparte.](../assets/graficos/doc-custodia-arquitectura.svg)
 
-El camino superior separa petición, política, riesgo, aprobación, firma y
-ejecución. El plano de observabilidad recibe eventos antes de que una identidad
+Las tres primeras capas separan petición, política, riesgo, aprobación, firma y
+ejecución. La capa de evidencia recibe eventos antes de que una identidad
 operativa pueda alterarlos y el conciliador compara fuentes independientes. MPC o
 HSM reducen exposición de claves, pero no vuelven legítima una orden autorizada
 con una política incorrecta: IAM responde quién es; autorización, qué puede hacer;

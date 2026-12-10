@@ -54,10 +54,7 @@ Al terminar la parte, el alumno podrá:
 
 ## 🗺️ Estructura temática
 
-```mermaid
-flowchart LR
-  A["291–294<br/>activos, robustez,<br/>datos y extracción"] --> B["295–297<br/>LLM, inyección,<br/>RAG y agentes"] --> C["298–300<br/>operación, abuso<br/>y gobierno"]
-```
+![Del modelo de amenazas a las aplicaciones con LLM y su operación.](../../assets/graficos/parte-15-recorrido.svg)
 
 ## 🧭 Recorrido clase a clase
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="632" viewBox="0 0 680 632" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>El ciclo y quién interviene en cada tramo</title>
+<desc>Siete tramos desde el diseño hasta el aprendizaje, con los roles que intervienen en cada uno y retorno al diseño.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="631" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">El ciclo y quién interviene en cada tramo</text>
+<rect x="26" y="50" width="628" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">🧩 Diseño y desarrollo seguro</text>
+<text x="38" y="93" font-size="13.5" fill="#4a5560">AppSec Engineer · Analista DevSecOps</text>
+<rect x="26" y="130" width="628" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="154" font-size="15" fill="#17202a" font-weight="700">🏗️ Pipeline CI/CD: build, análisis y firma</text>
+<text x="38" y="173" font-size="13.5" fill="#4a5560">Analista DevSecOps · Ingeniero DevSecOps</text>
+<rect x="26" y="210" width="628" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="234" font-size="15" fill="#17202a" font-weight="700">☁️ Plataforma cloud: IAM, clúster y red</text>
+<text x="38" y="253" font-size="13.5" fill="#4a5560">Cloud Security Engineer</text>
+<rect x="26" y="291" width="628" height="58" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="315" font-size="15" fill="#17202a" font-weight="700">🚀 Producción: servicio en marcha</text>
+<text x="38" y="333" font-size="13.5" fill="#4a5560">Cloud Security Engineer · Analista SecOps</text>
+<rect x="26" y="371" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="395" font-size="15" fill="#17202a" font-weight="700">📡 Monitoreo y detección: telemetría, SIEM y EDR</text>
+<text x="38" y="413" font-size="13.5" fill="#4a5560">Analista SOC / Blue Team</text>
+<rect x="26" y="451" width="628" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="475" font-size="15" fill="#17202a" font-weight="700">🚨 Incidente: contención y respuesta</text>
+<text x="38" y="494" font-size="13.5" fill="#4a5560">Analista SecOps · Analista SOC · DFIR</text>
+<rect x="26" y="531" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="555" font-size="15" fill="#17202a" font-weight="700">🧠 Aprendizaje: causa raíz y mejora</text>
+<text x="38" y="574" font-size="13.5" fill="#4a5560">DFIR · Analista SecOps · Analista DevSecOps</text>
+<polyline points="340,108 340,130" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,188 340,210" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,269 340,291" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,349 340,371" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,429 340,451" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,509 340,531" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="654,560 672,560 672,79 654,79" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<text x="20" y="614" font-size="12.5" fill="#4a5560">La flecha de regreso: el aprendizaje retroalimenta requisitos, reglas y controles.</text>
+</svg>

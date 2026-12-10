@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="505" viewBox="0 0 680 505" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Cómo se construye una atribución</title>
+<desc>Varias fuentes se correlacionan en una hipótesis de identidad que debe superar peritajes y contradicción judicial.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="504" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Cómo se construye una atribución</text>
+<rect x="20" y="50" width="640" height="155" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="155" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">Fuentes</text>
+<text x="224" y="74" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Logs y autenticación</text>
+<text x="224" y="96" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="96" font-size="13.5" fill="#4a5560">Proveedor, dominio y hosting</text>
+<text x="224" y="118" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="118" font-size="13.5" fill="#4a5560">Dispositivos incautados</text>
+<text x="224" y="140" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="140" font-size="13.5" fill="#4a5560">Metadatos y cuentas reutilizadas</text>
+<text x="224" y="162" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="162" font-size="13.5" fill="#4a5560">Bancos, exchanges y blockchain</text>
+<text x="224" y="184" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="184" font-size="13.5" fill="#4a5560">Otros miembros y cooperación</text>
+<line x1="340" y1="206" x2="340" y2="224" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="227" width="640" height="44" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="227" width="7" height="44" rx="3" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="252" font-size="15" fill="#17202a" font-weight="700">Correlación</text>
+<text x="224" y="250" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="250" font-size="13.5" fill="#4a5560">Línea temporal común</text>
+<line x1="340" y1="272" x2="340" y2="290" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="293" width="640" height="44" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="293" width="7" height="44" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="318" font-size="15" fill="#17202a" font-weight="700">Hipótesis de identidad</text>
+<text x="224" y="316" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="316" font-size="13.5" fill="#4a5560">Todavía no es una conclusión</text>
+<line x1="340" y1="338" x2="340" y2="356" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="359" width="640" height="44" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="359" width="7" height="44" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="384" font-size="15" fill="#17202a" font-weight="700">Control judicial</text>
+<text x="224" y="382" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="382" font-size="13.5" fill="#4a5560">Órdenes, peritajes y contradicción</text>
+<line x1="340" y1="404" x2="340" y2="422" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="425" width="640" height="44" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<rect x="20" y="425" width="7" height="44" rx="3" fill="#57606a" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="450" font-size="15" fill="#17202a" font-weight="700">Resultado</text>
+<text x="224" y="448" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="236" y="448" font-size="13.5" fill="#4a5560">Prueba aceptada o descartada</text>
+</svg>

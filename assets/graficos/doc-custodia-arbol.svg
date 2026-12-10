@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="315" viewBox="0 0 680 315" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Retiro no autorizado: árbol de ataque</title>
+<desc>Cuatro caminos hacia un retiro no autorizado, con dos formas de lograr cada uno.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="314" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Retiro no autorizado: árbol de ataque</text>
+<rect x="26" y="50" width="628" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Retiro no autorizado</text>
+<rect x="26" y="124" width="148" height="60" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="148" font-size="15" fill="#17202a" font-weight="700">Comprometer</text>
+<text x="38" y="168" font-size="15" fill="#17202a" font-weight="700">identidad</text>
+<rect x="186" y="124" width="148" height="60" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="198" y="148" font-size="15" fill="#17202a" font-weight="700">Abusar de un</text>
+<text x="198" y="168" font-size="15" fill="#17202a" font-weight="700">privilegio</text>
+<rect x="346" y="124" width="148" height="60" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="358" y="148" font-size="15" fill="#17202a" font-weight="700">Manipular el</text>
+<text x="358" y="168" font-size="15" fill="#17202a" font-weight="700">workflow</text>
+<rect x="506" y="124" width="148" height="60" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="518" y="148" font-size="15" fill="#17202a" font-weight="700">Comprometer</text>
+<text x="518" y="168" font-size="15" fill="#17202a" font-weight="700">la firma</text>
+<rect x="26" y="218" width="148" height="74" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="241" font-size="13.5" fill="#4a5560">• Phishing</text>
+<text x="38" y="259" font-size="13.5" fill="#4a5560">• Break glass</text>
+<rect x="186" y="218" width="148" height="74" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="198" y="241" font-size="13.5" fill="#4a5560">• Rol excesivo</text>
+<text x="198" y="259" font-size="13.5" fill="#4a5560">• Colusión</text>
+<rect x="346" y="218" width="148" height="74" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="358" y="241" font-size="13.5" fill="#4a5560">• Mutar el payload</text>
+<text x="358" y="259" font-size="13.5" fill="#4a5560">• Fail open</text>
+<rect x="506" y="218" width="148" height="74" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="518" y="241" font-size="13.5" fill="#4a5560">• Extraer el</text>
+<text x="518" y="259" font-size="13.5" fill="#4a5560">secreto</text>
+<text x="518" y="277" font-size="13.5" fill="#4a5560">• Orden ilegítima</text>
+<polyline points="100,90 100,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="260,90 260,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="420,90 420,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="580,90 580,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="100,184 100,218" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="260,184 260,218" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="420,184 420,218" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="580,184 580,218" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

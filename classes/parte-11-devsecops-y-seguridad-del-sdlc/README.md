@@ -85,14 +85,7 @@ Al terminar la parte, el alumno podrá:
 
 La unidad está ordenada como se construye un sistema de entrega confiable: primero se decide **qué propiedades se desean**, después se producen señales sobre código y ejecución, luego se protege la fábrica de software y finalmente se crea una capacidad organizacional sostenible. Cada clase entrega una evidencia que la siguiente reutiliza.
 
-```mermaid
-flowchart LR
-  A["236–237<br/>SDLC y amenazas"] --> B["238–241<br/>código, ejecución,<br/>dependencias y secretos"]
-  B --> C["242–244<br/>pipeline, artefactos<br/>y políticas"]
-  C --> D["245–247<br/>riesgo, procedencia<br/>y APIs"]
-  D --> E["248<br/>capacidad cultural"]
-  E -. "aprendizaje y mejora" .-> A
-```
+![Progresión de evidencias con un ciclo de aprendizaje que vuelve al diseño.](../../assets/graficos/parte-11-recorrido.svg)
 
 El gráfico representa una progresión de evidencias: las propiedades del diseño alimentan los analizadores; sus resultados se gobiernan en el pipeline; el artefacto adquiere identidad y procedencia; y la organización aprende de la operación para revisar el ciclo.
 

@@ -1,0 +1,118 @@
+{
+  "tipo": "grafo",
+  "titulo": "Recorrido de la Parte 7",
+  "descripcion": "Operación de Red Team cuyos resultados defensivos vuelven a la definición del objetivo.",
+  "columnas": 1,
+  "nodos": [
+    {
+      "id": "n0",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Objetivo, alcance y amenaza",
+      "texto": "161–163",
+      "color": "aviso"
+    },
+    {
+      "id": "n1",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Infraestructura, entrega y acceso",
+      "texto": "164–167",
+      "color": "ataque"
+    },
+    {
+      "id": "n2",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Capas de observación del endpoint",
+      "texto": "168–169",
+      "color": "dato"
+    },
+    {
+      "id": "n3",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Identidad, rutas y confianza de AD",
+      "texto": "170–175",
+      "color": "ataque"
+    },
+    {
+      "id": "n4",
+      "fila": 4,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "OPSEC y dimensión física",
+      "texto": "176–177",
+      "color": "ataque"
+    },
+    {
+      "id": "n5",
+      "fila": 5,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Validación purple team",
+      "texto": "178",
+      "color": "control"
+    },
+    {
+      "id": "n6",
+      "fila": 6,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Informe y métricas",
+      "texto": "179",
+      "color": "control"
+    },
+    {
+      "id": "n7",
+      "fila": 7,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Regresión con Atomic y CALDERA",
+      "texto": "180",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "n0",
+      "a": "n1"
+    },
+    {
+      "de": "n1",
+      "a": "n2"
+    },
+    {
+      "de": "n2",
+      "a": "n3"
+    },
+    {
+      "de": "n3",
+      "a": "n4"
+    },
+    {
+      "de": "n4",
+      "a": "n5"
+    },
+    {
+      "de": "n5",
+      "a": "n6"
+    },
+    {
+      "de": "n6",
+      "a": "n7"
+    },
+    {
+      "de": "n7",
+      "a": "n0",
+      "punteada": true,
+      "lado": "der"
+    }
+  ],
+  "separacion": 22,
+  "nota": "La flecha de regreso: los resultados defensivos cambian el siguiente objetivo y sus reglas."
+}

@@ -111,22 +111,7 @@ El CI del repositorio verifica que ninguna clase de esta parte pierda las seccio
 | APIs y protocolo | 110–113 | REST, GraphQL, request smuggling/cache, client-side | ≈ 7 h 40 |
 | Cierre profesional | 114–115 | Bug bounty y secure coding | ≈ 3 h 50 |
 
-```mermaid
-flowchart TD
-  A["Fundamentos y herramientas<br/>086-090"] --> B["Inyecciones<br/>091-095"]
-  A --> C["Cross-site<br/>096-099"]
-  A --> D["Datos, auth y sesiones<br/>100-105"]
-  B --> E["Server-side avanzado<br/>106-109"]
-  C --> F["APIs y protocolo<br/>110-113"]
-  D --> F
-  E --> G["Cierre: bug bounty y secure coding<br/>114-115"]
-  F --> G
-  G --> H["Parte 5: Explotacion de binarios"]
-  classDef n fill:#eaf3ee,stroke:#2e8b57,color:#12321f
-  classDef d fill:#0b3d2e,stroke:#0b3d2e,color:#ffffff
-  class B,C,D,E,F n
-  class A,G,H d
-```
+![Tres frentes tras los fundamentos: inyecciones, cross-site y datos y sesiones; convergen en el cierre.](../../assets/graficos/parte-04-recorrido.svg)
 
 ## 📖 Guía capítulo a capítulo
 

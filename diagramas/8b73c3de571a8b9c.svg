@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="186" viewBox="0 0 680 186" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Maker-checker de una operación</title>
+<desc>Una operación pasa por maker, validación, checker, firma, ejecución, ledger, conciliación y auditoría.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="185" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Maker-checker de una operación</text>
+<rect x="34" y="50" width="132" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="46" y="74" font-size="15" fill="#17202a" font-weight="700">Maker</text>
+<rect x="194" y="50" width="132" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="206" y="74" font-size="15" fill="#17202a" font-weight="700">Validación</text>
+<rect x="354" y="50" width="132" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="366" y="74" font-size="15" fill="#17202a" font-weight="700">Checker</text>
+<rect x="514" y="50" width="132" height="40" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="526" y="74" font-size="15" fill="#17202a" font-weight="700">Firma</text>
+<rect x="514" y="124" width="132" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="526" y="148" font-size="15" fill="#17202a" font-weight="700">Ejecución</text>
+<rect x="354" y="124" width="132" height="40" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="366" y="148" font-size="15" fill="#17202a" font-weight="700">Ledger</text>
+<rect x="194" y="124" width="132" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="206" y="148" font-size="15" fill="#17202a" font-weight="700">Conciliación</text>
+<rect x="34" y="124" width="132" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="46" y="148" font-size="15" fill="#17202a" font-weight="700">Auditoría</text>
+<polyline points="166,70 194,70" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="326,70 354,70" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="486,70 514,70" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="580,90 580,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="514,144 486,144" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="354,144 326,144" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="194,144 166,144" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

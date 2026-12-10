@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="539" viewBox="0 0 680 539" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Arquitectura de la base ATLAS</title>
+<desc>La publicación oficial se importa a una instantánea; la capa pedagógica y las citas del programa se consultan junto a ella.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="538" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Arquitectura de la base ATLAS</text>
+<rect x="26" y="50" width="628" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Publicación oficial</text>
+<text x="38" y="93" font-size="13.5" fill="#4a5560">mitre-atlas/atlas-data</text>
+<rect x="26" y="142" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="166" font-size="15" fill="#17202a" font-weight="700">atlas_kb.py importar</text>
+<text x="38" y="185" font-size="13.5" fill="#4a5560">Valida, calcula huellas y compara</text>
+<rect x="26" y="234" width="148" height="96" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="258" font-size="15" fill="#17202a" font-weight="700">historial/</text>
+<text x="38" y="277" font-size="13.5" fill="#4a5560">Cambios y</text>
+<text x="38" y="295" font-size="13.5" fill="#4a5560">retirados</text>
+<rect x="186" y="234" width="148" height="96" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="198" y="258" font-size="15" fill="#17202a" font-weight="700">pedagogico/</text>
+<text x="198" y="277" font-size="13.5" fill="#4a5560">Traducciones y</text>
+<text x="198" y="295" font-size="13.5" fill="#4a5560">relaciones</text>
+<rect x="346" y="234" width="148" height="96" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="358" y="258" font-size="15" fill="#17202a" font-weight="700">instantanea/</text>
+<text x="358" y="277" font-size="13.5" fill="#4a5560">YAML original y</text>
+<text x="358" y="295" font-size="13.5" fill="#4a5560">JSON</text>
+<rect x="506" y="234" width="148" height="96" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="518" y="258" font-size="15" fill="#17202a" font-weight="700">classes/ y</text>
+<text x="518" y="279" font-size="15" fill="#17202a" font-weight="700">labs/</text>
+<text x="518" y="297" font-size="13.5" fill="#4a5560">Citas y</text>
+<text x="518" y="315" font-size="13.5" fill="#4a5560">declaraciones</text>
+<rect x="26" y="365" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="389" font-size="15" fill="#17202a" font-weight="700">atlas_kb.py</text>
+<text x="38" y="407" font-size="13.5" fill="#4a5560">Consulta y cobertura</text>
+<rect x="26" y="457" width="148" height="60" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="481" font-size="15" fill="#17202a" font-weight="700">Matriz de</text>
+<text x="38" y="501" font-size="15" fill="#17202a" font-weight="700">cobertura</text>
+<rect x="186" y="457" width="308" height="60" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="198" y="481" font-size="15" fill="#17202a" font-weight="700">Explorador web</text>
+<rect x="506" y="457" width="148" height="60" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="518" y="481" font-size="15" fill="#17202a" font-weight="700">CI: verificar</text>
+<polyline points="340,108 340,142" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="100,200 100,234" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="420,200 420,234" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="260,331 260,365" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="420,331 420,365" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="580,331 580,365" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="100,423 100,457" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,423 340,457" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="580,423 580,457" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

@@ -54,10 +54,7 @@ Esta parte asume **haber cursado las Partes 1–15**. En concreto: fundamentos y
 
 ## 🗺️ Estructura temática
 
-```mermaid
-flowchart LR
-  A["301–302<br/>ruta y método"] --> B["303–308<br/>capstones por función"] --> C["309–310<br/>portafolio y continuidad"]
-```
+![Ruta, capstones por función y portafolio.](../../assets/graficos/parte-16-recorrido.svg)
 
 ## 🧭 Recorrido clase a clase
 

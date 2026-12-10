@@ -1,0 +1,104 @@
+{
+  "tipo": "grafo",
+  "titulo": "El mismo comando, dos servidores",
+  "descripcion": "El comando del cliente altera el estado en el modo vulnerable y se contrasta con invariantes en el seguro; ambos generan telemetría.",
+  "columnas": 2,
+  "nodos": [
+    {
+      "id": "c",
+      "fila": 0,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Cliente educativo",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "s",
+      "fila": 1,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Servidor simulado",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "v",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Estado alterado",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "a",
+      "fila": 2,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Estado autoritativo",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "t",
+      "fila": 3,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Telemetría sintética",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "d",
+      "fila": 4,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Reglas explicables",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "r",
+      "fila": 5,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Revisión y causa raíz",
+      "texto": "",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "c",
+      "a": "s",
+      "texto": "PlayerCommand"
+    },
+    {
+      "de": "s",
+      "a": "v",
+      "texto": "VULNERABLE: acepta claims"
+    },
+    {
+      "de": "s",
+      "a": "a",
+      "texto": "SECURE: invariantes"
+    },
+    {
+      "de": "v",
+      "a": "t"
+    },
+    {
+      "de": "a",
+      "a": "t"
+    },
+    {
+      "de": "t",
+      "a": "d"
+    },
+    {
+      "de": "d",
+      "a": "r"
+    }
+  ]
+}

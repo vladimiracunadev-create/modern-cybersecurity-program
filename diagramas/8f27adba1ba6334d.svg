@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="485" viewBox="0 0 680 485" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Desde qué base se llega a cada cargo</title>
+<desc>Cinco bases profesionales conducen a jefaturas y especializaciones, y estas al cargo de CISO y a la asesoría.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="484" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Desde qué base se llega a cada cargo</text>
+<rect x="25" y="50" width="118" height="96" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="37" y="74" font-size="15" fill="#17202a" font-weight="700">Base</text>
+<text x="37" y="94" font-size="15" fill="#17202a" font-weight="700">técnica</text>
+<text x="37" y="113" font-size="13.5" fill="#4a5560">SOC, SecOps y</text>
+<text x="37" y="131" font-size="13.5" fill="#4a5560">redes</text>
+<rect x="153" y="50" width="118" height="96" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="165" y="74" font-size="15" fill="#17202a" font-weight="700">Base GRC</text>
+<text x="165" y="93" font-size="13.5" fill="#4a5560">Riesgo y</text>
+<text x="165" y="111" font-size="13.5" fill="#4a5560">auditoría</text>
+<rect x="281" y="50" width="118" height="96" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="293" y="74" font-size="15" fill="#17202a" font-weight="700">Base de</text>
+<text x="293" y="94" font-size="15" fill="#17202a" font-weight="700">ingeniería</text>
+<text x="293" y="113" font-size="13.5" fill="#4a5560">AppSec y</text>
+<text x="293" y="131" font-size="13.5" fill="#4a5560">producto</text>
+<rect x="409" y="50" width="118" height="96" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="421" y="74" font-size="15" fill="#17202a" font-weight="700">Base</text>
+<text x="421" y="94" font-size="15" fill="#17202a" font-weight="700">industrial</text>
+<text x="421" y="113" font-size="13.5" fill="#4a5560">Control y OT</text>
+<rect x="537" y="50" width="118" height="96" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="549" y="74" font-size="15" fill="#17202a" font-weight="700">Base de</text>
+<text x="549" y="94" font-size="15" fill="#17202a" font-weight="700">datos e IA</text>
+<text x="549" y="113" font-size="13.5" fill="#4a5560">ML y datos</text>
+<rect x="25" y="180" width="246" height="60" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="37" y="204" font-size="15" fill="#17202a" font-weight="700">Jefe de Seguridad de la</text>
+<text x="37" y="225" font-size="15" fill="#17202a" font-weight="700">Información</text>
+<rect x="281" y="180" width="118" height="60" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="293" y="204" font-size="15" fill="#17202a" font-weight="700">Product</text>
+<text x="293" y="225" font-size="15" fill="#17202a" font-weight="700">CISO</text>
+<rect x="409" y="180" width="118" height="60" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="421" y="204" font-size="15" fill="#17202a" font-weight="700">OT CISO</text>
+<rect x="537" y="180" width="118" height="60" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="549" y="204" font-size="15" fill="#17202a" font-weight="700">AI CISO</text>
+<rect x="25" y="275" width="118" height="40" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="37" y="299" font-size="15" fill="#17202a" font-weight="700">BISO</text>
+<rect x="25" y="349" width="630" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="37" y="373" font-size="15" fill="#17202a" font-weight="700">CISO</text>
+<rect x="25" y="423" width="310" height="40" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="37" y="447" font-size="15" fill="#17202a" font-weight="700">Field CISO o Customer CISO</text>
+<rect x="345" y="423" width="310" height="40" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="357" y="447" font-size="15" fill="#17202a" font-weight="700">vCISO, Fractional, Interim</text>
+<polyline points="84,146 84,180" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="212,146 212,180" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,146 340,180" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="468,146 468,180" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="596,146 596,180" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="84,241 84,275" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="148,241 148,349" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="84,315 84,349" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,241 340,349" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="468,241 468,349" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="596,241 596,349" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,389 500,423" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,389 180,423" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="25,211 8,211 8,443 25,443" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

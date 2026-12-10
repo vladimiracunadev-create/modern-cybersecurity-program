@@ -654,7 +654,7 @@ export const RESOURCES = [
       },
       {
         "t": "dg",
-        "img": "f19c6122d787d925"
+        "img": "b8589f9572144f77"
       },
       {
         "t": "p",
@@ -1174,7 +1174,7 @@ export const RESOURCES = [
       },
       {
         "t": "dg",
-        "img": "fa5067f1be5f6b4f"
+        "img": "913b58dd903712c3"
       },
       {
         "t": "p",
@@ -1319,7 +1319,7 @@ export const RESOURCES = [
       },
       {
         "t": "dg",
-        "img": "2184a4c631977d51"
+        "img": "551167bad3d2e1f6"
       },
       {
         "t": "h2",
@@ -43512,7 +43512,7 @@ export const RESOURCES = [
       },
       {
         "t": "dg",
-        "img": "29bad1b94e268586"
+        "img": "84d2bbf969c1fad3"
       },
       {
         "t": "p",
@@ -43640,7 +43640,7 @@ export const RESOURCES = [
       },
       {
         "t": "dg",
-        "img": "7a79b781e7945c1b"
+        "img": "5e851c55d4714b07"
       },
       {
         "t": "p",
@@ -43652,7 +43652,7 @@ export const RESOURCES = [
       },
       {
         "t": "dg",
-        "img": "be2eaef895d88d49"
+        "img": "5ca340790451f3c0"
       },
       {
         "t": "p",
@@ -43668,7 +43668,7 @@ export const RESOURCES = [
       },
       {
         "t": "dg",
-        "img": "3ce0ff67f626466c"
+        "img": "727972a2fb3eeeb7"
       },
       {
         "t": "p",
@@ -43747,7 +43747,7 @@ export const RESOURCES = [
       },
       {
         "t": "dg",
-        "img": "ab13116deb5b5938"
+        "img": "2ec6c9da00f00d01"
       },
       {
         "t": "p",
@@ -43925,7 +43925,7 @@ export const RESOURCES = [
       },
       {
         "t": "dg",
-        "img": "c269cfcec6e38171"
+        "img": "84fac67fcdde1c95"
       },
       {
         "t": "p",

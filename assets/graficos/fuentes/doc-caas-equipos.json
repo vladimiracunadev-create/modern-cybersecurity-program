@@ -1,0 +1,97 @@
+{
+  "tipo": "grafo",
+  "titulo": "Quién aporta qué durante un ataque",
+  "descripcion": "CTI, SOC, operaciones y DFIR forman un ciclo; el dueño del servicio decide el riesgo y Legal fija límites.",
+  "columnas": 3,
+  "nodos": [
+    {
+      "id": "cti",
+      "fila": 0,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "CTI",
+      "texto": "Contexto y confianza",
+      "color": "dato"
+    },
+    {
+      "id": "soc",
+      "fila": 1,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "SOC",
+      "texto": "Detección e impacto",
+      "color": "modelo"
+    },
+    {
+      "id": "ops",
+      "fila": 2,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "SecOps e infraestructura",
+      "texto": "Mitigación y continuidad",
+      "color": "control"
+    },
+    {
+      "id": "dfir",
+      "fila": 3,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "DFIR",
+      "texto": "Línea temporal y causa raíz",
+      "color": "modelo"
+    },
+    {
+      "id": "ciso",
+      "fila": 2,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "CISO o dueño del servicio",
+      "texto": "Riesgo y autoridad",
+      "color": "aviso"
+    },
+    {
+      "id": "legal",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Legal, privacidad y autoridades",
+      "texto": "Gobiernan a CTI y piden preservación a DFIR",
+      "color": "aviso"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "cti",
+      "a": "soc"
+    },
+    {
+      "de": "soc",
+      "a": "ops"
+    },
+    {
+      "de": "ops",
+      "a": "dfir"
+    },
+    {
+      "de": "dfir",
+      "a": "cti",
+      "lado": "der"
+    },
+    {
+      "de": "ciso",
+      "a": "ops"
+    },
+    {
+      "de": "legal",
+      "a": "dfir",
+      "punteada": true
+    },
+    {
+      "de": "legal",
+      "a": "cti",
+      "punteada": true,
+      "lado": "izq"
+    }
+  ],
+  "hueco": 26
+}

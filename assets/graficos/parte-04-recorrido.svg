@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="465" viewBox="0 0 680 465" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 4</title>
+<desc>Tres frentes tras los fundamentos: inyecciones, cross-site y datos y sesiones; convergen en el cierre.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="464" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 4</text>
+<rect x="26" y="50" width="628" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Fundamentos y herramientas · 086–090</text>
+<rect x="26" y="124" width="201" height="78" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="148" font-size="15" fill="#17202a" font-weight="700">Inyecciones</text>
+<text x="38" y="167" font-size="13.5" fill="#4a5560">091–095</text>
+<rect x="239" y="124" width="201" height="78" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="251" y="148" font-size="15" fill="#17202a" font-weight="700">Cross-site</text>
+<text x="251" y="167" font-size="13.5" fill="#4a5560">096–099</text>
+<rect x="453" y="124" width="201" height="78" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="465" y="148" font-size="15" fill="#17202a" font-weight="700">Datos, autenticación y</text>
+<text x="465" y="168" font-size="15" fill="#17202a" font-weight="700">sesiones</text>
+<text x="465" y="187" font-size="13.5" fill="#4a5560">100–105</text>
+<rect x="26" y="237" width="201" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="261" font-size="15" fill="#17202a" font-weight="700">Server-side avanzado</text>
+<text x="38" y="279" font-size="13.5" fill="#4a5560">106–109</text>
+<rect x="239" y="237" width="415" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="251" y="261" font-size="15" fill="#17202a" font-weight="700">APIs y protocolo</text>
+<text x="251" y="279" font-size="13.5" fill="#4a5560">110–113</text>
+<rect x="26" y="329" width="628" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="353" font-size="15" fill="#17202a" font-weight="700">Cierre: bug bounty y código seguro · 114–115</text>
+<rect x="26" y="403" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="427" font-size="15" fill="#17202a" font-weight="700">Parte 5: explotación de binarios</text>
+<polyline points="127,90 127,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,90 340,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,90 553,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="127,203 127,237" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,203 340,237" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,203 553,237" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="127,295 127,329" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,295 340,329" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,369 340,403" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

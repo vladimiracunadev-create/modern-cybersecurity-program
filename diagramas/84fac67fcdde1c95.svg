@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="466" viewBox="0 0 680 466" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Del estado canónico a la decisión</title>
+<desc>Ingeniería, análisis y decisión encadenados, con límites de privacidad, apoyo del SOC y retorno al diseño.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="465" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Del estado canónico a la decisión</text>
+<rect x="219" y="50" width="242" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="231" y="74" font-size="15" fill="#17202a" font-weight="700">Juego y backend</text>
+<text x="231" y="93" font-size="13.5" fill="#4a5560">Estado canónico</text>
+<rect x="219" y="142" width="242" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="231" y="166" font-size="15" fill="#17202a" font-weight="700">Game Security Engineer</text>
+<text x="231" y="185" font-size="13.5" fill="#4a5560">Prevención y telemetría</text>
+<rect x="219" y="234" width="242" height="96" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="231" y="258" font-size="15" fill="#17202a" font-weight="700">Game Integrity Analyst</text>
+<text x="231" y="277" font-size="13.5" fill="#4a5560">Triaje e investigación</text>
+<rect x="219" y="365" width="242" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="231" y="389" font-size="15" fill="#17202a" font-weight="700">Trust and Safety</text>
+<text x="231" y="407" font-size="13.5" fill="#4a5560">Decisión y apelación</text>
+<rect x="27" y="142" width="152" height="58" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="39" y="166" font-size="15" fill="#17202a" font-weight="700">SOC y DFIR</text>
+<text x="39" y="185" font-size="13.5" fill="#4a5560">Incidente técnico</text>
+<rect x="501" y="234" width="152" height="96" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="513" y="258" font-size="15" fill="#17202a" font-weight="700">Privacidad y</text>
+<text x="513" y="279" font-size="15" fill="#17202a" font-weight="700">Legal</text>
+<text x="513" y="297" font-size="13.5" fill="#4a5560">Límites de datos y</text>
+<text x="513" y="315" font-size="13.5" fill="#4a5560">proporcionalidad</text>
+<polyline points="340,108 340,142" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,200 340,234" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,331 340,365" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="179,171 219,171" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<polyline points="653,283 672,283 672,171 461,171" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<polyline points="577,331 577,348 340,348 340,365" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<polyline points="219,283 8,283 8,79 219,79" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<text x="20" y="448" font-size="12.5" fill="#4a5560">La flecha de regreso por la izquierda: un falso positivo o un abuso nuevo vuelve al diseño.</text>
+</svg>

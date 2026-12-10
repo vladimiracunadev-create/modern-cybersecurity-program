@@ -1,0 +1,92 @@
+{
+  "tipo": "grafo",
+  "titulo": "Recorrido de la Parte 20",
+  "descripcion": "De los tipos de debilidad a ocurrencias concretas y decisiones de prioridad.",
+  "columnas": 1,
+  "nodos": [
+    {
+      "id": "n0",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Catálogo y causa raíz · 361–362",
+      "texto": "Qué es una debilidad y cómo se elige",
+      "color": "dato"
+    },
+    {
+      "id": "n1",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Familias de debilidades · 363–366",
+      "texto": "Mecanismo y corrección",
+      "color": "dato"
+    },
+    {
+      "id": "n2",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "CVE · 367",
+      "texto": "La ocurrencia concreta",
+      "color": "control"
+    },
+    {
+      "id": "n3",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "CVSS · 368",
+      "texto": "Severidad bajo supuestos",
+      "color": "control"
+    },
+    {
+      "id": "n4",
+      "fila": 4,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "EPSS y KEV · 369",
+      "texto": "Probabilidad y explotación",
+      "color": "control"
+    },
+    {
+      "id": "n5",
+      "fila": 5,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Ciclo completo · 370",
+      "texto": "Corrección verificada",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "n0",
+      "a": "n1"
+    },
+    {
+      "de": "n1",
+      "a": "n2"
+    },
+    {
+      "de": "n2",
+      "a": "n3"
+    },
+    {
+      "de": "n3",
+      "a": "n4"
+    },
+    {
+      "de": "n4",
+      "a": "n5"
+    },
+    {
+      "de": "n1",
+      "a": "n5",
+      "punteada": true,
+      "lado": "der"
+    }
+  ],
+  "separacion": 24,
+  "nota": "La línea discontinua: las familias de debilidades alimentan el ciclo completo."
+}

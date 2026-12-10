@@ -69,18 +69,7 @@ Al terminar la parte, el alumno podrá:
 
 La parte sigue una dependencia deliberada: primero se construye la capacidad operativa y sus datos; luego se escriben y validan detecciones; finalmente se gobierna el aprendizaje. Saltar directamente a reglas suele producir búsquedas sin datos confiables ni proceso de respuesta.
 
-```mermaid
-flowchart LR
-    SOC[SOC y proceso<br/>181] --> TEL[Telemetría y SIEM<br/>182-185]
-    TEL --> DET[Sigma y ATT&CK<br/>186-187]
-    DET --> HUNT[Hunting y endpoint<br/>188-190]
-    TEL --> NET[Red y comportamientos<br/>191-194]
-    HUNT --> CTI[CTI y SOAR<br/>195-196]
-    NET --> CTI
-    CTI --> GOV[Métricas y casos<br/>197-198]
-    GOV --> ENG[Ingeniería de detección<br/>199]
-    ENG --> PUR[Purple team y regresión<br/>200]
-```
+![Del SOC y la telemetría a la detección y la red, que confluyen en inteligencia y automatización.](../../assets/graficos/parte-08-recorrido.svg)
 
 ## 📚 Recorrido explicado, clase por clase
 

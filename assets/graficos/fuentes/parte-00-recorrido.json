@@ -1,0 +1,128 @@
+{
+  "tipo": "grafo",
+  "titulo": "Recorrido de la Parte 0",
+  "descripcion": "Marco conceptual y laboratorio; sistemas operativos y redes en paralelo; automatización, herramientas, criptografía y ética antes de la Parte 1.",
+  "columnas": 2,
+  "nodos": [
+    {
+      "id": "a",
+      "fila": 0,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Marco conceptual",
+      "texto": "Clases 001–003",
+      "color": "dato"
+    },
+    {
+      "id": "b",
+      "fila": 1,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Laboratorio aislado",
+      "texto": "Clase 004",
+      "color": "dato"
+    },
+    {
+      "id": "c",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Sistemas operativos",
+      "texto": "Clases 005–009",
+      "color": "neutro"
+    },
+    {
+      "id": "d",
+      "fila": 2,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Redes TCP/IP",
+      "texto": "Clases 010–014",
+      "color": "neutro"
+    },
+    {
+      "id": "e",
+      "fila": 3,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Automatización con Python",
+      "texto": "Clases 015–017",
+      "color": "modelo"
+    },
+    {
+      "id": "f",
+      "fila": 4,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Herramientas y datos",
+      "texto": "Clases 018–020",
+      "color": "modelo"
+    },
+    {
+      "id": "g",
+      "fila": 5,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Criptografía e interiores",
+      "texto": "Clases 021–024",
+      "color": "modelo"
+    },
+    {
+      "id": "h",
+      "fila": 6,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Ética y legalidad",
+      "texto": "Clase 025",
+      "color": "aviso"
+    },
+    {
+      "id": "i",
+      "fila": 7,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Parte 1: redes y seguridad de redes",
+      "texto": "",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "a",
+      "a": "b"
+    },
+    {
+      "de": "b",
+      "a": "c"
+    },
+    {
+      "de": "b",
+      "a": "d"
+    },
+    {
+      "de": "c",
+      "a": "e"
+    },
+    {
+      "de": "d",
+      "a": "e"
+    },
+    {
+      "de": "e",
+      "a": "f"
+    },
+    {
+      "de": "f",
+      "a": "g"
+    },
+    {
+      "de": "g",
+      "a": "h"
+    },
+    {
+      "de": "h",
+      "a": "i"
+    }
+  ],
+  "separacion": 24
+}

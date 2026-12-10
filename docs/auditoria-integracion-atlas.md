@@ -32,18 +32,7 @@ resolver ni cerrar.
 
 ## 2. Arquitectura
 
-```mermaid
-flowchart LR
-  R["Release oficial<br/>mitre-atlas/atlas-data"] --> I["atlas_kb.py importar<br/>validar · huellas · diff"]
-  I --> S["instantanea/<br/>YAML original + JSON"]
-  I --> H["historial/<br/>cambios y retirados"]
-  P["pedagogico/<br/>traducciones y relaciones"] --> K["atlas_kb.py<br/>consulta y cobertura"]
-  S --> K
-  C["classes/ y labs/<br/>citas y declaraciones"] --> K
-  K --> M["matriz de cobertura"]
-  K --> W["explorador web"]
-  K --> CI["CI: verificar"]
-```
+![La publicación oficial se importa a una instantánea; la capa pedagógica y las citas del programa se consultan junto a ella.](../assets/graficos/doc-arquitectura-atlas.svg)
 
 La instantánea oficial y la capa pedagógica viven en carpetas distintas: una actualización de ATLAS
 reemplaza la primera y **nunca escribe** en la segunda. La escritura es atómica; una descarga corrupta o una
@@ -134,13 +123,14 @@ correspondencia con ATLAS.
 
 ### Gráficos, glosarios y coherencia
 
-- **Gráficos SVG propios** (`assets/graficos/`): 30 gráficos de ancho fijo con una paleta de significado
+- **Gráficos SVG propios** (`assets/graficos/`): 74 gráficos de ancho fijo con una paleta de significado
   constante, generados desde JSON por `scripts/graficos_svg.py`. Cubren las clases 291–300, 339 y 382–385,
-  el README de la Parte 22 y el de la base ATLAS. Los diagramas Mermaid del resto del programa no se
-  tocaron.
+  el README de la base ATLAS y toda la documentación fuera de las clases: portada, recorridos de las
+  partes, `docs/`, rutas y laboratorios, donde sustituyen a 44 diagramas Mermaid. Los diagramas Mermaid de
+  las demás clases no se tocaron.
 - **Corrección en la rasterización y en el manual:** Edge puede devolver el control antes de escribir el
   archivo. `mermaid_svg.py` borraba el HTML temporal en ese momento y `salida_atomica.py` abandonaba el
-  manual (49,9 MB, 1.789 páginas) antes de que terminara. Ambos esperan ahora a que el archivo deje de crecer.
+  manual (49,9 MB, 1.792 páginas) antes de que terminara. Ambos esperan ahora a que el archivo deje de crecer.
 - **Verificador de diagramas:** daba por ausente el de la clase 353 porque una palabra se parte en un
   guion al imprimir; el diagrama sí estaba. Ahora tolera ese corte.
 - **Glosarios:** el generador solo leía glosarios en tabla; 53 clases (167–220) los tenían en lista y no
@@ -170,7 +160,7 @@ Ejecutadas en local sobre Windows 11 con Python y Microsoft Edge, el 2026-12-10.
 | Registro de fuentes (`verify-sources`) | coherente; 116 entradas siguen marcadas como pendientes |
 | Base ATLAS: pruebas, `verificar --reconstruir` y cobertura | 16 pruebas; sin incidencias |
 | Laboratorio `atlas-ia-defense` | 28 pruebas |
-| Glosario global y gráficos SVG | 7 y 5 pruebas; salidas al día |
+| Glosario global y gráficos SVG | 7 y 6 pruebas; salidas al día |
 | Base CWE | 84 pruebas, 29 comprobaciones y matriz al día |
 | Resto de laboratorios | appsec-code 81 (2 omitidas), devsecops 87, llmjacking 26, hardware 25, ingeniería inversa 23, octubre 33, noviembre 41, blue team 6, custodia 3, lanzamientos 5, game security 8 |
 | Bandit y markdownlint | sin hallazgos medios o altos; 0 errores |
@@ -204,7 +194,8 @@ y detectarla en un sistema real son tres cosas distintas, y la matriz solo mide 
   no forma parte de este cambio.
 - Las dos entradas de reglamentos de la UE quedan como **pendientes**: EUR-Lex no entregó el texto a la
   comprobación automática. Hay que leer el artículo 50.2 y el 4 que cita la clase 300.
-- Los gráficos nuevos no dibujan retornos ni ramas; el texto que los acompaña los explica.
+- Los gráficos se colocan a mano en una rejilla. El generador rechaza una flecha que cruce una caja, pero
+  no juzga la legibilidad: eso se revisa mirándolos.
 - Al escribir los glosarios de las clases 221–235 se señalaron errores y comandos desfasados **anteriores a
   este cambio** en esas clases (por ejemplo, los pilares de Well-Architected en la 221 o la sintaxis de
   Prowler en la 222). No se corrigieron: requieren su propia revisión con fuentes.

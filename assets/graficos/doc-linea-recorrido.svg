@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="797" viewBox="0 0 680 797" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Del conocimiento técnico a sus consecuencias</title>
+<desc>Sin autorización, la conducta puede acabar en denuncia, investigación, control judicial y pena.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="796" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Del conocimiento técnico a sus consecuencias</text>
+<rect x="26" y="50" width="628" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Conocimiento técnico</text>
+<rect x="26" y="124" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="148" font-size="15" fill="#17202a" font-weight="700">¿Existe autorización válida?</text>
+<rect x="26" y="198" width="308" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="222" font-size="15" fill="#17202a" font-weight="700">Ejercicio profesional</text>
+<rect x="346" y="198" width="308" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="222" font-size="15" fill="#17202a" font-weight="700">Conducta posiblemente delictiva</text>
+<rect x="26" y="272" width="308" height="60" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="296" font-size="15" fill="#17202a" font-weight="700">Carrera, reputación, ingresos y</text>
+<text x="38" y="317" font-size="15" fill="#17202a" font-weight="700">certificación</text>
+<rect x="346" y="272" width="308" height="60" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="296" font-size="15" fill="#17202a" font-weight="700">Denuncia o detección</text>
+<rect x="346" y="367" width="308" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="391" font-size="15" fill="#17202a" font-weight="700">Investigación</text>
+<text x="358" y="409" font-size="13.5" fill="#4a5560">Preservar, correlacionar y atribuir</text>
+<rect x="346" y="459" width="308" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="358" y="483" font-size="15" fill="#17202a" font-weight="700">Control judicial y contradicción</text>
+<rect x="346" y="533" width="308" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="358" y="557" font-size="15" fill="#17202a" font-weight="700">¿Qué logra probarse?</text>
+<rect x="26" y="607" width="308" height="76" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="631" font-size="15" fill="#17202a" font-weight="700">Fin del proceso penal</text>
+<text x="38" y="650" font-size="13.5" fill="#4a5560">Archivo o absolución</text>
+<rect x="346" y="607" width="308" height="76" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="631" font-size="15" fill="#17202a" font-weight="700">Condena</text>
+<text x="358" y="650" font-size="13.5" fill="#4a5560">Prisión o pena sustitutiva, multa,</text>
+<text x="358" y="668" font-size="13.5" fill="#4a5560">restitución y decomiso</text>
+<rect x="346" y="717" width="308" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="741" font-size="15" fill="#17202a" font-weight="700">Efectos posibles</text>
+<text x="358" y="760" font-size="13.5" fill="#4a5560">Laborales, reputacionales y migratorios</text>
+<polyline points="340,90 340,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,164 180,198" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,164 500,198" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,238 180,272" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,238 500,272" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,333 500,367" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,425 500,459" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,499 500,533" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,573 500,590 180,590 180,607" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,573 500,607" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,683 500,717" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="127" y="172" width="106" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="180" y="185" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">Sí, y en alcance</text>
+<rect x="448" y="172" width="104" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="500" y="185" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">No, o se excede</text>
+<rect x="112" y="590" width="136" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="180" y="603" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">Archivo o absolución</text>
+<rect x="470" y="581" width="60" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="500" y="594" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">Condena</text>
+</svg>

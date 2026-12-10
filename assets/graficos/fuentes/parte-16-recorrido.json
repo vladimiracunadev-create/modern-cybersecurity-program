@@ -1,0 +1,22 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 16",
+  "descripcion": "Ruta, capstones por función y portafolio.",
+  "pasos": [
+    {
+      "titulo": "Ruta y método",
+      "texto": "301–302",
+      "color": "dato"
+    },
+    {
+      "titulo": "Capstones por función",
+      "texto": "303–308",
+      "color": "modelo"
+    },
+    {
+      "titulo": "Portafolio y continuidad",
+      "texto": "309–310",
+      "color": "control"
+    }
+  ]
+}

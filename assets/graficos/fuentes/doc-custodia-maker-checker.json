@@ -1,0 +1,111 @@
+{
+  "tipo": "grafo",
+  "titulo": "Maker-checker de una operación",
+  "descripcion": "Una operación pasa por maker, validación, checker, firma, ejecución, ledger, conciliación y auditoría.",
+  "columnas": 4,
+  "nodos": [
+    {
+      "id": "n0",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Maker",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "n1",
+      "fila": 0,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Validación",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "n2",
+      "fila": 0,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Checker",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "n3",
+      "fila": 0,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "Firma",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "n4",
+      "fila": 1,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "Ejecución",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "n5",
+      "fila": 1,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Ledger",
+      "texto": "",
+      "color": "neutro"
+    },
+    {
+      "id": "n6",
+      "fila": 1,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Conciliación",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "n7",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Auditoría",
+      "texto": "",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "n0",
+      "a": "n1"
+    },
+    {
+      "de": "n1",
+      "a": "n2"
+    },
+    {
+      "de": "n2",
+      "a": "n3"
+    },
+    {
+      "de": "n3",
+      "a": "n4"
+    },
+    {
+      "de": "n4",
+      "a": "n5"
+    },
+    {
+      "de": "n5",
+      "a": "n6"
+    },
+    {
+      "de": "n6",
+      "a": "n7"
+    }
+  ],
+  "hueco": 28
+}

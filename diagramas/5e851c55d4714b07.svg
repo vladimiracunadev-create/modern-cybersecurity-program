@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="297" viewBox="0 0 680 297" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Reflexión y amplificación</title>
+<desc>Con el origen falsificado, el reflector envía a la víctima una respuesta mayor que la solicitud.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="296" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Reflexión y amplificación</text>
+<rect x="26" y="50" width="628" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Solicitud con origen falsificado</text>
+<text x="38" y="93" font-size="13.5" fill="#4a5560">Lleva la dirección de la víctima</text>
+<rect x="26" y="142" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="166" font-size="15" fill="#17202a" font-weight="700">Servicio reflector</text>
+<rect x="26" y="216" width="628" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="240" font-size="15" fill="#17202a" font-weight="700">Víctima</text>
+<text x="38" y="259" font-size="13.5" fill="#4a5560">Recibe lo que no pidió</text>
+<polyline points="340,108 340,142" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,182 340,216" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="233" y="190" width="214" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="340" y="203" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">respuesta mayor que la solicitud</text>
+</svg>

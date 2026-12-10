@@ -113,25 +113,7 @@ El CI del repositorio verifica que ninguna clase de esta parte pierda las seccio
 | Ataques y análisis | 060–061 | Padding oracle y timing, criptoanálisis | ≈ 3 h 50 |
 | Frontera y operación | 062–065 | Post-cuántica, secretos, esteganografía, errores comunes | ≈ 6 h 40 |
 
-```mermaid
-flowchart TD
-  F["Fundamentos 046<br/>Kerckhoffs y modelo de amenaza"] --> S["Simetrica 047-048<br/>AES, modos, ChaCha20"]
-  F --> A["Asimetrica 049-050<br/>RSA y ECC"]
-  S --> I["Integridad 051-052<br/>hash y HMAC"]
-  A --> P["Protocolos de clave 053-054<br/>DH y firmas"]
-  I --> P
-  P --> INF["Infraestructura 055-056<br/>PKI y TLS"]
-  S --> R["Robustez 057-059<br/>contrasenas, CSPRNG, AEAD"]
-  I --> R
-  INF --> AT["Ataques 060-061<br/>padding oracle, timing, criptoanalisis"]
-  R --> AT
-  AT --> FR["Frontera 062-065<br/>post-cuantica, secretos, errores"]
-  FR --> N["Parte 3: Pentesting"]
-  classDef n fill:#eaf3ee,stroke:#2e8b57,color:#12321f
-  classDef d fill:#0b3d2e,stroke:#0b3d2e,color:#ffffff
-  class S,A,I,P,INF,R,AT n
-  class F,FR,N d
-```
+![De los fundamentos salen la criptografía simétrica y la asimétrica; confluyen en protocolos, PKI, robustez y ataques.](../../assets/graficos/parte-02-recorrido.svg)
 
 ## 📖 Guía capítulo a capítulo
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="597" viewBox="0 0 680 597" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 8</title>
+<desc>Del SOC y la telemetría a la detección y la red, que confluyen en inteligencia y automatización.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="596" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 8</text>
+<rect x="26" y="50" width="628" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">SOC y proceso · 181</text>
+<rect x="26" y="114" width="628" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="138" font-size="15" fill="#17202a" font-weight="700">Telemetría y SIEM · 182–185</text>
+<rect x="26" y="178" width="308" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="202" font-size="15" fill="#17202a" font-weight="700">Sigma y ATT&amp;CK</text>
+<text x="38" y="221" font-size="13.5" fill="#4a5560">186–187</text>
+<rect x="346" y="178" width="308" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="358" y="202" font-size="15" fill="#17202a" font-weight="700">Red y comportamientos</text>
+<text x="358" y="221" font-size="13.5" fill="#4a5560">191–194</text>
+<rect x="26" y="261" width="308" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="285" font-size="15" fill="#17202a" font-weight="700">Hunting y endpoint</text>
+<text x="38" y="303" font-size="13.5" fill="#4a5560">188–190</text>
+<rect x="26" y="343" width="628" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="367" font-size="15" fill="#17202a" font-weight="700">CTI y SOAR · 195–196</text>
+<rect x="26" y="407" width="628" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="431" font-size="15" fill="#17202a" font-weight="700">Métricas y casos · 197–198</text>
+<rect x="26" y="471" width="628" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="495" font-size="15" fill="#17202a" font-weight="700">Ingeniería de detección · 199</text>
+<rect x="26" y="535" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="559" font-size="15" fill="#17202a" font-weight="700">Purple team y regresión · 200</text>
+<polyline points="340,90 340,114" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,154 180,178" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,154 500,178" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,237 180,261" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,319 180,343" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,237 500,343" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,383 340,407" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,447 340,471" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,511 340,535" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

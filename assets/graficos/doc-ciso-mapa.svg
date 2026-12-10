@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="457" viewBox="0 0 680 457" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Mapa de cargos</title>
+<desc>Dirección interna, asesoría externa, especializaciones y cargos vecinos que no son tipos de CISO.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="456" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Mapa de cargos</text>
+<rect x="20" y="50" width="640" height="88" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="88" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">A · Dirección interna</text>
+<text x="224" y="74" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">CISO: máximo responsable interno</text>
+<text x="224" y="96" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="96" font-size="13.5" fill="#4a5560">Global CISO · Regional CISO · Divisional o BU CISO</text>
+<text x="224" y="118" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="118" font-size="13.5" fill="#4a5560">Deputy CISO · Associate CISO</text>
+<rect x="20" y="148" width="640" height="88" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="148" width="7" height="88" rx="3" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="173" font-size="15" fill="#17202a" font-weight="700">B · Asesoría externa</text>
+<text x="38" y="193" font-size="15" fill="#17202a" font-weight="700">y clientes</text>
+<text x="224" y="172" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="172" font-size="13.5" fill="#4a5560">El CISO los contrata o recibe asesoría</text>
+<text x="224" y="194" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="194" font-size="13.5" fill="#4a5560">Field CISO o Customer CISO</text>
+<text x="224" y="216" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="216" font-size="13.5" fill="#4a5560">vCISO · Fractional · Interim · CISOaaS</text>
+<rect x="20" y="247" width="640" height="88" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="247" width="7" height="88" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="272" font-size="15" fill="#17202a" font-weight="700">C · Especializaciones</text>
+<text x="38" y="292" font-size="15" fill="#17202a" font-weight="700">y enlace</text>
+<text x="224" y="270" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="270" font-size="13.5" fill="#4a5560">El CISO delega sin ceder responsabilidad</text>
+<text x="224" y="292" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="292" font-size="13.5" fill="#4a5560">BISO · Product CISO · AI CISO</text>
+<text x="224" y="314" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="314" font-size="13.5" fill="#4a5560">OT o Industrial CISO · Cloud CISO (título ambiguo)</text>
+<rect x="20" y="345" width="640" height="88" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="345" width="7" height="88" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="370" font-size="15" fill="#17202a" font-weight="700">D · Vecinos, NO tipos</text>
+<text x="38" y="390" font-size="15" fill="#17202a" font-weight="700">de CISO</text>
+<text x="224" y="368" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="368" font-size="13.5" fill="#4a5560">El CISO negocia y coordina con ellos</text>
+<text x="224" y="391" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="391" font-size="13.5" fill="#4a5560">CSO · CIO o CTO · CRO · DPO</text>
+<text x="224" y="413" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="413" font-size="13.5" fill="#4a5560">Chief Trust Officer · Jefe de Seguridad de la Información</text>
+</svg>

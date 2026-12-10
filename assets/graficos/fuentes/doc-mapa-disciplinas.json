@@ -1,0 +1,141 @@
+{
+  "tipo": "grafo",
+  "titulo": "Mapa de disciplinas",
+  "descripcion": "La inteligencia abarca OSINT, HUMINT y espionaje; de ellos derivan ingeniería social, relaciones, amenaza interna y contrainteligencia.",
+  "columnas": 3,
+  "nodos": [
+    {
+      "id": "int",
+      "fila": 0,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Inteligencia",
+      "texto": "Dirección, recolección, procesamiento, análisis y difusión",
+      "color": "dato"
+    },
+    {
+      "id": "os",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "OSINT",
+      "texto": "Parte 12",
+      "color": "neutro"
+    },
+    {
+      "id": "hu",
+      "fila": 1,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "HUMINT",
+      "texto": "371 y 374",
+      "color": "neutro"
+    },
+    {
+      "id": "esp",
+      "fila": 1,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Espionaje",
+      "texto": "Estatal, corporativo y criminal · 371 y 376",
+      "color": "ataque"
+    },
+    {
+      "id": "se",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Ingeniería social",
+      "texto": "256–259, 372 y 373",
+      "color": "aviso"
+    },
+    {
+      "id": "rel",
+      "fila": 2,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Relaciones",
+      "texto": "Honey trap, kompromat y romance · 375",
+      "color": "aviso"
+    },
+    {
+      "id": "ins",
+      "fila": 3,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Amenazas internas",
+      "texto": "377",
+      "color": "ataque"
+    },
+    {
+      "id": "ci",
+      "fila": 4,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Contrainteligencia",
+      "texto": "378 y 379",
+      "color": "control"
+    },
+    {
+      "id": "inv",
+      "fila": 5,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Investigación, ética y legalidad · 380",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "cas",
+      "fila": 6,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Casos integradores · 381",
+      "texto": "",
+      "color": "modelo"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "int",
+      "a": "os"
+    },
+    {
+      "de": "int",
+      "a": "hu"
+    },
+    {
+      "de": "int",
+      "a": "esp"
+    },
+    {
+      "de": "hu",
+      "a": "se"
+    },
+    {
+      "de": "hu",
+      "a": "rel"
+    },
+    {
+      "de": "esp",
+      "a": "ins"
+    },
+    {
+      "de": "ins",
+      "a": "ci"
+    },
+    {
+      "de": "esp",
+      "a": "ci",
+      "lado": "der"
+    },
+    {
+      "de": "ci",
+      "a": "inv"
+    },
+    {
+      "de": "inv",
+      "a": "cas"
+    }
+  ]
+}

@@ -35,8 +35,15 @@ class GraficosTests(unittest.TestCase):
             with self.subTest(spec["tipo"]), self.assertRaises(g.ErrorGrafico):
                 g.render(spec)
 
+    def test_arrow_through_a_box_is_rejected(self):
+        nodos = [{"id": i, "fila": n, "col": 0, "titulo": i} for n, i in enumerate("abc")]
+        with self.assertRaisesRegex(g.ErrorGrafico, "cruza la caja b"):
+            g.render({**BASE, "tipo": "grafo", "columnas": 1, "nodos": nodos, "aristas": [["a", "c"]]})
+        g.render({**BASE, "tipo": "grafo", "columnas": 1, "nodos": nodos,
+                  "aristas": [{"de": "a", "a": "c", "lado": "izq"}, {"de": "c", "a": "a", "punteada": True}]})
+
     def test_every_graphic_is_referenced_by_some_document(self):
-        textos = "".join(p.read_text(encoding="utf-8") for p in g.RAIZ.glob("**/README.md")
+        textos = "".join(p.read_text(encoding="utf-8") for p in g.RAIZ.glob("**/*.md")
                          if "node_modules" not in p.parts and "site" not in p.parts)
         for svg in g.GRAFICOS.glob("*.svg"):
             self.assertIn(f"assets/graficos/{svg.name}", textos, svg.name)

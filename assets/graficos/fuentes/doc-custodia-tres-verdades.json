@@ -1,0 +1,99 @@
+{
+  "tipo": "grafo",
+  "titulo": "Las tres verdades y su conciliación",
+  "descripcion": "Las verdades contable, operacional y criptográfica se concilian; si no coinciden hay incidente o excepción documentada.",
+  "columnas": 3,
+  "nodos": [
+    {
+      "id": "l",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Verdad contable",
+      "texto": "Ledger, ERP y balances",
+      "color": "dato"
+    },
+    {
+      "id": "o",
+      "fila": 0,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Verdad operacional",
+      "texto": "Retiros, exchange y gestor de wallets",
+      "color": "modelo"
+    },
+    {
+      "id": "b",
+      "fila": 0,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Verdad criptográfica",
+      "texto": "TXID, bloque, dirección e importe",
+      "color": "aviso"
+    },
+    {
+      "id": "r",
+      "fila": 1,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Motor de conciliación",
+      "texto": "",
+      "color": "neutro"
+    },
+    {
+      "id": "d",
+      "fila": 2,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "¿Coinciden entidad, activo, importe, estado y tiempo?",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "c",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1.5,
+      "titulo": "Cierre con evidencia",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "i",
+      "fila": 3,
+      "col": 1.5,
+      "ancho": 1.5,
+      "titulo": "Incidente o excepción documentada",
+      "texto": "",
+      "color": "ataque"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "l",
+      "a": "r"
+    },
+    {
+      "de": "o",
+      "a": "r"
+    },
+    {
+      "de": "b",
+      "a": "r"
+    },
+    {
+      "de": "r",
+      "a": "d"
+    },
+    {
+      "de": "d",
+      "a": "c",
+      "texto": "sí"
+    },
+    {
+      "de": "d",
+      "a": "i",
+      "texto": "no"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "tipo": "grafo",
+  "titulo": "Módulos del laboratorio",
+  "descripcion": "La base local solo la usa el validador de amenazas; los demás módulos son independientes y todos entran por atlas_lab.py.",
+  "columnas": 4,
+  "nodos": [
+    {
+      "id": "k",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "knowledge/ mitre-atlas",
+      "texto": "Instantánea local",
+      "color": "dato"
+    },
+    {
+      "id": "m",
+      "fila": 0,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "modelos.py",
+      "texto": "Robustez, API, datos y artefacto",
+      "color": "modelo"
+    },
+    {
+      "id": "g",
+      "fila": 0,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "agente.py",
+      "texto": "Pasarela, memoria y RAG",
+      "color": "modelo"
+    },
+    {
+      "id": "s",
+      "fila": 0,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "soc.py",
+      "texto": "Telemetría, reglas y triage",
+      "color": "modelo"
+    },
+    {
+      "id": "a",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "atlas_lab.py amenazas",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "c",
+      "fila": 2,
+      "col": 0,
+      "ancho": 4,
+      "titulo": "atlas_lab.py",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "t",
+      "fila": 3,
+      "col": 0,
+      "ancho": 4,
+      "titulo": "tests/ y cobertura-atlas.json",
+      "texto": "",
+      "color": "aviso"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "k",
+      "a": "a"
+    },
+    {
+      "de": "a",
+      "a": "c"
+    },
+    {
+      "de": "m",
+      "a": "c"
+    },
+    {
+      "de": "g",
+      "a": "c"
+    },
+    {
+      "de": "s",
+      "a": "c"
+    },
+    {
+      "de": "c",
+      "a": "t"
+    }
+  ]
+}

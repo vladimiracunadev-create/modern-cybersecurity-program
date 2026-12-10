@@ -197,7 +197,7 @@ def main() -> int:
             fallos.append(f"cuerpo de {recurso['id']}")
     for marcador in ("Ley 21.459", "cooperación internacional", "salida profesional legítima"):
         exigir(marcador, f"recurso transversal: {marcador}", minimo=10)
-    for diagrama in ("f19c6122d787d925", "fa5067f1be5f6b4f", "2184a4c631977d51"):
+    for diagrama in ("b8589f9572144f77", "913b58dd903712c3", "551167bad3d2e1f6"):
         exigir(diagrama, f"referencia al diagrama {diagrama}", minimo=10)
 
     print("\n[6/6] Tamano coherente con todo el texto embebido")

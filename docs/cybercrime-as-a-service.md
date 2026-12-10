@@ -15,20 +15,7 @@ crear malware, mantener infraestructura y monetizar el resultado. Un ecosistema 
 esas tareas. Esa especialización reduce barreras, permite sustituir proveedores y hace que
 interrumpir una marca no elimine necesariamente la capacidad.
 
-```mermaid
-flowchart LR
-  D["Desarrolladores"] --> P["Proveedores de capacidad"]
-  P --> I["Infraestructura"]
-  I --> M["Intermediarios y revendedores"]
-  M --> C["Clientes criminales"]
-  C --> A["Campañas"]
-  A --> V["Víctimas"]
-  TI["CTI"] -. observa y relaciona .-> P
-  SOC["SOC"] -. detecta efectos .-> A
-  NET["ISP / CSP / CDN"] -. mitiga e interrumpe .-> I
-  IR["IR y CERT/CSIRT"] -. contiene y recupera .-> V
-  LE["Autoridades"] -. investiga y desmantela .-> M
-```
+![Siete funciones de la cadena criminal, con CTI, SOC, proveedores, respuesta a incidentes y autoridades actuando sobre ellas.](../assets/graficos/doc-caas-funciones.svg)
 
 El diagrama representa funciones, no una cadena obligatoria. Un actor puede cumplir varias y una
 campaña puede prescindir de intermediarios. Para defender, conviene preguntar qué capacidad se usó,
@@ -83,11 +70,7 @@ describe comportamiento observado; no identifica por sí mismo actor, servicio n
 
 ### Reflexión y amplificación
 
-```mermaid
-flowchart LR
-  A["Origen falsificado: dirección de la víctima"] --> R["Servicio reflector"]
-  R -->|"respuesta mayor que la solicitud"| V["Víctima"]
-```
+![Con el origen falsificado, el reflector envía a la víctima una respuesta mayor que la solicitud.](../assets/graficos/doc-caas-reflexion.svg)
 
 UDP facilita ciertos escenarios porque no establece una sesión equivalente al *handshake* de TCP:
 si el operador acepta una dirección de origen falsificada, el reflector envía la respuesta a la
@@ -99,16 +82,7 @@ variantes.
 
 ## Observar, confirmar y mitigar
 
-```mermaid
-flowchart LR
-  T["Tráfico"] --> E["Edge"]
-  E --> O["Telemetría"]
-  O --> D["Detección"]
-  D --> C["Confirmación"]
-  C --> M["Mitigación"]
-  M --> R["Recuperación"]
-  R --> P["Postmortem y prueba"]
-```
+![Del tráfico a la detección, la mitigación, la recuperación y la revisión posterior.](../assets/graficos/doc-caas-mitigacion.svg)
 
 NetFlow/IPFIX aporta bytes, paquetes, duración, cardinalidad y dirección; métricas de aplicación
 aportan latencia, errores y saturación; el proveedor aporta visibilidad del borde. Un salto de
@@ -123,15 +97,7 @@ servidores detrás de un enlace ya saturado no recupera disponibilidad.
 
 ## CaaS como objeto de Threat Intelligence
 
-```mermaid
-flowchart LR
-  O["Observable"] --> C["Contexto y procedencia"]
-  C --> I["Indicador evaluado"]
-  I --> R["Relaciones"]
-  R --> T["TTP"]
-  T --> X["Inteligencia"]
-  X --> D["Decisión"]
-```
+![Un observable gana contexto y relaciones hasta apoyar una decisión.](../assets/graficos/doc-caas-inteligencia.svg)
 
 Conviene separar ocho objetos: **actor**, **capacidad**, **infraestructura**, **servicio**, **cliente**,
 **campaña**, **objetivo** e **indicador**. STIX puede expresar objetos y relaciones; MISP u OpenCTI
@@ -160,16 +126,7 @@ roles. La responsabilidad cambia con la decisión que debe tomarse:
 | [CISO](../rutas/ciso.md) / jefatura | ¿Qué riesgo de continuidad se acepta y quién tiene autoridad? | BIA, SLA, decisión, comunicación y ejercicio | El riesgo residual lo acepta el dueño autorizado, no CTI o SOC |
 | Legal, privacidad y autoridades | ¿Qué puede conservarse, compartirse o investigarse? | Base, preservación, canal y solicitud formal | La atribución jurídica exige proceso y evidencia adicionales |
 
-```mermaid
-flowchart LR
-  CTI["CTI<br/>contexto y confianza"] --> SOC["SOC<br/>detección e impacto"]
-  SOC --> OPS["SecOps e infraestructura<br/>mitigación y continuidad"]
-  OPS --> DFIR["DFIR<br/>timeline y causa raíz"]
-  DFIR --> CTI
-  CISO["CISO / dueño del servicio<br/>riesgo y autoridad"] --> OPS
-  LEGAL["Legal / privacidad / autoridades<br/>límites y proceso"] -. gobierna .-> CTI
-  LEGAL -. preservación .-> DFIR
-```
+![CTI, SOC, operaciones y DFIR forman un ciclo; el dueño del servicio decide el riesgo y Legal fija límites.](../assets/graficos/doc-caas-equipos.svg)
 
 CTI entrega contexto, SOC confirma lo observable, operación e infraestructura mitigan, DFIR
 reconstruye y el dueño autorizado decide riesgo y continuidad. El ciclo vuelve a CTI porque una

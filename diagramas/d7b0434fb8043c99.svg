@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="487" viewBox="0 0 680 487" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Arquitectura objetivo</title>
+<desc>Entrada, decisión, ejecución, evidencia y conciliación de un servicio de custodia, con gestión de secretos aparte.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="486" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Arquitectura objetivo</text>
+<rect x="20" y="50" width="640" height="44" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="44" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">Entrada</text>
+<text x="224" y="74" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Cliente → API Gateway → IAM</text>
+<rect x="20" y="104" width="640" height="62" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="104" width="7" height="62" rx="3" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="129" font-size="15" fill="#17202a" font-weight="700">Decisión</text>
+<text x="224" y="128" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="128" font-size="13.5" fill="#4a5560">Transaction Service → Policy Engine → Risk Engine → Approval</text>
+<text x="236" y="146" font-size="13.5" fill="#4a5560">Workflow</text>
+<rect x="20" y="176" width="640" height="44" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="176" width="7" height="44" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="201" font-size="15" fill="#17202a" font-weight="700">Ejecución</text>
+<text x="224" y="200" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="200" font-size="13.5" fill="#4a5560">Wallet Service → MPC o HSM → Blockchain</text>
+<rect x="20" y="230" width="640" height="102" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="230" width="7" height="102" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="255" font-size="15" fill="#17202a" font-weight="700">Evidencia</text>
+<text x="224" y="254" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="254" font-size="13.5" fill="#4a5560">Registro inmutable: recibe de Transaction Service, Approval</text>
+<text x="236" y="272" font-size="13.5" fill="#4a5560">Workflow y Wallet Service</text>
+<text x="224" y="294" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="294" font-size="13.5" fill="#4a5560">Motor de conciliación: recibe de Blockchain y Transaction</text>
+<text x="236" y="312" font-size="13.5" fill="#4a5560">Service</text>
+<rect x="20" y="343" width="640" height="44" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="343" width="7" height="44" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="368" font-size="15" fill="#17202a" font-weight="700">Vigilancia</text>
+<text x="224" y="366" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="366" font-size="13.5" fill="#4a5560">SIEM / SOC: recibe el registro inmutable y la conciliación</text>
+<rect x="20" y="397" width="640" height="66" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<rect x="20" y="397" width="7" height="66" rx="3" fill="#57606a" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="422" font-size="15" fill="#17202a" font-weight="700">Secretos y PAM</text>
+<text x="224" y="420" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="236" y="420" font-size="13.5" fill="#4a5560">Acceso just-in-time hacia IAM</text>
+<text x="224" y="443" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="236" y="443" font-size="13.5" fill="#4a5560">Credenciales rotadas hacia Wallet Service</text>
+</svg>

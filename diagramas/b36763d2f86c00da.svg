@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="688" viewBox="0 0 680 688" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 0</title>
+<desc>Marco conceptual y laboratorio; sistemas operativos y redes en paralelo; automatización, herramientas, criptografía y ética antes de la Parte 1.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="687" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 0</text>
+<rect x="26" y="50" width="628" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Marco conceptual</text>
+<text x="38" y="93" font-size="13.5" fill="#4a5560">Clases 001–003</text>
+<rect x="26" y="132" width="628" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="156" font-size="15" fill="#17202a" font-weight="700">Laboratorio aislado</text>
+<text x="38" y="175" font-size="13.5" fill="#4a5560">Clase 004</text>
+<rect x="26" y="214" width="308" height="58" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="238" font-size="15" fill="#17202a" font-weight="700">Sistemas operativos</text>
+<text x="38" y="257" font-size="13.5" fill="#4a5560">Clases 005–009</text>
+<rect x="346" y="214" width="308" height="58" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="358" y="238" font-size="15" fill="#17202a" font-weight="700">Redes TCP/IP</text>
+<text x="358" y="257" font-size="13.5" fill="#4a5560">Clases 010–014</text>
+<rect x="26" y="297" width="628" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="321" font-size="15" fill="#17202a" font-weight="700">Automatización con Python</text>
+<text x="38" y="339" font-size="13.5" fill="#4a5560">Clases 015–017</text>
+<rect x="26" y="379" width="628" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="403" font-size="15" fill="#17202a" font-weight="700">Herramientas y datos</text>
+<text x="38" y="421" font-size="13.5" fill="#4a5560">Clases 018–020</text>
+<rect x="26" y="461" width="628" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="485" font-size="15" fill="#17202a" font-weight="700">Criptografía e interiores</text>
+<text x="38" y="504" font-size="13.5" fill="#4a5560">Clases 021–024</text>
+<rect x="26" y="543" width="628" height="58" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="567" font-size="15" fill="#17202a" font-weight="700">Ética y legalidad</text>
+<text x="38" y="586" font-size="13.5" fill="#4a5560">Clase 025</text>
+<rect x="26" y="625" width="628" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="649" font-size="15" fill="#17202a" font-weight="700">Parte 1: redes y seguridad de redes</text>
+<polyline points="340,108 340,132" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,190 180,214" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,190 500,214" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,273 180,297" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,273 500,297" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,355 340,379" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,437 340,461" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,519 340,543" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,601 340,625" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

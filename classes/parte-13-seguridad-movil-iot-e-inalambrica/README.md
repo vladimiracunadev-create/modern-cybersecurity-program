@@ -70,12 +70,7 @@ Al terminar la parte, el alumno podrá:
 
 La progresión avanza desde plataformas con sandbox y APIs documentadas hacia sistemas con acceso físico, señales de radio y consecuencias sobre el mundo. Cada bloque reutiliza el método anterior —activos, fronteras, evidencia y límites—, pero cambia deliberadamente las condiciones de seguridad del laboratorio.
 
-```mermaid
-flowchart LR
-  A["261–265<br/>plataformas y apps<br/>móviles"] --> B["266–268<br/>producto IoT,<br/>firmware y placa"]
-  B --> C["269–272<br/>radio, proximidad,<br/>BLE y WiFi"]
-  C --> D["273–275<br/>OT, vehículo<br/>y dispositivo médico"]
-```
+![Móvil, IoT, radio y sistemas con efecto físico.](../../assets/graficos/parte-13-recorrido.svg)
 
 1. **[Clase 261 — Arquitectura Android](261-seguridad-de-android-arquitectura/README.md).** Explica UID, SELinux, Binder, permisos, Verified Boot y Keystore como capas con límites. La evidencia es un mapa de una solicitud entre componentes y la capa que realmente decide.
 2. **[Clase 262 — Pentest Android](262-pentest-de-aplicaciones-android/README.md).** Convierte MASVS y MASTG en propiedades comprobables. Integra manifiesto, código, proxy e instrumentación y distingue un control local evadible de una autorización de servidor.

@@ -292,8 +292,123 @@ def tabla(l: Lienzo, spec: dict, y: float) -> float:
     return y + 8
 
 
+def _trazo(l: Lienzo, puntos: list, punteada: bool) -> None:
+    d = " ".join(f"{x:.0f},{y:.0f}" for x, y in puntos)
+    guiones = ' stroke-dasharray="5 4"' if punteada else ""
+    l.partes.append(f'<polyline points="{d}" fill="none" stroke="{TINTA2}" stroke-width="1.8"'
+                    f'{guiones} marker-end="url(#punta)"/>')
+
+
+def _cruza(a: tuple, b: tuple, n: dict) -> bool:
+    """¿El tramo horizontal o vertical a-b atraviesa la caja n?"""
+    (x1, y1), (x2, y2) = a, b
+    return (min(x1, x2) < n["x"] + n["w"] - 1 and max(x1, x2) > n["x"] + 1
+            and min(y1, y2) < n["y"] + n["h"] - 1 and max(y1, y2) > n["y"] + 1)
+
+
+def grafo(l: Lienzo, spec: dict, y: float) -> float:
+    """Cajas en una rejilla (fila, col) con ramas, uniones y retornos por el margen."""
+    columnas_, separacion = spec["columnas"], spec.get("separacion", 34)
+    paso = UTIL / columnas_
+    nodos: dict[str, dict] = {}
+    for d in spec["nodos"]:
+        ancho = d.get("ancho", 1)
+        if d["id"] in nodos or d["col"] < 0 or d["col"] + ancho > columnas_ + 1e-6:
+            raise ErrorGrafico(f"nodo repetido o fuera de la rejilla: {d['id']}")
+        hueco = spec.get("hueco", 12)
+        nodos[d["id"]] = dict(d, x=MARGEN + d["col"] * paso + hueco / 2, w=ancho * paso - hueco)
+    for fila in sorted({n["fila"] for n in nodos.values()}):
+        en_fila = sorted((n for n in nodos.values() if n["fila"] == fila), key=lambda n: n["x"])
+        if any(a["x"] + a["w"] > b["x"] for a, b in zip(en_fila, en_fila[1:])):
+            raise ErrorGrafico(f"cajas superpuestas en la fila {fila}")
+        alto = max(_alto_bloque(n["w"], {**n, "id": ""}) for n in en_fila)
+        for n in en_fila:
+            n["y"], n["h"] = y, alto
+        y += alto + separacion
+    aristas = [a if isinstance(a, dict) else {"de": a[0], "a": a[1]} for a in spec["aristas"]]
+    for n in nodos.values():
+        _bloque(l, n["x"], n["y"], n["w"], {**n, "id": ""}, n["h"])
+    etiquetas = []
+    for a in aristas:
+        o, d = nodos[a["de"]], nodos[a["a"]]
+        ocx, dcx = o["x"] + o["w"] / 2, d["x"] + d["w"] / 2
+        marca = None
+        if a.get("lado") or d["fila"] < o["fila"]:
+            lado = a.get("lado") or ("der" if ocx >= ANCHO / 2 else "izq")
+            mx = ANCHO - 8 if lado == "der" else 8
+            borde = (lambda n: n["x"] + n["w"]) if lado == "der" else (lambda n: n["x"])
+            puntos = [(borde(o), o["y"] + o["h"] / 2), (mx, o["y"] + o["h"] / 2),
+                      (mx, d["y"] + d["h"] / 2), (borde(d), d["y"] + d["h"] / 2)]
+        elif d["fila"] == o["fila"]:
+            cy = o["y"] + o["h"] / 2
+            derecha = dcx > ocx
+            puntos = [(o["x"] + (o["w"] if derecha else 0), cy), (d["x"] + (0 if derecha else d["w"]), cy)]
+        else:
+            lo = max(o["x"], d["x"]) + 10
+            hi = min(o["x"] + o["w"], d["x"] + d["w"]) - 10
+            x = dcx if lo <= dcx <= hi else ocx if lo <= ocx <= hi else None
+            if x is not None:
+                puntos = [(x, o["y"] + o["h"]), (x, d["y"])]
+                marca = (x, (o["y"] + o["h"] + d["y"]) / 2)
+            else:
+                salidas = sum(1 for e in aristas if e["de"] == a["de"])
+                medio = o["y"] + o["h"] + separacion / 2 if salidas > 1 else d["y"] - separacion / 2
+                puntos = [(ocx, o["y"] + o["h"]), (ocx, medio), (dcx, medio), (dcx, d["y"])]
+                marca = (dcx, (medio + d["y"]) / 2) if salidas > 1 else (ocx, (o["y"] + o["h"] + medio) / 2)
+        for tramo in zip(puntos, puntos[1:]):
+            for otro in nodos.values():
+                if otro is not o and otro is not d and _cruza(*tramo, otro):
+                    raise ErrorGrafico(f"la flecha {a['de']}→{a['a']} cruza la caja {otro['id']}")
+        _trazo(l, puntos, a.get("punteada", False))
+        if a.get("texto"):
+            if marca is None:
+                raise ErrorGrafico(f"{a['de']}→{a['a']}: una flecha lateral u horizontal no admite texto")
+            etiquetas.append((marca, a["texto"]))
+    for (x, ey), texto in etiquetas:
+        w = ancho_texto(texto, 12, True) + 10
+        x = min(max(x, MARGEN + w / 2), ANCHO - MARGEN - w / 2)
+        l.caja(x - w / 2, ey - 9, w, 18, "#ffffff", "#ffffff", 4)
+        l.texto(x, ey + 4, texto, 12, TINTA, True, "middle")
+    return y - separacion + 8
+
+
+def secuencia(l: Lienzo, spec: dict, y: float) -> float:
+    """Mensajes en el tiempo entre participantes."""
+    partes = spec["participantes"]
+    ancho = UTIL / len(partes)
+    alto_cab = max(_alto(p["titulo"], ancho - 24, 14, True) for p in partes) + 16
+    centros = [MARGEN + ancho * (i + 0.5) for i in range(len(partes))]
+    for p, cx in zip(partes, centros):
+        fondo, borde = _color(p.get("color", "neutro"))
+        l.caja(cx - ancho / 2 + 6, y, ancho - 12, alto_cab, fondo, borde)
+        l.parrafo(cx, y + 7, p["titulo"], ancho - 24, 14, TINTA, True, "middle")
+    inicio, y = y + alto_cab, y + alto_cab + 8
+    mensajes = []
+    for n, m in enumerate(spec["mensajes"], 1):
+        o, d = centros[m["de"]], centros[m["a"]]
+        texto = f"{n}. {m['texto']}"
+        hueco = ancho - 16 if o == d else max(abs(d - o) - 12, ancho - 16)
+        alto = _alto(texto, hueco, 12.5)
+        mensajes.append((o, d, texto, hueco, y, alto, m.get("punteada", False)))
+        y += alto + (30 if o == d else 22)
+    for cx in centros:
+        l.partes.append(f'<line x1="{cx:.0f}" y1="{inicio:.0f}" x2="{cx:.0f}" y2="{y:.0f}" '
+                        f'stroke="{LINEA}" stroke-width="1.5" stroke-dasharray="3 4"/>')
+    for o, d, texto, hueco, my, alto, punteada in mensajes:
+        centro = min(max((o + d) / 2, MARGEN + hueco / 2), ANCHO - MARGEN - hueco / 2)
+        l.caja(centro - hueco / 2, my, hueco, alto + 2, "#ffffff", "#ffffff", 3)
+        l.parrafo(centro, my, texto, hueco, 12.5, TINTA, False, "middle")
+        base = my + alto + 8
+        if o == d:
+            giro = -40 if o > ANCHO / 2 else 40
+            _trazo(l, [(o, base), (o + giro, base), (o + giro, base + 12), (o, base + 12)], punteada)
+        else:
+            _trazo(l, [(o, base), (d, base)], punteada)
+    return y + 4
+
+
 TIPOS = {"flujo": flujo, "cadena": cadena, "columnas": columnas, "capas": capas,
-         "barras": barras, "tabla": tabla}
+         "barras": barras, "tabla": tabla, "grafo": grafo, "secuencia": secuencia}
 
 
 def render(spec: dict) -> str:

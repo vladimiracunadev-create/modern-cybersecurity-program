@@ -49,10 +49,7 @@ Haber cursado (o dominar) la **Parte 0** (fundamentos) y tener contexto de la **
 
 ## 🗺️ Estructura temática
 
-```mermaid
-flowchart LR
-  A["311–315<br/>datos e identidad"] --> B["316–321<br/>arquitectura, operación,<br/>gobierno y comunicación"] --> C["322–327<br/>inteligencia, pruebas,<br/>forense y detección"] --> D["328–330<br/>riesgo, Zero Trust<br/>y automatización"]
-```
+![Datos e identidad, operación, capacidades técnicas y riesgo.](../../assets/graficos/parte-17-recorrido.svg)
 
 ## 🧭 Recorrido clase a clase
 

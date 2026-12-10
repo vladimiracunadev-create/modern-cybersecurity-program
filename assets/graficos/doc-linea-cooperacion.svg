@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="365" viewBox="0 0 680 365" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Cooperación entre países</title>
+<desc>La autoridad pide evidencia a un proveedor o país y asistencia o extradición a otro, que aplica su propio control.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="364" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Cooperación entre países</text>
+<rect x="26" y="50" width="201" height="54" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="127" y="71" font-size="14" fill="#17202a" font-weight="700" text-anchor="middle">Autoridad investigadora</text>
+<rect x="239" y="50" width="201" height="54" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="340" y="71" font-size="14" fill="#17202a" font-weight="700" text-anchor="middle">Proveedor o país de la</text>
+<text x="340" y="90" font-size="14" fill="#17202a" font-weight="700" text-anchor="middle">evidencia</text>
+<rect x="453" y="50" width="201" height="54" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="553" y="71" font-size="14" fill="#17202a" font-weight="700" text-anchor="middle">País donde está la</text>
+<text x="553" y="90" font-size="14" fill="#17202a" font-weight="700" text-anchor="middle">persona sospechosa</text>
+<line x1="127" y1="104" x2="127" y2="347" stroke="#c9d1d9" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="340" y1="104" x2="340" y2="347" stroke="#c9d1d9" stroke-width="1.5" stroke-dasharray="3 4"/>
+<line x1="553" y1="104" x2="553" y2="347" stroke="#c9d1d9" stroke-width="1.5" stroke-dasharray="3 4"/>
+<rect x="133" y="112" width="201" height="36" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="233" y="124" font-size="12.5" fill="#17202a" text-anchor="middle">1. Solicitud legal de</text>
+<text x="233" y="141" font-size="12.5" fill="#17202a" text-anchor="middle">preservación o evidencia</text>
+<polyline points="127,153 340,153" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="133" y="167" width="201" height="36" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="233" y="180" font-size="12.5" fill="#17202a" text-anchor="middle">2. Respuesta según su ley y</text>
+<text x="233" y="196" font-size="12.5" fill="#17202a" text-anchor="middle">salvaguardas</text>
+<polyline points="340,209 127,209" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<rect x="133" y="223" width="415" height="19" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="340" y="235" font-size="12.5" fill="#17202a" text-anchor="middle">3. Asistencia, o solicitud de detención y extradición</text>
+<polyline points="127,247 553,247" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="455" y="261" width="197" height="19" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="553" y="274" font-size="12.5" fill="#17202a" text-anchor="middle">4. Control fiscal y judicial local</text>
+<polyline points="553,286 513,286 513,298 553,298" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="133" y="308" width="415" height="19" rx="3" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="340" y="321" font-size="12.5" fill="#17202a" text-anchor="middle">5. Concede, condiciona o rechaza</text>
+<polyline points="553,333 127,333" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+</svg>

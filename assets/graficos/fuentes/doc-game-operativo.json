@@ -1,0 +1,99 @@
+{
+  "tipo": "grafo",
+  "titulo": "Del estado canónico a la decisión",
+  "descripcion": "Ingeniería, análisis y decisión encadenados, con límites de privacidad, apoyo del SOC y retorno al diseño.",
+  "columnas": 5,
+  "nodos": [
+    {
+      "id": "d",
+      "fila": 0,
+      "col": 1.5,
+      "ancho": 2,
+      "titulo": "Juego y backend",
+      "texto": "Estado canónico",
+      "color": "dato"
+    },
+    {
+      "id": "e",
+      "fila": 1,
+      "col": 1.5,
+      "ancho": 2,
+      "titulo": "Game Security Engineer",
+      "texto": "Prevención y telemetría",
+      "color": "control"
+    },
+    {
+      "id": "a",
+      "fila": 2,
+      "col": 1.5,
+      "ancho": 2,
+      "titulo": "Game Integrity Analyst",
+      "texto": "Triaje e investigación",
+      "color": "control"
+    },
+    {
+      "id": "t",
+      "fila": 3,
+      "col": 1.5,
+      "ancho": 2,
+      "titulo": "Trust and Safety",
+      "texto": "Decisión y apelación",
+      "color": "modelo"
+    },
+    {
+      "id": "s",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1.3,
+      "titulo": "SOC y DFIR",
+      "texto": "Incidente técnico",
+      "color": "neutro"
+    },
+    {
+      "id": "p",
+      "fila": 2,
+      "col": 3.7,
+      "ancho": 1.3,
+      "titulo": "Privacidad y Legal",
+      "texto": "Límites de datos y proporcionalidad",
+      "color": "aviso"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "d",
+      "a": "e"
+    },
+    {
+      "de": "e",
+      "a": "a"
+    },
+    {
+      "de": "a",
+      "a": "t"
+    },
+    {
+      "de": "s",
+      "a": "e",
+      "punteada": true
+    },
+    {
+      "de": "p",
+      "a": "e",
+      "punteada": true,
+      "lado": "der"
+    },
+    {
+      "de": "p",
+      "a": "t",
+      "punteada": true
+    },
+    {
+      "de": "a",
+      "a": "d",
+      "lado": "izq"
+    }
+  ],
+  "hueco": 14,
+  "nota": "La flecha de regreso por la izquierda: un falso positivo o un abuso nuevo vuelve al diseño."
+}

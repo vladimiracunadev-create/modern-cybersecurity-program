@@ -1,0 +1,118 @@
+{
+  "tipo": "grafo",
+  "titulo": "Recorrido de la Parte 4",
+  "descripcion": "Tres frentes tras los fundamentos: inyecciones, cross-site y datos y sesiones; convergen en el cierre.",
+  "columnas": 3,
+  "nodos": [
+    {
+      "id": "a",
+      "fila": 0,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Fundamentos y herramientas · 086–090",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "b",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Inyecciones",
+      "texto": "091–095",
+      "color": "ataque"
+    },
+    {
+      "id": "c",
+      "fila": 1,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Cross-site",
+      "texto": "096–099",
+      "color": "ataque"
+    },
+    {
+      "id": "d",
+      "fila": 1,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Datos, autenticación y sesiones",
+      "texto": "100–105",
+      "color": "ataque"
+    },
+    {
+      "id": "e",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Server-side avanzado",
+      "texto": "106–109",
+      "color": "modelo"
+    },
+    {
+      "id": "f",
+      "fila": 2,
+      "col": 1,
+      "ancho": 2,
+      "titulo": "APIs y protocolo",
+      "texto": "110–113",
+      "color": "modelo"
+    },
+    {
+      "id": "g",
+      "fila": 3,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Cierre: bug bounty y código seguro · 114–115",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "h",
+      "fila": 4,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Parte 5: explotación de binarios",
+      "texto": "",
+      "color": "aviso"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "a",
+      "a": "b"
+    },
+    {
+      "de": "a",
+      "a": "c"
+    },
+    {
+      "de": "a",
+      "a": "d"
+    },
+    {
+      "de": "b",
+      "a": "e"
+    },
+    {
+      "de": "c",
+      "a": "f"
+    },
+    {
+      "de": "d",
+      "a": "f"
+    },
+    {
+      "de": "e",
+      "a": "g"
+    },
+    {
+      "de": "f",
+      "a": "g"
+    },
+    {
+      "de": "g",
+      "a": "h"
+    }
+  ]
+}

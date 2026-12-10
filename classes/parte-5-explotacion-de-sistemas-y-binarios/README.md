@@ -125,19 +125,7 @@ El CI del repositorio verifica que ninguna clase de esta parte pierda las seccio
 | Windows y reversing | 129–135 | SEH, RE, Ghidra, IDA/radare2, estático/dinámico, anti-reversing | ≈ 13 h 40 |
 | Descubrimiento y avanzado | 136–140 | Fuzzing, hallazgo de vulns, exploits modernos, kernel, CTFs | ≈ 11 h |
 
-```mermaid
-flowchart TD
-  A["Fundamentos de bajo nivel<br/>116-118"] --> B["Stack overflows y shellcode<br/>119-121"]
-  B --> C["Mitigaciones y su evasion<br/>122-124"]
-  C --> D["Otras clases de bugs<br/>125-128"]
-  D --> E["Windows y reversing<br/>129-135"]
-  E --> F["Descubrimiento y avanzado<br/>136-140"]
-  F --> G["Parte 6: Analisis de malware"]
-  classDef n fill:#eaf3ee,stroke:#2e8b57,color:#12321f
-  classDef d fill:#0b3d2e,stroke:#0b3d2e,color:#ffffff
-  class B,C,D,E n
-  class A,F,G d
-```
+![De los fundamentos de bajo nivel al hallazgo de vulnerabilidades.](../../assets/graficos/parte-05-recorrido.svg)
 
 ## 📖 Guía capítulo a capítulo
 

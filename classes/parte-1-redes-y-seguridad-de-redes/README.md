@@ -107,18 +107,7 @@ El CI del repositorio verifica que ninguna clase de esta parte pierda las seccio
 | Ataques de red | 037–041 | Proxies/NAT/pivoting, WiFi, capa 2, MitM, DNS | ≈ 10 h 30 |
 | Arquitectura y monitoreo | 042–045 | Segmentación/Zero Trust, NSM, Zeek, NetFlow | ≈ 8 h 10 |
 
-```mermaid
-flowchart LR
-  A["Ver el trafico<br/>026-028"] --> B["Provocarlo<br/>escaneo y enum. 029-033"]
-  B --> C["Defenderlo<br/>firewall, IDS, VPN 034-036"]
-  C --> D["Atacarlo<br/>pivoting, wifi, L2, MitM, DNS 037-041"]
-  D --> E["Disenarlo y vigilarlo<br/>zero trust y NSM 042-045"]
-  E --> F["Parte 2: Criptografia aplicada"]
-  classDef n fill:#eaf3ee,stroke:#2e8b57,color:#12321f
-  classDef f fill:#0b3d2e,stroke:#0b3d2e,color:#ffffff
-  class A,B,C,D,E n
-  class F f
-```
+![Ver el tráfico, provocarlo, defenderlo, atacarlo, diseñarlo y vigilarlo.](../../assets/graficos/parte-01-recorrido.svg)
 
 ## 📖 Guía capítulo a capítulo
 

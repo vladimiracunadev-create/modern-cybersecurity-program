@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="562" viewBox="0 0 680 562" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 20</title>
+<desc>De los tipos de debilidad a ocurrencias concretas y decisiones de prioridad.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="561" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 20</text>
+<rect x="26" y="50" width="628" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Catálogo y causa raíz · 361–362</text>
+<text x="38" y="93" font-size="13.5" fill="#4a5560">Qué es una debilidad y cómo se elige</text>
+<rect x="26" y="132" width="628" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="156" font-size="15" fill="#17202a" font-weight="700">Familias de debilidades · 363–366</text>
+<text x="38" y="175" font-size="13.5" fill="#4a5560">Mecanismo y corrección</text>
+<rect x="26" y="214" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="238" font-size="15" fill="#17202a" font-weight="700">CVE · 367</text>
+<text x="38" y="257" font-size="13.5" fill="#4a5560">La ocurrencia concreta</text>
+<rect x="26" y="297" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="321" font-size="15" fill="#17202a" font-weight="700">CVSS · 368</text>
+<text x="38" y="339" font-size="13.5" fill="#4a5560">Severidad bajo supuestos</text>
+<rect x="26" y="379" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="403" font-size="15" fill="#17202a" font-weight="700">EPSS y KEV · 369</text>
+<text x="38" y="421" font-size="13.5" fill="#4a5560">Probabilidad y explotación</text>
+<rect x="26" y="461" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="485" font-size="15" fill="#17202a" font-weight="700">Ciclo completo · 370</text>
+<text x="38" y="504" font-size="13.5" fill="#4a5560">Corrección verificada</text>
+<polyline points="340,108 340,132" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,190 340,214" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,273 340,297" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,355 340,379" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,437 340,461" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="654,161 672,161 672,490 654,490" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<text x="20" y="544" font-size="12.5" fill="#4a5560">La línea discontinua: las familias de debilidades alimentan el ciclo completo.</text>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 17",
+  "descripcion": "Datos e identidad, operación, capacidades técnicas y riesgo.",
+  "pasos": [
+    {
+      "titulo": "Datos e identidad",
+      "texto": "311–315",
+      "color": "dato"
+    },
+    {
+      "titulo": "Arquitectura, operación, gobierno y comunicación",
+      "texto": "316–321",
+      "color": "modelo"
+    },
+    {
+      "titulo": "Inteligencia, pruebas, forense y detección",
+      "texto": "322–327",
+      "color": "aviso"
+    },
+    {
+      "titulo": "Riesgo, Zero Trust y automatización",
+      "texto": "328–330",
+      "color": "control"
+    }
+  ]
+}

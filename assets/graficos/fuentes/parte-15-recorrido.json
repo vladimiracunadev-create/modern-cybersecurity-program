@@ -1,0 +1,22 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 15",
+  "descripcion": "Del modelo de amenazas a las aplicaciones con LLM y su operación.",
+  "pasos": [
+    {
+      "titulo": "Activos, robustez, datos y extracción",
+      "texto": "291–294",
+      "color": "dato"
+    },
+    {
+      "titulo": "LLM, inyección, RAG y agentes",
+      "texto": "295–297",
+      "color": "ataque"
+    },
+    {
+      "titulo": "Operación, abuso y gobierno",
+      "texto": "298–300",
+      "color": "control"
+    }
+  ]
+}

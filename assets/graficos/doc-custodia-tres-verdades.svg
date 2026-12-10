@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="371" viewBox="0 0 680 371" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Las tres verdades y su conciliación</title>
+<desc>Las verdades contable, operacional y criptográfica se concilian; si no coinciden hay incidente o excepción documentada.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="370" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Las tres verdades y su conciliación</text>
+<rect x="26" y="50" width="201" height="76" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Verdad contable</text>
+<text x="38" y="93" font-size="13.5" fill="#4a5560">Ledger, ERP y balances</text>
+<rect x="239" y="50" width="201" height="76" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="251" y="74" font-size="15" fill="#17202a" font-weight="700">Verdad operacional</text>
+<text x="251" y="93" font-size="13.5" fill="#4a5560">Retiros, exchange y gestor</text>
+<text x="251" y="111" font-size="13.5" fill="#4a5560">de wallets</text>
+<rect x="453" y="50" width="201" height="76" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="465" y="74" font-size="15" fill="#17202a" font-weight="700">Verdad criptográfica</text>
+<text x="465" y="93" font-size="13.5" fill="#4a5560">TXID, bloque, dirección e</text>
+<text x="465" y="111" font-size="13.5" fill="#4a5560">importe</text>
+<rect x="26" y="160" width="628" height="40" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="184" font-size="15" fill="#17202a" font-weight="700">Motor de conciliación</text>
+<rect x="26" y="234" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="258" font-size="15" fill="#17202a" font-weight="700">¿Coinciden entidad, activo, importe, estado y tiempo?</text>
+<rect x="26" y="309" width="308" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="333" font-size="15" fill="#17202a" font-weight="700">Cierre con evidencia</text>
+<rect x="346" y="309" width="308" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="333" font-size="15" fill="#17202a" font-weight="700">Incidente o excepción documentada</text>
+<polyline points="127,126 127,160" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,126 340,160" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,126 553,160" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,200 340,234" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,275 180,309" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,275 500,309" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="169" y="283" width="21" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="180" y="296" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">sí</text>
+<rect x="488" y="283" width="24" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="500" y="296" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">no</text>
+</svg>

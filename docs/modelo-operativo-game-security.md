@@ -27,16 +27,7 @@ y **declararla prueba suficiente**.
 | SOC / DFIR | Incidentes contra cuentas, backend, pipeline o el propio anti-cheat | Confundir respuesta a un incidente con enforcement competitivo |
 | Product / liderazgo | Riesgo aceptado, recursos, experiencia del jugador y métricas de negocio | Suprimir controles de debido proceso para mejorar una métrica |
 
-```mermaid
-flowchart LR
-  D["Gameplay y backend<br/>estado canónico"] --> E["Game Security Engineer<br/>prevención y telemetría"]
-  E --> A["Game Integrity Analyst<br/>triaje e investigación"]
-  A --> T["Trust and Safety<br/>decisión y apelación"]
-  P["Privacidad y Legal"] -. límites de datos .-> E
-  P -. proporcionalidad .-> T
-  S["SOC / DFIR"] -. incidente técnico .-> E
-  A -->|falso positivo o abuso nuevo| D
-```
+![Ingeniería, análisis y decisión encadenados, con límites de privacidad, apoyo del SOC y retorno al diseño.](../assets/graficos/doc-game-operativo.svg)
 
 La flecha de regreso evita que el programa anti-cheat se reduzca a sancionar. Un caso debe mejorar
 la autoridad, el diseño o la telemetría para que la misma causa no reaparezca.

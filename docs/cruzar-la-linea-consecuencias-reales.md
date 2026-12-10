@@ -17,20 +17,7 @@ No es una promesa de que todo delito será resuelto ni de que toda acusación te
 Es una lectura basada en leyes y casos reales: la aparente distancia entre una pantalla y la
 víctima no elimina el daño, la evidencia, la jurisdicción ni las consecuencias.
 
-```mermaid
-flowchart TD
-  K["CONOCIMIENTO TÉCNICO"] --> D{"¿Existe autorización válida?"}
-  D -->|"Sí, y la acción está en alcance"| P["EJERCICIO PROFESIONAL"]
-  P --> C["Carrera · reputación · ingresos · certificación"]
-  D -->|"No, o se excede el alcance"| I["CONDUCTA POSIBLEMENTE DELICTIVA"]
-  I --> E["Denuncia o detección"]
-  E --> A["Investigación: preservar · correlacionar · atribuir"]
-  A --> J["Control judicial y contradicción"]
-  J --> S{"¿Qué logra probarse?"}
-  S -->|"Archivo o absolución"| F["Fin del proceso penal"]
-  S -->|"Condena"| Q["Prisión o pena sustitutiva · multa · restitución · decomiso"]
-  Q --> L["Efectos laborales, reputacionales y migratorios posibles"]
-```
+![Sin autorización, la conducta puede acabar en denuncia, investigación, control judicial y pena.](../assets/graficos/doc-linea-recorrido.svg)
 
 El diagrama no afirma que el recorrido sea automático. Una alerta no equivale a culpabilidad y
 una identidad técnica no basta por sí sola para condenar. Muestra la cadena que una investigación
@@ -320,18 +307,7 @@ independientes cuentan una historia compatible y resisten impugnación. Cada una
 una dirección IP puede identificar una conexión, no necesariamente a la persona; una cuenta puede
 haber sido robada; un artefacto puede haber sido plantado. La fuerza aparece en la correlación.
 
-```mermaid
-flowchart LR
-  L["Logs y autenticación"] --> T["Correlación y línea temporal"]
-  P["Proveedor · dominio · hosting"] --> T
-  D["Dispositivos incautados"] --> T
-  M["Metadatos y cuentas reutilizadas"] --> T
-  F["Bancos · exchanges · blockchain"] --> T
-  O["Otros miembros y cooperación"] --> T
-  T --> H{"Hipótesis de identidad"}
-  H --> W["Órdenes, peritajes y contradicción judicial"]
-  W --> R["Prueba aceptada o descartada"]
-```
+![Varias fuentes se correlacionan en una hipótesis de identidad que debe superar peritajes y contradicción judicial.](../assets/graficos/doc-linea-atribucion.svg)
 
 Una investigación moderna puede combinar:
 
@@ -391,17 +367,7 @@ Dos ejemplos concretos evitan las abstracciones:
   jurisdicciones. La coordinación logró incautación y disrupción, pero una operación no convierte
   automáticamente a toda persona investigada en culpable.
 
-```mermaid
-sequenceDiagram
-  participant A as Autoridad investigadora
-  participant B as Proveedor o país de la evidencia
-  participant C as País donde está el sospechoso
-  A->>B: solicitud legal de preservación o evidencia
-  B-->>A: respuesta según su ley y salvaguardas
-  A->>C: asistencia o solicitud de detención/extradición
-  C->>C: control fiscal y judicial local
-  C-->>A: concede, condiciona o rechaza
-```
+![La autoridad pide evidencia a un proveedor o país y asistencia o extradición a otro, que aplica su propio control.](../assets/graficos/doc-linea-cooperacion.svg)
 
 ## 💰 No solo puedes perder la libertad
 

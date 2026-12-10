@@ -85,13 +85,7 @@ Al terminar la parte, el alumno podrá:
 
 La parte se organiza en dos movimientos conectados. Primero enseña a producir inteligencia abierta trazable sin convertir coincidencias en hechos. Después usa esa comprensión de la exposición humana para analizar y defender procesos de ingeniería social. La transición es deliberada: conocer qué información está disponible permite reducirla y diseñar controles, no autoriza manipular personas.
 
-```mermaid
-flowchart LR
-  A["249<br/>pregunta, evidencia<br/>y confianza"] --> B["250–252<br/>personas, organizaciones<br/>y redes sociales"]
-  B --> C["253–255<br/>imagen, exposición técnica<br/>y automatización"]
-  C --> D["256–258<br/>mecanismos y simulaciones<br/>autorizadas"]
-  D --> E["259–260<br/>defensa sistémica<br/>y OPSEC"]
-```
+![De la pregunta de inteligencia a la defensa y la OPSEC.](../../assets/graficos/parte-12-recorrido.svg)
 
 1. **[Clase 249 — Fundamentos de OSINT](249-fundamentos-de-osint/README.md).** Distingue una búsqueda de un ciclo de inteligencia. El alumno formula una pregunta, preserva procedencia y separa observación, inferencia e hipótesis con confianza calibrada. El contraste OneCoin enseña a convertir marketing tecnológico en propiedades verificables y a no confundir una afirmación no corroborada con prueba de fraude.
 2. **[Clase 250 — OSINT de personas](250-osint-de-personas/README.md).** Introduce resolución de entidades y minimización. La evidencia esperada no es un dossier intrusivo, sino una matriz sobre una identidad propia o ficticia con coincidencias, contradicciones y límites.

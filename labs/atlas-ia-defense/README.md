@@ -14,17 +14,9 @@ pregunta medible: **¿qué pasa sin el control, qué pasa con él y qué sigue s
 
 ## Arquitectura
 
-```mermaid
-flowchart LR
-  K["knowledge/mitre-atlas<br/>(instantánea local)"] --> A["atlas_lab.py amenazas"]
-  M["modelos.py<br/>robustez, API, datos, artefacto"] --> C["atlas_lab.py"]
-  G["agente.py<br/>pasarela, memoria, RAG"] --> C
-  S["soc.py<br/>telemetría, reglas, triage"] --> C
-  A --> C
-  C --> T["tests/ + cobertura-atlas.json"]
-```
+![La base local solo la usa el validador de amenazas; los demás módulos son independientes y todos entran por atlas_lab.py.](../../assets/graficos/doc-lab-atlas.svg)
 
-Léase de izquierda a derecha: la base de conocimiento solo la usa el validador de amenazas; los otros
+Léase de arriba abajo: la base de conocimiento solo la usa el validador de amenazas; los otros
 tres módulos son independientes. `cobertura-atlas.json` declara qué prueba ejercita cada técnica, y una
 prueba falla si el ID no existe o la prueba declarada ha desaparecido.
 

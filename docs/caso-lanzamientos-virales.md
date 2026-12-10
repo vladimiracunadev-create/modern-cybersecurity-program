@@ -68,19 +68,7 @@ apoyado por profundizaciones en las clases donde cada mecanismo sí pertenece.
 
 El flujo solicitado se conserva, pero se vuelve causal y verificable:
 
-```mermaid
-flowchart LR
-  V[Video viral] --> Q[Búsqueda]
-  Q --> W[Sitios falsos]
-  V --> S[Cuentas falsas o tomadas]
-  W --> A[Airdrop falso]
-  S --> A
-  A --> C[Conexión]
-  C --> D[Petición decodificada]
-  D -->|permiso/firma peligrosa| M[Capacidad de gasto]
-  M --> T[Movimiento de activos]
-  D -->|sin cambio de estado| X[No hay robo por conexión sola]
-```
+![Sitios y cuentas falsas conducen a un airdrop; solo una petición con permiso o firma peligrosa mueve activos.](../assets/graficos/doc-virales-cadena.svg)
 
 La lectura del gráfico impide dos simplificaciones. El ataque no necesita que todas las ramas estén
 presentes: una cuenta tomada puede sustituir a una falsa, y el robo de frase semilla puede sustituir

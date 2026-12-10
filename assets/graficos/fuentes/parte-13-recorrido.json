@@ -1,0 +1,27 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 13",
+  "descripcion": "Móvil, IoT, radio y sistemas con efecto físico.",
+  "pasos": [
+    {
+      "titulo": "Plataformas y aplicaciones móviles",
+      "texto": "261–265",
+      "color": "dato"
+    },
+    {
+      "titulo": "Producto IoT, firmware y placa",
+      "texto": "266–268",
+      "color": "modelo"
+    },
+    {
+      "titulo": "Radio, proximidad, BLE y wifi",
+      "texto": "269–272",
+      "color": "modelo"
+    },
+    {
+      "titulo": "OT, vehículo y dispositivo médico",
+      "texto": "273–275",
+      "color": "aviso"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "tipo": "grafo",
+  "titulo": "Recorrido de la Parte 11",
+  "descripcion": "Progresión de evidencias con un ciclo de aprendizaje que vuelve al diseño.",
+  "columnas": 1,
+  "nodos": [
+    {
+      "id": "n0",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "SDLC y amenazas",
+      "texto": "236–237",
+      "color": "dato"
+    },
+    {
+      "id": "n1",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Código, ejecución, dependencias y secretos",
+      "texto": "238–241",
+      "color": "modelo"
+    },
+    {
+      "id": "n2",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Pipeline, artefactos y políticas",
+      "texto": "242–244",
+      "color": "modelo"
+    },
+    {
+      "id": "n3",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Riesgo, procedencia y APIs",
+      "texto": "245–247",
+      "color": "aviso"
+    },
+    {
+      "id": "n4",
+      "fila": 4,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Capacidad cultural",
+      "texto": "248",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "n0",
+      "a": "n1"
+    },
+    {
+      "de": "n1",
+      "a": "n2"
+    },
+    {
+      "de": "n2",
+      "a": "n3"
+    },
+    {
+      "de": "n3",
+      "a": "n4"
+    },
+    {
+      "de": "n4",
+      "a": "n0",
+      "punteada": true,
+      "lado": "der"
+    }
+  ],
+  "separacion": 24,
+  "nota": "La línea discontinua: el aprendizaje de la operación vuelve al diseño."
+}

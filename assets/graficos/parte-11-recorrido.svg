@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="480" viewBox="0 0 680 480" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 11</title>
+<desc>Progresión de evidencias con un ciclo de aprendizaje que vuelve al diseño.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="479" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 11</text>
+<rect x="26" y="50" width="628" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">SDLC y amenazas</text>
+<text x="38" y="93" font-size="13.5" fill="#4a5560">236–237</text>
+<rect x="26" y="132" width="628" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="156" font-size="15" fill="#17202a" font-weight="700">Código, ejecución, dependencias y secretos</text>
+<text x="38" y="175" font-size="13.5" fill="#4a5560">238–241</text>
+<rect x="26" y="214" width="628" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="238" font-size="15" fill="#17202a" font-weight="700">Pipeline, artefactos y políticas</text>
+<text x="38" y="257" font-size="13.5" fill="#4a5560">242–244</text>
+<rect x="26" y="297" width="628" height="58" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="321" font-size="15" fill="#17202a" font-weight="700">Riesgo, procedencia y APIs</text>
+<text x="38" y="339" font-size="13.5" fill="#4a5560">245–247</text>
+<rect x="26" y="379" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="403" font-size="15" fill="#17202a" font-weight="700">Capacidad cultural</text>
+<text x="38" y="421" font-size="13.5" fill="#4a5560">248</text>
+<polyline points="340,108 340,132" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,190 340,214" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,273 340,297" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,355 340,379" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="654,408 672,408 672,79 654,79" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<text x="20" y="462" font-size="12.5" fill="#4a5560">La línea discontinua: el aprendizaje de la operación vuelve al diseño.</text>
+</svg>

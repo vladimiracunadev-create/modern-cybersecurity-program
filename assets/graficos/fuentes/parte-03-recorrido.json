@@ -1,0 +1,105 @@
+{
+  "tipo": "grafo",
+  "titulo": "Recorrido de la Parte 3",
+  "descripcion": "Cadena de pentesting con un retorno de la post-explotación al reconocimiento.",
+  "columnas": 1,
+  "nodos": [
+    {
+      "id": "n0",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Encuadre legal · 066–067",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "n1",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Reconocimiento · 068–071",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "n2",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Explotación · 072–075",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "n3",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Post-explotación · 076–079",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "n4",
+      "fila": 4,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Credenciales · 080–081",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "n5",
+      "fila": 5,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Persistencia y cierre · 082–085",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "n6",
+      "fila": 6,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Parte 4: seguridad web",
+      "texto": "",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "n0",
+      "a": "n1"
+    },
+    {
+      "de": "n1",
+      "a": "n2"
+    },
+    {
+      "de": "n2",
+      "a": "n3"
+    },
+    {
+      "de": "n3",
+      "a": "n4"
+    },
+    {
+      "de": "n4",
+      "a": "n5"
+    },
+    {
+      "de": "n5",
+      "a": "n6"
+    },
+    {
+      "de": "n3",
+      "a": "n1",
+      "punteada": true,
+      "lado": "der"
+    }
+  ],
+  "separacion": 22,
+  "nota": "La línea discontinua: cada acceso conseguido reabre el reconocimiento."
+}

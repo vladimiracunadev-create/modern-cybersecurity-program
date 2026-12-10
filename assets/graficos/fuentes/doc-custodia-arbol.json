@@ -1,0 +1,123 @@
+{
+  "tipo": "grafo",
+  "titulo": "Retiro no autorizado: árbol de ataque",
+  "descripcion": "Cuatro caminos hacia un retiro no autorizado, con dos formas de lograr cada uno.",
+  "columnas": 4,
+  "nodos": [
+    {
+      "id": "g",
+      "fila": 0,
+      "col": 0,
+      "ancho": 4,
+      "titulo": "Retiro no autorizado",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "a",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Comprometer identidad",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "b",
+      "fila": 1,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Abusar de un privilegio",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "c",
+      "fila": 1,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Manipular el workflow",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "d",
+      "fila": 1,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "Comprometer la firma",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "a1",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "",
+      "texto": "• Phishing\n• Break glass",
+      "color": "neutro"
+    },
+    {
+      "id": "b1",
+      "fila": 2,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "",
+      "texto": "• Rol excesivo\n• Colusión",
+      "color": "neutro"
+    },
+    {
+      "id": "c1",
+      "fila": 2,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "",
+      "texto": "• Mutar el payload\n• Fail open",
+      "color": "neutro"
+    },
+    {
+      "id": "d1",
+      "fila": 2,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "",
+      "texto": "• Extraer el secreto\n• Orden ilegítima",
+      "color": "neutro"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "g",
+      "a": "a"
+    },
+    {
+      "de": "g",
+      "a": "b"
+    },
+    {
+      "de": "g",
+      "a": "c"
+    },
+    {
+      "de": "g",
+      "a": "d"
+    },
+    {
+      "de": "a",
+      "a": "a1"
+    },
+    {
+      "de": "b",
+      "a": "b1"
+    },
+    {
+      "de": "c",
+      "a": "c1"
+    },
+    {
+      "de": "d",
+      "a": "d1"
+    }
+  ]
+}

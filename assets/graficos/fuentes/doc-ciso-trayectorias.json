@@ -1,0 +1,185 @@
+{
+  "tipo": "grafo",
+  "titulo": "Desde qué base se llega a cada cargo",
+  "descripcion": "Cinco bases profesionales conducen a jefaturas y especializaciones, y estas al cargo de CISO y a la asesoría.",
+  "columnas": 5,
+  "nodos": [
+    {
+      "id": "tec",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Base técnica",
+      "texto": "SOC, SecOps y redes",
+      "color": "dato"
+    },
+    {
+      "id": "grc",
+      "fila": 0,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Base GRC",
+      "texto": "Riesgo y auditoría",
+      "color": "dato"
+    },
+    {
+      "id": "dev",
+      "fila": 0,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Base de ingeniería",
+      "texto": "AppSec y producto",
+      "color": "dato"
+    },
+    {
+      "id": "ot",
+      "fila": 0,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "Base industrial",
+      "texto": "Control y OT",
+      "color": "dato"
+    },
+    {
+      "id": "data",
+      "fila": 0,
+      "col": 4,
+      "ancho": 1,
+      "titulo": "Base de datos e IA",
+      "texto": "ML y datos",
+      "color": "dato"
+    },
+    {
+      "id": "jefe",
+      "fila": 1,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Jefe de Seguridad de la Información",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "prod",
+      "fila": 1,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Product CISO",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "otc",
+      "fila": 1,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "OT CISO",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "aic",
+      "fila": 1,
+      "col": 4,
+      "ancho": 1,
+      "titulo": "AI CISO",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "biso",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "BISO",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "ciso",
+      "fila": 3,
+      "col": 0,
+      "ancho": 5,
+      "titulo": "CISO",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "fc",
+      "fila": 4,
+      "col": 0,
+      "ancho": 2.5,
+      "titulo": "Field CISO o Customer CISO",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "vc",
+      "fila": 4,
+      "col": 2.5,
+      "ancho": 2.5,
+      "titulo": "vCISO, Fractional, Interim",
+      "texto": "",
+      "color": "modelo"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "tec",
+      "a": "jefe"
+    },
+    {
+      "de": "grc",
+      "a": "jefe"
+    },
+    {
+      "de": "dev",
+      "a": "prod"
+    },
+    {
+      "de": "ot",
+      "a": "otc"
+    },
+    {
+      "de": "data",
+      "a": "aic"
+    },
+    {
+      "de": "jefe",
+      "a": "biso"
+    },
+    {
+      "de": "jefe",
+      "a": "ciso"
+    },
+    {
+      "de": "biso",
+      "a": "ciso"
+    },
+    {
+      "de": "prod",
+      "a": "ciso"
+    },
+    {
+      "de": "otc",
+      "a": "ciso"
+    },
+    {
+      "de": "aic",
+      "a": "ciso"
+    },
+    {
+      "de": "ciso",
+      "a": "vc"
+    },
+    {
+      "de": "ciso",
+      "a": "fc"
+    },
+    {
+      "de": "jefe",
+      "a": "fc",
+      "lado": "izq"
+    }
+  ],
+  "hueco": 10
+}

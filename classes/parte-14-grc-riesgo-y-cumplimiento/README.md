@@ -55,10 +55,7 @@ Esta parte asume las bases técnicas del programa completo (Partes 1–13): fund
 
 ## 🗺️ Estructura temática
 
-```mermaid
-flowchart LR
-  A["276–280<br/>gobierno, riesgo y marcos"] --> B["281–285<br/>obligaciones, continuidad,<br/>terceros y auditoría"] --> C["286–290<br/>cultura, métricas,<br/>privacidad y carrera"]
-```
+![Gobierno y riesgo, obligaciones y continuidad, cultura y carrera.](../../assets/graficos/parte-14-recorrido.svg)
 
 ## 🧭 Recorrido clase a clase
 

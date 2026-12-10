@@ -1,0 +1,104 @@
+{
+  "tipo": "grafo",
+  "titulo": "El ciclo y quién interviene en cada tramo",
+  "descripcion": "Siete tramos desde el diseño hasta el aprendizaje, con los roles que intervienen en cada uno y retorno al diseño.",
+  "columnas": 1,
+  "nodos": [
+    {
+      "id": "n0",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "🧩 Diseño y desarrollo seguro",
+      "texto": "AppSec Engineer · Analista DevSecOps",
+      "color": "dato"
+    },
+    {
+      "id": "n1",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "🏗️ Pipeline CI/CD: build, análisis y firma",
+      "texto": "Analista DevSecOps · Ingeniero DevSecOps",
+      "color": "modelo"
+    },
+    {
+      "id": "n2",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "☁️ Plataforma cloud: IAM, clúster y red",
+      "texto": "Cloud Security Engineer",
+      "color": "modelo"
+    },
+    {
+      "id": "n3",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "🚀 Producción: servicio en marcha",
+      "texto": "Cloud Security Engineer · Analista SecOps",
+      "color": "aviso"
+    },
+    {
+      "id": "n4",
+      "fila": 4,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "📡 Monitoreo y detección: telemetría, SIEM y EDR",
+      "texto": "Analista SOC / Blue Team",
+      "color": "control"
+    },
+    {
+      "id": "n5",
+      "fila": 5,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "🚨 Incidente: contención y respuesta",
+      "texto": "Analista SecOps · Analista SOC · DFIR",
+      "color": "ataque"
+    },
+    {
+      "id": "n6",
+      "fila": 6,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "🧠 Aprendizaje: causa raíz y mejora",
+      "texto": "DFIR · Analista SecOps · Analista DevSecOps",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "n0",
+      "a": "n1"
+    },
+    {
+      "de": "n1",
+      "a": "n2"
+    },
+    {
+      "de": "n2",
+      "a": "n3"
+    },
+    {
+      "de": "n3",
+      "a": "n4"
+    },
+    {
+      "de": "n4",
+      "a": "n5"
+    },
+    {
+      "de": "n5",
+      "a": "n6"
+    },
+    {
+      "de": "n6",
+      "a": "n0",
+      "lado": "der"
+    }
+  ],
+  "separacion": 22,
+  "nota": "La flecha de regreso: el aprendizaje retroalimenta requisitos, reglas y controles."
+}

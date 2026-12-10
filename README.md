@@ -151,7 +151,7 @@ Cada parte tiene su **propio README** con narrativa completa: de qué trata, res
 
 ¿Prefieres el curso entero en un solo sitio, para leer de corrido o estudiar sin conexión? El **manual** consolida las **385 clases** y los recursos transversales **«¿Y si cruzas la línea?»**, **«Cybercrime-as-a-Service»** y **«Modelo operativo de Game Security»**, con portada, aviso ético e índice enlazado.
 
-- 📥 **[Descargar el manual en PDF](manual/MANUAL.pdf)** — **1.789 páginas A4** con **457 diagramas y gráficos** dibujados, listas para imprimir o leer offline.
+- 📥 **[Descargar el manual en PDF](manual/MANUAL.pdf)** — **1.792 páginas A4** con **457 diagramas y gráficos** dibujados, listas para imprimir o leer offline.
 
 > Se genera con `python scripts/generar_manual.py` a partir de las clases, así que siempre refleja el contenido actual del repositorio.
 
@@ -289,18 +289,7 @@ Las mismas capacidades que sostienen una carrera como pentester, Red Teamer, ana
 DFIR, AppSec o Cloud Security también pueden causar víctimas cuando se usan sin autorización. La
 diferencia no es el nivel técnico: es la decisión, el permiso y el alcance.
 
-```mermaid
-flowchart TD
-  K["Mismas capacidades"] --> D{"¿Hay autorización válida y alcance?"}
-  D -->|"Sí"| P["Ejercicio profesional"]
-  P --> C["Carrera · reputación · ingresos"]
-  D -->|"No"| X["Conducta posiblemente delictiva"]
-  X --> I["Investigación: evidencia y atribución"]
-  I --> J["Proceso judicial"]
-  J --> R{"Resultado probado"}
-  R -->|"Sin condena"| F["Archivo o absolución"]
-  R -->|"Condena"| Q["Pena y otras consecuencias"]
-```
+![Con autorización y alcance, la capacidad lleva a una carrera profesional; sin ellos, a una investigación y un proceso judicial.](assets/graficos/doc-portada-autorizacion.svg)
 
 **[Leer «¿Y si cruzas la línea?» →](docs/cruzar-la-linea-consecuencias-reales.md)** — el espejo
 de las partes del programa, actividades delictivas sin romantizarlas, Ley 21.459 de Chile, comparación

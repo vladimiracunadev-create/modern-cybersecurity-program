@@ -1,0 +1,22 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 14",
+  "descripcion": "Gobierno y riesgo, obligaciones y continuidad, cultura y carrera.",
+  "pasos": [
+    {
+      "titulo": "Gobierno, riesgo y marcos",
+      "texto": "276–280",
+      "color": "dato"
+    },
+    {
+      "titulo": "Obligaciones, continuidad, terceros y auditoría",
+      "texto": "281–285",
+      "color": "modelo"
+    },
+    {
+      "titulo": "Cultura, métricas, privacidad y carrera",
+      "texto": "286–290",
+      "color": "control"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="393" viewBox="0 0 680 393" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Módulos del laboratorio</title>
+<desc>La base local solo la usa el validador de amenazas; los demás módulos son independientes y todos entran por atlas_lab.py.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="392" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Módulos del laboratorio</text>
+<rect x="26" y="50" width="148" height="78" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">knowledge/</text>
+<text x="38" y="94" font-size="15" fill="#17202a" font-weight="700">mitre-atlas</text>
+<text x="38" y="113" font-size="13.5" fill="#4a5560">Instantánea local</text>
+<rect x="186" y="50" width="148" height="78" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="198" y="74" font-size="15" fill="#17202a" font-weight="700">modelos.py</text>
+<text x="198" y="93" font-size="13.5" fill="#4a5560">Robustez, API,</text>
+<text x="198" y="111" font-size="13.5" fill="#4a5560">datos y artefacto</text>
+<rect x="346" y="50" width="148" height="78" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="358" y="74" font-size="15" fill="#17202a" font-weight="700">agente.py</text>
+<text x="358" y="93" font-size="13.5" fill="#4a5560">Pasarela, memoria</text>
+<text x="358" y="111" font-size="13.5" fill="#4a5560">y RAG</text>
+<rect x="506" y="50" width="148" height="78" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="518" y="74" font-size="15" fill="#17202a" font-weight="700">soc.py</text>
+<text x="518" y="93" font-size="13.5" fill="#4a5560">Telemetría, reglas</text>
+<text x="518" y="111" font-size="13.5" fill="#4a5560">y triage</text>
+<rect x="26" y="162" width="148" height="60" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="186" font-size="15" fill="#17202a" font-weight="700">atlas_lab.py</text>
+<text x="38" y="207" font-size="15" fill="#17202a" font-weight="700">amenazas</text>
+<rect x="26" y="257" width="628" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="281" font-size="15" fill="#17202a" font-weight="700">atlas_lab.py</text>
+<rect x="26" y="331" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="355" font-size="15" fill="#17202a" font-weight="700">tests/ y cobertura-atlas.json</text>
+<polyline points="100,128 100,162" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="100,223 100,257" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="260,128 260,257" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="420,128 420,257" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="580,128 580,257" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,297 340,331" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

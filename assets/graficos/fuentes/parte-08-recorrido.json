@@ -1,0 +1,128 @@
+{
+  "tipo": "grafo",
+  "titulo": "Recorrido de la Parte 8",
+  "descripcion": "Del SOC y la telemetría a la detección y la red, que confluyen en inteligencia y automatización.",
+  "columnas": 2,
+  "nodos": [
+    {
+      "id": "soc",
+      "fila": 0,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "SOC y proceso · 181",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "tel",
+      "fila": 1,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Telemetría y SIEM · 182–185",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "det",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Sigma y ATT&CK",
+      "texto": "186–187",
+      "color": "modelo"
+    },
+    {
+      "id": "net",
+      "fila": 2,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Red y comportamientos",
+      "texto": "191–194",
+      "color": "modelo"
+    },
+    {
+      "id": "hunt",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Hunting y endpoint",
+      "texto": "188–190",
+      "color": "modelo"
+    },
+    {
+      "id": "cti",
+      "fila": 4,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "CTI y SOAR · 195–196",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "gov",
+      "fila": 5,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Métricas y casos · 197–198",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "eng",
+      "fila": 6,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Ingeniería de detección · 199",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "pur",
+      "fila": 7,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Purple team y regresión · 200",
+      "texto": "",
+      "color": "aviso"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "soc",
+      "a": "tel"
+    },
+    {
+      "de": "tel",
+      "a": "det"
+    },
+    {
+      "de": "tel",
+      "a": "net"
+    },
+    {
+      "de": "det",
+      "a": "hunt"
+    },
+    {
+      "de": "hunt",
+      "a": "cti"
+    },
+    {
+      "de": "net",
+      "a": "cti"
+    },
+    {
+      "de": "cti",
+      "a": "gov"
+    },
+    {
+      "de": "gov",
+      "a": "eng"
+    },
+    {
+      "de": "eng",
+      "a": "pur"
+    }
+  ],
+  "separacion": 24
+}

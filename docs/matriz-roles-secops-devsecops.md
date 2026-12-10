@@ -33,31 +33,7 @@ persona hace ambas; eso no las convierte en el mismo puesto, solo en el mismo co
 
 ## 🔄 El ciclo completo y quién interviene en cada tramo
 
-```mermaid
-flowchart LR
-    A["🧩 Diseño y desarrollo<br/>seguro del software"] --> B["🏗️ Pipeline CI/CD<br/>build, análisis, firma"]
-    B --> C["☁️ Plataforma cloud<br/>IAM, clúster, red"]
-    C --> D["🚀 Producción<br/>servicio en marcha"]
-    D --> E["📡 Monitoreo y detección<br/>telemetría, SIEM, EDR"]
-    E --> F["🚨 Incidente<br/>contención y respuesta"]
-    F --> G["🧠 Aprendizaje<br/>causa raíz y mejora"]
-    G -->|retroalimenta requisitos, reglas y controles| A
-
-    AS["AppSec Engineer"] -.-> A
-    DA["Analista DevSecOps"] -.-> A
-    DA -.-> B
-    DI["Ingeniero DevSecOps"] -.-> B
-    CS["Cloud Security Engineer"] -.-> C
-    CS -.-> D
-    SO["Analista SecOps"] -.-> D
-    SO -.-> F
-    SC["Analista SOC / Blue Team"] -.-> E
-    SC -.-> F
-    DF["DFIR"] -.-> F
-    DF -.-> G
-    SO -.-> G
-    DA -.-> G
-```
+![Siete tramos desde el diseño hasta el aprendizaje, con los roles que intervienen en cada uno y retorno al diseño.](../assets/graficos/doc-roles-ciclo.svg)
 
 Lectura del diagrama, tramo a tramo:
 

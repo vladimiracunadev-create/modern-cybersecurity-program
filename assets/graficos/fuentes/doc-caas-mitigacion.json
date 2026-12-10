@@ -1,0 +1,111 @@
+{
+  "tipo": "grafo",
+  "titulo": "De la señal a la prueba posterior",
+  "descripcion": "Del tráfico a la detección, la mitigación, la recuperación y la revisión posterior.",
+  "columnas": 4,
+  "nodos": [
+    {
+      "id": "n0",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Tráfico",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "n1",
+      "fila": 0,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Edge",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "n2",
+      "fila": 0,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Telemetría",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "n3",
+      "fila": 0,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "Detección",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "n4",
+      "fila": 1,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "Confirmación",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "n5",
+      "fila": 1,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Mitigación",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "n6",
+      "fila": 1,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Recuperación",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "n7",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Postmortem y prueba",
+      "texto": "",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "n0",
+      "a": "n1"
+    },
+    {
+      "de": "n1",
+      "a": "n2"
+    },
+    {
+      "de": "n2",
+      "a": "n3"
+    },
+    {
+      "de": "n3",
+      "a": "n4"
+    },
+    {
+      "de": "n4",
+      "a": "n5"
+    },
+    {
+      "de": "n5",
+      "a": "n6"
+    },
+    {
+      "de": "n6",
+      "a": "n7"
+    }
+  ],
+  "hueco": 28
+}

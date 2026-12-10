@@ -15,23 +15,7 @@ auditor, desarrollador, soporte y administrador cloud/plataforma. Actores extern
 cliente, proveedor de custodia/exchange y atacante. Un insider puede ser malicioso,
 negligente, coaccionado o tener su cuenta comprometida; el modelo no infiere cuál.
 
-```mermaid
-flowchart LR
-    U[Cliente] --> API[IAM]
-    API --> PE[Politica]
-    PE --> AW[Aprobacion]
-    AW --> WS[Wallet]
-    API --> DB[(Ledger)]
-    WS --> H[Custodia]
-    H --> N[Blockchain]
-    X[Exchange] --> RC[Conciliacion]
-    N --> RC
-    DB --> RC
-    API --> AL[(Auditoria)]
-    H --> AL
-    RC --> SIEM[SIEM]
-    AL --> SIEM
-```
+![Petición y autorización, firma, registros, conciliación y SIEM.](../../assets/graficos/doc-custodia-flujos.svg)
 
 Las fronteras importantes son usuario→API, aplicación→dominio de claves,
 organización→proveedor y productores→cuenta de auditoría. Cruzarlas exige identidad
@@ -53,21 +37,7 @@ errores. El auditor no administra productores; el administrador no borra auditor
 
 ## Árbol de ataque: salida no autorizada
 
-```mermaid
-flowchart TD
-    G[Retiro no autorizado] --> A[Comprometer identidad]
-    G --> B[Abusar privilegio]
-    G --> C[Manipular workflow]
-    G --> D[Comprometer firma]
-    A --> A1[Phishing]
-    A --> A2[Break glass]
-    B --> B1[Rol excesivo]
-    B --> B2[Colusion]
-    C --> C1[Mutar payload]
-    C --> C2[Fail open]
-    D --> D1[Extraer secreto]
-    D --> D2[Orden ilegitima]
-```
+![Cuatro caminos hacia un retiro no autorizado, con dos formas de lograr cada uno.](../../assets/graficos/doc-custodia-arbol.svg)
 
 El árbol evidencia por qué proteger la clave no basta: el atacante puede lograr que
 un firmante sano procese una orden de negocio inválida. Se necesitan barreras

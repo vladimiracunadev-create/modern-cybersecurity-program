@@ -1,0 +1,22 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 18",
+  "descripcion": "Construir el agente, usarlo con autorización y ponerle límites.",
+  "pasos": [
+    {
+      "titulo": "LLM, agente, MCP y Kali",
+      "texto": "331–333",
+      "color": "dato"
+    },
+    {
+      "titulo": "Reconocimiento, explotación y OSINT autorizados",
+      "texto": "334–336",
+      "color": "ataque"
+    },
+    {
+      "titulo": "Defensa, informes, guardrails y capstone",
+      "texto": "337–340",
+      "color": "control"
+    }
+  ]
+}

@@ -23,20 +23,7 @@
 
 ## 2. Mapa de disciplinas
 
-```mermaid
-flowchart TD
-  INT["Inteligencia<br/>ciclo: direccion, recoleccion,<br/>procesamiento, analisis, difusion"]
-  INT --> OS["OSINT<br/>Parte 12"]
-  INT --> HU["HUMINT<br/>371, 374"]
-  HU --> SE["Ingenieria social<br/>256-259, 372, 373"]
-  HU --> REL["Relaciones<br/>honey trap, kompromat, romance<br/>375"]
-  INT --> ESP["Espionaje<br/>estatal, corporativo, criminal<br/>371, 376"]
-  ESP --> INS["Amenazas internas<br/>377"]
-  ESP --> CI["Contrainteligencia<br/>378, 379"]
-  INS --> CI
-  CI --> INV["Investigacion, etica y legalidad<br/>380"]
-  INV --> CAS["Casos integradores<br/>381"]
-```
+![La inteligencia abarca OSINT, HUMINT y espionaje; de ellos derivan ingeniería social, relaciones, amenaza interna y contrainteligencia.](../assets/graficos/doc-mapa-disciplinas.svg)
 
 | Eje | Qué es | Dónde se desarrolla |
 | --- | --- | --- |

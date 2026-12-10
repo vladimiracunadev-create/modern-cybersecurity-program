@@ -1,0 +1,37 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 1",
+  "descripcion": "Ver el tráfico, provocarlo, defenderlo, atacarlo, diseñarlo y vigilarlo.",
+  "pasos": [
+    {
+      "titulo": "Ver el tráfico",
+      "texto": "Clases 026–028",
+      "color": "dato"
+    },
+    {
+      "titulo": "Provocarlo",
+      "texto": "Escaneo y enumeración · 029–033",
+      "color": "aviso"
+    },
+    {
+      "titulo": "Defenderlo",
+      "texto": "Firewall, IDS y VPN · 034–036",
+      "color": "control"
+    },
+    {
+      "titulo": "Atacarlo",
+      "texto": "Pivoting, wifi, capa 2, MitM y DNS · 037–041",
+      "color": "ataque"
+    },
+    {
+      "titulo": "Diseñarlo y vigilarlo",
+      "texto": "Zero Trust y NSM · 042–045",
+      "color": "control"
+    },
+    {
+      "titulo": "Parte 2: criptografía aplicada",
+      "texto": "",
+      "color": "modelo"
+    }
+  ]
+}

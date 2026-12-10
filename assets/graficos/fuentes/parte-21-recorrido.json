@@ -1,0 +1,32 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 21",
+  "descripcion": "Del mapa de disciplinas al caso integrador.",
+  "pasos": [
+    {
+      "titulo": "Mapa y psicología",
+      "texto": "371–372",
+      "color": "dato"
+    },
+    {
+      "titulo": "Conversación, captación y relaciones",
+      "texto": "373–375",
+      "color": "aviso"
+    },
+    {
+      "titulo": "Secretos y amenaza interna",
+      "texto": "376–377",
+      "color": "ataque"
+    },
+    {
+      "titulo": "Programa, ejecutivos e investigación",
+      "texto": "378–380",
+      "color": "control"
+    },
+    {
+      "titulo": "Caso integrador",
+      "texto": "381",
+      "color": "modelo"
+    }
+  ]
+}

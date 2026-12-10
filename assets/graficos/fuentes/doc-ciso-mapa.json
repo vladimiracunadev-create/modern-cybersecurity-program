@@ -1,0 +1,43 @@
+{
+  "tipo": "capas",
+  "titulo": "Mapa de cargos",
+  "descripcion": "Dirección interna, asesoría externa, especializaciones y cargos vecinos que no son tipos de CISO.",
+  "capas": [
+    {
+      "titulo": "A · Dirección interna",
+      "color": "dato",
+      "items": [
+        "CISO: máximo responsable interno",
+        "Global CISO · Regional CISO · Divisional o BU CISO",
+        "Deputy CISO · Associate CISO"
+      ]
+    },
+    {
+      "titulo": "B · Asesoría externa y clientes",
+      "color": "modelo",
+      "items": [
+        "El CISO los contrata o recibe asesoría",
+        "Field CISO o Customer CISO",
+        "vCISO · Fractional · Interim · CISOaaS"
+      ]
+    },
+    {
+      "titulo": "C · Especializaciones y enlace",
+      "color": "control",
+      "items": [
+        "El CISO delega sin ceder responsabilidad",
+        "BISO · Product CISO · AI CISO",
+        "OT o Industrial CISO · Cloud CISO (título ambiguo)"
+      ]
+    },
+    {
+      "titulo": "D · Vecinos, NO tipos de CISO",
+      "color": "aviso",
+      "items": [
+        "El CISO negocia y coordina con ellos",
+        "CSO · CIO o CTO · CRO · DPO",
+        "Chief Trust Officer · Jefe de Seguridad de la Información"
+      ]
+    }
+  ]
+}

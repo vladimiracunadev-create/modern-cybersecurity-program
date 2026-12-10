@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="577" viewBox="0 0 680 577" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Funciones de un servicio criminal y quién actúa sobre cada una</title>
+<desc>Siete funciones de la cadena criminal, con CTI, SOC, proveedores, respuesta a incidentes y autoridades actuando sobre ellas.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="576" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Funciones de un servicio criminal y quién actúa sobre cada una</text>
+<rect x="26" y="50" width="244" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Desarrolladores</text>
+<rect x="26" y="112" width="244" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="136" font-size="15" fill="#17202a" font-weight="700">Proveedores de capacidad</text>
+<rect x="26" y="192" width="244" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="216" font-size="15" fill="#17202a" font-weight="700">Infraestructura</text>
+<rect x="26" y="273" width="244" height="60" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="297" font-size="15" fill="#17202a" font-weight="700">Intermediarios y</text>
+<text x="38" y="317" font-size="15" fill="#17202a" font-weight="700">revendedores</text>
+<rect x="26" y="355" width="244" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="379" font-size="15" fill="#17202a" font-weight="700">Clientes criminales</text>
+<rect x="26" y="417" width="244" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="441" font-size="15" fill="#17202a" font-weight="700">Campañas</text>
+<rect x="26" y="497" width="244" height="58" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="521" font-size="15" fill="#17202a" font-weight="700">Víctimas</text>
+<rect x="410" y="112" width="244" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="422" y="136" font-size="15" fill="#17202a" font-weight="700">CTI</text>
+<text x="422" y="155" font-size="13.5" fill="#4a5560">Observa y relaciona</text>
+<rect x="410" y="192" width="244" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="422" y="216" font-size="15" fill="#17202a" font-weight="700">ISP, CSP y CDN</text>
+<text x="422" y="235" font-size="13.5" fill="#4a5560">Mitigan e interrumpen</text>
+<rect x="410" y="273" width="244" height="60" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="422" y="297" font-size="15" fill="#17202a" font-weight="700">Autoridades</text>
+<text x="422" y="315" font-size="13.5" fill="#4a5560">Investigan y desmantelan</text>
+<rect x="410" y="417" width="244" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="422" y="441" font-size="15" fill="#17202a" font-weight="700">SOC</text>
+<text x="422" y="460" font-size="13.5" fill="#4a5560">Detecta efectos</text>
+<rect x="410" y="497" width="244" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="422" y="521" font-size="15" fill="#17202a" font-weight="700">IR y CERT/CSIRT</text>
+<text x="422" y="540" font-size="13.5" fill="#4a5560">Contienen y recuperan</text>
+<polyline points="148,90 148,112" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="148,170 148,192" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="148,251 148,273" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="148,333 148,355" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="148,395 148,417" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="148,475 148,497" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="410,141 270,141" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<polyline points="410,222 270,222" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<polyline points="410,303 270,303" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<polyline points="410,446 270,446" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<polyline points="410,526 270,526" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+</svg>

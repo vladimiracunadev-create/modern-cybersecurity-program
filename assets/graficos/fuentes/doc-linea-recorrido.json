@@ -1,0 +1,166 @@
+{
+  "tipo": "grafo",
+  "titulo": "Del conocimiento técnico a sus consecuencias",
+  "descripcion": "Sin autorización, la conducta puede acabar en denuncia, investigación, control judicial y pena.",
+  "columnas": 2,
+  "nodos": [
+    {
+      "id": "k",
+      "fila": 0,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Conocimiento técnico",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "d",
+      "fila": 1,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "¿Existe autorización válida?",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "p",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Ejercicio profesional",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "i",
+      "fila": 2,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Conducta posiblemente delictiva",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "c",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Carrera, reputación, ingresos y certificación",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "e",
+      "fila": 3,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Denuncia o detección",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "a",
+      "fila": 4,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Investigación",
+      "texto": "Preservar, correlacionar y atribuir",
+      "color": "ataque"
+    },
+    {
+      "id": "j",
+      "fila": 5,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Control judicial y contradicción",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "s",
+      "fila": 6,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "¿Qué logra probarse?",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "f",
+      "fila": 7,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Fin del proceso penal",
+      "texto": "Archivo o absolución",
+      "color": "neutro"
+    },
+    {
+      "id": "q",
+      "fila": 7,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Condena",
+      "texto": "Prisión o pena sustitutiva, multa, restitución y decomiso",
+      "color": "ataque"
+    },
+    {
+      "id": "l",
+      "fila": 8,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Efectos posibles",
+      "texto": "Laborales, reputacionales y migratorios",
+      "color": "ataque"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "k",
+      "a": "d"
+    },
+    {
+      "de": "d",
+      "a": "p",
+      "texto": "Sí, y en alcance"
+    },
+    {
+      "de": "d",
+      "a": "i",
+      "texto": "No, o se excede"
+    },
+    {
+      "de": "p",
+      "a": "c"
+    },
+    {
+      "de": "i",
+      "a": "e"
+    },
+    {
+      "de": "e",
+      "a": "a"
+    },
+    {
+      "de": "a",
+      "a": "j"
+    },
+    {
+      "de": "j",
+      "a": "s"
+    },
+    {
+      "de": "s",
+      "a": "f",
+      "texto": "Archivo o absolución"
+    },
+    {
+      "de": "s",
+      "a": "q",
+      "texto": "Condena"
+    },
+    {
+      "de": "q",
+      "a": "l"
+    }
+  ]
+}

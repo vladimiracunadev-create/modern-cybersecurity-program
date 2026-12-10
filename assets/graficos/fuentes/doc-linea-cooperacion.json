@@ -1,0 +1,48 @@
+{
+  "tipo": "secuencia",
+  "titulo": "Cooperación entre países",
+  "descripcion": "La autoridad pide evidencia a un proveedor o país y asistencia o extradición a otro, que aplica su propio control.",
+  "participantes": [
+    {
+      "titulo": "Autoridad investigadora",
+      "color": "dato"
+    },
+    {
+      "titulo": "Proveedor o país de la evidencia",
+      "color": "modelo"
+    },
+    {
+      "titulo": "País donde está la persona sospechosa",
+      "color": "aviso"
+    }
+  ],
+  "mensajes": [
+    {
+      "de": 0,
+      "a": 1,
+      "texto": "Solicitud legal de preservación o evidencia"
+    },
+    {
+      "de": 1,
+      "a": 0,
+      "texto": "Respuesta según su ley y salvaguardas",
+      "punteada": true
+    },
+    {
+      "de": 0,
+      "a": 2,
+      "texto": "Asistencia, o solicitud de detención y extradición"
+    },
+    {
+      "de": 2,
+      "a": 2,
+      "texto": "Control fiscal y judicial local"
+    },
+    {
+      "de": 2,
+      "a": 0,
+      "texto": "Concede, condiciona o rechaza",
+      "punteada": true
+    }
+  ]
+}

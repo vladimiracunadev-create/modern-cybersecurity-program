@@ -1,0 +1,46 @@
+{
+  "tipo": "grafo",
+  "titulo": "Reflexión y amplificación",
+  "descripcion": "Con el origen falsificado, el reflector envía a la víctima una respuesta mayor que la solicitud.",
+  "columnas": 1,
+  "nodos": [
+    {
+      "id": "a",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Solicitud con origen falsificado",
+      "texto": "Lleva la dirección de la víctima",
+      "color": "ataque"
+    },
+    {
+      "id": "r",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Servicio reflector",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "v",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Víctima",
+      "texto": "Recibe lo que no pidió",
+      "color": "ataque"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "a",
+      "a": "r"
+    },
+    {
+      "de": "r",
+      "a": "v",
+      "texto": "respuesta mayor que la solicitud"
+    }
+  ]
+}

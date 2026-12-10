@@ -69,17 +69,7 @@ Al terminar la parte, el alumno podrá:
 
 La secuencia no está organizada como un catálogo de herramientas. Cada bloque responde una pregunta que necesita la anterior. Primero se define **qué se autoriza y por qué**; luego se construye una emulación trazable; después se estudian acceso, ejecución e identidad; finalmente se verifica qué observó la defensa y se traduce la evidencia en una mejora.
 
-```mermaid
-flowchart LR
-    A[161-163<br/>Objetivo, alcance y amenaza] --> B[164-167<br/>Infraestructura, entrega y acceso]
-    B --> C[168-169<br/>Capas de observación del endpoint]
-    C --> D[170-175<br/>Identidad, rutas y confianza de AD]
-    D --> E[176-177<br/>OPSEC y dimensión física]
-    E --> F[178<br/>Validación purple team]
-    F --> G[179<br/>Informe y métricas]
-    G --> H[180<br/>Regresión con Atomic y CALDERA]
-    H -. resultados defensivos .-> A
-```
+![Operación de Red Team cuyos resultados defensivos vuelven a la definición del objetivo.](../../assets/graficos/parte-07-recorrido.svg)
 
 La flecha de regreso importa: una operación madura no termina al obtener acceso. Los resultados ajustan las hipótesis de amenaza, las reglas de enfrentamiento y el siguiente plan de validación.
 

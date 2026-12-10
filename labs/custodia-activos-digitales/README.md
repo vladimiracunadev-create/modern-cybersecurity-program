@@ -139,16 +139,7 @@ es requisito ni solución automática.
 
 ## Maker-checker y segregación de funciones
 
-```mermaid
-flowchart LR
-    M[Maker] --> V[Validacion]
-    V --> C[Checker]
-    C --> S[Firma]
-    S --> E[Ejecucion]
-    E --> L[Ledger]
-    L --> R[Conciliacion]
-    R --> A[Auditoria]
-```
+![Una operación pasa por maker, validación, checker, firma, ejecución, ledger, conciliación y auditoría.](../../assets/graficos/doc-custodia-maker-checker.svg)
 
 | Capacidad | Maker | Checker | Firmante/operador | Conciliador | Auditor | Admin plataforma |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|

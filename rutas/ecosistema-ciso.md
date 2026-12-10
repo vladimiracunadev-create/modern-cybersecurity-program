@@ -32,55 +32,14 @@ Todo lo que sigue existe para que esos tres errores no te pasen.
 
 ## 🗺️ Mapa de cargos
 
-```mermaid
-flowchart TB
-    subgraph A["A · Dirección interna y jerarquía"]
-        direction LR
-        CISO["CISO — máximo responsable interno"]
-        GLOB["Global CISO"]
-        REG["Regional CISO"]
-        DIV["Divisional / BU CISO"]
-        DEP["Deputy CISO"]
-        ASO["Associate CISO"]
-        CISO --- GLOB
-        CISO --- REG
-        CISO --- DIV
-        CISO --- DEP
-        CISO --- ASO
-    end
-    subgraph B["B · Asesoría externa y clientes"]
-        direction LR
-        FIELD["Field CISO / Customer CISO"]
-        VCISO["vCISO · Fractional · Interim · CISOaaS"]
-    end
-    subgraph C["C · Especializaciones y enlace"]
-        direction LR
-        BISO["BISO"]
-        PROD["Product CISO"]
-        AIC["AI CISO"]
-        OTC["OT / Industrial CISO"]
-        CLOUD["Cloud CISO — título ambiguo"]
-    end
-    subgraph D["D · Cargos vecinos, NO tipos de CISO"]
-        direction LR
-        CSO["CSO"]
-        CIO["CIO / CTO"]
-        CRO["CRO"]
-        DPO["DPO"]
-        TRUST["Chief Trust Officer"]
-        JEFE["Jefe de Seguridad de la Información"]
-    end
-    A -->|"el CISO delega sin ceder responsabilidad"| C
-    A -->|"el CISO contrata o recibe asesoría de"| B
-    A -->|"el CISO negocia y coordina con"| D
-```
+![Dirección interna, asesoría externa, especializaciones y cargos vecinos que no son tipos de CISO.](../assets/graficos/doc-ciso-mapa.svg)
 
-**Cómo leer el mapa.** Las líneas del bloque A son de **alcance**, no de subordinación
-automática: un Regional CISO puede reportar al Global CISO o al responsable del país, según cómo
-esté montada la empresa. La flecha hacia B es la única que cruza la frontera de la organización:
-todo lo que hay en B trabaja **desde fuera**. La flecha hacia D no es de mando: son pares con los
-que se negocia, y en el caso del DPO hay además una independencia que la norma que lo crea
-protege.
+**Cómo leer el mapa.** Los cargos del bloque A se distinguen por **alcance**, no por
+subordinación automática: un Regional CISO puede reportar al Global CISO o al responsable del país,
+según cómo esté montada la empresa. B es el único bloque que cruza la frontera de la organización:
+todo lo que hay en él trabaja **desde fuera**. Con los cargos de D no hay relación de mando: son
+pares con los que se negocia, y en el caso del DPO hay además una independencia que la norma que
+lo crea protege.
 
 ## 🧩 Las cuatro familias
 
@@ -317,23 +276,7 @@ firmar.
 Nadie entra por aquí. Todas estas rutas se alcanzan **desde otro sitio**, y el sitio de partida
 condiciona a cuál llegas antes.
 
-```mermaid
-flowchart LR
-    TEC["Base técnica: SOC, SecOps, infraestructura"] --> JEFE["Jefe de Seguridad de la Información"]
-    GRCX["Base GRC: riesgo, auditoría, cumplimiento"] --> JEFE
-    DEV["Base de ingeniería: AppSec, DevSecOps, producto"] --> PROD["Product CISO"]
-    OTB["Base industrial: automatización, control, prevención"] --> OTC["OT CISO"]
-    DATA["Base de datos e IA: ML y gobierno del dato"] --> AIC["AI CISO"]
-    JEFE --> BISO["BISO"]
-    JEFE --> CISO["CISO"]
-    BISO --> CISO
-    PROD --> CISO
-    OTC --> CISO
-    AIC --> CISO
-    CISO --> VC["vCISO, Fractional, Interim"]
-    CISO --> FC["Field CISO / Customer CISO"]
-    JEFE --> FC
-```
+![Cinco bases profesionales conducen a jefaturas y especializaciones, y estas al cargo de CISO y a la asesoría.](../assets/graficos/doc-ciso-trayectorias.svg)
 
 **Lo que el diagrama no dice y hay que decir:**
 

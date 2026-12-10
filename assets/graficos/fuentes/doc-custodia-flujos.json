@@ -1,0 +1,43 @@
+{
+  "tipo": "capas",
+  "titulo": "Flujos del sistema de custodia",
+  "descripcion": "Petición y autorización, firma, registros, conciliación y SIEM.",
+  "capas": [
+    {
+      "titulo": "Petición y autorización",
+      "color": "dato",
+      "items": [
+        "Cliente → IAM → Política → Aprobación → Wallet"
+      ]
+    },
+    {
+      "titulo": "Firma y cadena",
+      "color": "aviso",
+      "items": [
+        "Wallet → Custodia → Blockchain"
+      ]
+    },
+    {
+      "titulo": "Registros",
+      "color": "modelo",
+      "items": [
+        "Ledger: escrito desde IAM",
+        "Auditoría: recibe de IAM y de Custodia"
+      ]
+    },
+    {
+      "titulo": "Conciliación",
+      "color": "control",
+      "items": [
+        "Compara Exchange, Blockchain y Ledger"
+      ]
+    },
+    {
+      "titulo": "SIEM",
+      "color": "control",
+      "items": [
+        "Recibe la conciliación y la auditoría"
+      ]
+    }
+  ]
+}

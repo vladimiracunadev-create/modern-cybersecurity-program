@@ -32,25 +32,7 @@ Al terminar podrás:
 
 ## El caso completo y sus bifurcaciones
 
-```mermaid
-flowchart TD
-  V["Video viral"] --> B["Usuario busca el token"]
-  B --> W["Sitio falso"]
-  V --> I["Influencer falso"]
-  I --> A["Airdrop falso"]
-  O["Cuenta oficial comprometida"] --> A
-  W --> A
-  A --> C["Conexión de wallet"]
-  C --> Q{"Solicitud real"}
-  Q -->|"solo sesión"| N["Sin movimiento por conexión"]
-  Q -->|"frase semilla"| S["Control de la wallet"]
-  Q -->|"permiso o transacción"| M["Autorización maliciosa"]
-  M --> D["Gasto delegado o drainer"]
-  P["Malware de endpoint"] --> X["Reemplaza dirección del portapapeles"]
-  X --> T["Transferencia a destino incorrecto"]
-  R["Proyecto y activo auténticos"] --> L["Promotor retira liquidez o abandona"]
-  L --> RP["Rug pull: otro escenario"]
-```
+![El engaño lleva a conectar la wallet; el daño depende de la petición. Portapapeles y rug pull son escenarios aparte.](../../assets/graficos/doc-lab-virales.svg)
 
 El diagrama tiene tres lecturas cruciales. Primero, el engaño puede usar una cuenta falsa o una
 cuenta auténtica tomada; por eso el nombre de usuario no basta. Segundo, **conectar una wallet no es

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="726" viewBox="0 0 680 726" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 2</title>
+<desc>De los fundamentos salen la criptografía simétrica y la asimétrica; confluyen en protocolos, PKI, robustez y ataques.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="725" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 2</text>
+<rect x="32" y="50" width="616" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="44" y="74" font-size="15" fill="#17202a" font-weight="700">Fundamentos · 046</text>
+<text x="44" y="93" font-size="13.5" fill="#4a5560">Kerckhoffs y modelo de amenaza</text>
+<rect x="32" y="142" width="189" height="78" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="44" y="166" font-size="15" fill="#17202a" font-weight="700">Simétrica ·</text>
+<text x="44" y="186" font-size="15" fill="#17202a" font-weight="700">047–048</text>
+<text x="44" y="205" font-size="13.5" fill="#4a5560">AES, modos y ChaCha20</text>
+<rect x="459" y="142" width="189" height="78" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="471" y="166" font-size="15" fill="#17202a" font-weight="700">Asimétrica ·</text>
+<text x="471" y="186" font-size="15" fill="#17202a" font-weight="700">049–050</text>
+<text x="471" y="205" font-size="13.5" fill="#4a5560">RSA y ECC</text>
+<rect x="32" y="255" width="189" height="78" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="44" y="279" font-size="15" fill="#17202a" font-weight="700">Integridad ·</text>
+<text x="44" y="299" font-size="15" fill="#17202a" font-weight="700">051–052</text>
+<text x="44" y="317" font-size="13.5" fill="#4a5560">Hash y HMAC</text>
+<rect x="459" y="255" width="189" height="78" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="471" y="279" font-size="15" fill="#17202a" font-weight="700">Protocolos de clave</text>
+<text x="471" y="299" font-size="15" fill="#17202a" font-weight="700">· 053–054</text>
+<text x="471" y="317" font-size="13.5" fill="#4a5560">DH y firmas</text>
+<rect x="32" y="367" width="189" height="78" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="44" y="391" font-size="15" fill="#17202a" font-weight="700">Robustez · 057–059</text>
+<text x="44" y="409" font-size="13.5" fill="#4a5560">Contraseñas, CSPRNG y</text>
+<text x="44" y="428" font-size="13.5" fill="#4a5560">AEAD</text>
+<rect x="459" y="367" width="189" height="78" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="471" y="391" font-size="15" fill="#17202a" font-weight="700">Infraestructura ·</text>
+<text x="471" y="411" font-size="15" fill="#17202a" font-weight="700">055–056</text>
+<text x="471" y="430" font-size="13.5" fill="#4a5560">PKI y TLS</text>
+<rect x="32" y="479" width="616" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="44" y="503" font-size="15" fill="#17202a" font-weight="700">Ataques · 060–061</text>
+<text x="44" y="522" font-size="13.5" fill="#4a5560">Padding oracle, timing y criptoanálisis</text>
+<rect x="32" y="571" width="616" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="44" y="595" font-size="15" fill="#17202a" font-weight="700">Frontera · 062–065</text>
+<text x="44" y="614" font-size="13.5" fill="#4a5560">Poscuántica, secretos y errores</text>
+<rect x="32" y="664" width="616" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="44" y="688" font-size="15" fill="#17202a" font-weight="700">Parte 3: pentesting</text>
+<polyline points="127,108 127,142" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,108 553,142" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="127,221 127,255" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,221 553,255" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="221,294 459,294" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,333 553,367" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="127,333 127,367" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="32,181 8,181 8,406 32,406" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="127,445 127,479" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,445 553,479" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,537 340,571" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,630 340,664" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

@@ -1,0 +1,51 @@
+{
+  "tipo": "capas",
+  "titulo": "Arquitectura objetivo",
+  "descripcion": "Entrada, decisión, ejecución, evidencia y conciliación de un servicio de custodia, con gestión de secretos aparte.",
+  "capas": [
+    {
+      "titulo": "Entrada",
+      "color": "dato",
+      "items": [
+        "Cliente → API Gateway → IAM"
+      ]
+    },
+    {
+      "titulo": "Decisión",
+      "color": "modelo",
+      "items": [
+        "Transaction Service → Policy Engine → Risk Engine → Approval Workflow"
+      ]
+    },
+    {
+      "titulo": "Ejecución",
+      "color": "aviso",
+      "items": [
+        "Wallet Service → MPC o HSM → Blockchain"
+      ]
+    },
+    {
+      "titulo": "Evidencia",
+      "color": "control",
+      "items": [
+        "Registro inmutable: recibe de Transaction Service, Approval Workflow y Wallet Service",
+        "Motor de conciliación: recibe de Blockchain y Transaction Service"
+      ]
+    },
+    {
+      "titulo": "Vigilancia",
+      "color": "control",
+      "items": [
+        "SIEM / SOC: recibe el registro inmutable y la conciliación"
+      ]
+    },
+    {
+      "titulo": "Secretos y PAM",
+      "color": "neutro",
+      "items": [
+        "Acceso just-in-time hacia IAM",
+        "Credenciales rotadas hacia Wallet Service"
+      ]
+    }
+  ]
+}

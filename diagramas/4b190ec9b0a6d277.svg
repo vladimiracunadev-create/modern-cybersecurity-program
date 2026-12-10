@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="712" viewBox="0 0 680 712" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 7</title>
+<desc>Operación de Red Team cuyos resultados defensivos vuelven a la definición del objetivo.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="711" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 7</text>
+<rect x="26" y="50" width="628" height="58" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Objetivo, alcance y amenaza</text>
+<text x="38" y="93" font-size="13.5" fill="#4a5560">161–163</text>
+<rect x="26" y="130" width="628" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="154" font-size="15" fill="#17202a" font-weight="700">Infraestructura, entrega y acceso</text>
+<text x="38" y="173" font-size="13.5" fill="#4a5560">164–167</text>
+<rect x="26" y="210" width="628" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="234" font-size="15" fill="#17202a" font-weight="700">Capas de observación del endpoint</text>
+<text x="38" y="253" font-size="13.5" fill="#4a5560">168–169</text>
+<rect x="26" y="291" width="628" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="315" font-size="15" fill="#17202a" font-weight="700">Identidad, rutas y confianza de AD</text>
+<text x="38" y="333" font-size="13.5" fill="#4a5560">170–175</text>
+<rect x="26" y="371" width="628" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="395" font-size="15" fill="#17202a" font-weight="700">OPSEC y dimensión física</text>
+<text x="38" y="413" font-size="13.5" fill="#4a5560">176–177</text>
+<rect x="26" y="451" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="475" font-size="15" fill="#17202a" font-weight="700">Validación purple team</text>
+<text x="38" y="494" font-size="13.5" fill="#4a5560">178</text>
+<rect x="26" y="531" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="555" font-size="15" fill="#17202a" font-weight="700">Informe y métricas</text>
+<text x="38" y="574" font-size="13.5" fill="#4a5560">179</text>
+<rect x="26" y="611" width="628" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="635" font-size="15" fill="#17202a" font-weight="700">Regresión con Atomic y CALDERA</text>
+<text x="38" y="654" font-size="13.5" fill="#4a5560">180</text>
+<polyline points="340,108 340,130" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,188 340,210" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,269 340,291" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,349 340,371" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,429 340,451" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,509 340,531" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,589 340,611" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="654,641 672,641 672,79 654,79" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<text x="20" y="694" font-size="12.5" fill="#4a5560">La flecha de regreso: los resultados defensivos cambian el siguiente objetivo y sus reglas.</text>
+</svg>

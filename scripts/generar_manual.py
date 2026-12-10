@@ -221,7 +221,7 @@ def procesar_clase(num: int, clase_dir_rel: str, readme: str) -> str:
 def procesar_recurso_cruzar_linea() -> str:
     """Convierte el recurso transversal en un capítulo autónomo del manual."""
     with open(RECURSO_CRUZAR_LINEA, encoding="utf-8") as f:
-        md = f.read()
+        md = como_bloques(f.read())
     md = reescribir_enlaces(md, "docs")
     return '<a id="recurso-cruzar-linea"></a>\n\n' + md.rstrip() + "\n"
 
@@ -229,7 +229,7 @@ def procesar_recurso_cruzar_linea() -> str:
 def procesar_recurso_caas() -> str:
     """Convierte el recurso CaaS en un capítulo autónomo del manual."""
     with open(RECURSO_CAAS, encoding="utf-8") as f:
-        md = f.read()
+        md = como_bloques(f.read())
     md = reescribir_enlaces(md, "docs")
     return '<a id="recurso-caas"></a>\n\n' + md.rstrip() + "\n"
 
@@ -237,7 +237,7 @@ def procesar_recurso_caas() -> str:
 def procesar_recurso_game_security() -> str:
     """Convierte el modelo operativo de Game Security en capítulo del manual."""
     with open(RECURSO_GAME_SECURITY, encoding="utf-8") as f:
-        md = f.read()
+        md = como_bloques(f.read())
     md = reescribir_enlaces(md, "docs")
     return '<a id="recurso-game-security"></a>\n\n' + md.rstrip() + "\n"
 
@@ -418,7 +418,7 @@ def sondas_de_diagramas(clases, cada: int = 15) -> list[tuple[int, str]]:
     """
     sondas: list[tuple[int, str]] = []
     for num, _parte, _dir_rel, readme in clases[::cada]:
-        md = open(readme, encoding="utf-8").read()
+        md = como_bloques(open(readme, encoding="utf-8").read())
         bloques = BLOQUE_MERMAID.findall(md)
         if not bloques:
             continue
@@ -478,7 +478,7 @@ def verificar_recurso(pdf_path: str) -> bool:
     marcadores = (
         "¿Y si cruzas la línea?",
         "El espejo de las capacidades profesionales",
-        "Correlación y línea temporal",
+        "Línea temporal común",
         "Autoridad investigadora",
         "No solo puedes perder la libertad",
         "Cybercrime-as-a-Service",

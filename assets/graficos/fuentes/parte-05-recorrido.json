@@ -1,0 +1,42 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 5",
+  "descripcion": "De los fundamentos de bajo nivel al hallazgo de vulnerabilidades.",
+  "pasos": [
+    {
+      "titulo": "Fundamentos de bajo nivel",
+      "texto": "Clases 116–118",
+      "color": "dato"
+    },
+    {
+      "titulo": "Desbordamientos de pila y shellcode",
+      "texto": "119–121",
+      "color": "ataque"
+    },
+    {
+      "titulo": "Mitigaciones y su evasión",
+      "texto": "122–124",
+      "color": "aviso"
+    },
+    {
+      "titulo": "Otras clases de fallos",
+      "texto": "125–128",
+      "color": "ataque"
+    },
+    {
+      "titulo": "Windows e ingeniería inversa",
+      "texto": "129–135",
+      "color": "modelo"
+    },
+    {
+      "titulo": "Descubrimiento y técnicas avanzadas",
+      "texto": "136–140",
+      "color": "modelo"
+    },
+    {
+      "titulo": "Parte 6: análisis de malware",
+      "texto": "",
+      "color": "control"
+    }
+  ]
+}

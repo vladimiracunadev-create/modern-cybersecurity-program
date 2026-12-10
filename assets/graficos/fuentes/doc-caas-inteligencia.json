@@ -1,0 +1,98 @@
+{
+  "tipo": "grafo",
+  "titulo": "Del observable a la decisión",
+  "descripcion": "Un observable gana contexto y relaciones hasta apoyar una decisión.",
+  "columnas": 4,
+  "nodos": [
+    {
+      "id": "n0",
+      "fila": 0,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Observable",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "n1",
+      "fila": 0,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Contexto y procedencia",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "n2",
+      "fila": 0,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Indicador evaluado",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "n3",
+      "fila": 0,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "Relaciones",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "n4",
+      "fila": 1,
+      "col": 3,
+      "ancho": 1,
+      "titulo": "TTP",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "n5",
+      "fila": 1,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Inteligencia",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "n6",
+      "fila": 1,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Decisión",
+      "texto": "",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "n0",
+      "a": "n1"
+    },
+    {
+      "de": "n1",
+      "a": "n2"
+    },
+    {
+      "de": "n2",
+      "a": "n3"
+    },
+    {
+      "de": "n3",
+      "a": "n4"
+    },
+    {
+      "de": "n4",
+      "a": "n5"
+    },
+    {
+      "de": "n5",
+      "a": "n6"
+    }
+  ],
+  "hueco": 28
+}

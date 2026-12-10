@@ -20,15 +20,7 @@ Se recomiendan 023–024, 026–027, 116–140, 141–160, 182, 199, 201–220, 
 6. **Analytics, IA y gobernanza (357–359):** estadística, ML, privacidad y sanciones.
 7. **Capstone (360):** incidente completo con RCA y regresión.
 
-```mermaid
-flowchart LR
-  F[341-343 Fundamentos] --> C[344-347 Cliente e información]
-  C --> A[348-350 Automatización]
-  A --> N[351-352 Autoridad y red]
-  N --> D[353-356 Anti-cheat y datos]
-  D --> G[357-359 Analytics y gobernanza]
-  G --> P[360 Capstone]
-```
+![De los fundamentos al capstone de seguridad de videojuegos.](../../assets/graficos/parte-19-recorrido.svg)
 
 La progresión avanza de **qué se protege** a **por qué puede romperse**, luego a **cómo se observa sin sobrerreaccionar** y finalmente a **cómo se elimina la causa**. Cada bloque entrega evidencia reutilizada por el siguiente: el threat model fija supuestos; el rango produce eventos; la detección genera hipótesis; estadística y gobernanza limitan la decisión; el capstone demuestra cierre.
 

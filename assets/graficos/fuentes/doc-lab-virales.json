@@ -1,0 +1,237 @@
+{
+  "tipo": "grafo",
+  "titulo": "El caso completo y sus bifurcaciones",
+  "descripcion": "El engaño lleva a conectar la wallet; el daño depende de la petición. Portapapeles y rug pull son escenarios aparte.",
+  "columnas": 3,
+  "nodos": [
+    {
+      "id": "v",
+      "fila": 0,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Video viral",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "o",
+      "fila": 0,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Cuenta oficial comprometida",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "b",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Busca el token",
+      "texto": "",
+      "color": "neutro"
+    },
+    {
+      "id": "i",
+      "fila": 1,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Influencer falso",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "w",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Sitio falso",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "a",
+      "fila": 3,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Airdrop falso",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "c",
+      "fila": 4,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Conexión de la wallet",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "q",
+      "fila": 5,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "¿Qué se pide de verdad?",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "n",
+      "fila": 6,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Solo sesión",
+      "texto": "Sin movimiento por conectar",
+      "color": "control"
+    },
+    {
+      "id": "s",
+      "fila": 6,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Frase semilla",
+      "texto": "Control de la wallet",
+      "color": "ataque"
+    },
+    {
+      "id": "m",
+      "fila": 6,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Permiso o transacción",
+      "texto": "Autorización maliciosa",
+      "color": "ataque"
+    },
+    {
+      "id": "d",
+      "fila": 7,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Gasto delegado o drainer",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "p",
+      "fila": 8,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Malware de endpoint",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "x",
+      "fila": 9,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Cambia la dirección del portapapeles",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "t",
+      "fila": 10,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Transferencia al destino equivocado",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "r",
+      "fila": 8,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Proyecto y activo auténticos",
+      "texto": "",
+      "color": "neutro"
+    },
+    {
+      "id": "l",
+      "fila": 9,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Retiran la liquidez o abandonan",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "rp",
+      "fila": 10,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Rug pull",
+      "texto": "Otro escenario",
+      "color": "aviso"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "v",
+      "a": "b"
+    },
+    {
+      "de": "v",
+      "a": "i"
+    },
+    {
+      "de": "b",
+      "a": "w"
+    },
+    {
+      "de": "w",
+      "a": "a"
+    },
+    {
+      "de": "i",
+      "a": "a"
+    },
+    {
+      "de": "o",
+      "a": "a"
+    },
+    {
+      "de": "a",
+      "a": "c"
+    },
+    {
+      "de": "c",
+      "a": "q"
+    },
+    {
+      "de": "q",
+      "a": "n"
+    },
+    {
+      "de": "q",
+      "a": "s"
+    },
+    {
+      "de": "q",
+      "a": "m"
+    },
+    {
+      "de": "m",
+      "a": "d"
+    },
+    {
+      "de": "p",
+      "a": "x"
+    },
+    {
+      "de": "x",
+      "a": "t"
+    },
+    {
+      "de": "r",
+      "a": "l"
+    },
+    {
+      "de": "l",
+      "a": "rp"
+    }
+  ],
+  "hueco": 18
+}

@@ -61,10 +61,7 @@ y el [appsec-web](../../labs/appsec-web/README.md) sirven como objetivos autoriz
 
 ## 🗺️ Estructura temática
 
-```mermaid
-flowchart LR
-  A["331–333<br/>LLM, agente,<br/>MCP y Kali"] --> B["334–336<br/>recon, explotación<br/>y OSINT autorizados"] --> C["337–340<br/>defensa, informes,<br/>guardrails y capstone"]
-```
+![Construir el agente, usarlo con autorización y ponerle límites.](../../assets/graficos/parte-18-recorrido.svg)
 
 ## 🧭 Recorrido clase a clase
 

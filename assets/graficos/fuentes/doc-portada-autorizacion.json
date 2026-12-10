@@ -1,0 +1,140 @@
+{
+  "tipo": "grafo",
+  "titulo": "La misma capacidad, dos recorridos",
+  "descripcion": "Con autorización y alcance, la capacidad lleva a una carrera profesional; sin ellos, a una investigación y un proceso judicial.",
+  "columnas": 2,
+  "nodos": [
+    {
+      "id": "k",
+      "fila": 0,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Mismas capacidades",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "d",
+      "fila": 1,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "¿Hay autorización válida y alcance?",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "p",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Ejercicio profesional",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "x",
+      "fila": 2,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Conducta posiblemente delictiva",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "c",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Carrera, reputación e ingresos",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "i",
+      "fila": 3,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Investigación",
+      "texto": "Evidencia y atribución",
+      "color": "ataque"
+    },
+    {
+      "id": "j",
+      "fila": 4,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Proceso judicial",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "r",
+      "fila": 5,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Resultado probado",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "f",
+      "fila": 6,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Archivo o absolución",
+      "texto": "",
+      "color": "neutro"
+    },
+    {
+      "id": "q",
+      "fila": 6,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Pena y otras consecuencias",
+      "texto": "",
+      "color": "ataque"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "k",
+      "a": "d"
+    },
+    {
+      "de": "d",
+      "a": "p",
+      "texto": "Sí"
+    },
+    {
+      "de": "d",
+      "a": "x",
+      "texto": "No"
+    },
+    {
+      "de": "p",
+      "a": "c"
+    },
+    {
+      "de": "x",
+      "a": "i"
+    },
+    {
+      "de": "i",
+      "a": "j"
+    },
+    {
+      "de": "j",
+      "a": "r"
+    },
+    {
+      "de": "r",
+      "a": "f",
+      "texto": "Sin condena"
+    },
+    {
+      "de": "r",
+      "a": "q",
+      "texto": "Condena"
+    }
+  ]
+}

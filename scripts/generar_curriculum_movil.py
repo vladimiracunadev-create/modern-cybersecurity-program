@@ -582,7 +582,7 @@ def collect() -> tuple[list[dict], list[dict], list[dict]]:
     if missing:
         raise FileNotFoundError(f"Faltan recursos transversales: {missing}")
     resources = [
-        parse_resource(spec["path"].read_text(encoding="utf-8"), spec)
+        parse_resource(como_bloques(spec["path"].read_text(encoding="utf-8")), spec)
         for spec in RESOURCE_SPECS
     ]
     return parts, classes, resources

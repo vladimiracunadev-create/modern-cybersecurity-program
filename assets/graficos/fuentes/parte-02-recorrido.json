@@ -1,0 +1,150 @@
+{
+  "tipo": "grafo",
+  "titulo": "Recorrido de la Parte 2",
+  "descripcion": "De los fundamentos salen la criptografía simétrica y la asimétrica; confluyen en protocolos, PKI, robustez y ataques.",
+  "columnas": 3,
+  "nodos": [
+    {
+      "id": "f",
+      "fila": 0,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Fundamentos · 046",
+      "texto": "Kerckhoffs y modelo de amenaza",
+      "color": "dato"
+    },
+    {
+      "id": "s",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Simétrica · 047–048",
+      "texto": "AES, modos y ChaCha20",
+      "color": "neutro"
+    },
+    {
+      "id": "a",
+      "fila": 1,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Asimétrica · 049–050",
+      "texto": "RSA y ECC",
+      "color": "neutro"
+    },
+    {
+      "id": "i",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Integridad · 051–052",
+      "texto": "Hash y HMAC",
+      "color": "neutro"
+    },
+    {
+      "id": "p",
+      "fila": 2,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Protocolos de clave · 053–054",
+      "texto": "DH y firmas",
+      "color": "neutro"
+    },
+    {
+      "id": "r",
+      "fila": 3,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Robustez · 057–059",
+      "texto": "Contraseñas, CSPRNG y AEAD",
+      "color": "control"
+    },
+    {
+      "id": "inf",
+      "fila": 3,
+      "col": 2,
+      "ancho": 1,
+      "titulo": "Infraestructura · 055–056",
+      "texto": "PKI y TLS",
+      "color": "control"
+    },
+    {
+      "id": "at",
+      "fila": 4,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Ataques · 060–061",
+      "texto": "Padding oracle, timing y criptoanálisis",
+      "color": "ataque"
+    },
+    {
+      "id": "fr",
+      "fila": 5,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Frontera · 062–065",
+      "texto": "Poscuántica, secretos y errores",
+      "color": "modelo"
+    },
+    {
+      "id": "n",
+      "fila": 6,
+      "col": 0,
+      "ancho": 3,
+      "titulo": "Parte 3: pentesting",
+      "texto": "",
+      "color": "aviso"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "f",
+      "a": "s"
+    },
+    {
+      "de": "f",
+      "a": "a"
+    },
+    {
+      "de": "s",
+      "a": "i"
+    },
+    {
+      "de": "a",
+      "a": "p"
+    },
+    {
+      "de": "i",
+      "a": "p"
+    },
+    {
+      "de": "p",
+      "a": "inf"
+    },
+    {
+      "de": "i",
+      "a": "r"
+    },
+    {
+      "de": "s",
+      "a": "r",
+      "lado": "izq"
+    },
+    {
+      "de": "r",
+      "a": "at"
+    },
+    {
+      "de": "inf",
+      "a": "at"
+    },
+    {
+      "de": "at",
+      "a": "fr"
+    },
+    {
+      "de": "fr",
+      "a": "n"
+    }
+  ],
+  "hueco": 24
+}

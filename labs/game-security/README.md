@@ -6,15 +6,7 @@ orientación, salud, munición, arma, disparo y puntuación. `GameServer` repres
 emite decisiones estructuradas; la matemática cubre FOV, predicción y WORLD→SCREEN; los datasets y
 detectores permiten estudiar telemetría y falsos positivos.
 
-```mermaid
-flowchart LR
-  C[Cliente educativo] -->|PlayerCommand| S{Servidor simulado}
-  S -->|VULNERABLE: acepta claims| V[Estado alterado]
-  S -->|SECURE: invariantes| A[Estado autoritativo]
-  V & A --> T[Telemetría sintética]
-  T --> D[Reglas explicables]
-  D --> R[Revisión y RCA]
-```
+![El comando del cliente altera el estado en el modo vulnerable y se contrasta con invariantes en el seguro; ambos generan telemetría.](../../assets/graficos/doc-lab-game.svg)
 
 El diagrama muestra la comparación causal: el mismo comando cruza una frontera de confianza; el
 modo decide si el claim se convierte en estado o en evidencia de rechazo. La detección complementa

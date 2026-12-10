@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="206" viewBox="0 0 680 206" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Del observable a la decisión</title>
+<desc>Un observable gana contexto y relaciones hasta apoyar una decisión.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="205" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Del observable a la decisión</text>
+<rect x="34" y="50" width="132" height="60" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="46" y="74" font-size="15" fill="#17202a" font-weight="700">Observable</text>
+<rect x="194" y="50" width="132" height="60" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="206" y="74" font-size="15" fill="#17202a" font-weight="700">Contexto y</text>
+<text x="206" y="94" font-size="15" fill="#17202a" font-weight="700">procedencia</text>
+<rect x="354" y="50" width="132" height="60" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="366" y="74" font-size="15" fill="#17202a" font-weight="700">Indicador</text>
+<text x="366" y="94" font-size="15" fill="#17202a" font-weight="700">evaluado</text>
+<rect x="514" y="50" width="132" height="60" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="526" y="74" font-size="15" fill="#17202a" font-weight="700">Relaciones</text>
+<rect x="514" y="144" width="132" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="526" y="168" font-size="15" fill="#17202a" font-weight="700">TTP</text>
+<rect x="354" y="144" width="132" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="366" y="168" font-size="15" fill="#17202a" font-weight="700">Inteligencia</text>
+<rect x="194" y="144" width="132" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="206" y="168" font-size="15" fill="#17202a" font-weight="700">Decisión</text>
+<polyline points="166,80 194,80" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="326,80 354,80" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="486,80 514,80" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="580,110 580,144" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="514,164 486,164" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="354,164 326,164" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

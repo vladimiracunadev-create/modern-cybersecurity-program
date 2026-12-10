@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="506" viewBox="0 0 680 506" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 3</title>
+<desc>Cadena de pentesting con un retorno de la post-explotación al reconocimiento.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="505" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 3</text>
+<rect x="26" y="50" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Encuadre legal · 066–067</text>
+<rect x="26" y="112" width="628" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="136" font-size="15" fill="#17202a" font-weight="700">Reconocimiento · 068–071</text>
+<rect x="26" y="174" width="628" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="198" font-size="15" fill="#17202a" font-weight="700">Explotación · 072–075</text>
+<rect x="26" y="236" width="628" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="260" font-size="15" fill="#17202a" font-weight="700">Post-explotación · 076–079</text>
+<rect x="26" y="299" width="628" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="323" font-size="15" fill="#17202a" font-weight="700">Credenciales · 080–081</text>
+<rect x="26" y="361" width="628" height="40" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="385" font-size="15" fill="#17202a" font-weight="700">Persistencia y cierre · 082–085</text>
+<rect x="26" y="423" width="628" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="447" font-size="15" fill="#17202a" font-weight="700">Parte 4: seguridad web</text>
+<polyline points="340,90 340,112" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,152 340,174" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,214 340,236" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,277 340,299" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,339 340,361" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,401 340,423" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="654,256 672,256 672,132 654,132" fill="none" stroke="#4a5560" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#punta)"/>
+<text x="20" y="487" font-size="12.5" fill="#4a5560">La línea discontinua: cada acceso conseguido reabre el reconocimiento.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="631" viewBox="0 0 680 631" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>De un video viral al movimiento de activos</title>
+<desc>Sitios y cuentas falsas conducen a un airdrop; solo una petición con permiso o firma peligrosa mueve activos.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="630" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">De un video viral al movimiento de activos</text>
+<rect x="26" y="50" width="628" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Video viral</text>
+<rect x="26" y="124" width="308" height="40" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="148" font-size="15" fill="#17202a" font-weight="700">Búsqueda</text>
+<rect x="346" y="124" width="308" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="148" font-size="15" fill="#17202a" font-weight="700">Cuentas falsas o tomadas</text>
+<rect x="26" y="198" width="308" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="222" font-size="15" fill="#17202a" font-weight="700">Sitios falsos</text>
+<rect x="26" y="272" width="628" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="296" font-size="15" fill="#17202a" font-weight="700">Airdrop falso</text>
+<rect x="26" y="347" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="371" font-size="15" fill="#17202a" font-weight="700">Conexión</text>
+<rect x="26" y="421" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="445" font-size="15" fill="#17202a" font-weight="700">Petición decodificada</text>
+<rect x="26" y="495" width="308" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="519" font-size="15" fill="#17202a" font-weight="700">Capacidad de gasto</text>
+<rect x="346" y="495" width="308" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="358" y="519" font-size="15" fill="#17202a" font-weight="700">No hay robo por conexión sola</text>
+<rect x="26" y="569" width="308" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="593" font-size="15" fill="#17202a" font-weight="700">Movimiento de activos</text>
+<polyline points="180,90 180,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,90 500,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,164 180,198" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,238 180,272" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,164 500,272" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,313 340,347" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,387 340,421" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,461 180,495" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,461 500,495" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,535 180,569" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="93" y="469" width="173" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="180" y="482" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">permiso o firma peligrosa</text>
+<rect x="430" y="469" width="139" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="500" y="482" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">sin cambio de estado</text>
+</svg>

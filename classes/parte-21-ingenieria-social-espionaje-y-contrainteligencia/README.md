@@ -77,13 +77,7 @@ Al terminar la parte, el alumno podrá:
 10. **[Clase 380 — Investigación de incidentes humanos, ética y legalidad](380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md).** Cierra el ciclo cuando la prevención falla y fija los límites de todo lo anterior. Conecta con la Parte 9. *Evidencia:* plan de las primeras 72 horas con roles y consulta legal.
 11. **[Clase 381 — Caso NVIDIA y análisis comparado](381-caso-nvidia-y-analisis-comparado-capstone/README.md).** Aplica el método a un caso abierto y a cuatro históricos sin atribuir nada que la evidencia no sostenga. *Evidencia:* un informe con hechos, declaraciones, no verificado e hipótesis separados.
 
-```mermaid
-flowchart LR
-  A["371-372<br/>mapa y psicologia"] --> B["373-375<br/>conversacion, captacion<br/>y relaciones"]
-  B --> C["376-377<br/>secretos y<br/>amenaza interna"]
-  C --> D["378-380<br/>programa, ejecutivos<br/>e investigacion"]
-  D --> E["381<br/>caso integrador"]
-```
+![Del mapa de disciplinas al caso integrador.](../../assets/graficos/parte-21-recorrido.svg)
 
 ## ⚖️ Nota ética y legal
 

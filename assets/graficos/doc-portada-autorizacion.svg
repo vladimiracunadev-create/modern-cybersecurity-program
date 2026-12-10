@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="575" viewBox="0 0 680 575" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>La misma capacidad, dos recorridos</title>
+<desc>Con autorización y alcance, la capacidad lleva a una carrera profesional; sin ellos, a una investigación y un proceso judicial.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="574" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">La misma capacidad, dos recorridos</text>
+<rect x="26" y="50" width="628" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Mismas capacidades</text>
+<rect x="26" y="124" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="148" font-size="15" fill="#17202a" font-weight="700">¿Hay autorización válida y alcance?</text>
+<rect x="26" y="198" width="308" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="222" font-size="15" fill="#17202a" font-weight="700">Ejercicio profesional</text>
+<rect x="346" y="198" width="308" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="222" font-size="15" fill="#17202a" font-weight="700">Conducta posiblemente delictiva</text>
+<rect x="26" y="272" width="308" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="296" font-size="15" fill="#17202a" font-weight="700">Carrera, reputación e ingresos</text>
+<rect x="346" y="272" width="308" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="296" font-size="15" fill="#17202a" font-weight="700">Investigación</text>
+<text x="358" y="315" font-size="13.5" fill="#4a5560">Evidencia y atribución</text>
+<rect x="346" y="365" width="308" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="389" font-size="15" fill="#17202a" font-weight="700">Proceso judicial</text>
+<rect x="346" y="439" width="308" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="358" y="463" font-size="15" fill="#17202a" font-weight="700">Resultado probado</text>
+<rect x="26" y="513" width="308" height="40" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="537" font-size="15" fill="#17202a" font-weight="700">Archivo o absolución</text>
+<rect x="346" y="513" width="308" height="40" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="358" y="537" font-size="15" fill="#17202a" font-weight="700">Pena y otras consecuencias</text>
+<polyline points="340,90 340,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,164 180,198" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,164 500,198" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,238 180,272" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,238 500,272" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,331 500,365" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,405 500,439" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,479 500,496 180,496 180,513" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,479 500,513" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="169" y="172" width="23" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="180" y="185" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">Sí</text>
+<rect x="487" y="172" width="25" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="500" y="185" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">No</text>
+<rect x="139" y="495" width="82" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="180" y="508" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">Sin condena</text>
+<rect x="470" y="487" width="60" height="18" rx="4" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="500" y="500" font-size="12" fill="#17202a" font-weight="700" text-anchor="middle">Condena</text>
+</svg>

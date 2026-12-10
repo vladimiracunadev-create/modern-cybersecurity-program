@@ -1,0 +1,142 @@
+{
+  "tipo": "grafo",
+  "titulo": "De un video viral al movimiento de activos",
+  "descripcion": "Sitios y cuentas falsas conducen a un airdrop; solo una petición con permiso o firma peligrosa mueve activos.",
+  "columnas": 2,
+  "nodos": [
+    {
+      "id": "v",
+      "fila": 0,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Video viral",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "q",
+      "fila": 1,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Búsqueda",
+      "texto": "",
+      "color": "neutro"
+    },
+    {
+      "id": "s",
+      "fila": 1,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Cuentas falsas o tomadas",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "w",
+      "fila": 2,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Sitios falsos",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "a",
+      "fila": 3,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Airdrop falso",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "c",
+      "fila": 4,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Conexión",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "d",
+      "fila": 5,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Petición decodificada",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "m",
+      "fila": 6,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Capacidad de gasto",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "x",
+      "fila": 6,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "No hay robo por conexión sola",
+      "texto": "",
+      "color": "control"
+    },
+    {
+      "id": "t",
+      "fila": 7,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Movimiento de activos",
+      "texto": "",
+      "color": "ataque"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "v",
+      "a": "q"
+    },
+    {
+      "de": "v",
+      "a": "s"
+    },
+    {
+      "de": "q",
+      "a": "w"
+    },
+    {
+      "de": "w",
+      "a": "a"
+    },
+    {
+      "de": "s",
+      "a": "a"
+    },
+    {
+      "de": "a",
+      "a": "c"
+    },
+    {
+      "de": "c",
+      "a": "d"
+    },
+    {
+      "de": "d",
+      "a": "m",
+      "texto": "permiso o firma peligrosa"
+    },
+    {
+      "de": "d",
+      "a": "x",
+      "texto": "sin cambio de estado"
+    },
+    {
+      "de": "m",
+      "a": "t"
+    }
+  ]
+}

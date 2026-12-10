@@ -1,0 +1,32 @@
+{
+  "tipo": "flujo",
+  "titulo": "Recorrido de la Parte 12",
+  "descripcion": "De la pregunta de inteligencia a la defensa y la OPSEC.",
+  "pasos": [
+    {
+      "titulo": "Pregunta, evidencia y confianza",
+      "texto": "Clase 249",
+      "color": "dato"
+    },
+    {
+      "titulo": "Personas, organizaciones y redes sociales",
+      "texto": "250–252",
+      "color": "dato"
+    },
+    {
+      "titulo": "Imagen, exposición técnica y automatización",
+      "texto": "253–255",
+      "color": "modelo"
+    },
+    {
+      "titulo": "Mecanismos y simulaciones autorizadas",
+      "texto": "256–258",
+      "color": "aviso"
+    },
+    {
+      "titulo": "Defensa sistémica y OPSEC",
+      "texto": "259–260",
+      "color": "control"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "tipo": "capas",
+  "titulo": "Cómo se construye una atribución",
+  "descripcion": "Varias fuentes se correlacionan en una hipótesis de identidad que debe superar peritajes y contradicción judicial.",
+  "capas": [
+    {
+      "titulo": "Fuentes",
+      "color": "dato",
+      "items": [
+        "Logs y autenticación",
+        "Proveedor, dominio y hosting",
+        "Dispositivos incautados",
+        "Metadatos y cuentas reutilizadas",
+        "Bancos, exchanges y blockchain",
+        "Otros miembros y cooperación"
+      ]
+    },
+    {
+      "titulo": "Correlación",
+      "color": "modelo",
+      "items": [
+        "Línea temporal común"
+      ]
+    },
+    {
+      "titulo": "Hipótesis de identidad",
+      "color": "aviso",
+      "items": [
+        "Todavía no es una conclusión"
+      ]
+    },
+    {
+      "titulo": "Control judicial",
+      "color": "control",
+      "items": [
+        "Órdenes, peritajes y contradicción"
+      ]
+    },
+    {
+      "titulo": "Resultado",
+      "color": "neutro",
+      "items": [
+        "Prueba aceptada o descartada"
+      ]
+    }
+  ],
+  "flechas": true
+}

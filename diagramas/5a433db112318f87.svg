@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="575" viewBox="0 0 680 575" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Recorrido de la Parte 6</title>
+<desc>Del laboratorio al comportamiento; de ahí salen vectores específicos y detección, que confluyen en el reporte.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="574" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Recorrido de la Parte 6</text>
+<rect x="26" y="50" width="628" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Fundamentos y laboratorio · 141–142</text>
+<rect x="26" y="124" width="628" height="40" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="148" font-size="15" fill="#17202a" font-weight="700">Triaje · 143–144</text>
+<rect x="26" y="198" width="628" height="40" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="222" font-size="15" fill="#17202a" font-weight="700">Ingeniería inversa · 145–147</text>
+<rect x="26" y="272" width="628" height="40" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="296" font-size="15" fill="#17202a" font-weight="700">Comportamiento y familias · 148–151</text>
+<rect x="26" y="347" width="308" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="371" font-size="15" fill="#17202a" font-weight="700">Vectores específicos</text>
+<text x="38" y="389" font-size="13.5" fill="#4a5560">152–155</text>
+<rect x="346" y="347" width="308" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="358" y="371" font-size="15" fill="#17202a" font-weight="700">Detección e inteligencia</text>
+<text x="358" y="389" font-size="13.5" fill="#4a5560">156–159</text>
+<rect x="26" y="439" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="463" font-size="15" fill="#17202a" font-weight="700">Reporte · 160</text>
+<rect x="26" y="513" width="628" height="40" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="537" font-size="15" fill="#17202a" font-weight="700">Parte 7: Red Team</text>
+<polyline points="340,90 340,124" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,164 340,198" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,238 340,272" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,313 180,347" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,313 500,347" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="180,405 180,439" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="500,405 500,439" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,479 340,513" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>

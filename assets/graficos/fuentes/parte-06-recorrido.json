@@ -1,0 +1,114 @@
+{
+  "tipo": "grafo",
+  "titulo": "Recorrido de la Parte 6",
+  "descripcion": "Del laboratorio al comportamiento; de ahí salen vectores específicos y detección, que confluyen en el reporte.",
+  "columnas": 2,
+  "nodos": [
+    {
+      "id": "a",
+      "fila": 0,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Fundamentos y laboratorio · 141–142",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "b",
+      "fila": 1,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Triaje · 143–144",
+      "texto": "",
+      "color": "dato"
+    },
+    {
+      "id": "c",
+      "fila": 2,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Ingeniería inversa · 145–147",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "d",
+      "fila": 3,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Comportamiento y familias · 148–151",
+      "texto": "",
+      "color": "modelo"
+    },
+    {
+      "id": "e",
+      "fila": 4,
+      "col": 0,
+      "ancho": 1,
+      "titulo": "Vectores específicos",
+      "texto": "152–155",
+      "color": "ataque"
+    },
+    {
+      "id": "f",
+      "fila": 4,
+      "col": 1,
+      "ancho": 1,
+      "titulo": "Detección e inteligencia",
+      "texto": "156–159",
+      "color": "control"
+    },
+    {
+      "id": "g",
+      "fila": 5,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Reporte · 160",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "h",
+      "fila": 6,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Parte 7: Red Team",
+      "texto": "",
+      "color": "aviso"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "a",
+      "a": "b"
+    },
+    {
+      "de": "b",
+      "a": "c"
+    },
+    {
+      "de": "c",
+      "a": "d"
+    },
+    {
+      "de": "d",
+      "a": "e"
+    },
+    {
+      "de": "d",
+      "a": "f"
+    },
+    {
+      "de": "e",
+      "a": "g"
+    },
+    {
+      "de": "f",
+      "a": "g"
+    },
+    {
+      "de": "g",
+      "a": "h"
+    }
+  ]
+}

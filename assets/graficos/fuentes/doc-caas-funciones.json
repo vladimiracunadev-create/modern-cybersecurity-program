@@ -1,0 +1,168 @@
+{
+  "tipo": "grafo",
+  "titulo": "Funciones de un servicio criminal y quién actúa sobre cada una",
+  "descripcion": "Siete funciones de la cadena criminal, con CTI, SOC, proveedores, respuesta a incidentes y autoridades actuando sobre ellas.",
+  "columnas": 5,
+  "nodos": [
+    {
+      "id": "d",
+      "fila": 0,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Desarrolladores",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "p",
+      "fila": 1,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Proveedores de capacidad",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "i",
+      "fila": 2,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Infraestructura",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "m",
+      "fila": 3,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Intermediarios y revendedores",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "c",
+      "fila": 4,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Clientes criminales",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "a",
+      "fila": 5,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Campañas",
+      "texto": "",
+      "color": "ataque"
+    },
+    {
+      "id": "v",
+      "fila": 6,
+      "col": 0,
+      "ancho": 2,
+      "titulo": "Víctimas",
+      "texto": "",
+      "color": "aviso"
+    },
+    {
+      "id": "ti",
+      "fila": 1,
+      "col": 3,
+      "ancho": 2,
+      "titulo": "CTI",
+      "texto": "Observa y relaciona",
+      "color": "control"
+    },
+    {
+      "id": "net",
+      "fila": 2,
+      "col": 3,
+      "ancho": 2,
+      "titulo": "ISP, CSP y CDN",
+      "texto": "Mitigan e interrumpen",
+      "color": "control"
+    },
+    {
+      "id": "le",
+      "fila": 3,
+      "col": 3,
+      "ancho": 2,
+      "titulo": "Autoridades",
+      "texto": "Investigan y desmantelan",
+      "color": "control"
+    },
+    {
+      "id": "soc",
+      "fila": 5,
+      "col": 3,
+      "ancho": 2,
+      "titulo": "SOC",
+      "texto": "Detecta efectos",
+      "color": "control"
+    },
+    {
+      "id": "ir",
+      "fila": 6,
+      "col": 3,
+      "ancho": 2,
+      "titulo": "IR y CERT/CSIRT",
+      "texto": "Contienen y recuperan",
+      "color": "control"
+    }
+  ],
+  "aristas": [
+    {
+      "de": "d",
+      "a": "p"
+    },
+    {
+      "de": "p",
+      "a": "i"
+    },
+    {
+      "de": "i",
+      "a": "m"
+    },
+    {
+      "de": "m",
+      "a": "c"
+    },
+    {
+      "de": "c",
+      "a": "a"
+    },
+    {
+      "de": "a",
+      "a": "v"
+    },
+    {
+      "de": "ti",
+      "a": "p",
+      "punteada": true
+    },
+    {
+      "de": "net",
+      "a": "i",
+      "punteada": true
+    },
+    {
+      "de": "le",
+      "a": "m",
+      "punteada": true
+    },
+    {
+      "de": "soc",
+      "a": "a",
+      "punteada": true
+    },
+    {
+      "de": "ir",
+      "a": "v",
+      "punteada": true
+    }
+  ],
+  "separacion": 22
+}

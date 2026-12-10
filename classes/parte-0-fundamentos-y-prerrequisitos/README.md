@@ -131,18 +131,7 @@ operativos y las redes dan el terreno que después se ataca y se defiende, la
 automatización convierte el conocimiento en herramientas propias, y la ética delimita
 qué es legítimo hacer con todo lo anterior.
 
-```mermaid
-flowchart TD
-  A["Marco conceptual 001-003"] --> B["Laboratorio aislado 004"]
-  B --> C["Sistemas operativos 005-009"]
-  B --> D["Redes TCP/IP 010-014"]
-  C --> E["Automatizacion Python 015-017"]
-  D --> E
-  E --> F["Herramientas y datos 018-020"]
-  F --> G["Cripto e interiores 021-024"]
-  G --> H["Etica y legalidad 025"]
-  H --> I["Parte 1: Redes y seguridad de redes"]
-```
+![Marco conceptual y laboratorio; sistemas operativos y redes en paralelo; automatización, herramientas, criptografía y ética antes de la Parte 1.](../../assets/graficos/parte-00-recorrido.svg)
 
 ## 📖 Guía capítulo a capítulo
 

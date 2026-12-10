@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="683" viewBox="0 0 680 683" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Mapa de disciplinas</title>
+<desc>La inteligencia abarca OSINT, HUMINT y espionaje; de ellos derivan ingeniería social, relaciones, amenaza interna y contrainteligencia.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="682" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Mapa de disciplinas</text>
+<rect x="26" y="50" width="628" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="74" font-size="15" fill="#17202a" font-weight="700">Inteligencia</text>
+<text x="38" y="93" font-size="13.5" fill="#4a5560">Dirección, recolección, procesamiento, análisis y difusión</text>
+<rect x="26" y="142" width="201" height="76" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="166" font-size="15" fill="#17202a" font-weight="700">OSINT</text>
+<text x="38" y="185" font-size="13.5" fill="#4a5560">Parte 12</text>
+<rect x="239" y="142" width="201" height="76" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="251" y="166" font-size="15" fill="#17202a" font-weight="700">HUMINT</text>
+<text x="251" y="185" font-size="13.5" fill="#4a5560">371 y 374</text>
+<rect x="453" y="142" width="201" height="76" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="465" y="166" font-size="15" fill="#17202a" font-weight="700">Espionaje</text>
+<text x="465" y="185" font-size="13.5" fill="#4a5560">Estatal, corporativo y</text>
+<text x="465" y="203" font-size="13.5" fill="#4a5560">criminal · 371 y 376</text>
+<rect x="26" y="253" width="201" height="76" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="277" font-size="15" fill="#17202a" font-weight="700">Ingeniería social</text>
+<text x="38" y="295" font-size="13.5" fill="#4a5560">256–259, 372 y 373</text>
+<rect x="239" y="253" width="201" height="76" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="251" y="277" font-size="15" fill="#17202a" font-weight="700">Relaciones</text>
+<text x="251" y="295" font-size="13.5" fill="#4a5560">Honey trap, kompromat y</text>
+<text x="251" y="313" font-size="13.5" fill="#4a5560">romance · 375</text>
+<rect x="453" y="363" width="201" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="465" y="387" font-size="15" fill="#17202a" font-weight="700">Amenazas internas</text>
+<text x="465" y="405" font-size="13.5" fill="#4a5560">377</text>
+<rect x="453" y="455" width="201" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="465" y="479" font-size="15" fill="#17202a" font-weight="700">Contrainteligencia</text>
+<text x="465" y="498" font-size="13.5" fill="#4a5560">378 y 379</text>
+<rect x="26" y="547" width="628" height="40" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="571" font-size="15" fill="#17202a" font-weight="700">Investigación, ética y legalidad · 380</text>
+<rect x="26" y="621" width="628" height="40" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="645" font-size="15" fill="#17202a" font-weight="700">Casos integradores · 381</text>
+<polyline points="127,108 127,142" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,108 340,142" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,108 553,142" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,219 340,236 127,236 127,253" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,219 340,253" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,219 553,363" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,421 553,455" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="654,180 672,180 672,484 654,484" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="553,513 553,547" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<polyline points="340,587 340,621" fill="none" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+</svg>
