@@ -68,6 +68,25 @@ tfsec y Checkov aplican reglas sobre configuración; OPA o Sentinel pueden evalu
 
 `terraform plan` actualiza estado observado según modo y puede revelar cambios externos, pero la detección depende de credenciales, refresh y recursos gestionados. Un recurso fuera del state no aparece automáticamente como drift del módulo. El pipeline fija Terraform y providers, revisa cambios de lock, usa credenciales OIDC temporales y separa plan de apply con aprobación basada en riesgo.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| IaC (Infrastructure as Code) | Definición de la infraestructura en archivos versionados que una herramienta aplica; permite revisarla antes de desplegar, pero un error se replica a escala. |
+| HCL (HashiCorp Configuration Language) | Lenguaje en el que se escribe la configuración de Terraform; expresa la intención, no todos los valores que resultarán al aplicar. |
+| State de Terraform | Registro que vincula las direcciones del código con los objetos reales y sus atributos; puede contener secretos y debe protegerse. |
+| Plan (terraform plan) | Cálculo de los cambios que Terraform haría al comparar configuración, state y objetos reales; es el punto donde revisar y aplicar políticas antes del `apply`. |
+| Backend remoto | Almacenamiento compartido del state; según su tipo y configuración aporta cifrado, bloqueo, control de acceso y versiones. |
+| Provider (proveedor de Terraform) | Plugin que traduce recursos de Terraform en llamadas a una API; es código de terceros que actúa con las credenciales del pipeline. |
+| Módulo de Terraform | Paquete reutilizable de configuración; su origen y versión se revisan porque forma parte de la cadena de suministro. |
+| Lock file (.terraform.lock.hcl) | Archivo que fija las versiones y los hashes de los providers; no fija del mismo modo los módulos remotos. |
+| Valor sensitive | Marca de Terraform que oculta un valor en la salida de la CLI; por sí sola no impide que se guarde en el state. |
+| Escaneo estático de IaC (IaC scanning) | Análisis de la configuración sin desplegarla, con herramientas como Checkov o tfsec; no ve los valores que solo se conocen al aplicar. |
+| Policy-as-code | Reglas escritas como código (OPA/Rego, Sentinel) que evalúan configuraciones o planes y pueden bloquear lo no conforme; necesitan pruebas y excepciones controladas. |
+| Drift | Divergencia entre lo declarado o aprobado y lo que está desplegado; delata cambios hechos fuera del proceso, solo en aquello que se observa. |
+| OIDC federation | Intercambio de un token de identidad verificable, por ejemplo el de un pipeline, por credenciales temporales del proveedor, sin guardar claves de larga duración. |
+| Shift-left | Llevar los controles a fases tempranas, como la revisión y el pipeline, para detectar fallos antes de desplegar. |
+
 ## 📖 Definiciones y características
 
 - **Infrastructure as Code (IaC):** definir infraestructura en archivos versionados. *Clave:* auditable y reproducible, pero un error se replica a escala.

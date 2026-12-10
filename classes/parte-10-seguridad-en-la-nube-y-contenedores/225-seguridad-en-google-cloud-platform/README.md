@@ -66,6 +66,25 @@ Las reglas firewall VPC tienen dirección, prioridad, acción, objetivo y fuente
 
 VPC Service Controls evalúa accesos a servicios protegidos, identidades y contexto. Una regla de ingreso/egreso o nivel de acceso mal diseñado puede abrir el perímetro o bloquear operación legítima. Se despliega primero con pruebas y observación, documentando puentes, proyectos y APIs compatibles.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| Jerarquía de recursos (resource hierarchy) | Organización, carpetas, proyectos y recursos de Google Cloud; las políticas fijadas arriba se heredan hacia abajo. |
+| Proyecto (project) | Unidad de Google Cloud para APIs, cuotas, facturación y aislamiento administrativo, que hereda políticas de los niveles superiores. |
+| Binding de IAM | Asociación entre uno o más principales y un rol sobre un recurso; es la forma en que Google Cloud concede permisos. |
+| Rol predefinido | Conjunto de permisos que Google mantiene para una función; suele ser más acotado que los roles básicos Owner, Editor y Viewer. |
+| Service account (cuenta de servicio) | Identidad que representa a una carga o automatización en Google Cloud; sus claves descargables son secretos reutilizables que conviene evitar. |
+| Workload Identity Federation | Mecanismo con el que una carga usa su identidad de origen para obtener credenciales temporales de Google Cloud, sin claves descargadas. |
+| Impersonación (impersonation) | Actuar temporalmente como una cuenta de servicio con permiso para ello; evita archivos de clave, pero quien puede hacerlo obtiene sus capacidades. |
+| Organization Policy | Restricción sobre qué configuraciones se permiten en la jerarquía; se aplica aunque el principal tenga permisos IAM y no concede ninguno. |
+| VPC (Virtual Private Cloud) | Red virtual aislada dentro de una nube, con sus subredes, rutas y reglas; define qué recursos pueden conectarse entre sí y con el exterior. |
+| Private Google Access | Opción de subred que permite a máquinas sin IP externa llegar a las APIs de Google sin exponerlas a Internet. |
+| VPC Service Controls | Perímetro alrededor de servicios compatibles que reduce la exfiltración con credenciales válidas; no sustituye a IAM ni es un firewall general. |
+| CMEK (Customer-Managed Encryption Keys) | Claves de Cloud KMS que controla el cliente para cifrar datos de servicios compatibles; revocarlas puede dejar esos datos inaccesibles. |
+| Security Command Center (SCC) | Servicio de Google Cloud que muestra hallazgos de postura y amenazas según el nivel contratado y los servicios habilitados. |
+| Cloud Audit Logs | Registros de actividad administrativa y de acceso a datos de Google Cloud; cada categoría tiene su propia configuración. |
+
 ## 📖 Definiciones y características
 
 - **Jerarquía de recursos:** organización → carpetas → proyectos → recursos. *Clave:* las políticas IAM se heredan hacia abajo.

@@ -69,6 +69,25 @@ El destino usa cuenta/proyecto/suscripción de logging separada, acceso mínimo,
 
 Una regla contiene hipótesis, fuentes requeridas, lógica, severidad, entidades, excepciones, respuesta y prueba. Crear access keys, deshabilitar logging o cambiar una policy pueden ser administración legítima. La detección gana precisión al añadir identidad privilegiada, horario, dispositivo, cuenta, secuencia y rareza, sin convertir rareza en malicia.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| Log del plano de gestión (management log) | Registro de las actividades administrativas que cubre el proveedor; es la base para saber quién cambió qué por API. |
+| Eventos de datos (data events) | Registros de operaciones sobre el contenido de un recurso, como leer un objeto; suelen habilitarse aparte y su volumen tiene costo. |
+| CloudTrail | Servicio de AWS que registra la actividad de API que cubre; los eventos de gestión y de datos se configuran y cuestan por separado. |
+| Azure Activity Log | Registro de Azure de las operaciones del plano de control sobre los recursos; la identidad (Entra ID) y los registros de cada recurso van aparte. |
+| Cloud Audit Logs | Registros de actividad administrativa y de acceso a datos de Google Cloud; cada categoría tiene su propia configuración. |
+| Flow logs | Registros con metadatos de las conexiones de una red virtual, no su contenido; ayudan a investigar movimiento lateral y salida de datos. |
+| SIEM | Plataforma que reúne eventos de varias fuentes, los correlaciona y genera alertas; solo puede detectar sobre lo que recibe. |
+| Regla de detección (detection rule) | Lógica que convierte un patrón de eventos de fuentes concretas en una alerta, con severidad, excepciones, respuesta y prueba. |
+| Sigma | Formato abierto para escribir reglas de detección portables; cada backend y fuente requiere conversión y validación. |
+| MITRE ATT&CK for Cloud | Matriz de tácticas y técnicas de adversarios en entornos cloud; da un vocabulario común para informes y detecciones, pero no prueba impacto. |
+| Triage | Clasificación inicial de una alerta para decidir si es real, qué alcance y urgencia tiene y quién responde. |
+| Retención | Tiempo y nivel de almacenamiento durante los que se conservan los registros; limita hasta dónde puede llegar una investigación. |
+| Inmutabilidad | Protección configurada que impide modificar o borrar registros durante un periodo; su fuerza depende de quién puede cambiar esa configuración. |
+| Punto ciego (blind spot) | Actividad que no se puede observar por falta de generación, cobertura, retención o acceso; conviene declararlo y priorizarlo por riesgo. |
+
 ## 📖 Definiciones y características
 
 - **Log del plano de gestión:** registra actividades administrativas cubiertas por el proveedor. *Clave:* es esencial para cambios API, pero se complementa con identidad, datos, red y carga.

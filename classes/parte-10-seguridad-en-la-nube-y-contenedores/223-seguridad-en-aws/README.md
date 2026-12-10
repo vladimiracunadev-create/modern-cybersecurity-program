@@ -69,6 +69,24 @@ KMS protege claves y registra uso, pero cifrado en reposo no limita a un princip
 
 CloudTrail registra actividades cubiertas; management events y data events tienen cobertura y costo distintos. VPC Flow Logs son metadatos, no contenido. GuardDuty procesa fuentes administradas según plan y región; Security Hub consolida hallazgos si está habilitado y configurado. El diseño enumera regiones, cuentas, delegación administrativa, retención y destino separado antes del incidente.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| VPC (Virtual Private Cloud) | Red virtual aislada dentro de una nube, con sus subredes, rutas y reglas; define qué recursos pueden conectarse entre sí y con el exterior. |
+| Subred (subnet) | Porción del rango de direcciones de una VPC; que sea pública o privada depende de sus rutas y gateway, no de su nombre. |
+| Security Group (SG) | Firewall stateful de AWS sobre interfaces de red; solo contiene reglas de permiso y admite automáticamente el tráfico de respuesta. |
+| NACL (Network Access Control List) | Filtro stateless a nivel de subred con reglas de permiso y de denegación; hay que autorizar tanto la ida como el retorno. |
+| S3 Block Public Access (BPA) | Controles aplicables en varios ámbitos que impiden el acceso público a S3; no limitan accesos excesivos de principales autenticados. |
+| Cifrado en reposo (encryption at rest) | Cifrado de los datos almacenados; no detiene a un principal que tenga permiso sobre el dato y sobre la clave. |
+| KMS | Servicio gestionado de claves que controla quién puede administrarlas y usarlas, y registra su uso. |
+| CloudTrail | Servicio de AWS que registra la actividad de API que cubre; los eventos de gestión y de datos se configuran y cuestan por separado. |
+| Flow logs | Registros con metadatos de las conexiones de una red virtual, no su contenido; ayudan a investigar movimiento lateral y salida de datos. |
+| GuardDuty | Detección gestionada de amenazas de AWS que analiza fuentes según el plan y la región habilitados; no tener hallazgos no prueba que no haya actividad. |
+| Security Hub | Servicio de AWS que agrega hallazgos y evalúa estándares de seguridad; centraliza la visión, pero no corrige por sí solo. |
+| AWS Config | Servicio que registra la configuración de los recursos y la evalúa contra reglas, para detectar desviaciones. |
+| CIS Benchmark | Guía de configuración segura del Center for Internet Security, versionada por tecnología; sirve de línea base, no evalúa toda la arquitectura. |
+
 ## 📖 Definiciones y características
 
 - **VPC:** red virtual aislada dentro de AWS. *Clave:* subredes privadas sin ruta a Internet reducen exposición.

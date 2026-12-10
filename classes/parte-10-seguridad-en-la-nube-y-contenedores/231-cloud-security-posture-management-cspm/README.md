@@ -66,6 +66,25 @@ Severidad del producto es un dato. Un bucket públicamente accesible con datos s
 
 Contar hallazgos abiertos castiga inventarios más completos. Se miden cobertura de cuentas y servicios, edad por severidad contextual, tiempo a triage, tiempo a corrección, recurrencia, excepciones vencidas y porcentaje corregido en IaC. Las tendencias se segmentan por equipo y criticidad sin confundir volumen con riesgo total.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| CSPM (Cloud Security Posture Management) | Evaluación continua de la configuración desplegada contra reglas de seguridad y cumplimiento; produce hallazgos que aún necesitan contexto. |
+| Postura de seguridad (security posture) | Estado de los controles de un entorno frente a lo esperado en un momento dado; cambia con cada despliegue o modificación manual. |
+| Hallazgo de postura (finding) | Resultado de una regla sobre un recurso; no demuestra por sí solo que sea explotable ni fija su prioridad. |
+| Severidad | Estimación técnica de gravedad que asigna una regla o un producto; orienta, pero la prioridad añade exposición, datos, privilegio y negocio. |
+| Baseline de seguridad | Conjunto de controles mínimos esperados contra el que se mide la postura. |
+| CIS Benchmark | Guía de configuración segura del Center for Internet Security, versionada por tecnología; sirve de línea base, no evalúa toda la arquitectura. |
+| Cobertura de auditoría (coverage) | Cuentas, regiones, servicios y comprobaciones realmente evaluados; lo que no se pudo consultar queda como desconocido, nunca como aprobado. |
+| Prowler | Herramienta abierta que ejecuta comprobaciones sobre nubes como AWS, Azure y GCP y sobre Kubernetes, y las mapea a marcos como CIS. |
+| ScoutSuite | Auditor abierto multinube que recoge la configuración por API y genera un informe HTML navegable. |
+| Drift | Divergencia entre lo declarado o aprobado y lo que está desplegado; delata cambios hechos fuera del proceso, solo en aquello que se observa. |
+| Remediación | Cambio que corrige la causa y el estado efectivo de un problema, en el recurso y en su fuente declarativa, y que se comprueba después. |
+| Excepción de riesgo (risk exception) | Incumplimiento aceptado temporalmente con justificación, control compensatorio, aprobador y fecha de vencimiento. |
+| Control compensatorio | Medida alternativa que reduce un riesgo cuando el control exigido no puede aplicarse; debe documentarse y revisarse. |
+| IaC (Infrastructure as Code) | Definición de la infraestructura en archivos versionados que una herramienta aplica; permite revisarla antes de desplegar, pero un error se replica a escala. |
+
 ## 📖 Definiciones y características
 
 - **CSPM:** gestión continua de la postura de seguridad en la nube. *Clave:* detecta misconfiguraciones en recursos *ya desplegados*.

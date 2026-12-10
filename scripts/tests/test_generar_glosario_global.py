@@ -32,6 +32,15 @@ class GlossaryTests(unittest.TestCase):
         rows = glossary.parse_glossary_table("| Herramienta | Uso |\n|---|---|\n| rg | Buscar |")
         self.assertEqual(rows, [])
 
+    def test_list_format_is_read_with_continuation_lines(self):
+        block = "- **AD DS:** servicio de directorio\n  de Microsoft.\n- **Objeto** — entrada del directorio.\n- viñeta sin término\n"
+        self.assertEqual(glossary.parse_glossary(block),
+                         [("AD DS", "Servicio de directorio de Microsoft."), ("Objeto", "Entrada del directorio.")])
+
+    def test_trailing_punctuation_does_not_create_a_second_term(self):
+        self.assertEqual(glossary.canonical_name("Activos,"), "Activo")
+        self.assertNotEqual(glossary.canonical_name("IPS"), glossary.canonical_name("IP"))
+
     def test_aliases_and_acronyms_are_normalized(self):
         self.assertEqual(glossary.canonical_name("CTF"), "CTF — Capture The Flag")
         self.assertEqual(glossary.canonical_name("Capture The Flag"), "CTF — Capture The Flag")

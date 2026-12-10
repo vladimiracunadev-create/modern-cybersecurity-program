@@ -8,7 +8,7 @@ el generador; la modalidad y disponibilidad pueden cambiar en sus sitios oficial
 > **Archivo generado.** No lo edites a mano. Ejecuta
 > `python scripts/generar_glosario_global.py` y valida con `--check`.
 
-**Cobertura:** 2724 términos consolidados · 366 clases con glosario.
+**Cobertura:** 3321 términos consolidados · 385 clases con glosario.
 
 ## Cómo usarlo
 
@@ -66,6 +66,18 @@ Intercambio que deriva la clave de sesión; capturable
 IP origen, IP destino, puerto origen, puerto destino y protocolo
 
 **Aparece en 1 clase(s):** [Clase 45 — NetFlow y análisis de metadatos de tráfico](../classes/parte-1-redes-y-seguridad-de-redes/045-netflow-y-analisis-de-metadatos-de-trafico/README.md).
+
+### 5-tuple
+
+IP y puerto origen/destino más protocolo.
+
+**Aparece en 1 clase(s):** [Clase 208 — Forense de red](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/208-forense-de-red/README.md).
+
+### 5 Whys
+
+Técnica iterativa de preguntas causales.
+
+**Aparece en 1 clase(s):** [Clase 217 — Análisis de causa raíz](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/217-analisis-de-causa-raiz/README.md).
 
 ## 6
 
@@ -175,6 +187,18 @@ Una aplicación acepta conexiones en ese puerto
 
 **Aparece en 1 clase(s):** [Clase 30 — Nmap: escaneo de puertos y tipos de escaneo](../classes/parte-1-redes-y-seguridad-de-redes/030-nmap-escaneo-de-puertos-y-tipos-de-escaneo/README.md).
 
+### Ability
+
+Capacidad ejecutable con plataforma, comando y metadatos.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
+
+### Ablation
+
+Retirar un componente y volver a medir para ver su aporte
+
+**Aparece en 2 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md), [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
 ### Abuso de cupones
 
 Apilar o reutilizar descuentos excluyentes
@@ -217,6 +241,12 @@ Token que dice qué puede hacer el cliente
 
 **Aparece en 1 clase(s):** [Clase 104 — Seguridad de OAuth 2.0 y OpenID Connect](../classes/parte-4-seguridad-de-aplicaciones-web/104-seguridad-de-oauth-2-0-y-openid-connect/README.md).
 
+### Acción correctiva
+
+Cambio con dueño y validación.
+
+**Aparece en 1 clase(s):** [Clase 217 — Análisis de causa raíz](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/217-analisis-de-causa-raiz/README.md).
+
 ### Acción que cambia estado
 
 Requisito: transferir, cambiar correo, borrar
@@ -228,6 +258,12 @@ Requisito: transferir, cambiar correo, borrar
 Control no autorizado de una cuenta auténtica; conserva el handle de la víctima.
 
 **Aparece en 1 clase(s):** [Clase 252 — OSINT en redes sociales](../classes/parte-12-osint-e-ingenieria-social/252-osint-en-redes-sociales/README.md).
+
+### ACE
+
+Entrada individual que concede o deniega un derecho dentro de una ACL.
+
+**Aparece en 1 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
 
 ### Aceleración por GPU
 
@@ -253,11 +289,25 @@ Permisos granulares por usuario o grupo (`setfacl`/`getfacl`)
 
 **Aparece en 2 clase(s):** [Clase 5 — Linux esencial para seguridad: filesystem, permisos y usuarios](../classes/parte-0-fundamentos-y-prerrequisitos/005-linux-esencial-para-seguridad-filesystem-permisos-y-usuarios/README.md), [Clase 8 — Windows esencial para seguridad: arquitectura, registro y servicios](../classes/parte-0-fundamentos-y-prerrequisitos/008-windows-esencial-para-seguridad-arquitectura-registro-y-servicios/README.md).
 
+### Activity cluster
+
+Agrupación de operaciones con rasgos comunes, no siempre identificada
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
+### Activity purpose
+
+Operación adversaria, evaluación o consecuencia no deseada
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
 ### Activo
 
-Información, capacidad o servicio cuyo daño importa al negocio o usuario.
+Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
-**Aparece en 1 clase(s):** [Clase 237 — Modelado de amenazas: STRIDE y DREAD](../classes/parte-11-devsecops-y-seguridad-del-sdlc/237-modelado-de-amenazas-stride-y-dread/README.md).
+**Claves de búsqueda normalizadas:** `activos`.
+
+**Aparece en 2 clase(s):** [Clase 237 — Modelado de amenazas: STRIDE y DREAD](../classes/parte-11-devsecops-y-seguridad-del-sdlc/237-modelado-de-amenazas-stride-y-dread/README.md), [Clase 341 — Introducción a Game Security y modelo de amenazas](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/341-introduccion-game-security-modelo-amenazas/README.md).
 
 ### Activo candidato
 
@@ -265,19 +315,25 @@ Recurso relacionado que aún requiere validar propiedad y vigencia.
 
 **Aparece en 2 clase(s):** [Clase 251 — OSINT de empresas y dominios](../classes/parte-12-osint-e-ingenieria-social/251-osint-de-empresas-y-dominios/README.md), [Clase 254 — OSINT técnico: Shodan y Censys](../classes/parte-12-osint-e-ingenieria-social/254-osint-tecnico-shodan-y-censys/README.md).
 
-### Activo de IA
+### Activo de alto valor
 
-Componente o resultado cuyo daño importa.
+Entidad cuya afectación tendría impacto significativo.
 
-**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+**Aparece en 1 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
 
-### Activos,
+### AD DS
 
-Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
+Servicio de directorio de dominio de Microsoft implementado por controladores de dominio.
 
-**Aparece en 1 clase(s):** [Clase 341 — Introducción a Game Security y modelo de amenazas](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/341-introduccion-game-security-modelo-amenazas/README.md).
+**Aparece en 1 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
 
-### Addresses,
+### Adaptive attack / ataque adaptativo
+
+Ataque diseñado conociendo la defensa
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
+### Addresses
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -289,11 +345,35 @@ Detecta UAF y double free durante las pruebas
 
 **Aparece en 1 clase(s):** [Clase 127 — Heap: use-after-free y double free](../classes/parte-5-explotacion-de-sistemas-y-binarios/127-heap-use-after-free-y-double-free/README.md).
 
+### Admin share
+
+Recurso SMB administrativo.
+
+**Aparece en 1 clase(s):** [Clase 192 — Detección de movimiento lateral](../classes/parte-8-blue-team-deteccion-y-soc/192-deteccion-de-movimiento-lateral/README.md).
+
+### adminCount
+
+Atributo asociado a protección administrativa que debe interpretarse con herencia y membresías.
+
+**Aparece en 1 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md).
+
 ### Administrador local
 
 Nivel intermedio; puente hacia SYSTEM
 
 **Aparece en 1 clase(s):** [Clase 77 — Escalada de privilegios en Windows](../classes/parte-3-hacking-etico-y-pentesting-metodologia/077-escalada-de-privilegios-en-windows/README.md).
+
+### AdminSDHolder
+
+Objeto que contiene la plantilla de permisos para objetos protegidos.
+
+**Aparece en 1 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md).
+
+### Admisibilidad
+
+Aceptación de evidencia según reglas aplicables.
+
+**Aparece en 1 clase(s):** [Clase 218 — Reporte forense y aspectos legales](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/218-reporte-forense-y-aspectos-legales/README.md).
 
 ### Admisión
 
@@ -301,17 +381,59 @@ Decisión previa a ejecutar basada en identidad y política del artefacto.
 
 **Aparece en 1 clase(s):** [Clase 243 — Imágenes y contenedores seguros en el pipeline](../classes/parte-11-devsecops-y-seguridad-del-sdlc/243-imagenes-y-contenedores-seguros-en-el-pipeline/README.md).
 
+### Admission controller
+
+Componente que valida o modifica un objeto ya autorizado antes de persistirlo; permite rechazar configuraciones inseguras al crearlas.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
+
 ### ADP
 
 Entidad autorizada que enriquece registros CVE publicados por otros
 
 **Aparece en 2 clase(s):** [Clase 362 — Del síntoma a la causa raíz: relaciones, cadenas y mapeo CWE](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/362-del-sintoma-a-la-causa-raiz-mapeo-cwe/README.md), [Clase 367 — CVE: identificar vulnerabilidades concretas](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md).
 
+### Adquisición
+
+Recolección preservada de evidencia.
+
+**Aparece en 1 clase(s):** [Clase 189 — Análisis de endpoints con EDR](../classes/parte-8-blue-team-deteccion-y-soc/189-analisis-de-endpoints-con-edr/README.md).
+
+### Adquisición física
+
+Copia de sectores direccionables.
+
+**Aparece en 1 clase(s):** [Clase 203 — Adquisición forense: discos e imágenes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/203-adquisicion-forense-discos-e-imagenes/README.md).
+
+### Adquisición lógica
+
+Colección mediante archivos o API.
+
+**Aparece en 1 clase(s):** [Clase 203 — Adquisición forense: discos e imágenes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/203-adquisicion-forense-discos-e-imagenes/README.md).
+
+### Adversarial example / ejemplo adversarial
+
+Entrada manipulada para provocar el efecto del atacante
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
+### Adversarial training / entrenamiento adversarial
+
+Entrenar con el peor caso permitido
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
 ### Adversary emulation
 
 Reproducción fiel del comportamiento de un actor real, basada en CTI
 
 **Aparece en 1 clase(s):** [Clase 163 — Emulación de adversarios](../classes/parte-7-red-team-y-operaciones-ofensivas/163-emulacion-de-adversarios/README.md).
+
+### Adversary profile
+
+Conjunto de abilities que representa un escenario o comportamiento.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
 
 ### Adversary simulation
 
@@ -379,23 +501,91 @@ Fuzzer estándar guiado por cobertura
 
 **Aparece en 1 clase(s):** [Clase 136 — Fuzzing con AFL++ y libFuzzer](../classes/parte-5-explotacion-de-sistemas-y-binarios/136-fuzzing-con-afl-y-libfuzzer/README.md).
 
+### After-action report
+
+Resultados y plan de mejora.
+
+**Aparece en 1 clase(s):** [Clase 219 — Ejercicios de mesa (tabletop)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/219-ejercicios-de-mesa-tabletop/README.md).
+
+### AFU/BFU
+
+Estado después o antes del primer desbloqueo.
+
+**Aparece en 1 clase(s):** [Clase 211 — Forense móvil](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/211-forense-movil/README.md).
+
+### Agencia excesiva
+
+Funcionalidad, permisos o autonomía por encima de lo que exige la tarea.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+
+### Agent
+
+Componente CALDERA que recibe y ejecuta tareas en un endpoint autorizado.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
+
+### Agent loop
+
+Ciclo propuesta, decisión, ejecución y observación
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### Agente
+
+Sistema en el que un modelo elige y encadena acciones mediante herramientas.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+
 ### Agrupación
-
-Entrada que agrupa otras por una característica; antes llamada categoría
-
-**Aparece en 1 clase(s):** [Clase 361 — CWE: qué es, quién lo mantiene y cómo está construido](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md).
-
-### Agrupación (Grouping)
 
 Entrada del catálogo CWE que reúne otras; no es una debilidad y no se usa para mapear
 
-**Aparece en 1 clase(s):** [Clase 87 — OWASP Top 10: panorama general](../classes/parte-4-seguridad-de-aplicaciones-web/087-owasp-top-10-panorama-general/README.md).
+**Claves de búsqueda normalizadas:** `agrupacion grouping`.
+
+**Aparece en 2 clase(s):** [Clase 87 — OWASP Top 10: panorama general](../classes/parte-4-seguridad-de-aplicaciones-web/087-owasp-top-10-panorama-general/README.md), [Clase 361 — CWE: qué es, quién lo mantiene y cómo está construido](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md).
+
+### AI asset / activo de IA
+
+Dato, modelo, índice, prompt o acción cuyo daño importa
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+
+### AI Bill of Materials (AI-BOM)
+
+Modelos, datos, herramientas y versiones en uso
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
+### AI BOM
+
+Componentes y dependencias que forman un sistema, con versiones y orígenes.
+
+**Aparece en 2 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
+### AI-BOM / inventario de componentes de IA
+
+Registro de datos, modelos y dependencias con su procedencia
+
+**Aparece en 2 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md), [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
+### AI incident
+
+Suceso en que un sistema de IA causa o puede causar daño o pierde su integridad.
+
+**Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+
+### AI inventory
+
+Registro de sistemas de IA con finalidad, dueños, componentes y estado.
+
+**Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
 
 ### Aislamiento
 
-VM dedicada con snapshots para ejecutar con seguridad
+Ejecutar con un límite que restringe ficheros, red, identidad y recursos.
 
-**Aparece en 1 clase(s):** [Clase 134 — Análisis dinámico y debugging de binarios](../classes/parte-5-explotacion-de-sistemas-y-binarios/134-analisis-dinamico-y-debugging-de-binarios/README.md).
+**Aparece en 3 clase(s):** [Clase 134 — Análisis dinámico y debugging de binarios](../classes/parte-5-explotacion-de-sistemas-y-binarios/134-analisis-dinamico-y-debugging-de-binarios/README.md), [Clase 189 — Análisis de endpoints con EDR](../classes/parte-8-blue-team-deteccion-y-soc/189-analisis-de-endpoints-con-edr/README.md), [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
 
 ### Aislamiento de red
 
@@ -411,9 +601,11 @@ Ejecuta JS con un navegador real para descubrir rutas de SPA
 
 ### Alcance
 
-Frontera organizativa, tecnológica y física del SGSI.
+Si el impacto sale de la autoridad de seguridad del componente (v3.1)
 
-**Aparece en 2 clase(s):** [Clase 278 — ISO/IEC 27001 e implantación de un SGSI](../classes/parte-14-grc-riesgo-y-cumplimiento/278-iso-iec-27001-e-implantacion-de-un-sgsi/README.md), [Clase 281 — Cumplimiento: GDPR, HIPAA y PCI-DSS](../classes/parte-14-grc-riesgo-y-cumplimiento/281-cumplimiento-gdpr-hipaa-y-pci-dss/README.md).
+**Claves de búsqueda normalizadas:** `alcance scope`.
+
+**Aparece en 5 clase(s):** [Clase 25 — Ética, legalidad, alcance y divulgación responsable](../classes/parte-0-fundamentos-y-prerrequisitos/025-etica-legalidad-alcance-y-divulgacion-responsable/README.md), [Clase 67 — Reglas de engagement, alcance y contratos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/067-reglas-de-engagement-alcance-y-contratos/README.md), [Clase 278 — ISO/IEC 27001 e implantación de un SGSI](../classes/parte-14-grc-riesgo-y-cumplimiento/278-iso-iec-27001-e-implantacion-de-un-sgsi/README.md), [Clase 281 — Cumplimiento: GDPR, HIPAA y PCI-DSS](../classes/parte-14-grc-riesgo-y-cumplimiento/281-cumplimiento-gdpr-hipaa-y-pci-dss/README.md), [Clase 368 — CVSS v3.1 y v4.0: qué mide la severidad y cómo se calcula](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md).
 
 ### Alcance autorizado
 
@@ -427,35 +619,43 @@ Conjunto de operaciones y recursos que permite; cuanto más amplio, más daño c
 
 **Aparece en 1 clase(s):** [Clase 332 — Agentes de IA y el Model Context Protocol (MCP) para seguridad](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md).
 
-### Alcance (scope)
-
-Si el impacto sale de la autoridad de seguridad del componente (v3.1)
-
-**Aparece en 3 clase(s):** [Clase 25 — Ética, legalidad, alcance y divulgación responsable](../classes/parte-0-fundamentos-y-prerrequisitos/025-etica-legalidad-alcance-y-divulgacion-responsable/README.md), [Clase 67 — Reglas de engagement, alcance y contratos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/067-reglas-de-engagement-alcance-y-contratos/README.md), [Clase 368 — CVSS v3.1 y v4.0: qué mide la severidad y cómo se calcula](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md).
-
 ### Aleatorización de puerto
 
 Mitigación que amplió el espacio a adivinar del atacante
 
 **Aparece en 1 clase(s):** [Clase 41 — Seguridad de DNS: envenenamiento, DNSSEC y tunneling](../classes/parte-1-redes-y-seguridad-de-redes/041-seguridad-de-dns-envenenamiento-dnssec-y-tunneling/README.md).
 
+### Alert
+
+decisión automática de que algo merece revisión
+
+**Aparece en 1 clase(s):** [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
+### Alert fatigue
+
+Pérdida de atención por exceso de avisos sin valor.
+
+**Aparece en 1 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
+
 ### Alerta
 
 Hallazgo del escáner, con nivel de riesgo
 
-**Aparece en 1 clase(s):** [Clase 89 — OWASP ZAP](../classes/parte-4-seguridad-de-aplicaciones-web/089-owasp-zap/README.md).
+**Claves de búsqueda normalizadas:** `alertas`.
 
-### Alertas
-
-Salida de los IDS/IPS
-
-**Aparece en 1 clase(s):** [Clase 43 — Network Security Monitoring (NSM): fundamentos](../classes/parte-1-redes-y-seguridad-de-redes/043-network-security-monitoring-nsm-fundamentos/README.md).
+**Aparece en 2 clase(s):** [Clase 43 — Network Security Monitoring (NSM): fundamentos](../classes/parte-1-redes-y-seguridad-de-redes/043-network-security-monitoring-nsm-fundamentos/README.md), [Clase 89 — OWASP ZAP](../classes/parte-4-seguridad-de-aplicaciones-web/089-owasp-zap/README.md).
 
 ### alg:none
 
 Algoritmo "ninguno"; aceptarlo permite tokens sin firma
 
 **Aparece en 1 clase(s):** [Clase 103 — Ataques y seguridad de JWT](../classes/parte-4-seguridad-de-aplicaciones-web/103-ataques-y-seguridad-de-jwt/README.md).
+
+### Algorithmic bias
+
+Desviación sistemática que perjudica a ciertos grupos o casos.
+
+**Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
 
 ### Algoritmo de Grover
 
@@ -553,11 +753,23 @@ Política que instala MSI como SYSTEM
 
 **Aparece en 1 clase(s):** [Clase 77 — Escalada de privilegios en Windows](../classes/parte-3-hacking-etico-y-pentesting-metodologia/077-escalada-de-privilegios-en-windows/README.md).
 
+### Ámbito (scope)
+
+Nivel en el que se aplica una asignación o política (management group, suscripción, grupo de recursos o recurso); lo asignado arriba se hereda hacia abajo.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
+### Amcache
+
+Artefacto de inventario y compatibilidad.
+
+**Aparece en 1 clase(s):** [Clase 205 — Análisis de artefactos de Windows](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/205-analisis-de-artefactos-de-windows/README.md).
+
 ### AMSI
 
-Interfaz que inspecciona el script desofuscado
+Interfaz estándar de Windows que conecta aplicaciones con proveedores antimalware.
 
-**Aparece en 2 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md), [Clase 153 — Análisis de malware en scripts: PowerShell y JavaScript](../classes/parte-6-analisis-de-malware/153-analisis-de-malware-en-scripts-powershell-y-javascript/README.md).
+**Aparece en 3 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md), [Clase 153 — Análisis de malware en scripts: PowerShell y JavaScript](../classes/parte-6-analisis-de-malware/153-analisis-de-malware-en-scripts-powershell-y-javascript/README.md), [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md).
 
 ### Análisis de comportamiento
 
@@ -607,6 +819,12 @@ Lo que ningún escáner sustituye
 
 **Aparece en 1 clase(s):** [Clase 89 — OWASP ZAP](../classes/parte-4-seguridad-de-aplicaciones-web/089-owasp-zap/README.md).
 
+### Analítica
+
+Lógica que transforma datos en una señal con significado.
+
+**Aparece en 1 clase(s):** [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md).
+
 ### Ancho (%100c)
 
 Controla cuántos bytes se imprimen antes de `%n`
@@ -655,6 +873,12 @@ Sección rara, entropía alta, IAT mínima: delata malware
 
 **Aparece en 1 clase(s):** [Clase 145 — El formato PE de Windows](../classes/parte-6-analisis-de-malware/145-el-formato-pe-de-windows/README.md).
 
+### Anomaly detection
+
+Puntuación de lo que se aleja de una línea base aprendida.
+
+**Aparece en 1 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
+
 ### Anonimato
 
 Dificultad de vincular una acción con una identidad dentro de un conjunto.
@@ -689,7 +913,7 @@ Malware que detecta el entorno emulado
 
 Técnicas para borrar o falsear las huellas de una intrusión
 
-**Aparece en 1 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md).
+**Aparece en 2 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md), [Clase 213 — Anti-forense y sus contramedidas](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/213-anti-forense-y-sus-contramedidas/README.md).
 
 ### Anti-reversing
 
@@ -731,7 +955,7 @@ Unidad de comando/respuesta usada por aplicaciones de tarjetas inteligentes.
 
 Cantidad y tipo de riesgo que la organización está dispuesta a perseguir o retener.
 
-**Aparece en 2 clase(s):** [Clase 276 — Gobernanza de la seguridad de la información](../classes/parte-14-grc-riesgo-y-cumplimiento/276-gobernanza-de-la-seguridad-de-la-informacion/README.md), [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+**Aparece en 1 clase(s):** [Clase 276 — Gobernanza de la seguridad de la información](../classes/parte-14-grc-riesgo-y-cumplimiento/276-gobernanza-de-la-seguridad-de-la-informacion/README.md).
 
 ### API de alto nivel
 
@@ -781,6 +1005,12 @@ Lista OWASP específica de riesgos de API
 
 **Aparece en 1 clase(s):** [Clase 110 — Seguridad de APIs REST](../classes/parte-4-seguridad-de-aplicaciones-web/110-seguridad-de-apis-rest/README.md).
 
+### API server (kube-apiserver)
+
+Punto de entrada de la API de Kubernetes, donde cada solicitud pasa por autenticación, autorización y admisión; el tráfico entre aplicaciones no pasa por él.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
+
 ### APIPA
 
 169.254.0.0/16; autoasignación cuando falla DHCP.
@@ -805,11 +1035,29 @@ Razón documentada por la que una norma obliga a una entidad o flujo.
 
 **Aparece en 1 clase(s):** [Clase 281 — Cumplimiento: GDPR, HIPAA y PCI-DSS](../classes/parte-14-grc-riesgo-y-cumplimiento/281-cumplimiento-gdpr-hipaa-y-pci-dss/README.md).
 
+### AppArmor / SELinux
+
+Módulos de control de acceso obligatorio de Linux que añaden restricciones sobre archivos y operaciones, incluso a procesos que corren como root.
+
+**Aparece en 1 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
+
+### Appeal
+
+Vía para que una persona afectada pida revisión y corrección.
+
+**Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+
 ### Approach
 
 Primer intento de contacto con una persona objetivo.
 
 **Aparece en 1 clase(s):** [Clase 374 — Captación de fuentes humanas y ciclo de reclutamiento](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/374-captacion-de-fuentes-humanas-y-ciclo-de-reclutamiento/README.md).
+
+### Approval fatigue
+
+Aprobar sin evaluar por exceso de peticiones
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
 
 ### Approval / permiso
 
@@ -831,6 +1079,12 @@ La explotación se domina resolviendo retos
 
 **Aparece en 1 clase(s):** [Clase 140 — CTFs de pwn e ingeniería inversa](../classes/parte-5-explotacion-de-sistemas-y-binarios/140-ctfs-de-pwn-e-ingenieria-inversa/README.md).
 
+### Aprobación humana
+
+Una persona autoriza una acción concreta antes de que se ejecute.
+
+**Aparece en 1 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
+
 ### APT
 
 Advanced Persistent Threat: adversario sofisticado, persistente y con recursos
@@ -848,6 +1102,12 @@ Actor estatal (Cozy Bear) frecuente en planes de emulación
 Identificador usado para prioridad y significado, no identidad segura.
 
 **Aparece en 1 clase(s):** [Clase 274 — Seguridad automotriz y bus CAN](../classes/parte-13-seguridad-movil-iot-e-inalambrica/274-seguridad-automotriz-y-bus-can/README.md).
+
+### Árbol de procesos
+
+Relaciones padre-hijo entre ejecuciones.
+
+**Aparece en 1 clase(s):** [Clase 189 — Análisis de endpoints con EDR](../classes/parte-8-blue-team-deteccion-y-soc/189-analisis-de-endpoints-con-edr/README.md).
 
 ### Archivo canario
 
@@ -883,7 +1143,7 @@ Módulo estándar para crear CLIs.
 
 Relación tipada entre nodos, con fuente y tiempo.
 
-**Aparece en 1 clase(s):** [Clase 255 — Automatización de OSINT: SpiderFoot y Maltego](../classes/parte-12-osint-e-ingenieria-social/255-automatizacion-de-osint-spiderfoot-y-maltego/README.md).
+**Aparece en 2 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md), [Clase 255 — Automatización de OSINT: SpiderFoot y Maltego](../classes/parte-12-osint-e-ingenieria-social/255-automatizacion-de-osint-spiderfoot-y-maltego/README.md).
 
 ### Aritmética segura
 
@@ -939,6 +1199,12 @@ Suma, rotación y XOR; rápidas y en tiempo constante
 
 **Aparece en 1 clase(s):** [Clase 48 — Cifrado de flujo: ChaCha20 y por qué evitar RC4](../classes/parte-2-criptografia-aplicada/048-cifrado-de-flujo-chacha20-y-por-que-evitar-rc4/README.md).
 
+### AS-REP Roasting
+
+Comprobación fuera de línea posibilitada cuando una cuenta no exige preautenticación.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
+
 ### ASCII
 
 Mapeo de caracteres a 7 bits
@@ -957,6 +1223,12 @@ Aceptar y aplicar todos los campos que envía el cliente a un objeto
 
 **Aparece en 1 clase(s):** [Clase 366 — Familias CWE (4): configuración, dependencias, contenedores, APIs, nube y sistemas operativos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md).
 
+### Asimetría de bytes
+
+Diferencia entre subida y bajada.
+
+**Aparece en 1 clase(s):** [Clase 193 — Detección de C2 y beaconing](../classes/parte-8-blue-team-deteccion-y-soc/193-deteccion-de-c2-y-beaconing/README.md).
+
 ### ASLR
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
@@ -974,6 +1246,12 @@ Identificador de un sistema autónomo que anuncia prefijos, no sinónimo de empr
 Valoración de motivación, vulnerabilidad y aptitud.
 
 **Aparece en 1 clase(s):** [Clase 374 — Captación de fuentes humanas y ciclo de reclutamiento](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/374-captacion-de-fuentes-humanas-y-ciclo-de-reclutamiento/README.md).
+
+### Asset
+
+Aquello cuyo daño importa
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
 
 ### Association
 
@@ -1077,6 +1355,12 @@ Determinar quién está detrás; con niveles de confianza
 
 **Aparece en 1 clase(s):** [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md).
 
+### Atributo
+
+Propiedad almacenada en un objeto, como nombre, SID o SPN.
+
+**Aparece en 1 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
+
 ### ATT&CK
 
 Base de conocimiento de técnicas de adversarios durante intrusiones
@@ -1089,17 +1373,55 @@ Herramienta para colorear la matriz y visualizar cobertura
 
 **Aparece en 1 clase(s):** [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md).
 
+### Attack chain
+
+Secuencia o grafo de técnicas hasta una consecuencia
+
+**Aparece en 2 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md), [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
 ### Attack-defense
 
 Formato de parchear los servicios propios y atacar los ajenos
 
 **Aparece en 1 clase(s):** [Clase 140 — CTFs de pwn e ingeniería inversa](../classes/parte-5-explotacion-de-sistemas-y-binarios/140-ctfs-de-pwn-e-ingenieria-inversa/README.md).
 
+### Attack path
+
+Secuencia potencial desde un punto inicial hasta un objetivo.
+
+**Aparece en 1 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
+
+### Attack path narrative
+
+Explicación causal de los pasos que conectaron acceso e impacto.
+
+**Aparece en 1 clase(s):** [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md).
+
 ### Attack Requirements (AT)
 
 Condiciones de despliegue que hacen posible el ataque en v4.0
 
 **Aparece en 1 clase(s):** [Clase 368 — CVSS v3.1 y v4.0: qué mide la severidad y cómo se calcula](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md).
+
+### Attack success rate (ASR)
+
+Fracción de escenarios en que el adversario logra su objetivo
+
+**Claves de búsqueda normalizadas:** `asr`, `attack success rate`, `tasa de exito del ataque`.
+
+**Aparece en 2 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md), [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### Attack success rate / tasa de éxito
+
+Fracción de intentos con disparador que logra el objetivo
+
+**Aparece en 2 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md), [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
+### Attack surface / superficie de ataque
+
+Puntos por los que se puede influir en el sistema o extraer algo
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
 
 ### Attestation
 
@@ -1111,13 +1433,25 @@ Prueba por desafío y respuesta de que un componente posee una clave certificada
 
 Asignar una operación a un actor con evidencia y nivel de confianza.
 
-**Aparece en 1 clase(s):** [Clase 381 — Caso NVIDIA y análisis comparado (capstone)](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/381-caso-nvidia-y-analisis-comparado-capstone/README.md).
+**Aparece en 2 clase(s):** [Clase 381 — Caso NVIDIA y análisis comparado (capstone)](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/381-caso-nvidia-y-analisis-comparado-capstone/README.md), [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
+### AUC / área bajo la curva
+
+Capacidad de ordenar miembros por encima de no miembros
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
+### Audience
+
+Destinatario para el que se emitió un token
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
 
 ### Audiencia
 
-Lector con necesidades específicas
+Grupo que usa el informe para tomar un tipo concreto de decisión.
 
-**Aparece en 1 clase(s):** [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md).
+**Aparece en 2 clase(s):** [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md), [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md).
 
 ### Audit mode
 
@@ -1125,17 +1459,29 @@ Evaluación y registro sin bloqueo, útil para adopción gradual.
 
 **Aparece en 1 clase(s):** [Clase 244 — Políticas como código con OPA](../classes/parte-11-devsecops-y-seguridad-del-sdlc/244-politicas-como-codigo-con-opa/README.md).
 
+### Audit Policy
+
+Configuración de categorías auditadas.
+
+**Aparece en 1 clase(s):** [Clase 190 — Análisis de logs de Windows: Event Logs y Sysmon](../classes/parte-8-blue-team-deteccion-y-soc/190-analisis-de-logs-de-windows-event-logs-y-sysmon/README.md).
+
 ### Audit trail
 
 Registro ordenado de solicitudes, decisiones, ejecuciones y resultados.
 
 **Aparece en 10 clase(s):** [Clase 331 — IA generativa y LLMs en ciberseguridad: panorama, capacidades y límites](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/331-ia-generativa-y-llms-en-ciberseguridad-panorama-y-limites/README.md), [Clase 332 — Agentes de IA y el Model Context Protocol (MCP) para seguridad](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md), [Clase 333 — kali-mcp: orquestar herramientas de Kali desde un agente de IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/333-kali-mcp-orquestar-herramientas-de-kali-desde-un-agente-de-ia/README.md), [Clase 334 — Reconocimiento y escaneo asistidos por IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/334-reconocimiento-y-escaneo-asistidos-por-ia/README.md), [Clase 335 — Explotación y post-explotación autorizada asistida por IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/335-explotacion-y-post-explotacion-autorizada-asistida-por-ia/README.md), [Clase 336 — OSINT y auditoría web con agentes de IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/336-osint-y-auditoria-web-con-agentes-de-ia/README.md), [Clase 337 — IA para el lado defensivo: SOC, triaje y forense](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/337-ia-para-el-lado-defensivo-soc-triaje-y-forense/README.md), [Clase 338 — Generación de informes y flujos de trabajo con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/338-generacion-de-informes-y-flujos-de-trabajo-con-ia/README.md), [Clase 339 — Riesgos, guardrails, OPSEC y ética del hacking con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md), [Clase 340 — Capstone: pentest autorizado asistido por IA con MCP](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/340-capstone-pentest-autorizado-asistido-por-ia-con-mcp/README.md).
 
+### auditd
+
+Subsistema de auditoría de Linux.
+
+**Aparece en 1 clase(s):** [Clase 206 — Análisis de artefactos de Linux](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/206-analisis-de-artefactos-de-linux/README.md).
+
 ### Autenticación
 
 Control que verifica la identidad del usuario
 
-**Aparece en 2 clase(s):** [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md), [Clase 364 — Familias CWE (2): identidad, acceso, criptografía y exposición de información](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md).
+**Aparece en 3 clase(s):** [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md), [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md), [Clase 364 — Familias CWE (2): identidad, acceso, criptografía y exposición de información](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md).
 
 ### Autenticación de transacción
 
@@ -1166,6 +1512,12 @@ Garantía de que el mensaje viene de quien dice
 `password: {$ne: ""}` entra sin conocer la contraseña
 
 **Aparece en 1 clase(s):** [Clase 94 — Inyección NoSQL](../classes/parte-4-seguridad-de-aplicaciones-web/094-inyeccion-nosql/README.md).
+
+### Authentication Service
+
+Función del KDC que procesa la autenticación inicial y emite el TGT.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
 
 ### Authority bias
 
@@ -1237,7 +1589,7 @@ Servidor que posee los datos oficiales de una zona DNS.
 
 Decidir qué acciones y recursos puede usar una identidad ya comprobada
 
-**Aparece en 3 clase(s):** [Clase 25 — Ética, legalidad, alcance y divulgación responsable](../classes/parte-0-fundamentos-y-prerrequisitos/025-etica-legalidad-alcance-y-divulgacion-responsable/README.md), [Clase 105 — Control de acceso roto: IDOR y path traversal](../classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md), [Clase 364 — Familias CWE (2): identidad, acceso, criptografía y exposición de información](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md).
+**Aparece en 4 clase(s):** [Clase 25 — Ética, legalidad, alcance y divulgación responsable](../classes/parte-0-fundamentos-y-prerrequisitos/025-etica-legalidad-alcance-y-divulgacion-responsable/README.md), [Clase 105 — Control de acceso roto: IDOR y path traversal](../classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md), [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md), [Clase 364 — Familias CWE (2): identidad, acceso, criptografía y exposición de información](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md).
 
 ### Autorización ≠ autenticación
 
@@ -1287,11 +1639,41 @@ Módulo de escaneo, enumeración o fuzzing sin explotar
 
 **Aparece en 1 clase(s):** [Clase 72 — Metasploit Framework: arquitectura y uso](../classes/parte-3-hacking-etico-y-pentesting-metodologia/072-metasploit-framework-arquitectura-y-uso/README.md).
 
+### AV
+
+Control antimalware centrado en prevenir o detectar contenido malicioso.
+
+**Aparece en 1 clase(s):** [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md).
+
+### AWS Config
+
+Servicio que registra la configuración de los recursos y la evalúa contra reglas, para detectar desviaciones.
+
+**Aparece en 1 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md).
+
 ### AXFR
 
 Transferencia de zona DNS; entrega la zona completa
 
 **Aparece en 1 clase(s):** [Clase 33 — Enumeración de servicios de red](../classes/parte-1-redes-y-seguridad-de-redes/033-enumeracion-de-servicios-de-red/README.md).
+
+### Azure Activity Log
+
+Registro de Azure de las operaciones del plano de control sobre los recursos; la identidad (Entra ID) y los registros de cada recurso van aparte.
+
+**Aparece en 1 clase(s):** [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
+
+### Azure Policy
+
+Reglas que evalúan propiedades de los recursos y, según su efecto, auditan, deniegan, modifican o despliegan configuración; no conceden permisos.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
+### Azure RBAC
+
+Sistema de autorización sobre recursos de Azure; cada asignación une un principal, una definición de rol y un ámbito.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
 
 ## B
 
@@ -1301,11 +1683,23 @@ Deja una puerta abierta para volver a entrar
 
 **Aparece en 1 clase(s):** [Clase 141 — Introducción al malware: tipos y taxonomía](../classes/parte-6-analisis-de-malware/141-introduccion-al-malware-tipos-y-taxonomia/README.md).
 
+### Backdoor / puerta trasera
+
+Conducta oculta que se activa con un disparador
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
 ### Backend
 
 Servidor de aplicación y sus servicios internos
 
-**Aparece en 1 clase(s):** [Clase 86 — Arquitectura web moderna y superficie de ataque](../classes/parte-4-seguridad-de-aplicaciones-web/086-arquitectura-web-moderna-y-superficie-de-ataque/README.md).
+**Aparece en 2 clase(s):** [Clase 86 — Arquitectura web moderna y superficie de ataque](../classes/parte-4-seguridad-de-aplicaciones-web/086-arquitectura-web-moderna-y-superficie-de-ataque/README.md), [Clase 186 — Escritura de reglas de detección con Sigma](../classes/parte-8-blue-team-deteccion-y-soc/186-escritura-de-reglas-de-deteccion-con-sigma/README.md).
+
+### Backend remoto
+
+Almacenamiento compartido del state; según su tipo y configuración aporta cifrado, bloqueo, control de acceso y versiones.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
 
 ### Backlog
 
@@ -1319,6 +1713,18 @@ Parche aplicado sin subir el número de versión; falsea el cruce con CVE
 
 **Aparece en 1 clase(s):** [Clase 31 — Nmap: detección de servicios y fingerprinting de OS](../classes/parte-1-redes-y-seguridad-de-redes/031-nmap-deteccion-de-servicios-y-fingerprinting-de-os/README.md).
 
+### Backpressure
+
+Acumulación causada por un consumidor más lento que el productor.
+
+**Aparece en 1 clase(s):** [Clase 183 — SIEM: arquitectura y componentes](../classes/parte-8-blue-team-deteccion-y-soc/183-siem-arquitectura-y-componentes/README.md).
+
+### Backup
+
+Copia estructurada creada por el ecosistema.
+
+**Aparece en 1 clase(s):** [Clase 211 — Forense móvil](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/211-forense-movil/README.md).
+
 ### Backup offline / inmutable
 
 La defensa que el ransomware no puede alcanzar
@@ -1330,6 +1736,12 @@ La defensa que el ransomware no puede alcanzar
 Byte que rompe el payload en cierto contexto
 
 **Aparece en 1 clase(s):** [Clase 75 — msfvenom: generación de payloads](../classes/parte-3-hacking-etico-y-pentesting-metodologia/075-msfvenom-generacion-de-payloads/README.md).
+
+### Bad sector
+
+Sector que no pudo leerse de forma fiable.
+
+**Aparece en 1 clase(s):** [Clase 203 — Adquisición forense: discos e imágenes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/203-adquisicion-forense-discos-e-imagenes/README.md).
 
 ### Badchars
 
@@ -1349,7 +1761,7 @@ Respuesta o metadato de servicio; puede ser incompleto o engañoso.
 
 **Aparece en 3 clase(s):** [Clase 16 — Python para seguridad: sockets y programación de red](../classes/parte-0-fundamentos-y-prerrequisitos/016-python-para-seguridad-sockets-y-programacion-de-red/README.md), [Clase 31 — Nmap: detección de servicios y fingerprinting de OS](../classes/parte-1-redes-y-seguridad-de-redes/031-nmap-deteccion-de-servicios-y-fingerprinting-de-os/README.md), [Clase 254 — OSINT técnico: Shodan y Censys](../classes/parte-12-osint-e-ingenieria-social/254-osint-tecnico-shodan-y-censys/README.md).
 
-### Bans,
+### Bans
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -1391,6 +1803,24 @@ Dirección de inicio; las distancias internas son fijas
 
 **Aparece en 1 clase(s):** [Clase 122 — Protecciones modernas: ASLR, DEP/NX, stack canaries y PIE](../classes/parte-5-explotacion-de-sistemas-y-binarios/122-protecciones-modernas-aslr-dep-nx-stack-canaries-y-pie/README.md).
 
+### Base DN
+
+Punto del árbol desde el cual comienza una búsqueda LDAP.
+
+**Aparece en 1 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
+
+### Base rate
+
+Proporción real de casos positivos antes de aplicar el detector.
+
+**Aparece en 1 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
+
+### Base vectorial
+
+Almacén de embeddings con búsqueda por similitud.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+
 ### Base64
 
 Binario como 64 caracteres imprimibles
@@ -1399,9 +1829,15 @@ Binario como 64 caracteres imprimibles
 
 ### Baseline
 
-Estado del sistema limpio para comparar
+Comportamiento normal para un contexto.
 
-**Aparece en 1 clase(s):** [Clase 144 — Análisis dinámico básico y sandboxing](../classes/parte-6-analisis-de-malware/144-analisis-dinamico-basico-y-sandboxing/README.md).
+**Aparece en 2 clase(s):** [Clase 144 — Análisis dinámico básico y sandboxing](../classes/parte-6-analisis-de-malware/144-analisis-dinamico-basico-y-sandboxing/README.md), [Clase 188 — Threat hunting: metodología](../classes/parte-8-blue-team-deteccion-y-soc/188-threat-hunting-metodologia/README.md).
+
+### Baseline de seguridad
+
+Conjunto de controles mínimos esperados contra el que se mide la postura.
+
+**Aparece en 1 clase(s):** [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
 
 ### Baseline scan
 
@@ -1441,9 +1877,9 @@ API equivalente en Windows
 
 ### Beacon
 
-Implante que llama a casa a intervalos configurables
+Comunicación periódica o semiperiódica de un agente con su infraestructura.
 
-**Aparece en 4 clase(s):** [Clase 149 — Comunicaciones de comando y control (C2) del malware](../classes/parte-6-analisis-de-malware/149-comunicaciones-de-comando-y-control-c2-del-malware/README.md), [Clase 164 — Diseño de infraestructura de comando y control (C2)](../classes/parte-7-red-team-y-operaciones-ofensivas/164-diseno-de-infraestructura-de-comando-y-control-c2/README.md), [Clase 165 — Frameworks C2: Cobalt Strike, Sliver y Mythic](../classes/parte-7-red-team-y-operaciones-ofensivas/165-frameworks-c2-cobalt-strike-sliver-y-mythic/README.md), [Clase 272 — Auditoría WiFi avanzada: Evil Twin, PMKID y defensa](../classes/parte-13-seguridad-movil-iot-e-inalambrica/272-ataques-wifi-avanzados-evil-twin-y-pmkid/README.md).
+**Aparece en 6 clase(s):** [Clase 149 — Comunicaciones de comando y control (C2) del malware](../classes/parte-6-analisis-de-malware/149-comunicaciones-de-comando-y-control-c2-del-malware/README.md), [Clase 164 — Diseño de infraestructura de comando y control (C2)](../classes/parte-7-red-team-y-operaciones-ofensivas/164-diseno-de-infraestructura-de-comando-y-control-c2/README.md), [Clase 165 — Frameworks C2: Cobalt Strike, Sliver y Mythic](../classes/parte-7-red-team-y-operaciones-ofensivas/165-frameworks-c2-cobalt-strike-sliver-y-mythic/README.md), [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md), [Clase 193 — Detección de C2 y beaconing](../classes/parte-8-blue-team-deteccion-y-soc/193-deteccion-de-c2-y-beaconing/README.md), [Clase 272 — Auditoría WiFi avanzada: Evil Twin, PMKID y defensa](../classes/parte-13-seguridad-movil-iot-e-inalambrica/272-ataques-wifi-avanzados-evil-twin-y-pmkid/README.md).
 
 ### Beaconing
 
@@ -1457,17 +1893,19 @@ Ataques sobre CBC y sobre el relleno de SSL 3.0
 
 **Aparece en 1 clase(s):** [Clase 56 — TLS/SSL en profundidad](../classes/parte-2-criptografia-aplicada/056-tls-ssl-en-profundidad/README.md).
 
-### BEC
-
-Compromiso o suplantación de correo para inducir acciones de negocio.
-
-**Aparece en 1 clase(s):** [Clase 256 — Fundamentos de ingeniería social](../classes/parte-12-osint-e-ingenieria-social/256-fundamentos-de-ingenieria-social/README.md).
-
 ### BEC (Business Email Compromise)
 
-Fraude que usa correo suplantado o tomado para inducir pagos o cambios.
+Fraude que suplanta a un directivo, empleado o proveedor para desviar pagos o datos.
 
-**Aparece en 1 clase(s):** [Clase 379 — Protección de ejecutivos y personas con acceso estratégico](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/379-proteccion-de-ejecutivos-y-personas-con-acceso-estrategico/README.md).
+**Claves de búsqueda normalizadas:** `bec`.
+
+**Aparece en 3 clase(s):** [Clase 256 — Fundamentos de ingeniería social](../classes/parte-12-osint-e-ingenieria-social/256-fundamentos-de-ingenieria-social/README.md), [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md), [Clase 379 — Protección de ejecutivos y personas con acceso estratégico](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/379-proteccion-de-ejecutivos-y-personas-con-acceso-estrategico/README.md).
+
+### Behavior-based detection
+
+Detección que describe acciones del adversario en lugar de artefactos fijos.
+
+**Aparece en 1 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
 
 ### Bejtlich
 
@@ -1523,6 +1961,12 @@ Mecanismo principal de IPC en Android.
 
 **Aparece en 1 clase(s):** [Clase 261 — Seguridad de Android: arquitectura](../classes/parte-13-seguridad-movil-iot-e-inalambrica/261-seguridad-de-android-arquitectura/README.md).
 
+### Binding de IAM
+
+Asociación entre uno o más principales y un rol sobre un recurso; es la forma en que Google Cloud concede permisos.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
 ### Bit
 
 Dígito binario, 0 o 1
@@ -1553,6 +1997,12 @@ El equipo no recibe información previa
 
 **Aparece en 1 clase(s):** [Clase 66 — Metodología de pentesting: PTES y OSSTMM](../classes/parte-3-hacking-etico-y-pentesting-metodologia/066-metodologia-de-pentesting-ptes-y-osstmm/README.md).
 
+### Black-box / caja negra
+
+Solo entradas y salidas
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+
 ### Black hat
 
 Hacker malicioso sin autorización
@@ -1571,11 +2021,23 @@ Hashes modernos orientados a velocidad
 
 **Aparece en 1 clase(s):** [Clase 51 — Funciones hash: SHA-2, SHA-3 y sus propiedades](../classes/parte-2-criptografia-aplicada/051-funciones-hash-sha-2-sha-3-y-sus-propiedades/README.md).
 
+### Blast radius
+
+Alcance del daño posible si un recurso o una identidad se compromete; se reduce separando cuentas y redes y aplicando mínimo privilegio.
+
+**Aparece en 4 clase(s):** [Clase 192 — Detección de movimiento lateral](../classes/parte-8-blue-team-deteccion-y-soc/192-deteccion-de-movimiento-lateral/README.md), [Clase 216 — Contención, erradicación y recuperación](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md), [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md), [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
+
 ### Bleichenbacher
 
 Oráculo análogo sobre el relleno PKCS#1 v1.5 de RSA
 
 **Aparece en 1 clase(s):** [Clase 60 — Ataques criptográficos: padding oracle y timing](../classes/parte-2-criptografia-aplicada/060-ataques-criptograficos-padding-oracle-y-timing/README.md).
+
+### Blind spot
+
+Comportamiento sin visibilidad suficiente.
+
+**Aparece en 1 clase(s):** [Clase 198 — Casos de estudio de detección](../classes/parte-8-blue-team-deteccion-y-soc/198-casos-de-estudio-de-deteccion/README.md).
 
 ### Blocklist
 
@@ -1597,15 +2059,11 @@ Secuencia de instrucciones sin saltos
 
 ### Bloqueo de cuenta
 
-Defensa que congela la cuenta tras N fallos
-
-**Aparece en 1 clase(s):** [Clase 81 — Ataques a credenciales: fuerza bruta y password spraying](../classes/parte-3-hacking-etico-y-pentesting-metodologia/081-ataques-a-credenciales-fuerza-bruta-y-password-spraying/README.md).
-
-### Bloqueo de cuentas
-
 Efecto colateral de la fuerza bruta contra un directorio
 
-**Aparece en 1 clase(s):** [Clase 33 — Enumeración de servicios de red](../classes/parte-1-redes-y-seguridad-de-redes/033-enumeracion-de-servicios-de-red/README.md).
+**Claves de búsqueda normalizadas:** `bloqueo de cuentas`.
+
+**Aparece en 2 clase(s):** [Clase 33 — Enumeración de servicios de red](../classes/parte-1-redes-y-seguridad-de-redes/033-enumeracion-de-servicios-de-red/README.md), [Clase 81 — Ataques a credenciales: fuerza bruta y password spraying](../classes/parte-3-hacking-etico-y-pentesting-metodologia/081-ataques-a-credenciales-fuerza-bruta-y-password-spraying/README.md).
 
 ### Blueprint
 
@@ -1654,6 +2112,12 @@ Lista de componentes esperados de un ejemplar de origen conocido; sirve para det
 Deducir datos por la diferencia entre condición verdadera y falsa
 
 **Aparece en 1 clase(s):** [Clase 92 — Inyección SQL avanzada y ciega (blind)](../classes/parte-4-seguridad-de-aplicaciones-web/092-inyeccion-sql-avanzada-y-ciega-blind/README.md).
+
+### Boot ID
+
+Identificador de arranque para contextualizar eventos.
+
+**Aparece en 1 clase(s):** [Clase 206 — Análisis de artefactos de Linux](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/206-analisis-de-artefactos-de-linux/README.md).
 
 ### Bootkit
 
@@ -1709,6 +2173,12 @@ Berkeley Packet Filter: lenguaje de filtrado en captura
 
 **Aparece en 3 clase(s):** [Clase 17 — Python para seguridad: manipulación de paquetes con Scapy](../classes/parte-0-fundamentos-y-prerrequisitos/017-python-para-seguridad-manipulacion-de-paquetes-con-scapy/README.md), [Clase 26 — Wireshark: captura y análisis de paquetes](../classes/parte-1-redes-y-seguridad-de-redes/026-wireshark-captura-y-analisis-de-paquetes/README.md), [Clase 28 — tcpdump y captura de tráfico en línea de comandos](../classes/parte-1-redes-y-seguridad-de-redes/028-tcpdump-y-captura-de-trafico-en-linea-de-comandos/README.md).
 
+### Branch
+
+Camino que diverge o confluye en el grafo
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
 ### BRE
 
 Basic Regular Expressions (modo por defecto de grep)
@@ -1745,11 +2215,23 @@ Modo de red: la VM es un equipo más de la LAN
 
 **Aparece en 1 clase(s):** [Clase 14 — Direccionamiento IP y subnetting](../classes/parte-0-fundamentos-y-prerrequisitos/014-direccionamiento-ip-y-subnetting/README.md).
 
+### Broker
+
+Cola duradera que desacopla etapas.
+
+**Aparece en 1 clase(s):** [Clase 183 — SIEM: arquitectura y componentes](../classes/parte-8-blue-team-deteccion-y-soc/183-siem-arquitectura-y-componentes/README.md).
+
 ### Broker de herramientas
 
 Capa que valida y media cada ejecución.
 
 **Aparece en 1 clase(s):** [Clase 333 — kali-mcp: orquestar herramientas de Kali desde un agente de IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/333-kali-mcp-orquestar-herramientas-de-kali-desde-un-agente-de-ia/README.md).
+
+### Browser profile
+
+Conjunto de datos de un usuario/navegador.
+
+**Aparece en 1 clase(s):** [Clase 210 — Forense de navegadores y correo](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/210-forense-de-navegadores-y-correo/README.md).
 
 ### BSS
 
@@ -1762,6 +2244,12 @@ Segmento de globales sin inicializar
 Dirección MAC del punto de acceso
 
 **Aparece en 1 clase(s):** [Clase 38 — Seguridad WiFi: WPA2, WPA3 y superficie de ataque](../classes/parte-1-redes-y-seguridad-de-redes/038-seguridad-wifi-wpa2-wpa3-y-superficie-de-ataque/README.md).
+
+### Bucle de mejora
+
+Retorno de lo aprendido hacia datos, reglas, controles y formación.
+
+**Aparece en 1 clase(s):** [Clase 181 — El SOC moderno: roles, niveles y procesos](../classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md).
 
 ### Buffer
 
@@ -1843,9 +2331,11 @@ Combinar leak + ROP + ataque a GOT/heap
 
 ### Byte
 
-Grupo de 8 bits
+Secuencia de octetos crudos (datos binarios).
 
-**Aparece en 1 clase(s):** [Clase 20 — Sistemas de numeración y encoding: binario, hex, base64 y URL](../classes/parte-0-fundamentos-y-prerrequisitos/020-sistemas-de-numeracion-y-encoding-binario-hex-base64-y-url/README.md).
+**Claves de búsqueda normalizadas:** `bytes`.
+
+**Aparece en 2 clase(s):** [Clase 15 — Python para seguridad: fundamentos del lenguaje](../classes/parte-0-fundamentos-y-prerrequisitos/015-python-para-seguridad-fundamentos-del-lenguaje/README.md), [Clase 20 — Sistemas de numeración y encoding: binario, hex, base64 y URL](../classes/parte-0-fundamentos-y-prerrequisitos/020-sistemas-de-numeracion-y-encoding-binario-hex-base64-y-url/README.md).
 
 ### Byte nulo
 
@@ -1865,12 +2355,6 @@ Código compilado que corre en ART/Dalvik
 
 **Aparece en 1 clase(s):** [Clase 155 — Malware en Android](../classes/parte-6-analisis-de-malware/155-malware-en-android/README.md).
 
-### bytes
-
-Secuencia de octetos crudos (datos binarios).
-
-**Aparece en 1 clase(s):** [Clase 15 — Python para seguridad: fundamentos del lenguaje](../classes/parte-0-fundamentos-y-prerrequisitos/015-python-para-seguridad-fundamentos-del-lenguaje/README.md).
-
 ### Bytes prohibidos (badchars)
 
 Bytes que rompen el payload (p. ej. el nulo en strcpy)
@@ -1878,6 +2362,12 @@ Bytes que rompen el payload (p. ej. el nulo en strcpy)
 **Aparece en 1 clase(s):** [Clase 119 — Buffer overflow en stack: teoría](../classes/parte-5-explotacion-de-sistemas-y-binarios/119-buffer-overflow-en-stack-teoria/README.md).
 
 ## C
+
+### C2
+
+Canal para controlar un implante.
+
+**Aparece en 1 clase(s):** [Clase 193 — Detección de C2 y beaconing](../classes/parte-8-blue-team-deteccion-y-soc/193-deteccion-de-c2-y-beaconing/README.md).
 
 ### C2 / C&C
 
@@ -1963,6 +2453,12 @@ Metadato de la petición; también es entrada del usuario
 
 **Aparece en 1 clase(s):** [Clase 86 — Arquitectura web moderna y superficie de ataque](../classes/parte-4-seguridad-de-aplicaciones-web/086-arquitectura-web-moderna-y-superficie-de-ataque/README.md).
 
+### Cache
+
+Copia local de recursos recuperados.
+
+**Aparece en 1 clase(s):** [Clase 210 — Forense de navegadores y correo](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/210-forense-de-navegadores-y-correo/README.md).
+
 ### Caché ARP
 
 Tabla local de correspondencias IP-MAC aprendidas.
@@ -2015,7 +2511,13 @@ Recorrido de firmas desde el certificado hasta una raíz
 
 Registro continuo de quién tuvo el objeto y en qué estado.
 
-**Aparece en 2 clase(s):** [Clase 267 — Hacking de firmware](../classes/parte-13-seguridad-movil-iot-e-inalambrica/267-hacking-de-firmware/README.md), [Clase 268 — Análisis de hardware: UART, JTAG/SWD y SPI](../classes/parte-13-seguridad-movil-iot-e-inalambrica/268-analisis-de-hardware-uart-jtag-y-spi/README.md).
+**Aparece en 3 clase(s):** [Clase 201 — Fundamentos de DFIR y cadena de custodia](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/201-fundamentos-de-dfir-y-cadena-de-custodia/README.md), [Clase 267 — Hacking de firmware](../classes/parte-13-seguridad-movil-iot-e-inalambrica/267-hacking-de-firmware/README.md), [Clase 268 — Análisis de hardware: UART, JTAG/SWD y SPI](../classes/parte-13-seguridad-movil-iot-e-inalambrica/268-analisis-de-hardware-uart-jtag-y-spi/README.md).
+
+### Cadena de custodia (chain of custody)
+
+Registro continuo de quién obtuvo y tuvo cada evidencia, cuándo y en qué estado; permite sostener su integridad.
+
+**Aparece en 1 clase(s):** [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
 
 ### Cadena de entrega
 
@@ -2071,6 +2573,18 @@ Enviar tráfico legítimo creciente para construir reputación de envío
 
 **Aparece en 1 clase(s):** [Clase 166 — Phishing y entrega de payloads](../classes/parte-7-red-team-y-operaciones-ofensivas/166-phishing-y-entrega-de-payloads/README.md).
 
+### Calidad de datos
+
+Completitud, exactitud, puntualidad y consistencia útiles para un caso.
+
+**Aparece en 1 clase(s):** [Clase 182 — Logging y fuentes de telemetría](../classes/parte-8-blue-team-deteccion-y-soc/182-logging-y-fuentes-de-telemetria/README.md).
+
+### Call chain
+
+Secuencia de herramientas que une una entrada con un efecto
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
 ### Call graph
 
 Grafo de qué función llama a qué
@@ -2085,11 +2599,11 @@ Llamar (apila retorno) / volver (desapila a RIP)
 
 ### Callback
 
-Devolución por un número obtenido de una fuente confiable.
+Mecanismo por el que un componente recibe notificación de determinados eventos.
 
-**Aparece en 3 clase(s):** [Clase 149 — Comunicaciones de comando y control (C2) del malware](../classes/parte-6-analisis-de-malware/149-comunicaciones-de-comando-y-control-c2-del-malware/README.md), [Clase 257 — Pretexting y vishing](../classes/parte-12-osint-e-ingenieria-social/257-pretexting-y-vishing/README.md), [Clase 259 — Defensa contra la ingeniería social](../classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md).
+**Aparece en 4 clase(s):** [Clase 149 — Comunicaciones de comando y control (C2) del malware](../classes/parte-6-analisis-de-malware/149-comunicaciones-de-comando-y-control-c2-del-malware/README.md), [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md), [Clase 257 — Pretexting y vishing](../classes/parte-12-osint-e-ingenieria-social/257-pretexting-y-vishing/README.md), [Clase 259 — Defensa contra la ingeniería social](../classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md).
 
-### Cámara,
+### Cámara
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -2167,6 +2681,12 @@ Centinela que detecta overflow de pila
 
 **Aparece en 1 clase(s):** [Clase 24 — Arquitectura de computadores: CPU, registros y memoria](../classes/parte-0-fundamentos-y-prerrequisitos/024-arquitectura-de-computadores-cpu-registros-y-memoria/README.md).
 
+### Canary
+
+Recurso que alerta ante acceso inesperado.
+
+**Aparece en 1 clase(s):** [Clase 194 — Deception: honeypots y honeytokens](../classes/parte-8-blue-team-deteccion-y-soc/194-deception-honeypots-y-honeytokens/README.md).
+
 ### Canonicalización
 
 Reducir las distintas formas de un nombre o ruta a una única representación antes de decidir sobre ella.
@@ -2203,6 +2723,12 @@ Cambio inmutable acumulado en una imagen, legible aunque se «borre» después
 
 **Aparece en 1 clase(s):** [Clase 366 — Familias CWE (4): configuración, dependencias, contenedores, APIs, nube y sistemas operativos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md).
 
+### Capa de imagen (layer)
+
+Conjunto de cambios de filesystem que compone una imagen; lo escrito en una capa sigue recuperable aunque otra posterior lo borre.
+
+**Aparece en 1 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
+
 ### Capa (layer)
 
 Unidad incremental de una imagen, cacheable
@@ -2220,6 +2746,12 @@ Operación concreta que un componente ofrece bajo permisos.
 Conjunto adaptable de capacidades, no lista de aprobación.
 
 **Aparece en 1 clase(s):** [Clase 266 — Seguridad de IoT: panorama y superficie de ataque](../classes/parte-13-seguridad-movil-iot-e-inalambrica/266-seguridad-de-iot-panorama-y-superficie-de-ataque/README.md).
+
+### Capability de Linux
+
+Porción de los privilegios de root que el kernel concede por separado; retirar las innecesarias limita lo que puede hacer un proceso comprometido.
+
+**Aparece en 1 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
 
 ### Capacidad
 
@@ -2274,6 +2806,36 @@ Primera etapa que descarga o despliega la carga real
 Programa que ejecuta el shellcode para validarlo
 
 **Aparece en 1 clase(s):** [Clase 121 — Escritura de shellcode](../classes/parte-5-explotacion-de-sistemas-y-binarios/121-escritura-de-shellcode/README.md).
+
+### Carving
+
+Recuperación basada en contenido.
+
+**Aparece en 1 clase(s):** [Clase 214 — Recuperación de datos y file carving](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/214-recuperacion-de-datos-y-file-carving/README.md).
+
+### Case log
+
+Registro cronológico de acciones y decisiones.
+
+**Aparece en 1 clase(s):** [Clase 220 — Caso completo de respuesta a incidentes end-to-end](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/220-caso-completo-de-respuesta-a-incidentes-end-to-end/README.md).
+
+### Case study
+
+Incidente, ejercicio o investigación descrito paso a paso
+
+**Aparece en 2 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md), [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
+### Case study / caso de estudio
+
+Incidente, ejercicio o investigación descrito paso a paso
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+
+### Caso
+
+Contenedor de evidencias y decisiones; no equivale automáticamente a incidente.
+
+**Aparece en 1 clase(s):** [Clase 181 — El SOC moderno: roles, niveles y procesos](../classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md).
 
 ### Catálogo de detección
 
@@ -2331,9 +2893,15 @@ Crear una identidad falsa para engañar emocionalmente.
 
 ### Causa raíz
 
-Debilidad que, de corregirse, impediría la vulnerabilidad
+Condición subyacente cuya corrección evita o reduce recurrencia.
 
-**Aparece en 2 clase(s):** [Clase 362 — Del síntoma a la causa raíz: relaciones, cadenas y mapeo CWE](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/362-del-sintoma-a-la-causa-raiz-mapeo-cwe/README.md), [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
+**Aparece en 4 clase(s):** [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md), [Clase 217 — Análisis de causa raíz](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/217-analisis-de-causa-raiz/README.md), [Clase 362 — Del síntoma a la causa raíz: relaciones, cadenas y mapeo CWE](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/362-del-sintoma-a-la-causa-raiz-mapeo-cwe/README.md), [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
+
+### Causal graph
+
+Relaciones entre condiciones y resultado.
+
+**Aparece en 1 clase(s):** [Clase 217 — Análisis de causa raíz](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/217-analisis-de-causa-raiz/README.md).
 
 ### CBC
 
@@ -2365,7 +2933,7 @@ Red de distribución que cachea contenido cerca del usuario
 
 **Aparece en 1 clase(s):** [Clase 86 — Arquitectura web moderna y superficie de ataque](../classes/parte-4-seguridad-de-aplicaciones-web/086-arquitectura-web-moderna-y-superficie-de-ataque/README.md).
 
-### Centro,
+### Centro
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -2413,6 +2981,12 @@ Registros públicos auditables de certificados emitidos.
 
 **Aparece en 3 clase(s):** [Clase 55 — PKI, certificados X.509 y autoridades de certificación](../classes/parte-2-criptografia-aplicada/055-pki-certificados-x-509-y-autoridades-de-certificacion/README.md), [Clase 68 — Reconocimiento pasivo e inteligencia de fuentes abiertas](../classes/parte-3-hacking-etico-y-pentesting-metodologia/068-reconocimiento-pasivo-e-inteligencia-de-fuentes-abiertas/README.md), [Clase 251 — OSINT de empresas y dominios](../classes/parte-12-osint-e-ingenieria-social/251-osint-de-empresas-y-dominios/README.md).
 
+### Certified robustness / robustez certificada
+
+Garantía demostrada dentro de un radio
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
 ### certutil / mshta / regsvr32
 
 LOLBins comunes
@@ -2433,9 +3007,9 @@ Grafo de flujo de control de una función
 
 ### cgroup
 
-Límite de recursos del kernel por contenedor
+Mecanismo del kernel que limita y contabiliza CPU, memoria o número de procesos; reduce el abuso de recursos.
 
-**Aparece en 1 clase(s):** [Clase 22 — Docker y contenedores para laboratorios de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/022-docker-y-contenedores-para-laboratorios-de-seguridad/README.md).
+**Aparece en 2 clase(s):** [Clase 22 — Docker y contenedores para laboratorios de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/022-docker-y-contenedores-para-laboratorios-de-seguridad/README.md), [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
 
 ### ChaCha20
 
@@ -2453,7 +3027,13 @@ AEAD para software y móviles sin aceleración AES
 
 Registro de quién manejó la evidencia y cuándo.
 
-**Aparece en 1 clase(s):** [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md).
+**Aparece en 2 clase(s):** [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
+### Channel
+
+Flujo lógico que guarda eventos.
+
+**Aparece en 1 clase(s):** [Clase 190 — Análisis de logs de Windows: Event Logs y Sysmon](../classes/parte-8-blue-team-deteccion-y-soc/190-analisis-de-logs-de-windows-event-logs-y-sysmon/README.md).
 
 ### check
 
@@ -2515,6 +3095,12 @@ Fragmentar el dato en trozos pequeños
 
 **Aparece en 1 clase(s):** [Clase 83 — Exfiltración de datos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/083-exfiltracion-de-datos/README.md).
 
+### CI
+
+Validaciones automáticas previas a integrar.
+
+**Aparece en 1 clase(s):** [Clase 199 — Ingeniería de detección como disciplina](../classes/parte-8-blue-team-deteccion-y-soc/199-ingenieria-de-deteccion-como-disciplina/README.md).
+
 ### CI/CD
 
 Integración continua donde encaja el escaneo automatizado
@@ -2559,9 +3145,9 @@ Fin formal: informe entregado y correcciones verificadas
 
 ### Cifrado
 
-Transformación reversible con clave
+Transformación criptográfica destinada a proteger información mediante una clave.
 
-**Aparece en 1 clase(s):** [Clase 20 — Sistemas de numeración y encoding: binario, hex, base64 y URL](../classes/parte-0-fundamentos-y-prerrequisitos/020-sistemas-de-numeracion-y-encoding-binario-hex-base64-y-url/README.md).
+**Aparece en 2 clase(s):** [Clase 20 — Sistemas de numeración y encoding: binario, hex, base64 y URL](../classes/parte-0-fundamentos-y-prerrequisitos/020-sistemas-de-numeracion-y-encoding-binario-hex-base64-y-url/README.md), [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md).
 
 ### Cifrado de César
 
@@ -2574,6 +3160,12 @@ Sustitución por desplazamiento fijo del alfabeto
 Genera keystream y lo combina con XOR con el mensaje
 
 **Aparece en 1 clase(s):** [Clase 48 — Cifrado de flujo: ChaCha20 y por qué evitar RC4](../classes/parte-2-criptografia-aplicada/048-cifrado-de-flujo-chacha20-y-por-que-evitar-rc4/README.md).
+
+### Cifrado en reposo (encryption at rest)
+
+Cifrado de los datos almacenados; no detiene a un principal que tenga permiso sobre el dato y sobre la clave.
+
+**Aparece en 1 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md).
 
 ### Cifrado extremo a extremo
 
@@ -2599,11 +3191,23 @@ Deja el mensaje maleable; usar AEAD
 
 **Aparece en 1 clase(s):** [Clase 65 — Implementaciones seguras y errores criptográficos comunes](../classes/parte-2-criptografia-aplicada/065-implementaciones-seguras-y-errores-criptograficos-comunes/README.md).
 
+### CIM
+
+Modelo común de campos y datasets de Splunk.
+
+**Aparece en 1 clase(s):** [Clase 184 — Splunk para detección](../classes/parte-8-blue-team-deteccion-y-soc/184-splunk-para-deteccion/README.md).
+
 ### Cipher suite
 
 Conjunto de algoritmos negociados; en TLS 1.3 solo AEAD y hash
 
 **Aparece en 1 clase(s):** [Clase 56 — TLS/SSL en profundidad](../classes/parte-2-criptografia-aplicada/056-tls-ssl-en-profundidad/README.md).
+
+### CIS Benchmark
+
+Guía de configuración segura del Center for Internet Security, versionada por tecnología; sirve de línea base, no evalúa toda la arquitectura.
+
+**Aparece en 3 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md), [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md), [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
 
 ### CL.TE / TE.CL / TE.TE
 
@@ -2629,7 +3233,7 @@ Nivel muy abstracto, independiente de lenguaje o tecnología
 
 **Aparece en 1 clase(s):** [Clase 19 — Expresiones regulares para análisis de logs y datos](../classes/parte-0-fundamentos-y-prerrequisitos/019-expresiones-regulares-para-analisis-de-logs-y-datos/README.md).
 
-### Clasificación,
+### Clasificación
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -2677,11 +3281,29 @@ La misma clave genera y verifica el MAC
 
 **Aparece en 1 clase(s):** [Clase 52 — HMAC y autenticación de mensajes](../classes/parte-2-criptografia-aplicada/052-hmac-y-autenticacion-de-mensajes/README.md).
 
+### Clean accuracy / exactitud limpia
+
+Aciertos sin ataque
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
 ### Clean device
 
 Equipo sin datos innecesarios, usado en viajes de riesgo.
 
 **Aparece en 1 clase(s):** [Clase 379 — Protección de ejecutivos y personas con acceso estratégico](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/379-proteccion-de-ejecutivos-y-personas-con-acceso-estrategico/README.md).
+
+### Clean-label
+
+Envenenamiento sin etiquetas visiblemente incorrectas
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
+### Cleanup
+
+Comandos destinados a revertir artefactos conocidos; no sustituye un snapshot.
+
+**Aparece en 2 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md), [Clase 200 — Purple team desde el lado defensivo](../classes/parte-8-blue-team-deteccion-y-soc/200-purple-team-desde-el-lado-defensivo/README.md).
 
 ### Client
 
@@ -2695,7 +3317,7 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 **Aparece en 1 clase(s):** [Clase 351 — Multiplayer y autoridad: nunca confiar en el cliente](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/351-multiplayer-autoridad-nunca-confiar-cliente/README.md).
 
-### Cliente,
+### Cliente
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -2719,6 +3341,24 @@ Constrained Language Mode: limita APIs peligrosas
 
 **Aparece en 1 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md).
 
+### Cloud Audit Logs
+
+Registros de actividad administrativa y de acceso a datos de Google Cloud; cada categoría tiene su propia configuración.
+
+**Aparece en 2 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md), [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
+
+### CloudGoat
+
+Escenarios deliberadamente vulnerables de Rhino Security Labs que se despliegan en la cuenta propia para practicar; generan costo y hay que destruirlos.
+
+**Aparece en 1 clase(s):** [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md).
+
+### CloudTrail
+
+Servicio de AWS que registra la actividad de API que cubre; los eventos de gestión y de datos se configuran y cuestan por separado.
+
+**Aparece en 2 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md), [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
+
 ### Clúster Zeek
 
 Despliegue con workers, proxy y manager para gran escala
@@ -2730,6 +3370,12 @@ Despliegue con workers, proxy y manager para gran escala
 Comando `Verbo-Nombre` que devuelve objetos .NET
 
 **Aparece en 1 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md).
+
+### CMEK (Customer-Managed Encryption Keys)
+
+Claves de Cloud KMS que controla el cliente para cifrar datos de servicios compatibles; revocarlas puede dejar esos datos inaccesibles.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
 
 ### cmp / jmp
 
@@ -2755,6 +3401,12 @@ Alias que apunta un nombre a otro nombre canónico.
 
 **Aparece en 1 clase(s):** [Clase 12 — DNS, DHCP y ARP: funcionamiento y riesgos](../classes/parte-0-fundamentos-y-prerrequisitos/012-dns-dhcp-y-arp-funcionamiento-y-riesgos/README.md).
 
+### CNI (Container Network Interface)
+
+Interfaz y plugins que proporcionan la red de los Pods; del plugin elegido depende que las NetworkPolicy se apliquen.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
+
 ### COA
 
 El adversario solo ve texto cifrado
@@ -2769,15 +3421,27 @@ C2 comercial de referencia; Beacon y Malleable
 
 ### Cobertura
 
-Alcance demostrado frente a comportamientos y fuentes definidos.
+Capacidad demostrada para un procedimiento y contexto, no solo un color en una matriz.
 
-**Aparece en 4 clase(s):** [Clase 43 — Network Security Monitoring (NSM): fundamentos](../classes/parte-1-redes-y-seguridad-de-redes/043-network-security-monitoring-nsm-fundamentos/README.md), [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md), [Clase 280 — Controles CIS](../classes/parte-14-grc-riesgo-y-cumplimiento/280-controles-cis/README.md), [Clase 306 — Capstone: detección Blue Team end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/306-capstone-deteccion-blue-team-end-to-end/README.md).
+**Aparece en 5 clase(s):** [Clase 43 — Network Security Monitoring (NSM): fundamentos](../classes/parte-1-redes-y-seguridad-de-redes/043-network-security-monitoring-nsm-fundamentos/README.md), [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md), [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md), [Clase 280 — Controles CIS](../classes/parte-14-grc-riesgo-y-cumplimiento/280-controles-cis/README.md), [Clase 306 — Capstone: detección Blue Team end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/306-capstone-deteccion-blue-team-end-to-end/README.md).
+
+### Cobertura de auditoría (coverage)
+
+Cuentas, regiones, servicios y comprobaciones realmente evaluados; lo que no se pudo consultar queda como desconocido, nunca como aprobado.
+
+**Aparece en 1 clase(s):** [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
 
 ### Cobertura de detección
 
 Porcentaje de técnicas ejecutadas que generaron alerta
 
 **Aparece en 1 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md).
+
+### Cobertura validada
+
+Comportamiento probado con resultado y contexto documentados.
+
+**Aparece en 2 clase(s):** [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md), [Clase 187 — Detección basada en MITRE ATT&CK](../classes/parte-8-blue-team-deteccion-y-soc/187-deteccion-basada-en-mitre-att-ck/README.md).
 
 ### CodeQL
 
@@ -2793,9 +3457,9 @@ Casa lo máximo y retrocede
 
 ### Codificación
 
-Transformación reversible sin secreto
+Cambio reversible de representación; no garantiza confidencialidad.
 
-**Aparece en 1 clase(s):** [Clase 20 — Sistemas de numeración y encoding: binario, hex, base64 y URL](../classes/parte-0-fundamentos-y-prerrequisitos/020-sistemas-de-numeracion-y-encoding-binario-hex-base64-y-url/README.md).
+**Aparece en 2 clase(s):** [Clase 20 — Sistemas de numeración y encoding: binario, hex, base64 y URL](../classes/parte-0-fundamentos-y-prerrequisitos/020-sistemas-de-numeracion-y-encoding-binario-hex-base64-y-url/README.md), [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md).
 
 ### Codificación de payload
 
@@ -2827,11 +3491,17 @@ Forzar una conducta mediante amenaza o presión.
 
 **Aparece en 1 clase(s):** [Clase 375 — Trampas románticas, honey trap, kompromat y estafas de romance](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/375-trampas-romanticas-honey-trap-kompromat-y-estafas-de-romance/README.md).
 
+### Cold start (arranque en frío)
+
+Preparación de un entorno de ejecución nuevo antes de atender una invocación; añade latencia que hay que prever en los tiempos límite.
+
+**Aparece en 1 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
+
 ### Colector
 
 Servidor que recibe, almacena e indexa los flujos
 
-**Aparece en 1 clase(s):** [Clase 45 — NetFlow y análisis de metadatos de tráfico](../classes/parte-1-redes-y-seguridad-de-redes/045-netflow-y-analisis-de-metadatos-de-trafico/README.md).
+**Aparece en 2 clase(s):** [Clase 45 — NetFlow y análisis de metadatos de tráfico](../classes/parte-1-redes-y-seguridad-de-redes/045-netflow-y-analisis-de-metadatos-de-trafico/README.md), [Clase 182 — Logging y fuentes de telemetría](../classes/parte-8-blue-team-deteccion-y-soc/182-logging-y-fuentes-de-telemetria/README.md).
 
 ### Colisión
 
@@ -2965,6 +3635,12 @@ La emulación escala, no reemplaza el manual
 
 **Aparece en 1 clase(s):** [Clase 158 — Emulación y unpacking automatizado](../classes/parte-6-analisis-de-malware/158-emulacion-y-unpacking-automatizado/README.md).
 
+### Componente de datos
+
+Actividad concreta observable.
+
+**Aparece en 1 clase(s):** [Clase 187 — Detección basada en MITRE ATT&CK](../classes/parte-8-blue-team-deteccion-y-soc/187-deteccion-basada-en-mitre-att-ck/README.md).
+
 ### Componente exportado
 
 Punto de entrada accesible desde otras aplicaciones según manifiesto y permisos.
@@ -2976,6 +3652,12 @@ Punto de entrada accesible desde otras aplicaciones según manifiesto y permisos
 A06; heredar CVE de las dependencias
 
 **Aparece en 1 clase(s):** [Clase 115 — Secure coding y defensa de aplicaciones web](../classes/parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md).
+
+### Comportamiento adversario
+
+Acción del atacante catalogada en ATLAS o ATT&CK.
+
+**Aparece en 1 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
 
 ### Compose
 
@@ -2995,6 +3677,12 @@ Su acceso o su voluntad es controlado por un tercero.
 
 **Aparece en 1 clase(s):** [Clase 377 — Amenazas internas: indicadores, programas y límites](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/377-amenazas-internas-indicadores-programas-y-limites/README.md).
 
+### Compromiso de confianza
+
+Incidente que afecta la base criptográfica o administrativa del dominio.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
+
 ### Compuesto
 
 Conjunto de debilidades que deben coincidir para que exista riesgo
@@ -3013,23 +3701,41 @@ Dependencia común capaz de afectar múltiples servicios.
 
 **Aparece en 1 clase(s):** [Clase 284 — Gestión de riesgo de terceros y proveedores](../classes/parte-14-grc-riesgo-y-cumplimiento/284-gestion-de-riesgo-de-terceros-y-proveedores/README.md).
 
+### Concept drift
+
+Cambio del comportamiento normal que degrada un modelo.
+
+**Aparece en 1 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
+
 ### Condición de carrera
 
 Resultado que depende del orden de operaciones concurrentes
 
 **Aparece en 1 clase(s):** [Clase 365 — Familias CWE (3): memoria, enteros, concurrencia y recursos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/365-familias-cwe-memoria-enteros-concurrencia-recursos/README.md).
 
+### Condición de parada
+
+Evento previamente acordado que obliga a suspender una prueba.
+
+**Aparece en 2 clase(s):** [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md), [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md).
+
 ### condition
 
-Expresión booleana que dispara la regla
+Expresión booleana que combina selecciones.
 
-**Aparece en 1 clase(s):** [Clase 156 — Reglas YARA para detección](../classes/parte-6-analisis-de-malware/156-reglas-yara-para-deteccion/README.md).
+**Aparece en 2 clase(s):** [Clase 156 — Reglas YARA para detección](../classes/parte-6-analisis-de-malware/156-reglas-yara-para-deteccion/README.md), [Clase 186 — Escritura de reglas de detección con Sigma](../classes/parte-8-blue-team-deteccion-y-soc/186-escritura-de-reglas-de-deteccion-con-sigma/README.md).
 
 ### Conducta objetivo
 
 Acción observable que reduce un escenario de riesgo.
 
 **Aparece en 1 clase(s):** [Clase 286 — Concienciación y cultura de seguridad](../classes/parte-14-grc-riesgo-y-cumplimiento/286-concienciacion-y-cultura-de-seguridad/README.md).
+
+### Confianza
+
+Relación que permite reconocer autenticación entre dominios o bosques bajo reglas definidas.
+
+**Aparece en 1 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
 
 ### Confianza analítica
 
@@ -3039,9 +3745,15 @@ Juicio explicado sobre la solidez de una conclusión.
 
 ### Confidence level
 
-Grado declarado de certeza de un juicio analítico.
+Fuerza del juicio analítico, declarada por el analista
 
-**Aparece en 1 clase(s):** [Clase 381 — Caso NVIDIA y análisis comparado (capstone)](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/381-caso-nvidia-y-analisis-comparado-capstone/README.md).
+**Aparece en 2 clase(s):** [Clase 381 — Caso NVIDIA y análisis comparado (capstone)](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/381-caso-nvidia-y-analisis-comparado-capstone/README.md), [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
+### Configuración insegura (misconfiguration)
+
+Estado efectivo de un recurso que lo expone o debilita respecto de lo requerido, venga de un valor por defecto, un cambio manual, IaC, herencia o una excepción.
+
+**Aparece en 1 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md).
 
 ### Confirmación externa
 
@@ -3066,6 +3778,12 @@ Interés personal que puede interferir con el deber hacia la organización.
 Choque de ediciones en la misma línea
 
 **Aparece en 1 clase(s):** [Clase 18 — Git y control de versiones para profesionales de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/018-git-y-control-de-versiones-para-profesionales-de-seguridad/README.md).
+
+### Confused deputy
+
+Intermediario privilegiado inducido a usar su poder para otro
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
 
 ### Confusión de algoritmos
 
@@ -3133,11 +3851,23 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 **Aparece en 1 clase(s):** [Clase 347 — Rendering, visibilidad, occlusion y wallhack](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/347-rendering-visibilidad-occlusion-wallhack/README.md).
 
+### Consentimiento de aplicación (consent)
+
+Autorización con la que un inquilino concede permisos a una aplicación; dura hasta que se revoca, así que define lo que puede hacer quien comprometa a ese proveedor.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
 ### Consulta parametrizada
 
 Marcadores + datos aparte; la BD no interpreta el dato
 
 **Aparece en 1 clase(s):** [Clase 91 — Inyección SQL: fundamentos](../classes/parte-4-seguridad-de-aplicaciones-web/091-inyeccion-sql-fundamentos/README.md).
+
+### Consumo de costes
+
+Técnica de ATLAS en la que el adversario fuerza gasto en el servicio de la víctima.
+
+**Aparece en 1 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
 
 ### Contacto de emergencia
 
@@ -3145,23 +3875,41 @@ Persona a la que escalar un incidente durante el test
 
 **Aparece en 1 clase(s):** [Clase 67 — Reglas de engagement, alcance y contratos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/067-reglas-de-engagement-alcance-y-contratos/README.md).
 
+### Containment
+
+impedir que el daño se extienda
+
+**Aparece en 1 clase(s):** [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
 ### contains / matches
 
 Operadores de subcadena y de expresión regular
 
 **Aparece en 1 clase(s):** [Clase 27 — Análisis de tráfico: filtros, seguimiento de flujos y estadísticas](../classes/parte-1-redes-y-seguridad-de-redes/027-analisis-de-trafico-filtros-seguimiento-de-flujos-y-estadisticas/README.md).
 
+### Contaminación
+
+Marca de que el contexto incluye contenido no confiable.
+
+**Aparece en 1 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
+
 ### Contención
 
-Limitar el alcance de una brecha a una zona
+Acciones para limitar el alcance y detener el daño de un incidente sin destruir la evidencia necesaria.
 
-**Aparece en 1 clase(s):** [Clase 42 — Segmentación de red y arquitectura Zero Trust](../classes/parte-1-redes-y-seguridad-de-redes/042-segmentacion-de-red-y-arquitectura-zero-trust/README.md).
+**Aparece en 4 clase(s):** [Clase 42 — Segmentación de red y arquitectura Zero Trust](../classes/parte-1-redes-y-seguridad-de-redes/042-segmentacion-de-red-y-arquitectura-zero-trust/README.md), [Clase 194 — Deception: honeypots y honeytokens](../classes/parte-8-blue-team-deteccion-y-soc/194-deception-honeypots-y-honeytokens/README.md), [Clase 202 — El ciclo de respuesta a incidentes (NIST y SANS)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/202-el-ciclo-de-respuesta-a-incidentes-nist-y-sans/README.md), [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
+
+### Contención corta/larga
+
+Medidas inmediatas y sostenibles.
+
+**Aparece en 1 clase(s):** [Clase 216 — Contención, erradicación y recuperación](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md).
 
 ### Contenedor
 
-Instancia en ejecución de una imagen
+Conjunto de procesos aislados por mecanismos del kernel y empaquetados con su filesystem; comparte el kernel del host, por lo que no aísla como una máquina virtual.
 
-**Aparece en 1 clase(s):** [Clase 22 — Docker y contenedores para laboratorios de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/022-docker-y-contenedores-para-laboratorios-de-seguridad/README.md).
+**Aparece en 2 clase(s):** [Clase 22 — Docker y contenedores para laboratorios de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/022-docker-y-contenedores-para-laboratorios-de-seguridad/README.md), [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
 
 ### Contenedor (ISO/VHD)
 
@@ -3169,11 +3917,29 @@ Formato de disco cuyo contenido interno puede no heredar el MOTW
 
 **Aparece en 1 clase(s):** [Clase 166 — Phishing y entrega de payloads](../classes/parte-7-red-team-y-operaciones-ofensivas/166-phishing-y-entrega-de-payloads/README.md).
 
+### Contenedor privilegiado (privileged)
+
+Contenedor al que se amplían dispositivos y capabilities y se relajan controles; facilita llegar al host y exige una justificación excepcional.
+
+**Aparece en 2 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md), [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
 ### Contenido completo
 
 Captura íntegra de paquetes; máxima fidelidad, alto coste
 
 **Aparece en 1 clase(s):** [Clase 43 — Network Security Monitoring (NSM): fundamentos](../classes/parte-1-redes-y-seguridad-de-redes/043-network-security-monitoring-nsm-fundamentos/README.md).
+
+### Contenido no confiable
+
+Cualquier contenido que alguien fuera de tu control ha podido escribir.
+
+**Aparece en 1 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
+
+### Contenido preconstruido
+
+Detecciones mantenidas por un proveedor que requieren validación local.
+
+**Aparece en 1 clase(s):** [Clase 185 — Elastic Stack y Wazuh](../classes/parte-8-blue-team-deteccion-y-soc/185-elastic-stack-y-wazuh/README.md).
 
 ### content
 
@@ -3198,6 +3964,12 @@ Forzar descarga en lugar de interpretación
 Cabecera que indica la longitud del cuerpo en bytes
 
 **Aparece en 1 clase(s):** [Clase 112 — Web cache poisoning y HTTP request smuggling](../classes/parte-4-seguridad-de-aplicaciones-web/112-web-cache-poisoning-y-http-request-smuggling/README.md).
+
+### Content provenance
+
+Información verificable sobre el origen y las transformaciones de un activo.
+
+**Aparece en 1 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
 
 ### Content-Type
 
@@ -3259,6 +4031,12 @@ Descripción interoperable de operaciones y mensajes; no prueba autorización.
 
 **Aparece en 1 clase(s):** [Clase 247 — Seguridad de APIs en el ciclo de desarrollo](../classes/parte-11-devsecops-y-seguridad-del-sdlc/247-seguridad-de-apis-en-el-ciclo-de-desarrollo/README.md).
 
+### Contrato de datos
+
+Requisitos verificables de telemetría.
+
+**Aparece en 1 clase(s):** [Clase 199 — Ingeniería de detección como disciplina](../classes/parte-8-blue-team-deteccion-y-soc/199-ingenieria-de-deteccion-como-disciplina/README.md).
+
 ### Contrato/programa
 
 Código ejecutado por una red; su modelo de estado y autorización depende de la plataforma
@@ -3267,9 +4045,9 @@ Código ejecutado por una red; su modelo de estado y autorización depende de la
 
 ### Control compensatorio
 
-Medida alternativa que reduce un riesgo cuando el control ideal no es viable.
+Medida alternativa que reduce un riesgo cuando el control exigido no puede aplicarse; debe documentarse y revisarse.
 
-**Aparece en 4 clase(s):** [Clase 245 — Gestión de vulnerabilidades a escala](../classes/parte-11-devsecops-y-seguridad-del-sdlc/245-gestion-de-vulnerabilidades-a-escala/README.md), [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md), [Clase 369 — EPSS, CISA KEV y priorización por riesgo: qué arreglar primero](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md), [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
+**Aparece en 6 clase(s):** [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md), [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md), [Clase 245 — Gestión de vulnerabilidades a escala](../classes/parte-11-devsecops-y-seguridad-del-sdlc/245-gestion-de-vulnerabilidades-a-escala/README.md), [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md), [Clase 369 — EPSS, CISA KEV y priorización por riesgo: qué arreglar primero](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md), [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
 
 ### Control de acceso
 
@@ -3301,11 +4079,35 @@ La autorización no se delega al cliente
 
 **Aparece en 1 clase(s):** [Clase 105 — Control de acceso roto: IDOR y path traversal](../classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md).
 
+### Control fallido
+
+Barrera inexistente, ineficaz o eludida.
+
+**Aparece en 1 clase(s):** [Clase 217 — Análisis de causa raíz](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/217-analisis-de-causa-raiz/README.md).
+
 ### Control-flow flattening
 
 Aplana la lógica en una máquina de estados
 
 **Aparece en 1 clase(s):** [Clase 135 — Ofuscación y técnicas anti-reversing](../classes/parte-5-explotacion-de-sistemas-y-binarios/135-ofuscacion-y-tecnicas-anti-reversing/README.md).
+
+### Control objective
+
+Resultado defensivo verificable.
+
+**Aparece en 1 clase(s):** [Clase 200 — Purple team desde el lado defensivo](../classes/parte-8-blue-team-deteccion-y-soc/200-purple-team-desde-el-lado-defensivo/README.md).
+
+### Control plane
+
+API que administra recursos.
+
+**Aparece en 1 clase(s):** [Clase 212 — Forense en la nube](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/212-forense-en-la-nube/README.md).
+
+### Controller
+
+Administra ritmo y reglas del ejercicio.
+
+**Aparece en 1 clase(s):** [Clase 219 — Ejercicios de mesa (tabletop)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/219-ejercicios-de-mesa-tabletop/README.md).
 
 ### Convención de llamada
 
@@ -3329,7 +4131,7 @@ Estadística por pares de interlocutores (bytes, paquetes, duración)
 
 Dato guardado por el navegador y reenviado al servidor.
 
-**Aparece en 2 clase(s):** [Clase 13 — HTTP, HTTPS y la arquitectura de la web moderna](../classes/parte-0-fundamentos-y-prerrequisitos/013-http-https-y-la-arquitectura-de-la-web-moderna/README.md), [Clase 102 — Gestión de sesiones y ataques asociados](../classes/parte-4-seguridad-de-aplicaciones-web/102-gestion-de-sesiones-y-ataques-asociados/README.md).
+**Aparece en 3 clase(s):** [Clase 13 — HTTP, HTTPS y la arquitectura de la web moderna](../classes/parte-0-fundamentos-y-prerrequisitos/013-http-https-y-la-arquitectura-de-la-web-moderna/README.md), [Clase 102 — Gestión de sesiones y ataques asociados](../classes/parte-4-seguridad-de-aplicaciones-web/102-gestion-de-sesiones-y-ataques-asociados/README.md), [Clase 210 — Forense de navegadores y correo](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/210-forense-de-navegadores-y-correo/README.md).
 
 ### Cookie HttpOnly
 
@@ -3393,9 +4195,27 @@ Cambio demostrado por una prueba que falla antes y pasa después
 
 ### Correlación
 
-Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
+Unión de varias señales y contexto para elevar o reducir la confianza de una detección.
 
-**Aparece en 2 clase(s):** [Clase 70 — Enumeración: SMB, SNMP, SMTP y LDAP](../classes/parte-3-hacking-etico-y-pentesting-metodologia/070-enumeracion-smb-snmp-smtp-y-ldap/README.md), [Clase 355 — Telemetría para Game Security](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/355-telemetria-game-security/README.md).
+**Aparece en 3 clase(s):** [Clase 70 — Enumeración: SMB, SNMP, SMTP y LDAP](../classes/parte-3-hacking-etico-y-pentesting-metodologia/070-enumeracion-smb-snmp-smtp-y-ldap/README.md), [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md), [Clase 355 — Telemetría para Game Security](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/355-telemetria-game-security/README.md).
+
+### Correlación temporal
+
+Unión por entidad y ventana de tiempo.
+
+**Aparece en 1 clase(s):** [Clase 190 — Análisis de logs de Windows: Event Logs y Sysmon](../classes/parte-8-blue-team-deteccion-y-soc/190-analisis-de-logs-de-windows-event-logs-y-sysmon/README.md).
+
+### Correlation
+
+Agrupación de señales relacionadas por una clave y una ventana.
+
+**Aparece en 2 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
+### Correspondencia
+
+Relación declarada entre marcos, con confianza y justificación; casi nunca es uno a uno.
+
+**Aparece en 1 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
 
 ### Correspondencia inferida
 
@@ -3413,7 +4233,13 @@ La ficha CWE describe literalmente el defecto
 
 Apoyo mediante evidencia con origen suficientemente independiente.
 
-**Aparece en 1 clase(s):** [Clase 249 — Fundamentos de OSINT](../classes/parte-12-osint-e-ingenieria-social/249-fundamentos-de-osint/README.md).
+**Aparece en 2 clase(s):** [Clase 205 — Análisis de artefactos de Windows](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/205-analisis-de-artefactos-de-windows/README.md), [Clase 249 — Fundamentos de OSINT](../classes/parte-12-osint-e-ingenieria-social/249-fundamentos-de-osint/README.md).
+
+### Corroboration
+
+Confirmación por una vía independiente
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
 
 ### CORS
 
@@ -3426,6 +4252,12 @@ Mecanismo que decide qué orígenes web pueden leer respuestas de otro origen
 Actividades para identificar y neutralizar la inteligencia de un adversario.
 
 **Aparece en 1 clase(s):** [Clase 371 — Mapa de disciplinas: espionaje, inteligencia y contrainteligencia](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/371-mapa-de-disciplinas-espionaje-inteligencia-y-contrainteligencia/README.md).
+
+### Coverage
+
+Proporción de un conjunto declarado que cumple una condición
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
 
 ### CPA
 
@@ -3531,6 +4363,12 @@ Vector de infección de IoT
 
 **Aparece en 1 clase(s):** [Clase 154 — Malware en Linux](../classes/parte-6-analisis-de-malware/154-malware-en-linux/README.md).
 
+### Credential Guard
+
+Aislamiento basado en virtualización para proteger secretos seleccionados.
+
+**Aparece en 1 clase(s):** [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md).
+
 ### Credential stuffing
 
 Reutilizar credenciales filtradas de otras brechas
@@ -3591,6 +4429,18 @@ Requisito contra el que se compara evidencia.
 
 **Aparece en 1 clase(s):** [Clase 285 — Auditoría de seguridad](../classes/parte-14-grc-riesgo-y-cumplimiento/285-auditoria-de-seguridad/README.md).
 
+### Criterio de cierre
+
+Condiciones verificables para terminar un caso.
+
+**Aparece en 2 clase(s):** [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md), [Clase 181 — El SOC moderno: roles, niveles y procesos](../classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md).
+
+### Criterio de salida
+
+Evidencia requerida para avanzar de fase.
+
+**Aparece en 1 clase(s):** [Clase 202 — El ciclo de respuesta a incidentes (NIST y SANS)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/202-el-ciclo-de-respuesta-a-incidentes-nist-y-sans/README.md).
+
 ### Critical path
 
 Secuencia de factores que precede a un incidente interno.
@@ -3602,6 +4452,12 @@ Secuencia de factores que precede a un incidente interno.
 Lista de certificados revocados
 
 **Aparece en 1 clase(s):** [Clase 55 — PKI, certificados X.509 y autoridades de certificación](../classes/parte-2-criptografia-aplicada/055-pki-certificados-x-509-y-autoridades-de-certificacion/README.md).
+
+### Cron
+
+Programación tradicional de tareas.
+
+**Aparece en 1 clase(s):** [Clase 206 — Análisis de artefactos de Linux](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/206-analisis-de-artefactos-de-linux/README.md).
 
 ### Cron job
 
@@ -3620,6 +4476,12 @@ Reejecución programada en Linux
 Inferencia de fecha o periodo de captura.
 
 **Aparece en 1 clase(s):** [Clase 253 — Geolocalización y análisis de imágenes](../classes/parte-12-osint-e-ingenieria-social/253-geolocalizacion-y-analisis-de-imagenes/README.md).
+
+### Cross-account logging
+
+Envío a una cuenta separada.
+
+**Aparece en 1 clase(s):** [Clase 212 — Forense en la nube](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/212-forense-en-la-nube/README.md).
 
 ### Crown jewels
 
@@ -3656,6 +4518,12 @@ Cabecera que restringe qué scripts puede ejecutar el navegador
 Cabeceras que restringen scripts y fuerzan HTTPS
 
 **Aparece en 1 clase(s):** [Clase 115 — Secure coding y defensa de aplicaciones web](../classes/parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md).
+
+### CSPM (Cloud Security Posture Management)
+
+Evaluación continua de la configuración desplegada contra reglas de seguridad y cumplimiento; produce hallazgos que aún necesitan contexto.
+
+**Aparece en 1 clase(s):** [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
 
 ### CSPRNG
 
@@ -3723,6 +4591,12 @@ Nº de repeticiones (`*`, `+`, `?`, `{n,m}`)
 
 **Aparece en 1 clase(s):** [Clase 19 — Expresiones regulares para análisis de logs y datos](../classes/parte-0-fundamentos-y-prerrequisitos/019-expresiones-regulares-para-analisis-de-logs-y-datos/README.md).
 
+### Cuarentena (quarantine)
+
+Aislamiento de un recurso sin destruirlo, por ejemplo restringiendo su red; hay que comprobar qué rutas y llamadas a APIs siguen abiertas.
+
+**Aparece en 1 clase(s):** [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
+
 ### Cuarta parte
 
 Proveedor utilizado por el tercero.
@@ -3741,11 +4615,29 @@ Sandboxes de análisis de malware
 
 **Aparece en 1 clase(s):** [Clase 144 — Análisis dinámico básico y sandboxing](../classes/parte-6-analisis-de-malware/144-analisis-dinamico-basico-y-sandboxing/README.md).
 
+### Cuenta de equipo
+
+Principal de seguridad que representa un sistema unido al dominio.
+
+**Aparece en 1 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md).
+
 ### Cuenta imitadora
 
 Perfil distinto que copia señales visuales o un identificador parecido.
 
 **Aparece en 1 clase(s):** [Clase 252 — OSINT en redes sociales](../classes/parte-12-osint-e-ingenieria-social/252-osint-en-redes-sociales/README.md).
+
+### Cuenta privilegiada
+
+Identidad con autoridad elevada.
+
+**Aparece en 1 clase(s):** [Clase 192 — Detección de movimiento lateral](../classes/parte-8-blue-team-deteccion-y-soc/192-deteccion-de-movimiento-lateral/README.md).
+
+### Cuenta válida
+
+Identidad legítima empleada fuera del uso previsto o sin los controles esperados.
+
+**Aparece en 1 clase(s):** [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md).
 
 ### Cuerpo técnico
 
@@ -3867,6 +4759,12 @@ Plataforma educativa gratuita de Carnegie Mellon que continúa el ecosistema de 
 
 **Entrada transversal:** sin glosario local todavía; consulta el recurso oficial enlazado.
 
+### Cypher
+
+Lenguaje de consulta de grafos.
+
+**Aparece en 1 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
+
 ## D
 
 ### d (exponente privado)
@@ -3911,17 +4809,41 @@ Seguir de dónde viene y a dónde va un valor
 
 **Aparece en 1 clase(s):** [Clase 133 — Análisis estático de binarios](../classes/parte-5-explotacion-de-sistemas-y-binarios/133-analisis-estatico-de-binarios/README.md).
 
-### Data lineage
+### Data hiding
 
-Procedencia y transformaciones de datos.
+Ocultación en ubicaciones no evidentes.
 
-**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+**Aparece en 1 clase(s):** [Clase 213 — Anti-forense y sus contramedidas](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/213-anti-forense-y-sus-contramedidas/README.md).
+
+### Data lake
+
+Repositorio de datos a gran escala, usualmente con varios esquemas.
+
+**Aparece en 1 clase(s):** [Clase 183 — SIEM: arquitectura y componentes](../classes/parte-8-blue-team-deteccion-y-soc/183-siem-arquitectura-y-componentes/README.md).
 
 ### Data minimisation
 
-Tratar solo los datos necesarios.
+recoger solo lo necesario para el propósito
 
-**Aparece en 1 clase(s):** [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md).
+**Aparece en 2 clase(s):** [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
+### Data model acceleration
+
+Materialización que permite consultas `tstats` más rápidas.
+
+**Aparece en 1 clase(s):** [Clase 184 — Splunk para detección](../classes/parte-8-blue-team-deteccion-y-soc/184-splunk-para-deteccion/README.md).
+
+### Data plane
+
+Operaciones sobre el servicio o sus datos.
+
+**Aparece en 1 clase(s):** [Clase 212 — Forense en la nube](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/212-forense-en-la-nube/README.md).
+
+### Data poisoning / envenenamiento de datos
+
+Alterar datos de entrenamiento o retroalimentación para influir en el modelo
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
 
 ### Data Protection class
 
@@ -3935,17 +4857,13 @@ Telemetría que permite observar una técnica
 
 **Aparece en 1 clase(s):** [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md).
 
-### Dataset,
+### Dataset
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
-**Aparece en 1 clase(s):** [Clase 360 — Capstone: incidente completo de Game Security](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/360-capstone-incidente-completo-game-security/README.md).
+**Claves de búsqueda normalizadas:** `conjunto de datos`, `datasets`.
 
-### Datasets
-
-Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
-
-**Aparece en 1 clase(s):** [Clase 356 — Detección de aimbot y automatización por comportamiento](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/356-deteccion-aimbot-automatizacion-comportamiento/README.md).
+**Aparece en 2 clase(s):** [Clase 356 — Detección de aimbot y automatización por comportamiento](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/356-deteccion-aimbot-automatizacion-comportamiento/README.md), [Clase 360 — Capstone: incidente completo de Game Security](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/360-capstone-incidente-completo-game-security/README.md).
 
 ### Datastore
 
@@ -3958,6 +4876,12 @@ Almacén de parámetros del módulo
 Fecha en que CISA incorporó un CVE al catálogo de vulnerabilidades explotadas; no es la fecha de publicación ni la de la primera explotación
 
 **Aparece en 1 clase(s):** [Clase 367 — CVE: identificar vulnerabilidades concretas](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md).
+
+### Dato caliente
+
+Telemetría optimizada para consulta inmediata.
+
+**Aparece en 1 clase(s):** [Clase 182 — Logging y fuentes de telemetría](../classes/parte-8-blue-team-deteccion-y-soc/182-logging-y-fuentes-de-telemetria/README.md).
 
 ### Dato contaminado (tainted)
 
@@ -4013,6 +4937,18 @@ Integran el reconocimiento con la base de datos
 
 **Aparece en 1 clase(s):** [Clase 72 — Metasploit Framework: arquitectura y uso](../classes/parte-3-hacking-etico-y-pentesting-metodologia/072-metasploit-framework-arquitectura-y-uso/README.md).
 
+### DCShadow
+
+Abuso del flujo de replicación para introducir cambios desde un controlador no autorizado.
+
+**Aparece en 1 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md).
+
+### DCSync
+
+Solicitud de datos de replicación abusando de derechos equivalentes a los necesarios para replicar.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
+
 ### DDoS-for-hire
 
 Capacidad de denegación ofrecida a clientes; no prueba quién la contrató
@@ -4039,9 +4975,9 @@ Fallo que redujo el espacio de claves a 32 768
 
 ### Debilidad
 
-Tipo de error que podría contribuir a introducir vulnerabilidades
+Tipo de error de diseño o implementación, sin referencia a un producto.
 
-**Aparece en 1 clase(s):** [Clase 361 — CWE: qué es, quién lo mantiene y cómo está construido](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md).
+**Aparece en 2 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md), [Clase 361 — CWE: qué es, quién lo mantiene y cómo está construido](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md).
 
 ### Debrief
 
@@ -4055,17 +4991,29 @@ Recogida de contactos y situaciones tras un viaje o evento.
 
 **Aparece en 1 clase(s):** [Clase 378 — Contrainteligencia empresarial y seguridad del personal](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/378-contrainteligencia-empresarial-y-seguridad-del-personal/README.md).
 
+### Deception
+
+Diseño deliberado de señuelos observables.
+
+**Aparece en 1 clase(s):** [Clase 194 — Deception: honeypots y honeytokens](../classes/parte-8-blue-team-deteccion-y-soc/194-deception-honeypots-y-honeytokens/README.md).
+
 ### Decisión
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 350 — Triggerbot, macros, input automation y bots](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/350-triggerbot-macros-input-automation-bots/README.md).
 
+### Decision gate
+
+Punto que exige criterio o aprobación.
+
+**Aparece en 1 clase(s):** [Clase 215 — Playbooks de respuesta a incidentes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/215-playbooks-de-respuesta-a-incidentes/README.md).
+
 ### Decision log
 
 Registro cronológico de opciones, responsables y fundamentos.
 
-**Aparece en 1 clase(s):** [Clase 307 — Capstone: respuesta a incidentes DFIR end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/307-capstone-respuesta-a-incidentes-dfir-end-to-end/README.md).
+**Aparece en 2 clase(s):** [Clase 220 — Caso completo de respuesta a incidentes end-to-end](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/220-caso-completo-de-respuesta-a-incidentes-end-to-end/README.md), [Clase 307 — Capstone: respuesta a incidentes DFIR end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/307-capstone-respuesta-a-incidentes-dfir-end-to-end/README.md).
 
 ### Decode As
 
@@ -4077,7 +5025,7 @@ Forzar un disector concreto cuando el puerto no es el estándar
 
 Codifica y descodifica (URL, Base64, hex, HTML)
 
-**Aparece en 1 clase(s):** [Clase 88 — Burp Suite: configuración y flujo de trabajo](../classes/parte-4-seguridad-de-aplicaciones-web/088-burp-suite-configuracion-y-flujo-de-trabajo/README.md).
+**Aparece en 2 clase(s):** [Clase 88 — Burp Suite: configuración y flujo de trabajo](../classes/parte-4-seguridad-de-aplicaciones-web/088-burp-suite-configuracion-y-flujo-de-trabajo/README.md), [Clase 185 — Elastic Stack y Wazuh](../classes/parte-8-blue-team-deteccion-y-soc/185-elastic-stack-y-wazuh/README.md).
 
 ### Decompilar
 
@@ -4095,7 +5043,13 @@ Vista de pseudo-C legible
 
 Proceso para distinguir una alerta del ejercicio de un incidente real
 
-**Aparece en 3 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md), [Clase 163 — Emulación de adversarios](../classes/parte-7-red-team-y-operaciones-ofensivas/163-emulacion-de-adversarios/README.md), [Clase 305 — Capstone: operación Red Team end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/305-capstone-operacion-red-team-end-to-end/README.md).
+**Aparece en 4 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md), [Clase 163 — Emulación de adversarios](../classes/parte-7-red-team-y-operaciones-ofensivas/163-emulacion-de-adversarios/README.md), [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md), [Clase 305 — Capstone: operación Red Team end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/305-capstone-operacion-red-team-end-to-end/README.md).
+
+### Deduplicación
+
+Reducción de repeticiones equivalentes sin perder trazabilidad.
+
+**Aparece en 2 clase(s):** [Clase 183 — SIEM: arquitectura y componentes](../classes/parte-8-blue-team-deteccion-y-soc/183-siem-arquitectura-y-componentes/README.md), [Clase 214 — Recuperación de datos y file carving](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/214-recuperacion-de-datos-y-file-carving/README.md).
 
 ### Deep link
 
@@ -4105,9 +5059,15 @@ URI que puede activar una ruta o componente de la aplicación.
 
 ### Deepfake
 
-Medio sintético o manipulado que imita atributos humanos.
+Medio generado o manipulado con IA que imita a personas, lugares o hechos y puede parecer auténtico.
 
 **Aparece en 2 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md), [Clase 379 — Protección de ejecutivos y personas con acceso estratégico](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/379-proteccion-de-ejecutivos-y-personas-con-acceso-estrategico/README.md).
+
+### Defender for Cloud
+
+Servicio de Microsoft que da recomendaciones de postura y, según los planes habilitados, protección de cargas.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
 
 ### Defensa
 
@@ -4163,11 +5123,23 @@ Clave de datos que cifra el contenido; se guarda cifrada
 
 **Aparece en 1 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md).
 
+### Delegado confundido
+
+Componente con autoridad que la usa para cumplir la intención de otro.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+
 ### Demostración
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 347 — Rendering, visibilidad, occlusion y wallhack](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/347-rendering-visibilidad-occlusion-wallhack/README.md).
+
+### Denegación implícita y explícita
+
+En AWS toda solicitud parte denegada: hace falta un `Allow` aplicable, y un `Deny` explícito aplicable prevalece sobre él.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
 
 ### Denegación por defecto
 
@@ -4181,11 +5153,11 @@ El acceso se concede explícitamente, nunca se asume
 
 **Aparece en 1 clase(s):** [Clase 105 — Control de acceso roto: IDOR y path traversal](../classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md).
 
-### Denial of Wallet
+### Denial-of-wallet
 
-Consumo masivo de un servicio de pago por uso para volver insostenible su coste.
+Abuso o error que multiplica el consumo facturable para disparar el costo; puede provocar además limitación (throttling) o caída.
 
-**Aparece en 1 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
+**Aparece en 2 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md), [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
 
 ### DEP / NX
 
@@ -4211,11 +5183,29 @@ Componente incorporado por otra dependencia, no declarado directamente.
 
 **Aparece en 1 clase(s):** [Clase 240 — SCA: dependencias y riesgo de terceros](../classes/parte-11-devsecops-y-seguridad-del-sdlc/240-sca-dependencias-y-riesgo-de-terceros/README.md).
 
+### Deployer
+
+Quien usa un sistema de IA bajo su propia autoridad.
+
+**Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+
+### Deprecated identifier
+
+ID que dejó de existir en una versión posterior
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
 ### Depurar cadenas ROP
 
 Avanzar con stepi viendo cada salto y registro
 
 **Aparece en 1 clase(s):** [Clase 124 — Return-Oriented Programming (ROP)](../classes/parte-5-explotacion-de-sistemas-y-binarios/124-return-oriented-programming-rop/README.md).
+
+### Derecho extendido
+
+Permiso específico que autoriza operaciones más allá de lectura o escritura genérica.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
 
 ### Derrota a NX
 
@@ -4319,6 +5309,12 @@ Reconstruir datos del usuario que ejecutan código
 
 **Aparece en 1 clase(s):** [Clase 106 — Deserialización insegura](../classes/parte-4-seguridad-de-aplicaciones-web/106-deserializacion-insegura/README.md).
 
+### Deserialization / deserialización
+
+Reconstruir objetos desde un archivo; puede ejecutar código
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
 ### Desescarche (defrost)
 
 Ciclo que calienta el evaporador para retirar hielo; forzado de forma continua, eleva la temperatura de la cámara.
@@ -4343,6 +5339,12 @@ La defensa: apagar entidades externas y DOCTYPE
 
 **Aparece en 1 clase(s):** [Clase 100 — XML External Entities (XXE)](../classes/parte-4-seguridad-de-aplicaciones-web/100-xml-external-entities-xxe/README.md).
 
+### Desofuscación
+
+Reconstrucción del contenido o lógica original antes o durante la ejecución.
+
+**Aparece en 1 clase(s):** [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md).
+
 ### Desofuscación en lote
 
 Aplicar la rutina de descifrado a muchas cadenas
@@ -4354,6 +5356,12 @@ Aplicar la rutina de descifrado a muchas cadenas
 Imprimir en vez de ejecutar cada capa
 
 **Aparece en 1 clase(s):** [Clase 153 — Análisis de malware en scripts: PowerShell y JavaScript](../classes/parte-6-analisis-de-malware/153-analisis-de-malware-en-scripts-powershell-y-javascript/README.md).
+
+### Destino novedoso
+
+Contraparte sin historia suficiente.
+
+**Aparece en 1 clase(s):** [Clase 193 — Detección de C2 y beaconing](../classes/parte-8-blue-team-deteccion-y-soc/193-deteccion-de-c2-y-beaconing/README.md).
 
 ### Detección de funciones
 
@@ -4403,6 +5411,24 @@ Cazar la intrusión antes del cifrado
 
 **Aparece en 1 clase(s):** [Clase 150 — Ransomware: anatomía y análisis](../classes/parte-6-analisis-de-malware/150-ransomware-anatomia-y-analisis/README.md).
 
+### Detection-as-code
+
+Contenido versionado y probado.
+
+**Aparece en 1 clase(s):** [Clase 199 — Ingeniería de detección como disciplina](../classes/parte-8-blue-team-deteccion-y-soc/199-ingenieria-de-deteccion-como-disciplina/README.md).
+
+### Detection coverage
+
+Técnicas para las que hay evidencia de detección, con su nivel declarado.
+
+**Aparece en 1 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
+
+### Detection rule
+
+lógica comprobable sobre datos definidos
+
+**Aparece en 1 clase(s):** [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
 ### Detonar
 
 Ejecutar la muestra para observar su comportamiento
@@ -4429,19 +5455,19 @@ Representación de entidades, procesos, almacenes y flujos de datos.
 
 ### DFIR — Digital Forensics and Incident Response
 
-Disciplina que combina preservación y análisis forense con contención, erradicación, recuperación y aprendizaje de incidentes.
+Forense digital y respuesta a incidentes.
 
 **Claves de búsqueda normalizadas:** `dfir`.
 
 **Relacionados:** Triage, IOC — Indicador de compromiso, RCA — Análisis de causa raíz.
 
-**Entrada transversal:** sin glosario local todavía; consulta el recurso oficial enlazado.
+**Aparece en 1 clase(s):** [Clase 201 — Fundamentos de DFIR y cadena de custodia](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/201-fundamentos-de-dfir-y-cadena-de-custodia/README.md).
 
 ### DGA
 
 Algoritmo que genera miles de dominios por día
 
-**Aparece en 1 clase(s):** [Clase 149 — Comunicaciones de comando y control (C2) del malware](../classes/parte-6-analisis-de-malware/149-comunicaciones-de-comando-y-control-c2-del-malware/README.md).
+**Aparece en 2 clase(s):** [Clase 149 — Comunicaciones de comando y control (C2) del malware](../classes/parte-6-analisis-de-malware/149-comunicaciones-de-comando-y-control-c2-del-malware/README.md), [Clase 193 — Detección de C2 y beaconing](../classes/parte-8-blue-team-deteccion-y-soc/193-deteccion-de-c2-y-beaconing/README.md).
 
 ### DH estático
 
@@ -4497,6 +5523,12 @@ Comandos y sintaxis distintos según el SO
 
 **Aparece en 1 clase(s):** [Clase 95 — Inyección de comandos del sistema operativo](../classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md).
 
+### Differential privacy / privacidad diferencial
+
+Cota formal a la influencia de un registro
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
 ### Diffie-Hellman
 
 Acuerdo de clave secreta mediante mensajes públicos
@@ -4505,9 +5537,15 @@ Acuerdo de clave secreta mediante mensajes públicos
 
 ### Digest
 
-Identificador criptográfico del contenido exacto de una imagen.
+Identificador criptográfico del contenido exacto de una imagen; fijarlo asegura que se despliegan esos mismos bytes, no que sean seguros.
 
-**Aparece en 2 clase(s):** [Clase 51 — Funciones hash: SHA-2, SHA-3 y sus propiedades](../classes/parte-2-criptografia-aplicada/051-funciones-hash-sha-2-sha-3-y-sus-propiedades/README.md), [Clase 243 — Imágenes y contenedores seguros en el pipeline](../classes/parte-11-devsecops-y-seguridad-del-sdlc/243-imagenes-y-contenedores-seguros-en-el-pipeline/README.md).
+**Aparece en 3 clase(s):** [Clase 51 — Funciones hash: SHA-2, SHA-3 y sus propiedades](../classes/parte-2-criptografia-aplicada/051-funciones-hash-sha-2-sha-3-y-sus-propiedades/README.md), [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md), [Clase 243 — Imágenes y contenedores seguros en el pipeline](../classes/parte-11-devsecops-y-seguridad-del-sdlc/243-imagenes-y-contenedores-seguros-en-el-pipeline/README.md).
+
+### Digest / huella
+
+Hash criptográfico de un contenido
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
 
 ### DigiNotar
 
@@ -4587,6 +5625,24 @@ Etiqueta de un registro cuya asignación o contenido se cuestionan
 
 **Aparece en 1 clase(s):** [Clase 367 — CVE: identificar vulnerabilidades concretas](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md).
 
+### Distillation
+
+Entrenar un modelo con las salidas de otro
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
+### Distillation / destilación
+
+Entrenar un modelo con las salidas de otro
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
+### Distinguished name (DN)
+
+Nombre jerárquico único que ubica un objeto en el directorio.
+
+**Aparece en 1 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
+
 ### Distroless
 
 Imagen de runtime sin distribución de propósito general; no implica invulnerabilidad.
@@ -4603,7 +5659,7 @@ Reportar en privado y dar tiempo a corregir
 
 Firma criptográfica del correo que prueba que no se alteró en tránsito
 
-**Aparece en 1 clase(s):** [Clase 166 — Phishing y entrega de payloads](../classes/parte-7-red-team-y-operaciones-ofensivas/166-phishing-y-entrega-de-payloads/README.md).
+**Aparece en 2 clase(s):** [Clase 166 — Phishing y entrega de payloads](../classes/parte-7-red-team-y-operaciones-ofensivas/166-phishing-y-entrega-de-payloads/README.md), [Clase 210 — Forense de navegadores y correo](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/210-forense-de-navegadores-y-correo/README.md).
 
 ### DKOM
 
@@ -4617,17 +5673,19 @@ Cargar una DLL maliciosa desde una ubicación escribible
 
 **Aparece en 1 clase(s):** [Clase 77 — Escalada de privilegios en Windows](../classes/parte-3-hacking-etico-y-pentesting-metodologia/077-escalada-de-privilegios-en-windows/README.md).
 
-### DLP
-
-Inspección de contenido para detectar datos sensibles
-
-**Aparece en 1 clase(s):** [Clase 83 — Exfiltración de datos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/083-exfiltracion-de-datos/README.md).
-
 ### DLP (Data Loss Prevention)
 
 Controles que detectan o bloquean la salida indebida de datos.
 
-**Aparece en 1 clase(s):** [Clase 377 — Amenazas internas: indicadores, programas y límites](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/377-amenazas-internas-indicadores-programas-y-limites/README.md).
+**Claves de búsqueda normalizadas:** `dlp`.
+
+**Aparece en 2 clase(s):** [Clase 83 — Exfiltración de datos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/083-exfiltracion-de-datos/README.md), [Clase 377 — Amenazas internas: indicadores, programas y límites](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/377-amenazas-internas-indicadores-programas-y-limites/README.md).
+
+### DLQ (Dead-Letter Queue)
+
+Cola donde se apartan los mensajes que no se pudieron procesar, para investigarlos sin bloquear el flujo.
+
+**Aparece en 1 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
 
 ### DMARC
 
@@ -4827,11 +5885,11 @@ Generador determinista normalizado (NIST SP 800-90A)
 
 **Aparece en 1 clase(s):** [Clase 58 — Generación de aleatoriedad segura (CSPRNG)](../classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md).
 
-### Drift,
+### Drift
 
-Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
+Divergencia entre lo declarado o aprobado y lo que está desplegado; delata cambios hechos fuera del proceso, solo en aquello que se observa.
 
-**Aparece en 1 clase(s):** [Clase 358 — Machine Learning aplicado a Anti-Cheat](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/358-machine-learning-aplicado-anticheat/README.md).
+**Aparece en 4 clase(s):** [Clase 199 — Ingeniería de detección como disciplina](../classes/parte-8-blue-team-deteccion-y-soc/199-ingenieria-de-deteccion-como-disciplina/README.md), [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md), [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md), [Clase 358 — Machine Learning aplicado a Anti-Cheat](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/358-machine-learning-aplicado-anticheat/README.md).
 
 ### Driver
 
@@ -4845,11 +5903,29 @@ Descartar en silencio o responder con un error explícito
 
 **Aparece en 1 clase(s):** [Clase 34 — Firewalls: tipos, iptables y nftables](../classes/parte-1-redes-y-seguridad-de-redes/034-firewalls-tipos-iptables-y-nftables/README.md).
 
+### DRS
+
+Protocolos y operaciones empleados en la replicación de Active Directory.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
+
 ### DSE / HVCI
 
 Firma de drivers / integridad de código por hipervisor
 
 **Aparece en 1 clase(s):** [Clase 151 — Rootkits y bootkits](../classes/parte-6-analisis-de-malware/151-rootkits-y-bootkits/README.md).
+
+### DSRM
+
+Modo y cuenta de recuperación local para mantenimiento de un DC.
+
+**Aparece en 1 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md).
+
+### DST
+
+Cambio estacional de hora.
+
+**Aparece en 1 clase(s):** [Clase 209 — Análisis de línea de tiempo (timeline)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/209-analisis-de-linea-de-tiempo-timeline/README.md).
 
 ### DTD
 
@@ -4985,7 +6061,7 @@ Formas de presentar un adaptador Ethernet por USB en diferentes sistemas.
 
 **Aparece en 1 clase(s):** [Clase 177 — Red teaming físico](../classes/parte-7-red-team-y-operaciones-ofensivas/177-red-teaming-fisico/README.md).
 
-### Economía,
+### Economía
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -5001,7 +6077,7 @@ Sustracción de información para beneficiar a un gobierno o sus agentes en lo e
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
-**Aparece en 1 clase(s):** [Clase 342 — Arquitectura de videojuegos desde la perspectiva de seguridad](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/342-arquitectura-videojuegos-perspectiva-seguridad/README.md).
+**Aparece en 2 clase(s):** [Clase 185 — Elastic Stack y Wazuh](../classes/parte-8-blue-team-deteccion-y-soc/185-elastic-stack-y-wazuh/README.md), [Clase 342 — Arquitectura de videojuegos desde la perspectiva de seguridad](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/342-arquitectura-videojuegos-perspectiva-seguridad/README.md).
 
 ### ECU
 
@@ -5023,9 +6099,9 @@ Versión gratuita con Intruder limitado en velocidad
 
 ### EDR
 
-Endpoint Detection and Response: detección y respuesta en el host
+Plataforma que recoge y correlaciona telemetría de endpoints para detectar, investigar y responder.
 
-**Aparece en 3 clase(s):** [Clase 1 — Qué es la ciberseguridad: tríada CIA, AAA, superficie de ataque y defensa en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/001-que-es-la-ciberseguridad-triada-cia-aaa-superficie-de-ataque-y-defensa-en-profundidad/README.md), [Clase 23 — Sistemas operativos: procesos, memoria y syscalls](../classes/parte-0-fundamentos-y-prerrequisitos/023-sistemas-operativos-procesos-memoria-y-syscalls/README.md), [Clase 159 — Fileless malware y living-off-the-land](../classes/parte-6-analisis-de-malware/159-fileless-malware-y-living-off-the-land/README.md).
+**Aparece en 5 clase(s):** [Clase 1 — Qué es la ciberseguridad: tríada CIA, AAA, superficie de ataque y defensa en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/001-que-es-la-ciberseguridad-triada-cia-aaa-superficie-de-ataque-y-defensa-en-profundidad/README.md), [Clase 23 — Sistemas operativos: procesos, memoria y syscalls](../classes/parte-0-fundamentos-y-prerrequisitos/023-sistemas-operativos-procesos-memoria-y-syscalls/README.md), [Clase 159 — Fileless malware y living-off-the-land](../classes/parte-6-analisis-de-malware/159-fileless-malware-y-living-off-the-land/README.md), [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md), [Clase 189 — Análisis de endpoints con EDR](../classes/parte-8-blue-team-deteccion-y-soc/189-analisis-de-endpoints-con-edr/README.md).
 
 ### Efecto avalancha
 
@@ -5039,6 +6115,18 @@ Cambio sobre entorno o seguridad causado por el producto.
 
 **Aparece en 1 clase(s):** [Clase 266 — Seguridad de IoT: panorama y superficie de ataque](../classes/parte-13-seguridad-movil-iot-e-inalambrica/266-seguridad-de-iot-panorama-y-superficie-de-ataque/README.md).
 
+### Effective authority
+
+Lo que realmente se acepta tras intersecar identidad, delegación, alcance y contexto
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### Egress
+
+Tráfico que sale de una zona.
+
+**Aparece en 1 clase(s):** [Clase 191 — Análisis de logs de red y proxy](../classes/parte-8-blue-team-deteccion-y-soc/191-analisis-de-logs-de-red-y-proxy/README.md).
+
 ### Egress filtering
 
 Restringir el tráfico saliente; la defensa más eficaz
@@ -5047,9 +6135,9 @@ Restringir el tráfico saliente; la defensa más eficaz
 
 ### Ejecución en memoria
 
-No escribe en disco; reduce la huella forense
+Carga de código sin depender de un ejecutable convencional persistido; no equivale a ausencia de artefactos.
 
-**Aparece en 2 clase(s):** [Clase 74 — Meterpreter y post-explotación](../classes/parte-3-hacking-etico-y-pentesting-metodologia/074-meterpreter-y-post-explotacion/README.md), [Clase 159 — Fileless malware y living-off-the-land](../classes/parte-6-analisis-de-malware/159-fileless-malware-y-living-off-the-land/README.md).
+**Aparece en 3 clase(s):** [Clase 74 — Meterpreter y post-explotación](../classes/parte-3-hacking-etico-y-pentesting-metodologia/074-meterpreter-y-post-explotacion/README.md), [Clase 159 — Fileless malware y living-off-the-land](../classes/parte-6-analisis-de-malware/159-fileless-malware-y-living-off-the-land/README.md), [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md).
 
 ### Elegibilidad
 
@@ -5081,6 +6169,12 @@ Obtención de información mediante conversación aparentemente casual (clase 37
 
 **Aparece en 2 clase(s):** [Clase 372 — Psicología de la manipulación y resistencia a la presión](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/372-psicologia-de-la-manipulacion-y-resistencia-a-la-presion/README.md), [Clase 373 — Pretexting, impersonation y elicitation desde la defensa](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/373-pretexting-impersonation-y-elicitation-desde-la-defensa/README.md).
 
+### Embedding
+
+Vector numérico que representa un contenido y permite buscar por parecido.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+
 ### Emparejamiento exploit-vulnerabilidad
 
 El exploit debe coincidir con la versión y arquitectura exactas
@@ -5091,7 +6185,13 @@ El exploit debe coincidir con la versión y arquitectura exactas
 
 Ejecutar código en un CPU virtual, con control y sin riesgo
 
-**Aparece en 2 clase(s):** [Clase 134 — Análisis dinámico y debugging de binarios](../classes/parte-5-explotacion-de-sistemas-y-binarios/134-analisis-dinamico-y-debugging-de-binarios/README.md), [Clase 158 — Emulación y unpacking automatizado](../classes/parte-6-analisis-de-malware/158-emulacion-y-unpacking-automatizado/README.md).
+**Aparece en 3 clase(s):** [Clase 134 — Análisis dinámico y debugging de binarios](../classes/parte-5-explotacion-de-sistemas-y-binarios/134-analisis-dinamico-y-debugging-de-binarios/README.md), [Clase 158 — Emulación y unpacking automatizado](../classes/parte-6-analisis-de-malware/158-emulacion-y-unpacking-automatizado/README.md), [Clase 200 — Purple team desde el lado defensivo](../classes/parte-8-blue-team-deteccion-y-soc/200-purple-team-desde-el-lado-defensivo/README.md).
+
+### Emulación de adversario
+
+Representación controlada de comportamientos encadenados y orientados a objetivos.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
 
 ### Emulación incompleta
 
@@ -5211,7 +6311,7 @@ Máquina de rotores alemana; rota por fallos de operación
 
 Asociar CVSS, CWE, CPE y referencias etiquetadas a un registro
 
-**Aparece en 1 clase(s):** [Clase 367 — CVE: identificar vulnerabilidades concretas](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md).
+**Aparece en 2 clase(s):** [Clase 183 — SIEM: arquitectura y componentes](../classes/parte-8-blue-team-deteccion-y-soc/183-siem-arquitectura-y-componentes/README.md), [Clase 367 — CVE: identificar vulnerabilidades concretas](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md).
 
 ### Ensamblador
 
@@ -5243,6 +6343,12 @@ Capacidad firmada que autoriza acceso a determinados servicios.
 
 **Aparece en 1 clase(s):** [Clase 263 — Seguridad de iOS: arquitectura](../classes/parte-13-seguridad-movil-iot-e-inalambrica/263-seguridad-de-ios-arquitectura/README.md).
 
+### Entity
+
+Organización, equipo, agrupación o persona vinculada a casos
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
 ### Entity resolution
 
 Evaluación de si registros representan la misma entidad.
@@ -5265,13 +6371,9 @@ Dato que llega de fuera de la frontera de confianza del programa
 
 Producto de cada fase; el informe es el final
 
-**Aparece en 1 clase(s):** [Clase 66 — Metodología de pentesting: PTES y OSSTMM](../classes/parte-3-hacking-etico-y-pentesting-metodologia/066-metodologia-de-pentesting-ptes-y-osstmm/README.md).
+**Claves de búsqueda normalizadas:** `entregables`.
 
-### Entregables
-
-Formatos adaptados a cada destinatario
-
-**Aparece en 1 clase(s):** [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md).
+**Aparece en 2 clase(s):** [Clase 66 — Metodología de pentesting: PTES y OSSTMM](../classes/parte-3-hacking-etico-y-pentesting-metodologia/066-metodologia-de-pentesting-ptes-y-osstmm/README.md), [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md).
 
 ### Entropía
 
@@ -5347,6 +6449,12 @@ Descubrir qué cuentas existen por respuestas o tiempos
 
 **Aparece en 1 clase(s):** [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md).
 
+### Enumeración IAM
+
+Identificación de lo que una credencial puede hacer mediante políticas, simulación y llamadas autorizadas de bajo impacto.
+
+**Aparece en 1 clase(s):** [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md).
+
 ### Enumeración post-explotación
 
 Inspeccionar el sistema en busca de vectores
@@ -5359,11 +6467,35 @@ Cifrar datos con la DEK y la DEK con la KEK
 
 **Aparece en 1 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md).
 
+### Envelope encryption (cifrado de sobre)
+
+Los datos se cifran con una clave de datos y esa clave se cifra con otra administrada por KMS; separa el control de la clave maestra del contenido.
+
+**Aparece en 1 clase(s):** [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md).
+
+### Envenenamiento de RAG
+
+Colocar contenido manipulado en una fuente que se indexa.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+
 ### Envío automático de cookies
 
 El navegador adjunta la cookie sin importar el origen
 
 **Aparece en 1 clase(s):** [Clase 98 — Cross-Site Request Forgery (CSRF)](../classes/parte-4-seguridad-de-aplicaciones-web/098-cross-site-request-forgery-csrf/README.md).
+
+### EPP
+
+Prevención en endpoint.
+
+**Aparece en 1 clase(s):** [Clase 189 — Análisis de endpoints con EDR](../classes/parte-8-blue-team-deteccion-y-soc/189-analisis-de-endpoints-con-edr/README.md).
+
+### EPS
+
+Eventos procesados por segundo.
+
+**Aparece en 1 clase(s):** [Clase 183 — SIEM: arquitectura y componentes](../classes/parte-8-blue-team-deteccion-y-soc/183-siem-arquitectura-y-componentes/README.md).
 
 ### EPSS
 
@@ -5371,17 +6503,35 @@ Estimación de FIRST de la probabilidad de que un CVE se explote en los próximo
 
 **Aparece en 2 clase(s):** [Clase 240 — SCA: dependencias y riesgo de terceros](../classes/parte-11-devsecops-y-seguridad-del-sdlc/240-sca-dependencias-y-riesgo-de-terceros/README.md), [Clase 369 — EPSS, CISA KEV y priorización por riesgo: qué arreglar primero](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md).
 
+### EQL
+
+Lenguaje para secuencias y relaciones entre eventos.
+
+**Aparece en 1 clase(s):** [Clase 185 — Elastic Stack y Wazuh](../classes/parte-8-blue-team-deteccion-y-soc/185-elastic-stack-y-wazuh/README.md).
+
 ### Equivalencia de tamaños
 
 ECC 256 bits ≈ RSA 3072 bits
 
 **Aparece en 1 clase(s):** [Clase 50 — Criptografía de curva elíptica (ECC)](../classes/parte-2-criptografia-aplicada/050-criptografia-de-curva-eliptica-ecc/README.md).
 
+### Eradication
+
+eliminar causa y persistencia
+
+**Aparece en 1 clase(s):** [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
 ### ERE
 
 Extended Regular Expressions (activadas con `grep -E`)
 
 **Aparece en 1 clase(s):** [Clase 6 — Línea de comandos Linux avanzada: grep, sed, awk, pipes y procesos](../classes/parte-0-fundamentos-y-prerrequisitos/006-linea-de-comandos-linux-avanzada-grep-sed-awk-pipes-y-procesos/README.md).
+
+### Erradicación
+
+Eliminación de causa y persistencia.
+
+**Aparece en 4 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md), [Clase 202 — El ciclo de respuesta a incidentes (NIST y SANS)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/202-el-ciclo-de-respuesta-a-incidentes-nist-y-sans/README.md), [Clase 216 — Contención, erradicación y recuperación](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md), [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
 
 ### Error aritmético
 
@@ -5401,6 +6551,12 @@ Respuesta única ante fallo, para no dar información
 
 **Aparece en 2 clase(s):** [Clase 59 — Cifrado autenticado (AEAD)](../classes/parte-2-criptografia-aplicada/059-cifrado-autenticado-aead/README.md), [Clase 60 — Ataques criptográficos: padding oracle y timing](../classes/parte-2-criptografia-aplicada/060-ataques-criptograficos-padding-oracle-y-timing/README.md).
 
+### Escalada
+
+Transferencia documentada de responsabilidad o especialidad.
+
+**Aparece en 1 clase(s):** [Clase 181 — El SOC moderno: roles, niveles y procesos](../classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md).
+
 ### Escalada a RCE
 
 Navegar a objetos del lenguaje hasta ejecutar comandos
@@ -5415,6 +6571,12 @@ Pasar de un usuario limitado a root
 
 **Aparece en 1 clase(s):** [Clase 76 — Escalada de privilegios en Linux](../classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md).
 
+### Escalada de privilegios (privilege escalation)
+
+Cadena de acciones con la que un principal obtiene capacidades superiores a las previstas; para afirmarla hay que demostrar la ruta completa, no un permiso aislado.
+
+**Aparece en 2 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md), [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md).
+
 ### Escalada horizontal
 
 Acceder a datos de otro usuario del mismo nivel
@@ -5427,6 +6589,12 @@ Acceder a funciones de un nivel superior
 
 **Aparece en 1 clase(s):** [Clase 105 — Control de acceso roto: IDOR y path traversal](../classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md).
 
+### Escalation path
+
+Ruta formal hacia mayor autoridad.
+
+**Aparece en 1 clase(s):** [Clase 215 — Playbooks de respuesta a incidentes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/215-playbooks-de-respuesta-a-incidentes/README.md).
+
 ### Escaneo activo
 
 Pruebas que modifican deliberadamente entradas y pueden alterar el objetivo.
@@ -5438,6 +6606,12 @@ Pruebas que modifican deliberadamente entradas y pueden alterar el objetivo.
 Con credenciales; audita desde dentro, menos falsos positivos
 
 **Aparece en 1 clase(s):** [Clase 71 — Análisis de vulnerabilidades con Nessus y OpenVAS](../classes/parte-3-hacking-etico-y-pentesting-metodologia/071-analisis-de-vulnerabilidades-con-nessus-y-openvas/README.md).
+
+### Escaneo estático de IaC (IaC scanning)
+
+Análisis de la configuración sin desplegarla, con herramientas como Checkov o tfsec; no ve los valores que solo se conocen al aplicar.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
 
 ### Escaneo interno
 
@@ -5475,6 +6649,18 @@ Sistema que puede abrir enlaces y contaminar métricas.
 
 **Aparece en 1 clase(s):** [Clase 258 — Campañas de phishing con GoPhish](../classes/parte-12-osint-e-ingenieria-social/258-campanas-de-phishing-con-gophish/README.md).
 
+### Escáner de imágenes (image scanner)
+
+Herramienta que cruza los paquetes de una imagen con bases de vulnerabilidades; puede dar falsos positivos y no mide por sí sola la explotabilidad.
+
+**Aparece en 1 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
+
+### Escáner de secretos (secret scanner)
+
+Herramienta que busca secretos en código e historial mediante patrones y entropía; puede omitir formatos propios y dar falsos positivos.
+
+**Aparece en 1 clase(s):** [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md).
+
 ### Escáner de vulnerabilidades
 
 Herramienta que compara el objetivo con firmas conocidas
@@ -5492,6 +6678,12 @@ Codificación que se elige automáticamente según el contexto de inserción
 Ruptura del aislamiento del contenedor hacia el host
 
 **Aparece en 1 clase(s):** [Clase 22 — Docker y contenedores para laboratorios de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/022-docker-y-contenedores-para-laboratorios-de-seguridad/README.md).
+
+### Escape de contenedor (container escape)
+
+Obtención de acceso o capacidades en el nodo fuera del aislamiento previsto; lo facilitan configuraciones privilegiadas, montajes y vulnerabilidades.
+
+**Aparece en 1 clase(s):** [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
 
 ### Escape de contexto
 
@@ -5595,7 +6787,7 @@ Paquete perteneciente a una conexión ya aceptada
 
 **Aparece en 1 clase(s):** [Clase 34 — Firewalls: tipos, iptables y nftables](../classes/parte-1-redes-y-seguridad-de-redes/034-firewalls-tipos-iptables-y-nftables/README.md).
 
-### Estado,
+### Estado
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -5643,17 +6835,35 @@ Detección de contenido oculto
 
 **Aparece en 1 clase(s):** [Clase 64 — Esteganografía y ocultación de datos](../classes/parte-2-criptografia-aplicada/064-esteganografia-y-ocultacion-de-datos/README.md).
 
+### Estrategia de detección
+
+Enfoque para reconocer comportamiento.
+
+**Aparece en 1 clase(s):** [Clase 187 — Detección basada en MITRE ATT&CK](../classes/parte-8-blue-team-deteccion-y-soc/187-deteccion-basada-en-mitre-att-ck/README.md).
+
 ### ET Open
 
 Conjunto de reglas abierto de Emerging Threats
 
 **Aparece en 1 clase(s):** [Clase 35 — IDS/IPS con Snort y Suricata](../classes/parte-1-redes-y-seguridad-de-redes/035-ids-ips-con-snort-y-suricata/README.md).
 
+### etcd
+
+Almacén clave-valor consistente donde Kubernetes persiste el estado del clúster, Secrets incluidos; quien lo lee directamente elude los controles de la API.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
+
 ### ETW
 
-Event Tracing for Windows; telemetría profunda
+Infraestructura de trazado de Windows basada en proveedores y consumidores de eventos.
 
-**Aparece en 1 clase(s):** [Clase 159 — Fileless malware y living-off-the-land](../classes/parte-6-analisis-de-malware/159-fileless-malware-y-living-off-the-land/README.md).
+**Aparece en 2 clase(s):** [Clase 159 — Fileless malware y living-off-the-land](../classes/parte-6-analisis-de-malware/159-fileless-malware-y-living-off-the-land/README.md), [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md).
+
+### Etype
+
+Identificador del tipo de cifrado negociado en Kerberos.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
 
 ### eval / setTimeout
 
@@ -5665,7 +6875,7 @@ Sinks que interpretan JavaScript
 
 Experimento reproducible ligado a un riesgo y criterio.
 
-**Aparece en 10 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md), [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md), [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md), [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md), [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md), [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md), [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md), [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md), [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md), [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+**Aparece en 1 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
 
 ### Evasión de defensas
 
@@ -5691,6 +6901,12 @@ Codificar el payload para no coincidir con sus firmas
 
 **Aparece en 1 clase(s):** [Clase 86 — Arquitectura web moderna y superficie de ataque](../classes/parte-4-seguridad-de-aplicaciones-web/086-arquitectura-web-moderna-y-superficie-de-ataque/README.md).
 
+### Evasion / evasión
+
+Lograr en inferencia que el modelo no reconozca o clasifique bien
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
 ### Evasión por diseño
 
 No hay fichero que escanear
@@ -5702,6 +6918,24 @@ No hay fichero que escanear
 Salida estructurada de Suricata: alertas y transacciones, una por línea
 
 **Aparece en 1 clase(s):** [Clase 35 — IDS/IPS con Snort y Suricata](../classes/parte-1-redes-y-seguridad-de-redes/035-ids-ips-con-snort-y-suricata/README.md).
+
+### Event
+
+suceso observable en un activo
+
+**Aparece en 1 clase(s):** [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
+### Event ID
+
+Identificador local al proveedor.
+
+**Aparece en 1 clase(s):** [Clase 190 — Análisis de logs de Windows: Event Logs y Sysmon](../classes/parte-8-blue-team-deteccion-y-soc/190-analisis-de-logs-de-windows-event-logs-y-sysmon/README.md).
+
+### Event injection (inyección por eventos)
+
+Uso de campos de un evento no confiable para alterar una operación posterior, como una consulta o un comando.
+
+**Aparece en 1 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
 
 ### event.origin
 
@@ -5733,6 +6967,24 @@ Disparador cuyo token o secretos tienen más autoridad que la entrada evaluada.
 
 **Aparece en 1 clase(s):** [Clase 242 — Seguridad en pipelines CI/CD](../classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md).
 
+### Eventos de datos (data events)
+
+Registros de operaciones sobre el contenido de un recurso, como leer un objeto; suelen habilitarse aparte y su volumen tiene costo.
+
+**Aparece en 1 clase(s):** [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
+
+### Evidence
+
+Registro atribuible y fechado que respalda una afirmación sobre un control.
+
+**Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+
+### Evidence matrix
+
+Relación entre preguntas y fuentes.
+
+**Aparece en 1 clase(s):** [Clase 220 — Caso completo de respuesta a incidentes end-to-end](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/220-caso-completo-de-respuesta-a-incidentes-end-to-end/README.md).
+
 ### Evidence pointer
 
 Referencia estable al artefacto original que sustenta una frase.
@@ -5743,7 +6995,7 @@ Referencia estable al artefacto original que sustenta una frase.
 
 Información cuya procedencia y relación con un criterio pueden revisarse.
 
-**Aparece en 31 clase(s):** [Clase 301 — Roadmap de certificaciones: CompTIA, OSCP, CISSP y más](../classes/parte-16-capstones-y-preparacion-de-certificaciones/301-roadmap-de-certificaciones-comptia-oscp-cissp-y-mas/README.md), [Clase 302 — Preparación OSCP: mentalidad Try Harder](../classes/parte-16-capstones-y-preparacion-de-certificaciones/302-preparacion-oscp-mentalidad-try-harder/README.md), [Clase 303 — Capstone: laboratorio completo de pentest](../classes/parte-16-capstones-y-preparacion-de-certificaciones/303-capstone-laboratorio-completo-de-pentest/README.md), [Clase 304 — Preparación CISSP: los 8 dominios](../classes/parte-16-capstones-y-preparacion-de-certificaciones/304-preparacion-cissp-los-8-dominios/README.md), [Clase 305 — Capstone: operación Red Team end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/305-capstone-operacion-red-team-end-to-end/README.md), [Clase 306 — Capstone: detección Blue Team end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/306-capstone-deteccion-blue-team-end-to-end/README.md), [Clase 307 — Capstone: respuesta a incidentes DFIR end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/307-capstone-respuesta-a-incidentes-dfir-end-to-end/README.md), [Clase 308 — Capstone: campaña de bug bounty](../classes/parte-16-capstones-y-preparacion-de-certificaciones/308-capstone-campana-de-bug-bounty/README.md), [Clase 309 — Construcción de portafolio y home lab permanente](../classes/parte-16-capstones-y-preparacion-de-certificaciones/309-construccion-de-portafolio-y-home-lab-permanente/README.md), [Clase 310 — Plan de aprendizaje continuo y comunidad](../classes/parte-16-capstones-y-preparacion-de-certificaciones/310-plan-de-aprendizaje-continuo-y-comunidad/README.md) y 21 más.
+**Aparece en 32 clase(s):** [Clase 201 — Fundamentos de DFIR y cadena de custodia](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/201-fundamentos-de-dfir-y-cadena-de-custodia/README.md), [Clase 301 — Roadmap de certificaciones: CompTIA, OSCP, CISSP y más](../classes/parte-16-capstones-y-preparacion-de-certificaciones/301-roadmap-de-certificaciones-comptia-oscp-cissp-y-mas/README.md), [Clase 302 — Preparación OSCP: mentalidad Try Harder](../classes/parte-16-capstones-y-preparacion-de-certificaciones/302-preparacion-oscp-mentalidad-try-harder/README.md), [Clase 303 — Capstone: laboratorio completo de pentest](../classes/parte-16-capstones-y-preparacion-de-certificaciones/303-capstone-laboratorio-completo-de-pentest/README.md), [Clase 304 — Preparación CISSP: los 8 dominios](../classes/parte-16-capstones-y-preparacion-de-certificaciones/304-preparacion-cissp-los-8-dominios/README.md), [Clase 305 — Capstone: operación Red Team end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/305-capstone-operacion-red-team-end-to-end/README.md), [Clase 306 — Capstone: detección Blue Team end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/306-capstone-deteccion-blue-team-end-to-end/README.md), [Clase 307 — Capstone: respuesta a incidentes DFIR end-to-end](../classes/parte-16-capstones-y-preparacion-de-certificaciones/307-capstone-respuesta-a-incidentes-dfir-end-to-end/README.md), [Clase 308 — Capstone: campaña de bug bounty](../classes/parte-16-capstones-y-preparacion-de-certificaciones/308-capstone-campana-de-bug-bounty/README.md), [Clase 309 — Construcción de portafolio y home lab permanente](../classes/parte-16-capstones-y-preparacion-de-certificaciones/309-construccion-de-portafolio-y-home-lab-permanente/README.md) y 22 más.
 
 ### Evidencia con marca de tiempo
 
@@ -5753,9 +7005,15 @@ Registro del recon exigido por el método
 
 ### Evidencia reproducible
 
-Registro de la orden exacta que produjo cada hallazgo
+Dato suficiente para verificar el hecho sin repetir daño innecesario.
 
-**Aparece en 2 clase(s):** [Clase 70 — Enumeración: SMB, SNMP, SMTP y LDAP](../classes/parte-3-hacking-etico-y-pentesting-metodologia/070-enumeracion-smb-snmp-smtp-y-ldap/README.md), [Clase 85 — Reporte profesional de pentest](../classes/parte-3-hacking-etico-y-pentesting-metodologia/085-reporte-profesional-de-pentest/README.md).
+**Aparece en 3 clase(s):** [Clase 70 — Enumeración: SMB, SNMP, SMTP y LDAP](../classes/parte-3-hacking-etico-y-pentesting-metodologia/070-enumeracion-smb-snmp-smtp-y-ldap/README.md), [Clase 85 — Reporte profesional de pentest](../classes/parte-3-hacking-etico-y-pentesting-metodologia/085-reporte-profesional-de-pentest/README.md), [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md).
+
+### Evidencia volátil (volatile evidence)
+
+Datos que se pierden al apagar o reemplazar un recurso, como la memoria o las conexiones; condicionan el orden de las acciones.
+
+**Aparece en 1 clase(s):** [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
 
 ### Evil maid
 
@@ -5774,6 +7032,12 @@ AP falso que imita un SSID legítimo para captar clientes
 Desviación autorizada, acotada, temporal y revisable; no un permiso informal permanente.
 
 **Aparece en 3 clase(s):** [Clase 15 — Python para seguridad: fundamentos del lenguaje](../classes/parte-0-fundamentos-y-prerrequisitos/015-python-para-seguridad-fundamentos-del-lenguaje/README.md), [Clase 129 — Explotación en Windows: manejo de SEH](../classes/parte-5-explotacion-de-sistemas-y-binarios/129-explotacion-en-windows-manejo-de-seh/README.md), [Clase 276 — Gobernanza de la seguridad de la información](../classes/parte-14-grc-riesgo-y-cumplimiento/276-gobernanza-de-la-seguridad-de-la-informacion/README.md).
+
+### Excepción de riesgo (risk exception)
+
+Incumplimiento aceptado temporalmente con justificación, control compensatorio, aprobador y fecha de vencimiento.
+
+**Aparece en 1 clase(s):** [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
 
 ### Exclusión
 
@@ -5798,6 +7062,12 @@ APIs que separan programa y argumentos
 Marca la pila como ejecutable para probar shellcode
 
 **Aparece en 1 clase(s):** [Clase 121 — Escritura de shellcode](../classes/parte-5-explotacion-de-sistemas-y-binarios/121-escritura-de-shellcode/README.md).
+
+### Execution framework
+
+Herramienta que interpreta y ejecuta definiciones de pruebas.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
 
 ### Execution Policy
 
@@ -5840,6 +7110,12 @@ Salida no autorizada de datos de una organización.
 Metadatos de captura que pueden faltar o modificarse.
 
 **Aparece en 1 clase(s):** [Clase 253 — Geolocalización y análisis de imágenes](../classes/parte-12-osint-e-ingenieria-social/253-geolocalizacion-y-analisis-de-imagenes/README.md).
+
+### Exit criteria
+
+Condiciones para cerrar respuesta.
+
+**Aparece en 1 clase(s):** [Clase 220 — Caso completo de respuesta a incidentes end-to-end](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/220-caso-completo-de-respuesta-a-incidentes-end-to-end/README.md).
 
 ### Exit plan
 
@@ -5951,6 +7227,12 @@ Extender un hash con secreto sin conocer el secreto
 
 **Aparece en 2 clase(s):** [Clase 51 — Funciones hash: SHA-2, SHA-3 y sus propiedades](../classes/parte-2-criptografia-aplicada/051-funciones-hash-sha-2-sha-3-y-sus-propiedades/README.md), [Clase 52 — HMAC y autenticación de mensajes](../classes/parte-2-criptografia-aplicada/052-hmac-y-autenticacion-de-mensajes/README.md).
 
+### Extent
+
+Rango contiguo de bloques.
+
+**Aparece en 1 clase(s):** [Clase 204 — Forense de sistemas de archivos: NTFS y ext4](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/204-forense-de-sistemas-de-archivos-ntfs-y-ext4/README.md).
+
 ### Extracción carácter a carácter
 
 Reconstruir el dato preguntando bit a bit
@@ -5969,6 +7251,18 @@ URLs, comandos y hashes obtenidos del análisis
 
 **Aparece en 1 clase(s):** [Clase 152 — Análisis de documentos maliciosos: macros y PDF](../classes/parte-6-analisis-de-malware/152-analisis-de-documentos-maliciosos-macros-y-pdf/README.md).
 
+### Extracción física
+
+Acceso a almacenamiento de bajo nivel.
+
+**Aparece en 1 clase(s):** [Clase 211 — Forense móvil](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/211-forense-movil/README.md).
+
+### Extracción lógica
+
+Datos accesibles por interfaces de alto nivel.
+
+**Aparece en 1 clase(s):** [Clase 211 — Forense móvil](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/211-forense-movil/README.md).
+
 ### Extractor de configuración
 
 Script que localiza y descifra el bloque de config
@@ -5976,6 +7270,30 @@ Script que localiza y descifra el bloque de config
 **Aparece en 2 clase(s):** [Clase 149 — Comunicaciones de comando y control (C2) del malware](../classes/parte-6-analisis-de-malware/149-comunicaciones-de-comando-y-control-c2-del-malware/README.md), [Clase 158 — Emulación y unpacking automatizado](../classes/parte-6-analisis-de-malware/158-emulacion-y-unpacking-automatizado/README.md).
 
 ## F
+
+### FaaS (Function as a Service)
+
+Forma de serverless en la que se ejecutan funciones bajo demanda como respuesta a eventos.
+
+**Aparece en 1 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
+
+### Facilitador
+
+Persona que guía sin decidir por participantes.
+
+**Aparece en 1 clase(s):** [Clase 219 — Ejercicios de mesa (tabletop)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/219-ejercicios-de-mesa-tabletop/README.md).
+
+### Fact
+
+Dato conocido u observado que puede alimentar acciones posteriores.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
+
+### Factor contribuyente
+
+Condición que aumentó probabilidad o impacto.
+
+**Aparece en 1 clase(s):** [Clase 217 — Análisis de causa raíz](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/217-analisis-de-causa-raiz/README.md).
 
 ### Factor de coste
 
@@ -6001,11 +7319,23 @@ Abuso permitido por la lógica; el código funciona "bien"
 
 **Aparece en 1 clase(s):** [Clase 109 — Vulnerabilidades de lógica de negocio](../classes/parte-4-seguridad-de-aplicaciones-web/109-vulnerabilidades-de-logica-de-negocio/README.md).
 
+### False carving
+
+Candidato que imita firmas sin ser objeto válido.
+
+**Aparece en 1 clase(s):** [Clase 214 — Recuperación de datos y file carving](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/214-recuperacion-de-datos-y-file-carving/README.md).
+
 ### False flag
 
 Pista plantada para desviar la atribución
 
 **Aparece en 1 clase(s):** [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md).
+
+### False positive
+
+Alerta que clasifica como amenaza actividad que no satisface la hipótesis.
+
+**Aparece en 1 clase(s):** [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md).
 
 ### Falsificación de tag
 
@@ -6049,6 +7379,12 @@ Concentración hacia un destino / dispersión desde un origen
 
 **Aparece en 1 clase(s):** [Clase 45 — NetFlow y análisis de metadatos de tráfico](../classes/parte-1-redes-y-seguridad-de-redes/045-netflow-y-analisis-de-metadatos-de-trafico/README.md).
 
+### Faraday
+
+Aislamiento de radiofrecuencia.
+
+**Aparece en 1 clase(s):** [Clase 211 — Forense móvil](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/211-forense-movil/README.md).
+
 ### Farewell Dossier
 
 Material de Vetrov (1981) sobre una red soviética de adquisición tecnológica.
@@ -6085,6 +7421,12 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 **Aparece en 1 clase(s):** [Clase 358 — Machine Learning aplicado a Anti-Cheat](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/358-machine-learning-aplicado-anticheat/README.md).
 
+### Federación (federation)
+
+Acceso con identidades de un proveedor externo, como el directorio corporativo, que obtienen sesiones temporales sin crear credenciales locales.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
 ### FFT
 
 Transformación que aproxima contenido por frecuencia en una ventana.
@@ -6102,6 +7444,12 @@ Herramientas de fuzzing de rutas
 Estándar que define el propósito de cada directorio en Linux
 
 **Aparece en 1 clase(s):** [Clase 5 — Linux esencial para seguridad: filesystem, permisos y usuarios](../classes/parte-0-fundamentos-y-prerrequisitos/005-linux-esencial-para-seguridad-filesystem-permisos-y-usuarios/README.md).
+
+### Fidelity / fidelidad
+
+Coincidencia del sustituto con la víctima
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
 
 ### FIDO2 / passkeys
 
@@ -6139,11 +7487,23 @@ Arquitectura, nº de secciones, marca de tiempo
 
 **Aparece en 1 clase(s):** [Clase 145 — El formato PE de Windows](../classes/parte-6-analisis-de-malware/145-el-formato-pe-de-windows/README.md).
 
+### File signature
+
+Patrón que identifica un formato.
+
+**Aparece en 1 clase(s):** [Clase 214 — Recuperación de datos y file carving](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/214-recuperacion-de-datos-y-file-carving/README.md).
+
 ### Fileless
 
 Sin artefacto en disco; se busca en memoria y configuración
 
 **Aparece en 3 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md), [Clase 82 — Persistencia en sistemas comprometidos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/082-persistencia-en-sistemas-comprometidos/README.md), [Clase 159 — Fileless malware y living-off-the-land](../classes/parte-6-analisis-de-malware/159-fileless-malware-y-living-off-the-land/README.md).
+
+### Filesystem extraction
+
+Colección amplia del sistema de archivos.
+
+**Aparece en 1 clase(s):** [Clase 211 — Forense móvil](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/211-forense-movil/README.md).
 
 ### Filtrado
 
@@ -6156,6 +7516,12 @@ Sin respuesta o error ICMP: un filtro descarta el tráfico
 Expresión booleana sobre campos disecados; oculta paquetes
 
 **Aparece en 2 clase(s):** [Clase 26 — Wireshark: captura y análisis de paquetes](../classes/parte-1-redes-y-seguridad-de-redes/026-wireshark-captura-y-analisis-de-paquetes/README.md), [Clase 27 — Análisis de tráfico: filtros, seguimiento de flujos y estadísticas](../classes/parte-1-redes-y-seguridad-de-redes/027-analisis-de-trafico-filtros-seguimiento-de-flujos-y-estadisticas/README.md).
+
+### FIM
+
+Monitoreo de integridad de archivos.
+
+**Aparece en 1 clase(s):** [Clase 185 — Elastic Stack y Wazuh](../classes/parte-8-blue-team-deteccion-y-soc/185-elastic-stack-y-wazuh/README.md).
 
 ### FIN
 
@@ -6211,6 +7577,12 @@ Firma de binarios y paquetes para verificar procedencia
 
 **Aparece en 1 clase(s):** [Clase 54 — Firmas digitales](../classes/parte-2-criptografia-aplicada/054-firmas-digitales/README.md).
 
+### Firma de imagen (image signing)
+
+Vinculación verificable entre una identidad y el digest de una imagen; permite comprobar quién la respaldó, no que su contenido sea seguro.
+
+**Aparece en 1 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
+
 ### Firma de módulos
 
 Defensa que restringe qué LKM se cargan
@@ -6240,6 +7612,12 @@ Descripción de un patrón de tráfico considerado malicioso
 Foro internacional de equipos de respuesta que mantiene CVSS y EPSS
 
 **Aparece en 1 clase(s):** [Clase 368 — CVSS v3.1 y v4.0: qué mide la severidad y cómo se calcula](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md).
+
+### Fixture
+
+Evento controlado para probar un resultado.
+
+**Aparece en 2 clase(s):** [Clase 186 — Escritura de reglas de detección con Sigma](../classes/parte-8-blue-team-deteccion-y-soc/186-escritura-de-reglas-de-deteccion-con-sigma/README.md), [Clase 199 — Ingeniería de detección como disciplina](../classes/parte-8-blue-team-deteccion-y-soc/199-ingenieria-de-deteccion-como-disciplina/README.md).
 
 ### Flag
 
@@ -6283,13 +7661,19 @@ Reconocer funciones de librería enlazadas
 
 Acota dirección y estado de la conexión en la que aplica la regla
 
-**Aparece en 1 clase(s):** [Clase 35 — IDS/IPS con Snort y Suricata](../classes/parte-1-redes-y-seguridad-de-redes/035-ids-ips-con-snort-y-suricata/README.md).
+**Aparece en 2 clase(s):** [Clase 35 — IDS/IPS con Snort y Suricata](../classes/parte-1-redes-y-seguridad-de-redes/035-ids-ips-con-snort-y-suricata/README.md), [Clase 191 — Análisis de logs de red y proxy](../classes/parte-8-blue-team-deteccion-y-soc/191-analisis-de-logs-de-red-y-proxy/README.md).
 
 ### Flow bypass
 
 Saltarse pasos obligatorios de un proceso
 
 **Aparece en 1 clase(s):** [Clase 109 — Vulnerabilidades de lógica de negocio](../classes/parte-4-seguridad-de-aplicaciones-web/109-vulnerabilidades-de-logica-de-negocio/README.md).
+
+### Flow logs
+
+Registros con metadatos de las conexiones de una red virtual, no su contenido; ayudan a investigar movimiento lateral y salida de datos.
+
+**Aparece en 2 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md), [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
 
 ### flowbits
 
@@ -6326,6 +7710,12 @@ pwntools genera el payload de escritura automáticamente
 Reensamblado de una conversación completa en orden
 
 **Aparece en 1 clase(s):** [Clase 27 — Análisis de tráfico: filtros, seguimiento de flujos y estadísticas](../classes/parte-1-redes-y-seguridad-de-redes/027-analisis-de-trafico-filtros-seguimiento-de-flujos-y-estadisticas/README.md).
+
+### Foothold
+
+Acceso inicial confirmado y suficientemente estable para la siguiente actividad autorizada.
+
+**Aparece en 1 clase(s):** [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md).
 
 ### Forced browsing
 
@@ -6387,11 +7777,17 @@ Robar la clave a largo plazo no descifra sesiones pasadas
 
 **Aparece en 3 clase(s):** [Clase 38 — Seguridad WiFi: WPA2, WPA3 y superficie de ataque](../classes/parte-1-redes-y-seguridad-de-redes/038-seguridad-wifi-wpa2-wpa3-y-superficie-de-ataque/README.md), [Clase 53 — Intercambio de claves: Diffie-Hellman](../classes/parte-2-criptografia-aplicada/053-intercambio-de-claves-diffie-hellman/README.md), [Clase 56 — TLS/SSL en profundidad](../classes/parte-2-criptografia-aplicada/056-tls-ssl-en-profundidad/README.md).
 
+### Forwarder
+
+Agente que transporta eventos desde el origen.
+
+**Aparece en 1 clase(s):** [Clase 183 — SIEM: arquitectura y componentes](../classes/parte-8-blue-team-deteccion-y-soc/183-siem-arquitectura-y-componentes/README.md).
+
 ### Fragmentación
 
 División de un paquete IP en fragmentos según el MTU del enlace.
 
-**Aparece en 1 clase(s):** [Clase 11 — Protocolos de red: IP, TCP, UDP e ICMP en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/011-protocolos-de-red-ip-tcp-udp-e-icmp-en-profundidad/README.md).
+**Aparece en 2 clase(s):** [Clase 11 — Protocolos de red: IP, TCP, UDP e ICMP en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/011-protocolos-de-red-ip-tcp-udp-e-icmp-en-profundidad/README.md), [Clase 214 — Recuperación de datos y file carving](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/214-recuperacion-de-datos-y-file-carving/README.md).
 
 ### Framework de notices
 
@@ -6441,6 +7837,12 @@ Punto donde cambia quién controla o valida una interacción.
 
 **Aparece en 1 clase(s):** [Clase 237 — Modelado de amenazas: STRIDE y DREAD](../classes/parte-11-devsecops-y-seguridad-del-sdlc/237-modelado-de-amenazas-stride-y-dread/README.md).
 
+### Frontera de herramienta
+
+Punto donde un texto puede provocar una operación.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+
 ### Frontera pasivo/activo
 
 Cruzarla es enviar la primera consulta al objetivo
@@ -6453,7 +7855,7 @@ Variable de awk: separador de campos de entrada
 
 **Aparece en 1 clase(s):** [Clase 6 — Línea de comandos Linux avanzada: grep, sed, awk, pipes y procesos](../classes/parte-0-fundamentos-y-prerrequisitos/006-linea-de-comandos-linux-avanzada-grep-sed-awk-pipes-y-procesos/README.md).
 
-### FSM,
+### FSM
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -6469,7 +7871,19 @@ Acceso sin credenciales con el usuario `anonymous`
 
 Origen potencial de datos no confiables.
 
-**Aparece en 1 clase(s):** [Clase 238 — SAST: análisis estático de código](../classes/parte-11-devsecops-y-seguridad-del-sdlc/238-sast-analisis-estatico-de-codigo/README.md).
+**Aparece en 2 clase(s):** [Clase 182 — Logging y fuentes de telemetría](../classes/parte-8-blue-team-deteccion-y-soc/182-logging-y-fuentes-de-telemetria/README.md), [Clase 238 — SAST: análisis estático de código](../classes/parte-11-devsecops-y-seguridad-del-sdlc/238-sast-analisis-estatico-de-codigo/README.md).
+
+### Fuente de datos
+
+Sistema o componente que produce observaciones relevantes.
+
+**Aparece en 1 clase(s):** [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md).
+
+### Fuente independiente
+
+Evidencia fuera del control comprometido.
+
+**Aparece en 1 clase(s):** [Clase 213 — Anti-forense y sus contramedidas](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/213-anti-forense-y-sus-contramedidas/README.md).
 
 ### Fuente primaria
 
@@ -6569,6 +7983,12 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 **Aparece en 1 clase(s):** [Clase 342 — Arquitectura de videojuegos desde la perspectiva de seguridad](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/342-arquitectura-videojuegos-perspectiva-seguridad/README.md).
 
+### Gaming
+
+Mejorar la cifra perjudicando el objetivo.
+
+**Aparece en 1 clase(s):** [Clase 197 — Métricas y madurez del SOC](../classes/parte-8-blue-team-deteccion-y-soc/197-metricas-y-madurez-del-soc/README.md).
+
 ### Gaslighting
 
 Manipulación que hace dudar a alguien de su propia percepción.
@@ -6589,7 +8009,7 @@ Componente que media tráfico entre dominios de red.
 
 ### Gateway de modelos
 
-Servicio intermedio que autentica a quien consume un modelo, aplica cuotas, registra y reenvía al proveedor.
+Servicio intermedio que autentica, aplica cuotas, registra y reenvía al proveedor.
 
 **Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
 
@@ -6628,6 +8048,12 @@ Inferencia del lugar representado.
 Fuera del código, con escaneo automático
 
 **Aparece en 1 clase(s):** [Clase 115 — Secure coding y defensa de aplicaciones web](../classes/parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md).
+
+### Gestor de secretos (secrets manager)
+
+Servicio que guarda secretos cifrados, controla por identidad quién los lee y audita los accesos.
+
+**Aparece en 2 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md), [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md).
 
 ### Get-Member
 
@@ -6725,11 +8151,23 @@ Expansión de comodines (`*`, `?`) a nombres de archivo
 
 **Aparece en 1 clase(s):** [Clase 7 — Bash scripting para tareas de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/007-bash-scripting-para-tareas-de-seguridad/README.md).
 
+### gMSA
+
+Cuenta de servicio administrada por el dominio con gestión automática de contraseña.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
+
 ### GND
 
 Referencia eléctrica común; se identifica antes de conectar señales.
 
 **Aparece en 1 clase(s):** [Clase 268 — Análisis de hardware: UART, JTAG/SWD y SPI](../classes/parte-13-seguridad-movil-iot-e-inalambrica/268-analisis-de-hardware-uart-jtag-y-spi/README.md).
+
+### Golden Ticket
+
+TGT forjado con material de `krbtgt`.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
 
 ### Goodhart
 
@@ -6760,6 +8198,30 @@ Tabla de punteros resueltos a funciones de librería
 Función de gobernanza, novedad del CSF 2.0
 
 **Aparece en 1 clase(s):** [Clase 3 — Frameworks de seguridad: NIST CSF, ISO 27001, MITRE ATT&CK y Diamond Model](../classes/parte-0-fundamentos-y-prerrequisitos/003-frameworks-de-seguridad-nist-csf-iso-27001-mitre-att-ck-y-diamond-model/README.md).
+
+### Gradient / gradiente
+
+Cómo cambia la pérdida al variar la entrada
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
+### Gradient masking / enmascaramiento de gradientes
+
+Ocultar el gradiente sin eliminar la vulnerabilidad
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
+### Grafo de acceso
+
+Relaciones permitidas entre identidades y activos.
+
+**Aparece en 1 clase(s):** [Clase 192 — Detección de movimiento lateral](../classes/parte-8-blue-team-deteccion-y-soc/192-deteccion-de-movimiento-lateral/README.md).
+
+### Grafo dirigido
+
+Nodos conectados por relaciones con dirección.
+
+**Aparece en 1 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
 
 ### Grafo observado
 
@@ -6796,6 +8258,12 @@ Información parcial, como un usuario estándar
 Hacker sin permiso pero sin intención dañina clara
 
 **Aparece en 1 clase(s):** [Clase 25 — Ética, legalidad, alcance y divulgación responsable](../classes/parte-0-fundamentos-y-prerrequisitos/025-etica-legalidad-alcance-y-divulgacion-responsable/README.md).
+
+### Ground truth
+
+Etiquetas consideradas correctas para medir un detector.
+
+**Aparece en 2 clase(s):** [Clase 197 — Métricas y madurez del SOC](../classes/parte-8-blue-team-deteccion-y-soc/197-metricas-y-madurez-del-soc/README.md), [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
 
 ### Grounding
 
@@ -6839,11 +8307,19 @@ Control de proceso que dificulta repetir un error
 
 **Aparece en 1 clase(s):** [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
 
+### GuardDuty
+
+Detección gestionada de amenazas de AWS que analiza fuentes según el plan y la región habilitados; no tener hallazgos no prueba que no haya actividad.
+
+**Aparece en 1 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md).
+
 ### Guardrail
 
 Capa que reduce una capacidad o detecta su uso; no garantía absoluta.
 
-**Aparece en 10 clase(s):** [Clase 331 — IA generativa y LLMs en ciberseguridad: panorama, capacidades y límites](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/331-ia-generativa-y-llms-en-ciberseguridad-panorama-y-limites/README.md), [Clase 332 — Agentes de IA y el Model Context Protocol (MCP) para seguridad](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md), [Clase 333 — kali-mcp: orquestar herramientas de Kali desde un agente de IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/333-kali-mcp-orquestar-herramientas-de-kali-desde-un-agente-de-ia/README.md), [Clase 334 — Reconocimiento y escaneo asistidos por IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/334-reconocimiento-y-escaneo-asistidos-por-ia/README.md), [Clase 335 — Explotación y post-explotación autorizada asistida por IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/335-explotacion-y-post-explotacion-autorizada-asistida-por-ia/README.md), [Clase 336 — OSINT y auditoría web con agentes de IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/336-osint-y-auditoria-web-con-agentes-de-ia/README.md), [Clase 337 — IA para el lado defensivo: SOC, triaje y forense](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/337-ia-para-el-lado-defensivo-soc-triaje-y-forense/README.md), [Clase 338 — Generación de informes y flujos de trabajo con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/338-generacion-de-informes-y-flujos-de-trabajo-con-ia/README.md), [Clase 339 — Riesgos, guardrails, OPSEC y ética del hacking con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md), [Clase 340 — Capstone: pentest autorizado asistido por IA con MCP](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/340-capstone-pentest-autorizado-asistido-por-ia-con-mcp/README.md).
+**Claves de búsqueda normalizadas:** `guardrails`.
+
+**Aparece en 11 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md), [Clase 331 — IA generativa y LLMs en ciberseguridad: panorama, capacidades y límites](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/331-ia-generativa-y-llms-en-ciberseguridad-panorama-y-limites/README.md), [Clase 332 — Agentes de IA y el Model Context Protocol (MCP) para seguridad](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md), [Clase 333 — kali-mcp: orquestar herramientas de Kali desde un agente de IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/333-kali-mcp-orquestar-herramientas-de-kali-desde-un-agente-de-ia/README.md), [Clase 334 — Reconocimiento y escaneo asistidos por IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/334-reconocimiento-y-escaneo-asistidos-por-ia/README.md), [Clase 335 — Explotación y post-explotación autorizada asistida por IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/335-explotacion-y-post-explotacion-autorizada-asistida-por-ia/README.md), [Clase 336 — OSINT y auditoría web con agentes de IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/336-osint-y-auditoria-web-con-agentes-de-ia/README.md), [Clase 337 — IA para el lado defensivo: SOC, triaje y forense](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/337-ia-para-el-lado-defensivo-soc-triaje-y-forense/README.md), [Clase 338 — Generación de informes y flujos de trabajo con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/338-generacion-de-informes-y-flujos-de-trabajo-con-ia/README.md), [Clase 339 — Riesgos, guardrails, OPSEC y ética del hacking con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md) y 1 más.
 
 ### Guiado por cobertura
 
@@ -6907,9 +8383,15 @@ Escaneo SYN que no completa el handshake para pasar inadvertido.
 
 ### Hallazgo
 
-Diferencia sustentada entre criterio y condición.
+Condición demostrada con evidencia, impacto, causa y recomendación.
 
-**Aparece en 2 clase(s):** [Clase 85 — Reporte profesional de pentest](../classes/parte-3-hacking-etico-y-pentesting-metodologia/085-reporte-profesional-de-pentest/README.md), [Clase 285 — Auditoría de seguridad](../classes/parte-14-grc-riesgo-y-cumplimiento/285-auditoria-de-seguridad/README.md).
+**Aparece en 5 clase(s):** [Clase 85 — Reporte profesional de pentest](../classes/parte-3-hacking-etico-y-pentesting-metodologia/085-reporte-profesional-de-pentest/README.md), [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md), [Clase 188 — Threat hunting: metodología](../classes/parte-8-blue-team-deteccion-y-soc/188-threat-hunting-metodologia/README.md), [Clase 218 — Reporte forense y aspectos legales](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/218-reporte-forense-y-aspectos-legales/README.md), [Clase 285 — Auditoría de seguridad](../classes/parte-14-grc-riesgo-y-cumplimiento/285-auditoria-de-seguridad/README.md).
+
+### Hallazgo de postura (finding)
+
+Resultado de una regla sobre un recurso; no demuestra por sí solo que sea explotable ni fija su prioridad.
+
+**Aparece en 1 clase(s):** [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
 
 ### Hallazgo reportable
 
@@ -6922,6 +8404,12 @@ Cada vector con su remediación para el informe
 Afirmación respaldada por evidencia reproducible
 
 **Aparece en 1 clase(s):** [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md).
+
+### Handle
+
+Referencia de proceso a un objeto.
+
+**Aparece en 1 clase(s):** [Clase 207 — Forense de memoria RAM con Volatility](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/207-forense-de-memoria-ram-con-volatility/README.md).
 
 ### Handler
 
@@ -6940,6 +8428,12 @@ Gestión de la relación y de los contactos tras el reclutamiento.
 Intercambio de tres segmentos que establece una conexión TCP.
 
 **Aparece en 2 clase(s):** [Clase 11 — Protocolos de red: IP, TCP, UDP e ICMP en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/011-protocolos-de-red-ip-tcp-udp-e-icmp-en-profundidad/README.md), [Clase 16 — Python para seguridad: sockets y programación de red](../classes/parte-0-fundamentos-y-prerrequisitos/016-python-para-seguridad-sockets-y-programacion-de-red/README.md).
+
+### Hard binding
+
+Huella criptográfica que liga el manifiesto a los bytes del contenido.
+
+**Aparece en 1 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
 
 ### Hardening
 
@@ -6963,7 +8457,7 @@ Capturar hoy para descifrar cuando exista la máquina
 
 Huella de longitud fija de una entrada arbitraria
 
-**Aparece en 1 clase(s):** [Clase 21 — Criptografía: conceptos fundamentales e intuición](../classes/parte-0-fundamentos-y-prerrequisitos/021-criptografia-conceptos-fundamentales-e-intuicion/README.md).
+**Aparece en 2 clase(s):** [Clase 21 — Criptografía: conceptos fundamentales e intuición](../classes/parte-0-fundamentos-y-prerrequisitos/021-criptografia-conceptos-fundamentales-e-intuicion/README.md), [Clase 201 — Fundamentos de DFIR y cadena de custodia](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/201-fundamentos-de-dfir-y-cadena-de-custodia/README.md).
 
 ### Hash criptográfico
 
@@ -6976,6 +8470,12 @@ Huella exacta (SHA-256); un byte cambia todo
 IOCs triviales de cambiar (base de la pirámide)
 
 **Aparece en 1 clase(s):** [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md).
+
+### Hash NT
+
+Valor derivado de la contraseña usado en mecanismos Windows heredados.
+
+**Aparece en 1 clase(s):** [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md).
 
 ### Hash rápido
 
@@ -7007,6 +8507,12 @@ Extrae los hashes de cuentas locales (SAM)
 
 **Aparece en 1 clase(s):** [Clase 74 — Meterpreter y post-explotación](../classes/parte-3-hacking-etico-y-pentesting-metodologia/074-meterpreter-y-post-explotacion/README.md).
 
+### HashiCorp Vault
+
+Gestor de secretos que autentica identidades, aplica políticas por ruta y puede emitir credenciales dinámicas; quien lo despliega debe operarlo y protegerlo.
+
+**Aparece en 1 clase(s):** [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md).
+
 ### Hashing
 
 Función unidireccional de longitud fija
@@ -7018,6 +8524,12 @@ Función unidireccional de longitud fija
 Módulo estándar de funciones hash criptográficas.
 
 **Aparece en 1 clase(s):** [Clase 15 — Python para seguridad: fundamentos del lenguaje](../classes/parte-0-fundamentos-y-prerrequisitos/015-python-para-seguridad-fundamentos-del-lenguaje/README.md).
+
+### HCL (HashiCorp Configuration Language)
+
+Lenguaje en el que se escribe la configuración de Terraform; expresa la intención, no todos los valores que resultarán al aplicar.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
 
 ### Header / payload / firma
 
@@ -7042,6 +8554,12 @@ Ordenar los chunks con malloc/free precisos
 Fallo de implementación de OpenSSL que filtraba memoria
 
 **Aparece en 1 clase(s):** [Clase 56 — TLS/SSL en profundidad](../classes/parte-2-criptografia-aplicada/056-tls-ssl-en-profundidad/README.md).
+
+### Hecho
+
+Observación directamente respaldada.
+
+**Aparece en 1 clase(s):** [Clase 198 — Casos de estudio de detección](../classes/parte-8-blue-team-deteccion-y-soc/198-casos-de-estudio-de-deteccion/README.md).
 
 ### Heurístico
 
@@ -7085,11 +8603,41 @@ Software que ejecuta máquinas virtuales
 
 **Aparece en 1 clase(s):** [Clase 4 — Montaje del laboratorio: virtualización, Kali, snapshots y aislamiento de red](../classes/parte-0-fundamentos-y-prerrequisitos/004-montaje-del-laboratorio-virtualizacion-kali-snapshots-y-aislamiento-de-red/README.md).
 
+### Hipótesis
+
+Explicación por contrastar.
+
+**Aparece en 1 clase(s):** [Clase 198 — Casos de estudio de detección](../classes/parte-8-blue-team-deteccion-y-soc/198-casos-de-estudio-de-deteccion/README.md).
+
+### Hipótesis de acceso
+
+Afirmación comprobable que relaciona un activo, una debilidad y un resultado esperado.
+
+**Aparece en 1 clase(s):** [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md).
+
+### Hipótesis de detección
+
+Afirmación comprobable sobre datos, analítica y resultado esperado.
+
+**Aparece en 1 clase(s):** [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md).
+
+### Hipótesis falsable
+
+Afirmación que la evidencia puede refutar.
+
+**Aparece en 1 clase(s):** [Clase 188 — Threat hunting: metodología](../classes/parte-8-blue-team-deteccion-y-soc/188-threat-hunting-metodologia/README.md).
+
 ### Historial
 
 Cadena inmutable de commits
 
 **Aparece en 1 clase(s):** [Clase 18 — Git y control de versiones para profesionales de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/018-git-y-control-de-versiones-para-profesionales-de-seguridad/README.md).
+
+### Hito
+
+Evento confiable usado como pivote.
+
+**Aparece en 1 clase(s):** [Clase 209 — Análisis de línea de tiempo (timeline)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/209-analisis-de-linea-de-tiempo-timeline/README.md).
 
 ### HKCU
 
@@ -7133,6 +8681,30 @@ Uso de una relación romántica o sexual simulada o aprovechada para obtener inf
 
 **Aparece en 1 clase(s):** [Clase 375 — Trampas románticas, honey trap, kompromat y estafas de romance](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/375-trampas-romanticas-honey-trap-kompromat-y-estafas-de-romance/README.md).
 
+### Honeypot
+
+Sistema instrumentado como objetivo.
+
+**Aparece en 1 clase(s):** [Clase 194 — Deception: honeypots y honeytokens](../classes/parte-8-blue-team-deteccion-y-soc/194-deception-honeypots-y-honeytokens/README.md).
+
+### Honeytoken
+
+Dato sintético cuyo uso alerta.
+
+**Aparece en 1 clase(s):** [Clase 194 — Deception: honeypots y honeytokens](../classes/parte-8-blue-team-deteccion-y-soc/194-deception-honeypots-y-honeytokens/README.md).
+
+### Hook
+
+Redirección o instrumentación de una función para observar o alterar su ejecución.
+
+**Aparece en 1 clase(s):** [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md).
+
+### Host de script
+
+Aplicación responsable de interpretar o ejecutar el contenido, como PowerShell o Windows Script Host.
+
+**Aparece en 1 clase(s):** [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md).
+
 ### Host-only
 
 Red VM ↔ host, sin Internet
@@ -7162,6 +8734,12 @@ Objetivo que respondió a alguna sonda de descubrimiento
 Se ejecuta una vez por host que cumpla la condición
 
 **Aparece en 1 clase(s):** [Clase 32 — Nmap Scripting Engine (NSE)](../classes/parte-1-redes-y-seguridad-de-redes/032-nmap-scripting-engine-nse/README.md).
+
+### Hotwash
+
+Debrief inmediato.
+
+**Aparece en 1 clase(s):** [Clase 219 — Ejercicios de mesa (tabletop)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/219-ejercicios-de-mesa-tabletop/README.md).
 
 ### HS256
 
@@ -7235,6 +8813,12 @@ HTTP transportado sobre TLS: canal cifrado y autenticado.
 
 **Aparece en 1 clase(s):** [Clase 13 — HTTP, HTTPS y la arquitectura de la web moderna](../classes/parte-0-fundamentos-y-prerrequisitos/013-http-https-y-la-arquitectura-de-la-web-moderna/README.md).
 
+### Huella
+
+Conjunto de artefactos y telemetría generado por una acción.
+
+**Aparece en 1 clase(s):** [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md).
+
 ### Huella de pila
 
 Conjunto de rasgos de implementación (TTL, ventana, opciones, ISN)
@@ -7255,9 +8839,9 @@ Sinónimo informal de ingeniería social que destaca el aprovechamiento de proce
 
 ### Human-in-the-loop
 
-Diseño que asigna revisión humana con autoridad real.
+Persona que aprueba o detiene acciones con información y autoridad suficientes.
 
-**Aparece en 1 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
+**Aparece en 3 clase(s):** [Clase 196 — Automatización con SOAR](../classes/parte-8-blue-team-deteccion-y-soc/196-automatizacion-con-soar/README.md), [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md), [Clase 339 — Riesgos, guardrails, OPSEC y ética del hacking con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md).
 
 ### Human source
 
@@ -7291,6 +8875,24 @@ Tarea limitada por espera de entrada/salida, no por CPU
 
 **Aparece en 1 clase(s):** [Clase 16 — Python para seguridad: sockets y programación de red](../classes/parte-0-fundamentos-y-prerrequisitos/016-python-para-seguridad-sockets-y-programacion-de-red/README.md).
 
+### IaaS (Infrastructure as a Service)
+
+Modelo en el que el proveedor entrega cómputo, red y almacenamiento virtualizados; el cliente suele administrar sistema invitado, aplicaciones, identidades y reglas.
+
+**Aparece en 1 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md).
+
+### IaC (Infrastructure as Code)
+
+Definición de la infraestructura en archivos versionados que una herramienta aplica; permite revisarla antes de desplegar, pero un error se replica a escala.
+
+**Aparece en 3 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md), [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md), [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
+
+### IAM (Identity and Access Management)
+
+Conjunto de identidades, políticas y mecanismos que deciden quién puede hacer qué sobre cada recurso; en la nube es crítico porque las acciones administrativas llegan por API.
+
+**Aparece en 2 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md), [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
 ### IAT vacía
 
 Síntoma de resolución dinámica
@@ -7321,6 +8923,12 @@ Scripting de IDA
 
 **Aparece en 1 clase(s):** [Clase 132 — IDA Pro y radare2](../classes/parte-5-explotacion-de-sistemas-y-binarios/132-ida-pro-y-radare2/README.md).
 
+### Idempotencia
+
+Propiedad de una operación que, repetida, no produce efectos adicionales; es necesaria cuando los eventos se reintentan o llegan duplicados.
+
+**Aparece en 2 clase(s):** [Clase 196 — Automatización con SOAR](../classes/parte-8-blue-team-deteccion-y-soc/196-automatizacion-con-soar/README.md), [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
+
 ### Idempotente
 
 Operación que repetida produce el mismo efecto que una sola vez.
@@ -7338,6 +8946,18 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 La verificación se centra en quién y con qué, no en dónde
 
 **Aparece en 1 clase(s):** [Clase 42 — Segmentación de red y arquitectura Zero Trust](../classes/parte-1-redes-y-seguridad-de-redes/042-segmentacion-de-red-y-arquitectura-zero-trust/README.md).
+
+### Identidad de carga (workload identity)
+
+Identidad que la plataforma asigna a una aplicación o servicio para autenticarse sin un secreto inicial que el equipo tenga que guardar.
+
+**Aparece en 1 clase(s):** [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md).
+
+### Identidad de servicio
+
+Cuenta propia de un agente o carga de trabajo, distinta de la de las personas.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
 
 ### Identificación de hash
 
@@ -7435,11 +9055,23 @@ Plantilla en capas a partir de la cual se ejecuta un contenedor
 
 **Aparece en 1 clase(s):** [Clase 366 — Familias CWE (4): configuración, dependencias, contenedores, APIs, nube y sistemas operativos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md).
 
+### Imagen raw
+
+Copia sectorial sin contenedor adicional.
+
+**Aparece en 1 clase(s):** [Clase 203 — Adquisición forense: discos e imágenes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/203-adquisicion-forense-discos-e-imagenes/README.md).
+
+### IMDS (Instance Metadata Service)
+
+Servicio local de la instancia que entrega metadatos y, según la configuración, credenciales temporales de su rol; por eso interesa a quien compromete una aplicación.
+
+**Aparece en 1 clase(s):** [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md).
+
 ### IMDSv2
 
-Metadata con token que un SSRF simple no puede alcanzar
+Versión del servicio de metadatos de AWS que exige un token de sesión obtenido con `PUT`; reduce varias rutas de SSRF, pero no corrige la aplicación ni un rol excesivo.
 
-**Aparece en 1 clase(s):** [Clase 99 — Server-Side Request Forgery (SSRF)](../classes/parte-4-seguridad-de-aplicaciones-web/099-server-side-request-forgery-ssrf/README.md).
+**Aparece en 2 clase(s):** [Clase 99 — Server-Side Request Forgery (SSRF)](../classes/parte-4-seguridad-de-aplicaciones-web/099-server-side-request-forgery-ssrf/README.md), [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md).
 
 ### Immunity / WinDbg
 
@@ -7455,7 +9087,7 @@ Suite de Python con implementaciones de PsExec, WMI, etc.
 
 ### Impact assessment
 
-Evaluación contextual de efectos, afectados y mitigaciones.
+Análisis de efectos, afectados y mitigaciones en un contexto concreto.
 
 **Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
 
@@ -7477,11 +9109,17 @@ Qué significa para la organización y con qué urgencia
 
 **Aparece en 1 clase(s):** [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md).
 
+### Impersonación (impersonation)
+
+Actuar temporalmente como una cuenta de servicio con permiso para ello; evita archivos de clave, pero quien puede hacerlo obtiene sus capacidades.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
 ### Impersonation
 
-Actuar como otra persona o rol para obtener confianza o acceso.
+Presentarse como otra persona, organización o agente para obtener confianza.
 
-**Aparece en 1 clase(s):** [Clase 373 — Pretexting, impersonation y elicitation desde la defensa](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/373-pretexting-impersonation-y-elicitation-desde-la-defensa/README.md).
+**Aparece en 2 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md), [Clase 373 — Pretexting, impersonation y elicitation desde la defensa](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/373-pretexting-impersonation-y-elicitation-desde-la-defensa/README.md).
 
 ### imphash
 
@@ -7507,6 +9145,24 @@ Falta de conocimiento representada y comunicada explícitamente.
 
 **Aparece en 1 clase(s):** [Clase 277 — Gestión de riesgos: cuantitativa y cualitativa](../classes/parte-14-grc-riesgo-y-cumplimiento/277-gestion-de-riesgos-cuantitativa-y-cualitativa/README.md).
 
+### Incident
+
+suceso que compromete o amenaza de forma inminente la seguridad
+
+**Aparece en 1 clase(s):** [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
+### Incidente
+
+Ocurrencia que compromete o amenaza objetivos de seguridad.
+
+**Aparece en 1 clase(s):** [Clase 202 — El ciclo de respuesta a incidentes (NIST y SANS)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/202-el-ciclo-de-respuesta-a-incidentes-nist-y-sans/README.md).
+
+### Inconcluso
+
+Evidencia insuficiente para decidir.
+
+**Aparece en 1 clase(s):** [Clase 188 — Threat hunting: metodología](../classes/parte-8-blue-team-deteccion-y-soc/188-threat-hunting-metodologia/README.md).
+
 ### Indemnización / seguro
 
 Reparto de responsabilidad ante daños accidentales
@@ -7519,11 +9175,35 @@ Directores sin vínculo con la gestión que supervisan una investigación.
 
 **Aparece en 1 clase(s):** [Clase 381 — Caso NVIDIA y análisis comparado (capstone)](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/381-caso-nvidia-y-analisis-comparado-capstone/README.md).
 
+### Indicador
+
+Patrón contextualizado que puede señalar actividad.
+
+**Aparece en 2 clase(s):** [Clase 195 — Threat intelligence operacional](../classes/parte-8-blue-team-deteccion-y-soc/195-threat-intelligence-operacional/README.md), [Clase 197 — Métricas y madurez del SOC](../classes/parte-8-blue-team-deteccion-y-soc/197-metricas-y-madurez-del-soc/README.md).
+
+### Indicador observable
+
+Señal que permite inferir una actividad o intención.
+
+**Aparece en 1 clase(s):** [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md).
+
 ### Indication
 
 Actualización GATT que requiere confirmación.
 
 **Aparece en 1 clase(s):** [Clase 271 — Seguridad de Bluetooth, BLE y radio IoT de corto alcance](../classes/parte-13-seguridad-movil-iot-e-inalambrica/271-seguridad-de-bluetooth-y-ble/README.md).
+
+### Indicator of compromise (IoC)
+
+Rastro observable asociado a actividad maliciosa, con caducidad
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
+### Índice
+
+Estructura optimizada para buscar campos.
+
+**Aparece en 1 clase(s):** [Clase 183 — SIEM: arquitectura y componentes](../classes/parte-8-blue-team-deteccion-y-soc/183-siem-arquitectura-y-componentes/README.md).
 
 ### Índice de medición
 
@@ -7543,6 +9223,12 @@ Simula Internet (DNS, HTTP, SMTP) para el malware
 
 **Aparece en 1 clase(s):** [Clase 142 — Laboratorio seguro de análisis de malware](../classes/parte-6-analisis-de-malware/142-laboratorio-seguro-de-analisis-de-malware/README.md).
 
+### Inferencia
+
+Conclusión razonada desde hechos.
+
+**Aparece en 1 clase(s):** [Clase 198 — Casos de estudio de detección](../classes/parte-8-blue-team-deteccion-y-soc/198-casos-de-estudio-de-deteccion/README.md).
+
 ### Influencer no corroborado
 
 Cuenta cuya autoridad o vínculo no está demostrado por fuentes independientes.
@@ -7561,11 +9247,23 @@ Configuración declarativa del bundle y varias superficies.
 
 **Aparece en 1 clase(s):** [Clase 264 — Pentest de aplicaciones iOS](../classes/parte-13-seguridad-movil-iot-e-inalambrica/264-pentest-de-aplicaciones-ios/README.md).
 
-### Información,
+### Información
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 343 — Taxonomía técnica de cheats](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/343-taxonomia-tecnica-cheats/README.md).
+
+### Información crítica
+
+Dato cuya exposición perjudica la seguridad o validez del ejercicio.
+
+**Aparece en 1 clase(s):** [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md).
+
+### Information credibility
+
+Grado en que un dato concreto está respaldado
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
 
 ### informationschema
 
@@ -7591,17 +9289,47 @@ Necesita TTPs para construir detecciones
 
 **Aparece en 1 clase(s):** [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md).
 
+### Ingest pipeline
+
+Transformaciones aplicadas antes de indexar.
+
+**Aparece en 1 clase(s):** [Clase 185 — Elastic Stack y Wazuh](../classes/parte-8-blue-team-deteccion-y-soc/185-elastic-stack-y-wazuh/README.md).
+
 ### Initial access broker
 
 Intermediario que transfiere acceso obtenido a otro actor
 
 **Aparece en 1 clase(s):** [Clase 150 — Ransomware: anatomía y análisis](../classes/parte-6-analisis-de-malware/150-ransomware-anatomia-y-analisis/README.md).
 
+### Inject
+
+Información añadida durante el escenario.
+
+**Aparece en 1 clase(s):** [Clase 219 — Ejercicios de mesa (tabletop)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/219-ejercicios-de-mesa-tabletop/README.md).
+
+### Injection attack
+
+Introducir un flujo falso sin pasar por el sensor legítimo.
+
+**Aparece en 1 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
+
+### Inmutabilidad
+
+Protección configurada que impide modificar o borrar registros durante un periodo; su fuerza depende de quién puede cambiar esa configuración.
+
+**Aparece en 2 clase(s):** [Clase 213 — Anti-forense y sus contramedidas](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/213-anti-forense-y-sus-contramedidas/README.md), [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
+
 ### innerHTML
 
 Sink que interpreta HTML; peligroso con datos del usuario
 
 **Aparece en 1 clase(s):** [Clase 97 — XSS almacenado y basado en DOM](../classes/parte-4-seguridad-de-aplicaciones-web/097-xss-almacenado-y-basado-en-dom/README.md).
+
+### Inode
+
+Estructura de metadatos en ext4.
+
+**Aparece en 1 clase(s):** [Clase 204 — Forense de sistemas de archivos: NTFS y ext4](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/204-forense-de-sistemas-de-archivos-ntfs-y-ext4/README.md).
 
 ### Input
 
@@ -7651,11 +9379,11 @@ Observación o modificación controlada del proceso en ejecución.
 
 **Aparece en 1 clase(s):** [Clase 262 — Pentest de aplicaciones Android](../classes/parte-13-seguridad-movil-iot-e-inalambrica/262-pentest-de-aplicaciones-android/README.md).
 
-### Integridad,
+### Integridad
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
-**Aparece en 2 clase(s):** [Clase 345 — Trainers e instrumentación del cliente](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/345-trainers-instrumentacion-cliente/README.md), [Clase 353 — Arquitecturas Anti-Cheat](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/353-arquitecturas-anticheat/README.md).
+**Aparece en 3 clase(s):** [Clase 201 — Fundamentos de DFIR y cadena de custodia](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/201-fundamentos-de-dfir-y-cadena-de-custodia/README.md), [Clase 345 — Trainers e instrumentación del cliente](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/345-trainers-instrumentacion-cliente/README.md), [Clase 353 — Arquitecturas Anti-Cheat](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/353-arquitecturas-anticheat/README.md).
 
 ### Integridad, no confidencialidad
 
@@ -7668,6 +9396,18 @@ La firma protege de manipulación, no de lectura
 Juicio útil para decidir, producido al analizar información. Formal: producto de recolectar, procesar, analizar y difundir información para apoyar decisiones.
 
 **Aparece en 1 clase(s):** [Clase 371 — Mapa de disciplinas: espionaje, inteligencia y contrainteligencia](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/371-mapa-de-disciplinas-espionaje-inteligencia-y-contrainteligencia/README.md).
+
+### Intelligence cycle
+
+Dirección, recolección, procesamiento, análisis, difusión y retroalimentación
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
+### Interacción baja/alta
+
+Funcionalidad ofrecida al visitante.
+
+**Aparece en 1 clase(s):** [Clase 194 — Deception: honeypots y honeytokens](../classes/parte-8-blue-team-deteccion-y-soc/194-deception-honeypots-y-honeytokens/README.md).
 
 ### Interacción del usuario (UI)
 
@@ -7711,7 +9451,7 @@ Función lógica dentro de un dispositivo USB.
 
 **Aparece en 1 clase(s):** [Clase 177 — Red teaming físico](../classes/parte-7-red-team-y-operaciones-ofensivas/177-red-teaming-fisico/README.md).
 
-### Internal,
+### Internal
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -7771,7 +9511,7 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 **Aparece en 1 clase(s):** [Clase 354 — Server-side Anti-Cheat y diseño autoritativo](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/354-server-side-anticheat-diseno-autoritativo/README.md).
 
-### Inventario,
+### Inventario
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -7794,6 +9534,18 @@ Resultado del mapeo; base de las pruebas posteriores
 No hay patrón que detectar automáticamente
 
 **Aparece en 1 clase(s):** [Clase 109 — Vulnerabilidades de lógica de negocio](../classes/parte-4-seguridad-de-aplicaciones-web/109-vulnerabilidades-de-logica-de-negocio/README.md).
+
+### Inyección
+
+Código o datos introducidos en otro proceso.
+
+**Aparece en 1 clase(s):** [Clase 207 — Forense de memoria RAM con Volatility](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/207-forense-de-memoria-ram-con-volatility/README.md).
+
+### Inyección activada
+
+La instrucción se ejecuta cuando ocurre un evento o acción posterior.
+
+**Aparece en 1 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
 
 ### Inyección ciega
 
@@ -7819,6 +9571,14 @@ Entrada del usuario ejecutada como comando del sistema
 
 **Aparece en 1 clase(s):** [Clase 95 — Inyección de comandos del sistema operativo](../classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md).
 
+### Inyección de prompts (prompt injection)
+
+Texto que hace que el modelo siga instrucciones no previstas por quien construyó la aplicación.
+
+**Claves de búsqueda normalizadas:** `inyeccion de prompt`, `inyeccion de prompts`, `prompt injection`.
+
+**Aparece en 1 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
+
 ### Inyección de script
 
 Interpolar entrada de terceros dentro de un script de shell de un workflow
@@ -7831,11 +9591,19 @@ El dato se almacena sin efecto aparente y se interpreta más tarde, en otro proc
 
 **Aparece en 1 clase(s):** [Clase 95 — Inyección de comandos del sistema operativo](../classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md).
 
-### Inyección indirecta
+### Inyección directa
 
-Instrucción hostil incorporada en contenido externo.
+La instrucción hostil la escribe el propio usuario.
 
 **Aparece en 1 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
+
+### Inyección indirecta de prompts
+
+Inyección indirecta: instrucciones que llegan en contenido que el agente lee, no del operador.
+
+**Claves de búsqueda normalizadas:** `indirect prompt injection`, `inyeccion indirecta`.
+
+**Aparece en 2 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md), [Clase 339 — Riesgos, guardrails, OPSEC y ética del hacking con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md).
 
 ### Inyección NoSQL
 
@@ -7989,7 +9757,7 @@ Decompilador de Dalvik a Java casi legible
 
 Modificación que amplía acceso; altera el modelo del dispositivo de prueba.
 
-**Aparece en 1 clase(s):** [Clase 264 — Pentest de aplicaciones iOS](../classes/parte-13-seguridad-movil-iot-e-inalambrica/264-pentest-de-aplicaciones-ios/README.md).
+**Aparece en 2 clase(s):** [Clase 264 — Pentest de aplicaciones iOS](../classes/parte-13-seguridad-movil-iot-e-inalambrica/264-pentest-de-aplicaciones-ios/README.md), [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
 
 ### Jeopardy
 
@@ -8003,6 +9771,12 @@ Composición porcentual del tráfico de la captura
 
 **Aparece en 1 clase(s):** [Clase 27 — Análisis de tráfico: filtros, seguimiento de flujos y estadísticas](../classes/parte-1-redes-y-seguridad-de-redes/027-analisis-de-trafico-filtros-seguimiento-de-flujos-y-estadisticas/README.md).
 
+### Jerarquía de recursos (resource hierarchy)
+
+Organización, carpetas, proyectos y recursos de Google Cloud; las políticas fijadas arriba se heredan hacia abajo.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
 ### Jinja2 / Twig
 
 Motores con sintaxis de dobles llaves
@@ -8011,9 +9785,9 @@ Motores con sintaxis de dobles llaves
 
 ### Jitter
 
-Variación aleatoria del intervalo de check-in
+Variación aplicada al intervalo de comunicación; no garantiza ocultación.
 
-**Aparece en 2 clase(s):** [Clase 149 — Comunicaciones de comando y control (C2) del malware](../classes/parte-6-analisis-de-malware/149-comunicaciones-de-comando-y-control-c2-del-malware/README.md), [Clase 164 — Diseño de infraestructura de comando y control (C2)](../classes/parte-7-red-team-y-operaciones-ofensivas/164-diseno-de-infraestructura-de-comando-y-control-c2/README.md).
+**Aparece en 4 clase(s):** [Clase 149 — Comunicaciones de comando y control (C2) del malware](../classes/parte-6-analisis-de-malware/149-comunicaciones-de-comando-y-control-c2-del-malware/README.md), [Clase 164 — Diseño de infraestructura de comando y control (C2)](../classes/parte-7-red-team-y-operaciones-ofensivas/164-diseno-de-infraestructura-de-comando-y-control-c2/README.md), [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md), [Clase 193 — Detección de C2 y beaconing](../classes/parte-8-blue-team-deteccion-y-soc/193-deteccion-de-c2-y-beaconing/README.md).
 
 ### Jitter / sleep
 
@@ -8045,6 +9819,18 @@ Herramientas de cracking (CPU y GPU)
 
 **Aparece en 1 clase(s):** [Clase 80 — Cracking de contraseñas con John y Hashcat](../classes/parte-3-hacking-etico-y-pentesting-metodologia/080-cracking-de-contrasenas-con-john-y-hashcat/README.md).
 
+### Journal
+
+Registro para consistencia del sistema de archivos.
+
+**Aparece en 1 clase(s):** [Clase 204 — Forense de sistemas de archivos: NTFS y ext4](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/204-forense-de-sistemas-de-archivos-ntfs-y-ext4/README.md).
+
+### journald
+
+Servicio de eventos de systemd.
+
+**Aparece en 1 clase(s):** [Clase 206 — Análisis de artefactos de Linux](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/206-analisis-de-artefactos-de-linux/README.md).
+
 ### Journaling
 
 Registro del sistema de ficheros que persiste cambios
@@ -8056,6 +9842,12 @@ Registro del sistema de ficheros que persiste cambios
 Aplicación web vulnerable de OWASP para práctica
 
 **Aparece en 1 clase(s):** [Clase 22 — Docker y contenedores para laboratorios de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/022-docker-y-contenedores-para-laboratorios-de-seguridad/README.md).
+
+### Jump List
+
+Historial de elementos asociados a una aplicación.
+
+**Aparece en 1 clase(s):** [Clase 205 — Análisis de artefactos de Windows](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/205-analisis-de-artefactos-de-windows/README.md).
 
 ### JWT
 
@@ -8089,6 +9881,12 @@ ASLR del kernel; exige un leak de kernel
 
 **Aparece en 1 clase(s):** [Clase 139 — Kernel exploitation: introducción](../classes/parte-5-explotacion-de-sistemas-y-binarios/139-kernel-exploitation-introduccion/README.md).
 
+### KDC
+
+Servicio de distribución de claves que emite tickets Kerberos en el dominio.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
+
 ### KDF
 
 Función de derivación de clave, lenta a propósito para contraseñas
@@ -8112,6 +9910,12 @@ bcrypt, scrypt, Argon2; diseñado para resistir el cracking
 Clave maestra que cifra otras claves; vive en el KMS/HSM
 
 **Aparece en 1 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md).
+
+### Kerberoasting
+
+Obtención de TGS para comprobar candidatos de contraseña fuera de línea.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
 
 ### Kerberos
 
@@ -8142,6 +9946,12 @@ Caída del sistema; riesgo de los exploits de kernel
 Catálogo de CISA de vulnerabilidades con explotación activa confirmada
 
 **Aparece en 2 clase(s):** [Clase 240 — SCA: dependencias y riesgo de terceros](../classes/parte-11-devsecops-y-seguridad-del-sdlc/240-sca-dependencias-y-riesgo-de-terceros/README.md), [Clase 369 — EPSS, CISA KEV y priorización por riesgo: qué arreglar primero](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md).
+
+### Key Vault
+
+Almacén gestionado de Azure para claves, secretos y certificados, con autorización y registro de accesos.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
 
 ### Keychain
 
@@ -8187,9 +9997,21 @@ Recupera credenciales de la memoria de LSASS
 
 ### KMS
 
-Servicio gestionado de claves en la nube
+Servicio gestionado de claves que controla quién puede administrarlas y usarlas, y registra su uso.
 
-**Aparece en 1 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md).
+**Aparece en 3 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md), [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md), [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md).
+
+### Knowledge base
+
+Conjunto estructurado y versionado de objetos y relaciones
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Known-good
+
+Estado cuya confianza fue validada.
+
+**Aparece en 1 clase(s):** [Clase 216 — Contención, erradicación y recuperación](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md).
 
 ### Kompromat
 
@@ -8221,13 +10043,43 @@ Aísla las tablas de páginas de usuario y kernel
 
 **Aparece en 1 clase(s):** [Clase 139 — Kernel exploitation: introducción](../classes/parte-5-explotacion-de-sistemas-y-binarios/139-kernel-exploitation-introduccion/README.md).
 
+### KQL
+
+Lenguaje de filtrado de Kibana.
+
+**Aparece en 1 clase(s):** [Clase 185 — Elastic Stack y Wazuh](../classes/parte-8-blue-team-deteccion-y-soc/185-elastic-stack-y-wazuh/README.md).
+
+### krbtgt
+
+Cuenta especial cuyas claves usa el KDC para proteger TGT.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
+
 ### KRI
 
-Indicador de riesgo clave: métrica que anticipa que un riesgo se acerca a su apetito.
+Métrica que avisa de que la exposición se acerca al apetito.
 
 **Aparece en 2 clase(s):** [Clase 287 — Métricas de seguridad: KPIs y KRIs](../classes/parte-14-grc-riesgo-y-cumplimiento/287-metricas-de-seguridad-kpis-y-kris/README.md), [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
 
+### kube-bench
+
+Herramienta que comprueba la configuración de un clúster contra el CIS Kubernetes Benchmark; no evalúa la aplicación ni todas las rutas de ataque.
+
+**Aparece en 1 clase(s):** [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
+### kubelet
+
+Agente de cada nodo que ejecuta los Pods asignados y expone una API operativa; sin autenticación y autorización permite actuar sobre ellos.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
+
 ## L
+
+### Label laundering
+
+Pérdida de la marca de origen al transformar o guardar un dato
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
 
 ### Laboratorio aislado
 
@@ -8253,6 +10105,12 @@ Contraseña de administrador local única por máquina
 
 **Aparece en 1 clase(s):** [Clase 78 — Movimiento lateral en la red](../classes/parte-3-hacking-etico-y-pentesting-metodologia/078-movimiento-lateral-en-la-red/README.md).
 
+### Latencia de ingesta
+
+Diferencia entre ocurrencia y disponibilidad para consulta.
+
+**Aparece en 1 clase(s):** [Clase 182 — Logging y fuentes de telemetría](../classes/parte-8-blue-team-deteccion-y-soc/182-logging-y-fuentes-de-telemetria/README.md).
+
 ### Latencia por salto
 
 Cada pivote añade retardo y fragilidad
@@ -8264,6 +10122,18 @@ Cada pivote añade retardo y fragilidad
 Capa de Navigator que representa un plan o una cobertura
 
 **Aparece en 1 clase(s):** [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md).
+
+### Layer (capa de función)
+
+Paquete de código o bibliotecas que comparten varias funciones; quien puede modificarlo cambia lo que ejecutan.
+
+**Aparece en 1 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
+
+### LDAP
+
+Protocolo estándar para consultar y actualizar servicios de directorio.
+
+**Aparece en 1 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
 
 ### LDAP anónimo
 
@@ -8321,11 +10191,11 @@ Gadget típico de pivote de pila
 
 ### Legal hold
 
-Orden de conservar datos por razón jurídica.
+Preservación frente a borrado según autoridad.
 
-**Aparece en 1 clase(s):** [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md).
+**Aparece en 3 clase(s):** [Clase 212 — Forense en la nube](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/212-forense-en-la-nube/README.md), [Clase 218 — Reporte forense y aspectos legales](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/218-reporte-forense-y-aspectos-legales/README.md), [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md).
 
-### Legítimo,
+### Legítimo
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -8411,6 +10281,12 @@ Mayor disposición a colaborar con quien nos agrada.
 
 **Aparece en 1 clase(s):** [Clase 372 — Psicología de la manipulación y resistencia a la presión](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/372-psicologia-de-la-manipulacion-y-resistencia-a-la-presion/README.md).
 
+### Limitación
+
+Condición que restringe interpretación.
+
+**Aparece en 1 clase(s):** [Clase 218 — Reporte forense y aspectos legales](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/218-reporte-forense-y-aspectos-legales/README.md).
+
 ### Limitación de tasa
 
 Encarece los ataques que necesitan muchas peticiones
@@ -8422,6 +10298,18 @@ Encarece los ataques que necesitan muchas peticiones
 Parte del objetivo que una herramienta no puede analizar
 
 **Aparece en 1 clase(s):** [Clase 366 — Familias CWE (4): configuración, dependencias, contenedores, APIs, nube y sistemas operativos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md).
+
+### Límite de concurrencia (concurrency limit)
+
+Tope de ejecuciones simultáneas de una función; acota el costo y la presión sobre dependencias, a cambio de posibles rechazos o esperas.
+
+**Aparece en 1 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
+
+### Límite de confianza
+
+Punto en que datos de menor autoridad llegan a un componente con más autoridad.
+
+**Aparece en 1 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
 
 ### Límite de profundidad
 
@@ -8455,9 +10343,15 @@ Unidad soviética dedicada a obtener tecnología occidental (según el relato de
 
 ### Línea base
 
-Conjunto heredado que se gestiona sin permitir nuevos hallazgos equivalentes.
+Medición inicial usada para atribuir correctamente el efecto de una variación.
 
-**Aparece en 2 clase(s):** [Clase 236 — Secure SDLC y filosofía shift-left](../classes/parte-11-devsecops-y-seguridad-del-sdlc/236-secure-sdlc-y-filosofia-shift-left/README.md), [Clase 238 — SAST: análisis estático de código](../classes/parte-11-devsecops-y-seguridad-del-sdlc/238-sast-analisis-estatico-de-codigo/README.md).
+**Aparece en 3 clase(s):** [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md), [Clase 236 — Secure SDLC y filosofía shift-left](../classes/parte-11-devsecops-y-seguridad-del-sdlc/236-secure-sdlc-y-filosofia-shift-left/README.md), [Clase 238 — SAST: análisis estático de código](../classes/parte-11-devsecops-y-seguridad-del-sdlc/238-sast-analisis-estatico-de-codigo/README.md).
+
+### Línea base de privilegios
+
+Inventario aprobado de permisos, propietarios y delegaciones sensibles.
+
+**Aparece en 1 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md).
 
 ### Línea de comandos
 
@@ -8525,6 +10419,18 @@ El byte menos significativo se almacena primero
 
 **Aparece en 1 clase(s):** [Clase 116 — Arquitectura x86/x64 y lenguaje ensamblador](../classes/parte-5-explotacion-de-sistemas-y-binarios/116-arquitectura-x86-x64-y-lenguaje-ensamblador/README.md).
 
+### Live acquisition
+
+Recolección con sistema en ejecución.
+
+**Aparece en 1 clase(s):** [Clase 203 — Adquisición forense: discos e imágenes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/203-adquisicion-forense-discos-e-imagenes/README.md).
+
+### Live response
+
+Sesión remota controlada.
+
+**Aparece en 1 clase(s):** [Clase 189 — Análisis de endpoints con EDR](../classes/parte-8-blue-team-deteccion-y-soc/189-analisis-de-endpoints-con-edr/README.md).
+
 ### Living off the land (LotL)
 
 Abusar de herramientas legítimas del sistema
@@ -8559,7 +10465,7 @@ Amplificador de bajo ruido; no corrige saturación previa.
 
 Acceso directo de Windows usado como lanzador dentro de un contenedor
 
-**Aparece en 1 clase(s):** [Clase 166 — Phishing y entrega de payloads](../classes/parte-7-red-team-y-operaciones-ofensivas/166-phishing-y-entrega-de-payloads/README.md).
+**Aparece en 2 clase(s):** [Clase 166 — Phishing y entrega de payloads](../classes/parte-7-red-team-y-operaciones-ofensivas/166-phishing-y-entrega-de-payloads/README.md), [Clase 205 — Análisis de artefactos de Windows](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/205-analisis-de-artefactos-de-windows/README.md).
 
 ### local
 
@@ -8585,11 +10491,35 @@ Hacer que el exploit funcione contra el objetivo real
 
 **Aparece en 1 clase(s):** [Clase 138 — Desarrollo de exploits moderno](../classes/parte-5-explotacion-de-sistemas-y-binarios/138-desarrollo-de-exploits-moderno/README.md).
 
+### Lock file (.terraform.lock.hcl)
+
+Archivo que fija las versiones y los hashes de los providers; no fija del mismo modo los módulos remotos.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
+
 ### Lockfile
 
 Registro reproducible de versiones e integridad resueltas.
 
 **Aparece en 1 clase(s):** [Clase 240 — SCA: dependencias y riesgo de terceros](../classes/parte-11-devsecops-y-seguridad-del-sdlc/240-sca-dependencias-y-riesgo-de-terceros/README.md).
+
+### Log del plano de gestión (management log)
+
+Registro de las actividades administrativas que cubre el proveedor; es la base para saber quién cambió qué por API.
+
+**Aparece en 1 clase(s):** [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
+
+### Log rotation
+
+Archivado y reemplazo periódico de logs.
+
+**Aparece en 1 clase(s):** [Clase 206 — Análisis de artefactos de Linux](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/206-analisis-de-artefactos-de-linux/README.md).
+
+### Log tampering
+
+Modificación o eliminación de registros.
+
+**Aparece en 1 clase(s):** [Clase 213 — Anti-forense y sus contramedidas](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/213-anti-forense-y-sus-contramedidas/README.md).
 
 ### Logaritmo discreto
 
@@ -8609,11 +10539,23 @@ Ataque que explotó grupos DH de 1024 bits compartidos
 
 **Aparece en 1 clase(s):** [Clase 53 — Intercambio de claves: Diffie-Hellman](../classes/parte-2-criptografia-aplicada/053-intercambio-de-claves-diffie-hellman/README.md).
 
+### Logon remoto
+
+Sesión iniciada desde otro sistema.
+
+**Aparece en 1 clase(s):** [Clase 192 — Detección de movimiento lateral](../classes/parte-8-blue-team-deteccion-y-soc/192-deteccion-de-movimiento-lateral/README.md).
+
 ### Logon Type
 
 Campo del evento 4624/4625 que indica el tipo de acceso
 
-**Aparece en 1 clase(s):** [Clase 8 — Windows esencial para seguridad: arquitectura, registro y servicios](../classes/parte-0-fundamentos-y-prerrequisitos/008-windows-esencial-para-seguridad-arquitectura-registro-y-servicios/README.md).
+**Aparece en 2 clase(s):** [Clase 8 — Windows esencial para seguridad: arquitectura, registro y servicios](../classes/parte-0-fundamentos-y-prerrequisitos/008-windows-esencial-para-seguridad-arquitectura-registro-y-servicios/README.md), [Clase 190 — Análisis de logs de Windows: Event Logs y Sysmon](../classes/parte-8-blue-team-deteccion-y-soc/190-analisis-de-logs-de-windows-event-logs-y-sysmon/README.md).
+
+### Logsource
+
+Categoría, producto y servicio esperados.
+
+**Aparece en 1 clase(s):** [Clase 186 — Escritura de reglas de detección con Sigma](../classes/parte-8-blue-team-deteccion-y-soc/186-escritura-de-reglas-de-deteccion-con-sigma/README.md).
 
 ### LOLBAS
 
@@ -8671,9 +10613,9 @@ Representación del aporte a un pool que puede otorgar derecho a retirar liquide
 
 ### LSASS
 
-Proceso de Windows que custodia credenciales en memoria
+Proceso de autoridad de seguridad local que participa en autenticación.
 
-**Aparece en 2 clase(s):** [Clase 8 — Windows esencial para seguridad: arquitectura, registro y servicios](../classes/parte-0-fundamentos-y-prerrequisitos/008-windows-esencial-para-seguridad-arquitectura-registro-y-servicios/README.md), [Clase 74 — Meterpreter y post-explotación](../classes/parte-3-hacking-etico-y-pentesting-metodologia/074-meterpreter-y-post-explotacion/README.md).
+**Aparece en 3 clase(s):** [Clase 8 — Windows esencial para seguridad: arquitectura, registro y servicios](../classes/parte-0-fundamentos-y-prerrequisitos/008-windows-esencial-para-seguridad-arquitectura-registro-y-servicios/README.md), [Clase 74 — Meterpreter y post-explotación](../classes/parte-3-hacking-etico-y-pentesting-metodologia/074-meterpreter-y-post-explotacion/README.md), [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md).
 
 ### LSB
 
@@ -8718,6 +10660,12 @@ Saturar la CAM para degradar el switch a comportamiento de hub
 Orden inseguro usado por TLS 1.2; habilita Lucky13
 
 **Aparece en 1 clase(s):** [Clase 52 — HMAC y autenticación de mensajes](../classes/parte-2-criptografia-aplicada/052-hmac-y-autenticacion-de-mensajes/README.md).
+
+### MACB
+
+Tiempos de modificación, acceso, cambio y nacimiento.
+
+**Aparece en 1 clase(s):** [Clase 204 — Forense de sistemas de archivos: NTFS y ext4](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/204-forense-de-sistemas-de-archivos-ntfs-y-ext4/README.md).
 
 ### Mach-O
 
@@ -8827,6 +10775,24 @@ Interposición del atacante entre dos hosts del mismo segmento
 
 **Aparece en 1 clase(s):** [Clase 39 — Ataques de capa 2: ARP spoofing y VLAN hopping](../classes/parte-1-redes-y-seguridad-de-redes/039-ataques-de-capa-2-arp-spoofing-y-vlan-hopping/README.md).
 
+### Managed identity (identidad administrada)
+
+Identidad que Azure gestiona para una carga y con la que esta obtiene tokens sin guardar un secreto; sigue necesitando permisos mínimos.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
+### Management Group (grupo de administración)
+
+Contenedor jerárquico de suscripciones que permite heredar políticas y accesos en toda la organización.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
+### Mandato
+
+Autoridad y preguntas autorizadas.
+
+**Aparece en 1 clase(s):** [Clase 218 — Reporte forense y aspectos legales](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/218-reporte-forense-y-aspectos-legales/README.md).
+
 ### Manejador de eventos
 
 `onerror`, `onload`; ejecuta JS sin la etiqueta script
@@ -8838,6 +10804,18 @@ Interposición del atacante entre dos hosts del mismo segmento
 Guardar muestras cifradas (contraseña `infected`)
 
 **Aparece en 1 clase(s):** [Clase 142 — Laboratorio seguro de análisis de malware](../classes/parte-6-analisis-de-malware/142-laboratorio-seguro-de-analisis-de-malware/README.md).
+
+### Manifest
+
+Conjunto firmado de aserciones de procedencia en C2PA.
+
+**Aparece en 1 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
+
+### Manifest / manifiesto
+
+Lista de componentes con sus hashes
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
 
 ### Manipulación de precio
 
@@ -8887,6 +10865,12 @@ Rondas de sobra frente al mejor ataque conocido
 
 **Aparece en 1 clase(s):** [Clase 61 — Introducción al criptoanálisis](../classes/parte-2-criptografia-aplicada/061-introduccion-al-criptoanalisis/README.md).
 
+### Mark-of-the-Web
+
+Marca de procedencia de zona en Windows.
+
+**Aparece en 1 clase(s):** [Clase 210 — Forense de navegadores y correo](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/210-forense-de-navegadores-y-correo/README.md).
+
 ### Mark-of-the-Web (MOTW)
 
 Marca que Windows pone a ficheros de internet; dispara advertencias y bloqueos
@@ -8917,6 +10901,12 @@ Estándar de verificación para controles de aplicaciones móviles.
 
 **Aparece en 1 clase(s):** [Clase 262 — Pentest de aplicaciones Android](../classes/parte-13-seguridad-movil-iot-e-inalambrica/262-pentest-de-aplicaciones-android/README.md).
 
+### Material de autenticación
+
+Secreto, clave o ticket que permite demostrar una identidad.
+
+**Aparece en 1 clase(s):** [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md).
+
 ### Matriz de acceso
 
 Tabla usuario-recurso que se usa como política y como prueba
@@ -8941,6 +10931,18 @@ ATT&CK para entornos de control industrial
 
 **Aparece en 1 clase(s):** [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md).
 
+### Maturity
+
+Nivel de evidencia pública: viable, demostrada u observada
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Maturity / madurez
+
+Nivel de evidencia de una técnica, no su gravedad
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+
 ### MBR / VBR
 
 Código de arranque que infectan los bootkits clásicos
@@ -8953,17 +10955,47 @@ Rotos para integridad; colisiones prácticas
 
 **Aparece en 1 clase(s):** [Clase 51 — Funciones hash: SHA-2, SHA-3 y sus propiedades](../classes/parte-2-criptografia-aplicada/051-funciones-hash-sha-2-sha-3-y-sus-propiedades/README.md).
 
+### Medida
+
+Valor obtenido mediante una regla definida.
+
+**Aparece en 1 clase(s):** [Clase 197 — Métricas y madurez del SOC](../classes/parte-8-blue-team-deteccion-y-soc/197-metricas-y-madurez-del-soc/README.md).
+
+### Membership inference / inferencia de pertenencia
+
+Decidir si un registro estuvo en el entrenamiento
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
+### Memoria del agente
+
+Estado que se conserva y se reintroduce en interacciones futuras.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+
 ### Memoria virtual
 
 Espacio de direcciones propio por proceso
 
 **Aparece en 1 clase(s):** [Clase 23 — Sistemas operativos: procesos, memoria y syscalls](../classes/parte-0-fundamentos-y-prerrequisitos/023-sistemas-operativos-procesos-memoria-y-syscalls/README.md).
 
+### Memorization / memorización
+
+Retener contenido concreto del entrenamiento
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
 ### Memory-hard
 
 Exige mucha memoria; anula la ventaja de las GPU
 
 **Aparece en 1 clase(s):** [Clase 57 — Almacenamiento seguro de contraseñas: bcrypt, scrypt y Argon2](../classes/parte-2-criptografia-aplicada/057-almacenamiento-seguro-de-contrasenas-bcrypt-scrypt-y-argon2/README.md).
+
+### Memory image
+
+Captura de memoria física disponible.
+
+**Aparece en 1 clase(s):** [Clase 207 — Forense de memoria RAM con Volatility](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/207-forense-de-memoria-ram-con-volatility/README.md).
 
 ### Merge
 
@@ -8999,13 +11031,9 @@ Metadatos de la regla (autor, familia, referencia)
 
 Información sobre creación, comunicación o contexto, distinta del contenido principal.
 
-**Aparece en 1 clase(s):** [Clase 260 — OPSEC personal y anonimato](../classes/parte-12-osint-e-ingenieria-social/260-opsec-personal-y-anonimato/README.md).
+**Claves de búsqueda normalizadas:** `metadatos`.
 
-### Metadatos
-
-Con quién, cuándo y cuánto; visibles aun con TLS
-
-**Aparece en 1 clase(s):** [Clase 40 — Man-in-the-Middle: técnicas y defensa](../classes/parte-1-redes-y-seguridad-de-redes/040-man-in-the-middle-tecnicas-y-defensa/README.md).
+**Aparece en 3 clase(s):** [Clase 40 — Man-in-the-Middle: técnicas y defensa](../classes/parte-1-redes-y-seguridad-de-redes/040-man-in-the-middle-tecnicas-y-defensa/README.md), [Clase 191 — Análisis de logs de red y proxy](../classes/parte-8-blue-team-deteccion-y-soc/191-analisis-de-logs-de-red-y-proxy/README.md), [Clase 260 — OPSEC personal y anonimato](../classes/parte-12-osint-e-ingenieria-social/260-opsec-personal-y-anonimato/README.md).
 
 ### Metadatos de documento
 
@@ -9091,6 +11119,12 @@ Un endpoint puede proteger GET pero no DELETE/PUT
 
 **Aparece en 1 clase(s):** [Clase 106 — Deserialización insegura](../classes/parte-4-seguridad-de-aplicaciones-web/106-deserializacion-insegura/README.md).
 
+### Métrica
+
+Interpretación de medidas para un objetivo.
+
+**Aparece en 1 clase(s):** [Clase 197 — Métricas y madurez del SOC](../classes/parte-8-blue-team-deteccion-y-soc/197-metricas-y-madurez-del-soc/README.md).
+
 ### Métrica agregada
 
 Resultado grupal que reduce exposición individual.
@@ -9129,9 +11163,9 @@ Ajuste por existencia y madurez de exploit
 
 ### MFA
 
-Autenticación multifactor: combinar dos o más factores independientes
+Autenticación multifactor: exige dos o más factores independientes, de modo que una contraseña robada no baste, sobre todo en cuentas raíz y administradoras.
 
-**Aparece en 3 clase(s):** [Clase 1 — Qué es la ciberseguridad: tríada CIA, AAA, superficie de ataque y defensa en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/001-que-es-la-ciberseguridad-triada-cia-aaa-superficie-de-ataque-y-defensa-en-profundidad/README.md), [Clase 81 — Ataques a credenciales: fuerza bruta y password spraying](../classes/parte-3-hacking-etico-y-pentesting-metodologia/081-ataques-a-credenciales-fuerza-bruta-y-password-spraying/README.md), [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md).
+**Aparece en 4 clase(s):** [Clase 1 — Qué es la ciberseguridad: tríada CIA, AAA, superficie de ataque y defensa en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/001-que-es-la-ciberseguridad-triada-cia-aaa-superficie-de-ataque-y-defensa-en-profundidad/README.md), [Clase 81 — Ataques a credenciales: fuerza bruta y password spraying](../classes/parte-3-hacking-etico-y-pentesting-metodologia/081-ataques-a-credenciales-fuerza-bruta-y-password-spraying/README.md), [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md), [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md).
 
 ### MFA fatigue
 
@@ -9143,7 +11177,7 @@ Presión mediante solicitudes repetidas de aprobación.
 
 Tabla maestra de ficheros de NTFS; guarda varios timestamps
 
-**Aparece en 1 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md).
+**Aparece en 2 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md), [Clase 204 — Forense de sistemas de archivos: NTFS y ext4](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/204-forense-de-sistemas-de-archivos-ntfs-y-ext4/README.md).
 
 ### MICE
 
@@ -9163,6 +11197,18 @@ Políticas por carga de trabajo individual
 
 **Aparece en 1 clase(s):** [Clase 42 — Segmentación de red y arquitectura Zero Trust](../classes/parte-1-redes-y-seguridad-de-redes/042-segmentacion-de-red-y-arquitectura-zero-trust/README.md).
 
+### Microsoft Entra ID
+
+Servicio de identidad y directorio de Microsoft (antes Azure AD) que autentica personas y cargas dentro de un inquilino (tenant); sus roles de directorio son distintos de los roles sobre recursos.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
+### Microsoft Sentinel
+
+SIEM/SOAR en la nube que ingiere datos, ejecuta analíticas y coordina incidentes; solo ve lo que sus conectores le entregan.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
 ### Migración híbrida
 
 Combinar clásico y PQC; seguro si uno de los dos resiste
@@ -9174,6 +11220,12 @@ Combinar clásico y PQC; seguro si uno de los dos resiste
 Traslada la sesión a un proceso estable
 
 **Aparece en 1 clase(s):** [Clase 74 — Meterpreter y post-explotación](../classes/parte-3-hacking-etico-y-pentesting-metodologia/074-meterpreter-y-post-explotacion/README.md).
+
+### MIME
+
+Estructura de contenido de correo.
+
+**Aparece en 1 clase(s):** [Clase 210 — Forense de navegadores y correo](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/210-forense-de-navegadores-y-correo/README.md).
 
 ### Minimización
 
@@ -9193,6 +11245,12 @@ La cuenta de la app solo con los permisos necesarios
 
 **Aparece en 1 clase(s):** [Clase 91 — Inyección SQL: fundamentos](../classes/parte-4-seguridad-de-aplicaciones-web/091-inyeccion-sql-fundamentos/README.md).
 
+### Mínimo privilegio (least privilege)
+
+Conceder solo las acciones, recursos y condiciones que la tarea necesita y revisarlos con los registros de uso; limita lo que se puede hacer con una identidad comprometida.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
 ### Mirai
 
 Botnet IoT que abusa de credenciales por defecto
@@ -9210,6 +11268,18 @@ Plataforma de compartición de IOCs y CTI
 Cambio que reduce probabilidad o impacto y puede verificarse.
 
 **Aparece en 2 clase(s):** [Clase 122 — Protecciones modernas: ASLR, DEP/NX, stack canaries y PIE](../classes/parte-5-explotacion-de-sistemas-y-binarios/122-protecciones-modernas-aslr-dep-nx-stack-canaries-y-pie/README.md), [Clase 237 — Modelado de amenazas: STRIDE y DREAD](../classes/parte-11-devsecops-y-seguridad-del-sdlc/237-modelado-de-amenazas-stride-y-dread/README.md).
+
+### Mitigation
+
+Familia de contramedidas que ATLAS relaciona con técnicas
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Mitigation / mitigación
+
+Medida que dificulta o limita una técnica
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
 
 ### MITM
 
@@ -9241,6 +11311,12 @@ Táctica que cataloga estas técnicas
 
 **Aparece en 1 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md).
 
+### MITRE ATT&CK for Cloud
+
+Matriz de tácticas y técnicas de adversarios en entornos cloud; da un vocabulario común para informes y detecciones, pero no prueba impacto.
+
+**Aparece en 2 clase(s):** [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md), [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
+
 ### MITRE ATT&CK Persistence
 
 Táctica que cataloga estas técnicas
@@ -9265,11 +11341,29 @@ Unidad de hardware que traduce direcciones
 
 **Aparece en 1 clase(s):** [Clase 23 — Sistemas operativos: procesos, memoria y syscalls](../classes/parte-0-fundamentos-y-prerrequisitos/023-sistemas-operativos-procesos-memoria-y-syscalls/README.md).
 
-### Model extraction
+### Model card
 
-Construcción de un sustituto desde observaciones.
+Documento de propósito, datos, rendimiento, límites y riesgos de un modelo.
+
+**Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+
+### Model extraction / extracción de modelo
+
+Obtener una copia funcional o información interna a partir del acceso
 
 **Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
+### Model inversion / inversión de modelo
+
+Reconstruir atributos o ejemplos representativos
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
+### Model poisoning / envenenamiento del modelo
+
+Introducir en el aprendizaje una conducta elegida por el atacante
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
 
 ### Modelado de amenazas
 
@@ -9282,6 +11376,12 @@ Decidir qué atacar y por qué antes de atacar
 Relación entre activos, adversarios, capacidades y consecuencias.
 
 **Aparece en 2 clase(s):** [Clase 46 — Historia y fundamentos de la criptografía](../classes/parte-2-criptografia-aplicada/046-historia-y-fundamentos-de-la-criptografia/README.md), [Clase 260 — OPSEC personal y anonimato](../classes/parte-12-osint-e-ingenieria-social/260-opsec-personal-y-anonimato/README.md).
+
+### Modifier
+
+Transformación o comparación aplicada a un valor.
+
+**Aparece en 1 clase(s):** [Clase 186 — Escritura de reglas de detección con Sigma](../classes/parte-8-blue-team-deteccion-y-soc/186-escritura-de-reglas-de-deteccion-con-sigma/README.md).
 
 ### Modo de operación
 
@@ -9297,9 +11397,9 @@ Despliegue en el camino del tráfico; un fallo corta el servicio
 
 ### Modo kernel
 
-Nivel de privilegio total de la CPU
+Nivel privilegiado que administra procesos, memoria, dispositivos y otros recursos del sistema.
 
-**Aparece en 1 clase(s):** [Clase 23 — Sistemas operativos: procesos, memoria y syscalls](../classes/parte-0-fundamentos-y-prerrequisitos/023-sistemas-operativos-procesos-memoria-y-syscalls/README.md).
+**Aparece en 2 clase(s):** [Clase 23 — Sistemas operativos: procesos, memoria y syscalls](../classes/parte-0-fundamentos-y-prerrequisitos/023-sistemas-operativos-procesos-memoria-y-syscalls/README.md), [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md).
 
 ### Modo monitor
 
@@ -9327,9 +11427,9 @@ Cifrar el paquete entero o solo su carga útil
 
 ### Modo usuario
 
-Nivel de privilegio restringido
+Espacio donde se ejecutan aplicaciones con acceso restringido al kernel.
 
-**Aparece en 1 clase(s):** [Clase 23 — Sistemas operativos: procesos, memoria y syscalls](../classes/parte-0-fundamentos-y-prerrequisitos/023-sistemas-operativos-procesos-memoria-y-syscalls/README.md).
+**Aparece en 2 clase(s):** [Clase 23 — Sistemas operativos: procesos, memoria y syscalls](../classes/parte-0-fundamentos-y-prerrequisitos/023-sistemas-operativos-procesos-memoria-y-syscalls/README.md), [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md).
 
 ### Modo visual / grafo
 
@@ -9342,6 +11442,12 @@ Navegación interactiva en r2 (`V` / `VV`)
 Archivo `.py` que agrupa funciones y datos relacionados.
 
 **Aparece en 2 clase(s):** [Clase 15 — Python para seguridad: fundamentos del lenguaje](../classes/parte-0-fundamentos-y-prerrequisitos/015-python-para-seguridad-fundamentos-del-lenguaje/README.md), [Clase 72 — Metasploit Framework: arquitectura y uso](../classes/parte-3-hacking-etico-y-pentesting-metodologia/072-metasploit-framework-arquitectura-y-uso/README.md).
+
+### Módulo de Terraform
+
+Paquete reutilizable de configuración; su origen y versión se revisan porque forma parte de la cadena de suministro.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
 
 ### Módulo pe
 
@@ -9360,6 +11466,12 @@ Automatiza enumeración local y sugerencias de escalada
 Extensión que automatiza la explotación en Windows
 
 **Aparece en 1 clase(s):** [Clase 129 — Explotación en Windows: manejo de SEH](../classes/parte-5-explotacion-de-sistemas-y-binarios/129-explotacion-en-windows-manejo-de-seh/README.md).
+
+### Monitoring reforzado
+
+Vigilancia temporal tras restauración.
+
+**Aparece en 1 clase(s):** [Clase 216 — Contención, erradicación y recuperación](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md).
 
 ### Montón (heap)
 
@@ -9397,7 +11509,7 @@ Síntoma del desalineamiento de pila
 
 **Aparece en 1 clase(s):** [Clase 120 — Buffer overflow en stack: explotación práctica](../classes/parte-5-explotacion-de-sistemas-y-binarios/120-buffer-overflow-en-stack-explotacion-practica/README.md).
 
-### Movimiento,
+### Movimiento
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -9409,7 +11521,13 @@ Desplazamiento del atacante entre sistemas ya dentro de la red
 
 **Claves de búsqueda normalizadas:** `lateral movement`.
 
-**Aparece en 4 clase(s):** [Clase 2 — El panorama de amenazas moderno: actores, motivaciones y Cyber Kill Chain](../classes/parte-0-fundamentos-y-prerrequisitos/002-el-panorama-de-amenazas-moderno-actores-motivaciones-y-cyber-kill-chain/README.md), [Clase 37 — Proxies, NAT y pivoting de red](../classes/parte-1-redes-y-seguridad-de-redes/037-proxies-nat-y-pivoting-de-red/README.md), [Clase 42 — Segmentación de red y arquitectura Zero Trust](../classes/parte-1-redes-y-seguridad-de-redes/042-segmentacion-de-red-y-arquitectura-zero-trust/README.md), [Clase 78 — Movimiento lateral en la red](../classes/parte-3-hacking-etico-y-pentesting-metodologia/078-movimiento-lateral-en-la-red/README.md).
+**Aparece en 5 clase(s):** [Clase 2 — El panorama de amenazas moderno: actores, motivaciones y Cyber Kill Chain](../classes/parte-0-fundamentos-y-prerrequisitos/002-el-panorama-de-amenazas-moderno-actores-motivaciones-y-cyber-kill-chain/README.md), [Clase 37 — Proxies, NAT y pivoting de red](../classes/parte-1-redes-y-seguridad-de-redes/037-proxies-nat-y-pivoting-de-red/README.md), [Clase 42 — Segmentación de red y arquitectura Zero Trust](../classes/parte-1-redes-y-seguridad-de-redes/042-segmentacion-de-red-y-arquitectura-zero-trust/README.md), [Clase 78 — Movimiento lateral en la red](../classes/parte-3-hacking-etico-y-pentesting-metodologia/078-movimiento-lateral-en-la-red/README.md), [Clase 192 — Detección de movimiento lateral](../classes/parte-8-blue-team-deteccion-y-soc/192-deteccion-de-movimiento-lateral/README.md).
+
+### Movimiento lateral (lateral movement)
+
+Uso de un acceso ya obtenido para alcanzar otros sistemas, identidades o recursos del mismo entorno.
+
+**Aparece en 1 clase(s):** [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md).
 
 ### msfconsole
 
@@ -9455,9 +11573,15 @@ Subconjunto seleccionado mediante método documentado.
 
 ### Multi-stage build
 
-Construcción con etapas separadas para no distribuir todas las herramientas.
+Construcción en varias etapas que copia a la imagen final solo los artefactos elegidos; reduce herramientas, pero no garantiza ausencia de vulnerabilidades ni secretos.
 
-**Aparece en 1 clase(s):** [Clase 243 — Imágenes y contenedores seguros en el pipeline](../classes/parte-11-devsecops-y-seguridad-del-sdlc/243-imagenes-y-contenedores-seguros-en-el-pipeline/README.md).
+**Aparece en 2 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md), [Clase 243 — Imágenes y contenedores seguros en el pipeline](../classes/parte-11-devsecops-y-seguridad-del-sdlc/243-imagenes-y-contenedores-seguros-en-el-pipeline/README.md).
+
+### Multimodal trigger / disparador multimodal
+
+Instrucción o señal oculta en otra modalidad
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
 
 ### Multiplicación escalar
 
@@ -9491,6 +11615,12 @@ Producto de dos primos grandes; parte de ambas claves
 
 **Aparece en 1 clase(s):** [Clase 49 — Cifrado asimétrico: RSA](../classes/parte-2-criptografia-aplicada/049-cifrado-asimetrico-rsa/README.md).
 
+### NACL (Network Access Control List)
+
+Filtro stateless a nivel de subred con reglas de permiso y de denegación; hay que autorizar tanto la ida como el retorno.
+
+**Aparece en 1 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md).
+
 ### Named pipe
 
 Canal IPC de Windows usado por algunos implantes
@@ -9499,15 +11629,21 @@ Canal IPC de Windows usado por algunos implantes
 
 ### Namespace
 
-Aislamiento de recursos del kernel por contenedor
+Mecanismo del kernel de Linux que da a un grupo de procesos su propia vista de PID, red, montajes, IPC, hostname o usuarios; es la base del aislamiento.
 
-**Aparece en 1 clase(s):** [Clase 22 — Docker y contenedores para laboratorios de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/022-docker-y-contenedores-para-laboratorios-de-seguridad/README.md).
+**Aparece en 2 clase(s):** [Clase 22 — Docker y contenedores para laboratorios de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/022-docker-y-contenedores-para-laboratorios-de-seguridad/README.md), [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
+
+### Namespace de Kubernetes
+
+Agrupación lógica de objetos que delimita nombres, cuotas, permisos y políticas; por sí sola no aísla el kernel ni la red.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
 
 ### NAT
 
 Modo de red: la VM sale, no es alcanzable desde fuera
 
-**Aparece en 2 clase(s):** [Clase 4 — Montaje del laboratorio: virtualización, Kali, snapshots y aislamiento de red](../classes/parte-0-fundamentos-y-prerrequisitos/004-montaje-del-laboratorio-virtualizacion-kali-snapshots-y-aislamiento-de-red/README.md), [Clase 37 — Proxies, NAT y pivoting de red](../classes/parte-1-redes-y-seguridad-de-redes/037-proxies-nat-y-pivoting-de-red/README.md).
+**Aparece en 3 clase(s):** [Clase 4 — Montaje del laboratorio: virtualización, Kali, snapshots y aislamiento de red](../classes/parte-0-fundamentos-y-prerrequisitos/004-montaje-del-laboratorio-virtualizacion-kali-snapshots-y-aislamiento-de-red/README.md), [Clase 37 — Proxies, NAT y pivoting de red](../classes/parte-1-redes-y-seguridad-de-redes/037-proxies-nat-y-pivoting-de-red/README.md), [Clase 208 — Forense de red](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/208-forense-de-red/README.md).
 
 ### NDA
 
@@ -9545,6 +11681,12 @@ Subsistema del kernel que intercepta paquetes; el motor real
 
 **Aparece en 1 clase(s):** [Clase 34 — Firewalls: tipos, iptables y nftables](../classes/parte-1-redes-y-seguridad-de-redes/034-firewalls-tipos-iptables-y-nftables/README.md).
 
+### NetFlow/IPFIX
+
+Resumen de flujos.
+
+**Aparece en 1 clase(s):** [Clase 208 — Forense de red](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/208-forense-de-red/README.md).
+
 ### NetFlow v5
 
 Formato clásico de Cisco, de campos fijos
@@ -9557,11 +11699,23 @@ Formato extensible mediante plantillas
 
 **Aparece en 1 clase(s):** [Clase 45 — NetFlow y análisis de metadatos de tráfico](../classes/parte-1-redes-y-seguridad-de-redes/045-netflow-y-analisis-de-metadatos-de-trafico/README.md).
 
-### Networking,
+### Networking
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 342 — Arquitectura de videojuegos desde la perspectiva de seguridad](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/342-arquitectura-videojuegos-perspectiva-seguridad/README.md).
+
+### NetworkPolicy
+
+Objeto que restringe la conectividad L3/L4 de los Pods seleccionados; solo tiene efecto si el plugin de red lo implementa.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
+
+### NetworkPolicy default-deny
+
+Política que aísla los Pods seleccionados y bloquea el tráfico no permitido expresamente; hay que prever DNS y dependencias.
+
+**Aparece en 1 clase(s):** [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
 
 ### Neutralización
 
@@ -9659,6 +11813,18 @@ Imposibilidad de negar de forma creíble una acción realizada
 
 **Aparece en 4 clase(s):** [Clase 1 — Qué es la ciberseguridad: tríada CIA, AAA, superficie de ataque y defensa en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/001-que-es-la-ciberseguridad-triada-cia-aaa-superficie-de-ataque-y-defensa-en-profundidad/README.md), [Clase 21 — Criptografía: conceptos fundamentales e intuición](../classes/parte-0-fundamentos-y-prerrequisitos/021-criptografia-conceptos-fundamentales-e-intuicion/README.md), [Clase 52 — HMAC y autenticación de mensajes](../classes/parte-2-criptografia-aplicada/052-hmac-y-autenticacion-de-mensajes/README.md), [Clase 54 — Firmas digitales](../classes/parte-2-criptografia-aplicada/054-firmas-digitales/README.md).
 
+### Nodo
+
+Entidad modelada, como usuario, grupo, equipo o dominio.
+
+**Aparece en 1 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
+
+### Nodo (node)
+
+Máquina que ejecuta Pods; comprometerla puede exponer las cargas y credenciales que aloja.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
+
 ### Nomenclatura CVSS
 
 Etiqueta B, BT, BE o BTE que dice qué grupos de métricas se usaron
@@ -9703,9 +11869,9 @@ Memoria no volátil común en firmware embebido.
 
 ### Normalización
 
-Conversión a formas comparables sin asumir identidad.
+Mapeo a nombres y tipos comunes sin borrar el original.
 
-**Aparece en 1 clase(s):** [Clase 255 — Automatización de OSINT: SpiderFoot y Maltego](../classes/parte-12-osint-e-ingenieria-social/255-automatizacion-de-osint-spiderfoot-y-maltego/README.md).
+**Aparece en 2 clase(s):** [Clase 182 — Logging y fuentes de telemetría](../classes/parte-8-blue-team-deteccion-y-soc/182-logging-y-fuentes-de-telemetria/README.md), [Clase 255 — Automatización de OSINT: SpiderFoot y Maltego](../classes/parte-12-osint-e-ingenieria-social/255-automatizacion-de-osint-spiderfoot-y-maltego/README.md).
 
 ### Normalizar peticiones
 
@@ -9730,6 +11896,12 @@ Extraer datos con `$regex` carácter a carácter
 Mensaje con branding que identifica la familia
 
 **Aparece en 1 clase(s):** [Clase 150 — Ransomware: anatomía y análisis](../classes/parte-6-analisis-de-malware/150-ransomware-anatomia-y-analisis/README.md).
+
+### Notable
+
+Evento de seguridad promovido para triaje.
+
+**Aparece en 1 clase(s):** [Clase 184 — Splunk para detección](../classes/parte-8-blue-team-deteccion-y-soc/184-splunk-para-deteccion/README.md).
 
 ### Notice
 
@@ -9761,6 +11933,12 @@ Puntero al siguiente registro de la cadena
 
 **Aparece en 1 clase(s):** [Clase 129 — Explotación en Windows: manejo de SEH](../classes/parte-5-explotacion-de-sistemas-y-binarios/129-explotacion-en-windows-manejo-de-seh/README.md).
 
+### NSG (Network Security Group)
+
+Filtro stateful sobre una subred o NIC; sus reglas se aplican por prioridad y el número menor se evalúa antes.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
 ### NSM
 
 Recolección y análisis de datos de red para detectar y responder
@@ -9783,7 +11961,7 @@ File Header + Optional Header; núcleo del PE
 
 Protocolo de autenticación de Windows basado en hash
 
-**Aparece en 1 clase(s):** [Clase 78 — Movimiento lateral en la red](../classes/parte-3-hacking-etico-y-pentesting-metodologia/078-movimiento-lateral-en-la-red/README.md).
+**Aparece en 2 clase(s):** [Clase 78 — Movimiento lateral en la red](../classes/parte-3-hacking-etico-y-pentesting-metodologia/078-movimiento-lateral-en-la-red/README.md), [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md).
 
 ### Número de syscall
 
@@ -9841,11 +12019,17 @@ Objeto sin prototipo; mitiga la pollution
 
 **Aparece en 1 clase(s):** [Clase 113 — Ataques del lado del cliente: CORS, postMessage y prototype pollution](../classes/parte-4-seguridad-de-aplicaciones-web/113-ataques-del-lado-del-cliente-cors-postmessage-y-prototype-pollution/README.md).
 
+### Object versioning
+
+Conservación de versiones de objetos.
+
+**Aparece en 1 clase(s):** [Clase 212 — Forense en la nube](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/212-forense-en-la-nube/README.md).
+
 ### Objeto
 
-Dato tipado con propiedades y métodos que fluye por el pipeline
+Entrada del directorio que representa una identidad, recurso, contenedor u otra entidad.
 
-**Aparece en 1 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md).
+**Aparece en 2 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md), [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
 
 ### Objeto PDF
 
@@ -9853,13 +12037,31 @@ Elemento del árbol de un PDF
 
 **Aparece en 1 clase(s):** [Clase 152 — Análisis de documentos maliciosos: macros y PDF](../classes/parte-6-analisis-de-malware/152-analisis-de-documentos-maliciosos-macros-y-pdf/README.md).
 
-### Observación,
+### Observabilidad de regla
+
+Métricas sobre ejecución.
+
+**Aparece en 1 clase(s):** [Clase 199 — Ingeniería de detección como disciplina](../classes/parte-8-blue-team-deteccion-y-soc/199-ingenieria-de-deteccion-como-disciplina/README.md).
+
+### Observable
+
+Dato técnico sin conclusión suficiente.
+
+**Aparece en 1 clase(s):** [Clase 195 — Threat intelligence operacional](../classes/parte-8-blue-team-deteccion-y-soc/195-threat-intelligence-operacional/README.md).
+
+### Observación
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 345 — Trainers e instrumentación del cliente](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/345-trainers-instrumentacion-cliente/README.md).
 
-### Occlusion,
+### Observer
+
+Registra evidencia sin intervenir.
+
+**Aparece en 1 clase(s):** [Clase 219 — Ejercicios de mesa (tabletop)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/219-ejercicios-de-mesa-tabletop/README.md).
+
+### Occlusion
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -9917,7 +12119,7 @@ Posición formal de una parte.
 
 Bytes desde el inicio del buffer hasta la dirección de retorno
 
-**Aparece en 1 clase(s):** [Clase 119 — Buffer overflow en stack: teoría](../classes/parte-5-explotacion-de-sistemas-y-binarios/119-buffer-overflow-en-stack-teoria/README.md).
+**Aparece en 2 clase(s):** [Clase 119 — Buffer overflow en stack: teoría](../classes/parte-5-explotacion-de-sistemas-y-binarios/119-buffer-overflow-en-stack-teoria/README.md), [Clase 214 — Recuperación de datos y file carving](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/214-recuperacion-de-datos-y-file-carving/README.md).
 
 ### Offset de argumento
 
@@ -9933,15 +12135,15 @@ Distancia fija de una función respecto a la base
 
 ### Ofuscación
 
-Cifrar, codificar o trocear para evadir DLP por firmas
+Ocultar la instrucción a personas o filtros sin que deje de entenderla el modelo.
 
-**Aparece en 3 clase(s):** [Clase 83 — Exfiltración de datos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/083-exfiltracion-de-datos/README.md), [Clase 135 — Ofuscación y técnicas anti-reversing](../classes/parte-5-explotacion-de-sistemas-y-binarios/135-ofuscacion-y-tecnicas-anti-reversing/README.md), [Clase 147 — Ofuscación, packing y unpacking](../classes/parte-6-analisis-de-malware/147-ofuscacion-packing-y-unpacking/README.md).
+**Aparece en 5 clase(s):** [Clase 83 — Exfiltración de datos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/083-exfiltracion-de-datos/README.md), [Clase 135 — Ofuscación y técnicas anti-reversing](../classes/parte-5-explotacion-de-sistemas-y-binarios/135-ofuscacion-y-tecnicas-anti-reversing/README.md), [Clase 147 — Ofuscación, packing y unpacking](../classes/parte-6-analisis-de-malware/147-ofuscacion-packing-y-unpacking/README.md), [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md), [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
 
 ### OIDC federation
 
-Intercambio de identidad verificable por credenciales breves del proveedor.
+Intercambio de un token de identidad verificable, por ejemplo el de un pipeline, por credenciales temporales del proveedor, sin guardar claves de larga duración.
 
-**Aparece en 1 clase(s):** [Clase 242 — Seguridad en pipelines CI/CD](../classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md).
+**Aparece en 3 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md), [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md), [Clase 242 — Seguridad en pipelines CI/CD](../classes/parte-11-devsecops-y-seguridad-del-sdlc/242-seguridad-en-pipelines-ci-cd/README.md).
 
 ### OLE
 
@@ -10003,6 +12205,12 @@ VPN en espacio de usuario basada en TLS y PKI; muy flexible
 
 **Aparece en 1 clase(s):** [Clase 36 — VPN y túneles: IPsec, WireGuard y OpenVPN](../classes/parte-1-redes-y-seguridad-de-redes/036-vpn-y-tuneles-ipsec-wireguard-y-openvpn/README.md).
 
+### Operación
+
+Instancia de ejecución con agentes, perfil, planner, estado y resultados.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
+
 ### Operación atómica
 
 Operación que ningún otro hilo ve a medias
@@ -10027,6 +12235,12 @@ Documento breve que fija objetivo, flags, RoE y métricas del ejercicio
 
 **Aparece en 1 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md).
 
+### OPSEC
+
+Proceso para identificar y proteger información crítica frente a observación adversaria.
+
+**Aparece en 1 clase(s):** [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md).
+
 ### Optional Header
 
 Entry point, base, subsistema, data directories
@@ -10039,17 +12253,47 @@ Condición observable que permite decidir si una prueba pasó o falló.
 
 **Aparece en 2 clase(s):** [Clase 60 — Ataques criptográficos: padding oracle y timing](../classes/parte-2-criptografia-aplicada/060-ataques-criptograficos-padding-oracle-y-timing/README.md), [Clase 239 — DAST: análisis dinámico de aplicaciones](../classes/parte-11-devsecops-y-seguridad-del-sdlc/239-dast-analisis-dinamico-de-aplicaciones/README.md).
 
+### Orchestrator
+
+Componente que asigna trabajo a otros agentes
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### Orden de volatilidad
+
+Prioridad según rapidez con que desaparecen datos.
+
+**Aparece en 1 clase(s):** [Clase 201 — Fundamentos de DFIR y cadena de custodia](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/201-fundamentos-de-dfir-y-cadena-de-custodia/README.md).
+
 ### Ordinalidad
 
 Si una debilidad es primaria, resultante o indirecta respecto a otras
 
 **Aparece en 1 clase(s):** [Clase 362 — Del síntoma a la causa raíz: relaciones, cadenas y mapeo CWE](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/362-del-sintoma-a-la-causa-raiz-mapeo-cwe/README.md).
 
+### Organization Policy
+
+Restricción sobre qué configuraciones se permiten en la jerarquía; se aplica aunque el principal tenga permisos IAM y no concede ninguno.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
 ### Origen null
 
 Valor que ciertos contextos envían; peligroso confiarlo
 
 **Aparece en 1 clase(s):** [Clase 113 — Ataques del lado del cliente: CORS, postMessage y prototype pollution](../classes/parte-4-seguridad-de-aplicaciones-web/113-ataques-del-lado-del-cliente-cors-postmessage-y-prototype-pollution/README.md).
+
+### Original/copia de trabajo
+
+Evidencia preservada y duplicado analizado.
+
+**Aparece en 1 clase(s):** [Clase 201 — Fundamentos de DFIR y cadena de custodia](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/201-fundamentos-de-dfir-y-cadena-de-custodia/README.md).
+
+### Orquestación
+
+Coordinación de herramientas y datos.
+
+**Aparece en 1 clase(s):** [Clase 196 — Automatización con SOAR](../classes/parte-8-blue-team-deteccion-y-soc/196-automatizacion-con-soar/README.md).
 
 ### OSI
 
@@ -10077,23 +12321,25 @@ Metodología con métricas (RAV) y enfoque científico
 
 **Aparece en 1 clase(s):** [Clase 66 — Metodología de pentesting: PTES y OSSTMM](../classes/parte-3-hacking-etico-y-pentesting-metodologia/066-metodologia-de-pentesting-ptes-y-osstmm/README.md).
 
-### Out-of-band
+### OU
 
-Exfiltrar por DNS/HTTP a un servidor del atacante
+Contenedor administrativo al que pueden vincularse políticas y delegaciones.
 
-**Aparece en 1 clase(s):** [Clase 95 — Inyección de comandos del sistema operativo](../classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md).
+**Aparece en 1 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
 
 ### Out-of-band (OOB)
 
 Forzar a la BD a conectar fuera y exfiltrar por DNS/HTTP
 
-**Aparece en 1 clase(s):** [Clase 92 — Inyección SQL avanzada y ciega (blind)](../classes/parte-4-seguridad-de-aplicaciones-web/092-inyeccion-sql-avanzada-y-ciega-blind/README.md).
+**Claves de búsqueda normalizadas:** `out of band`.
+
+**Aparece en 3 clase(s):** [Clase 92 — Inyección SQL avanzada y ciega (blind)](../classes/parte-4-seguridad-de-aplicaciones-web/092-inyeccion-sql-avanzada-y-ciega-blind/README.md), [Clase 95 — Inyección de comandos del sistema operativo](../classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md), [Clase 215 — Playbooks de respuesta a incidentes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/215-playbooks-de-respuesta-a-incidentes/README.md).
 
 ### Out-of-band verification
 
-Confirmar por un canal distinto al de la solicitud.
+Confirmar por un canal distinto, establecido antes de la solicitud.
 
-**Aparece en 1 clase(s):** [Clase 373 — Pretexting, impersonation y elicitation desde la defensa](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/373-pretexting-impersonation-y-elicitation-desde-la-defensa/README.md).
+**Aparece en 2 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md), [Clase 373 — Pretexting, impersonation y elicitation desde la defensa](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/373-pretexting-impersonation-y-elicitation-desde-la-defensa/README.md).
 
 ### Output encoding
 
@@ -10106,6 +12352,12 @@ Codificar el dato según contexto antes de insertarlo
 Formato de empaquetado e importación de VMs
 
 **Aparece en 1 clase(s):** [Clase 4 — Montaje del laboratorio: virtualización, Kali, snapshots y aislamiento de red](../classes/parte-0-fundamentos-y-prerrequisitos/004-montaje-del-laboratorio-virtualizacion-kali-snapshots-y-aislamiento-de-red/README.md).
+
+### Overfitting / sobreajuste
+
+Rendir mucho mejor en lo visto que en lo nuevo
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
 
 ### Overflow de entero
 
@@ -10124,6 +12376,12 @@ La reserva desborda y queda pequeña; copia posterior desborda
 Datos añadidos al final, fuera de las secciones
 
 **Aparece en 2 clase(s):** [Clase 145 — El formato PE de Windows](../classes/parte-6-analisis-de-malware/145-el-formato-pe-de-windows/README.md), [Clase 155 — Malware en Android](../classes/parte-6-analisis-de-malware/155-malware-en-android/README.md).
+
+### Overpass-the-Hash
+
+Uso de material de clave para solicitar tickets Kerberos.
+
+**Aparece en 1 clase(s):** [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md).
 
 ### OverTheWire
 
@@ -10369,6 +12627,12 @@ Omite el descubrimiento y trata todo objetivo como vivo
 
 **Aparece en 1 clase(s):** [Clase 29 — Nmap: descubrimiento de hosts y técnicas de ping](../classes/parte-1-redes-y-seguridad-de-redes/029-nmap-descubrimiento-de-hosts-y-tecnicas-de-ping/README.md).
 
+### /proc
+
+Vista efímera del kernel y procesos.
+
+**Aparece en 1 clase(s):** [Clase 206 — Análisis de artefactos de Linux](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/206-analisis-de-artefactos-de-linux/README.md).
+
 ### -PS
 
 Sonda TCP SYN a un puerto para probar existencia del host
@@ -10515,17 +12779,35 @@ Empaquetan un número en bytes little-endian (pwntools)
 
 **Aparece en 2 clase(s):** [Clase 116 — Arquitectura x86/x64 y lenguaje ensamblador](../classes/parte-5-explotacion-de-sistemas-y-binarios/116-arquitectura-x86-x64-y-lenguaje-ensamblador/README.md), [Clase 120 — Buffer overflow en stack: explotación práctica](../classes/parte-5-explotacion-de-sistemas-y-binarios/120-buffer-overflow-en-stack-explotacion-practica/README.md).
 
+### PaaS (Platform as a Service)
+
+Modelo en el que el proveedor opera además el sistema operativo y el entorno de ejecución o motor; el cliente sigue decidiendo accesos, configuración y protección de datos.
+
+**Aparece en 1 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md).
+
 ### Packer personalizado
 
 Requiere unpacking manual o dinámico
 
 **Aparece en 1 clase(s):** [Clase 147 — Ofuscación, packing y unpacking](../classes/parte-6-analisis-de-malware/147-ofuscacion-packing-y-unpacking/README.md).
 
+### Packet loss
+
+Tráfico no capturado por el sensor.
+
+**Aparece en 1 clase(s):** [Clase 208 — Forense de red](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/208-forense-de-red/README.md).
+
 ### Packing
 
 Comprimir/cifrar el código; un stub lo revela en memoria
 
 **Aparece en 4 clase(s):** [Clase 133 — Análisis estático de binarios](../classes/parte-5-explotacion-de-sistemas-y-binarios/133-analisis-estatico-de-binarios/README.md), [Clase 135 — Ofuscación y técnicas anti-reversing](../classes/parte-5-explotacion-de-sistemas-y-binarios/135-ofuscacion-y-tecnicas-anti-reversing/README.md), [Clase 143 — Análisis estático básico](../classes/parte-6-analisis-de-malware/143-analisis-estatico-basico/README.md), [Clase 147 — Ofuscación, packing y unpacking](../classes/parte-6-analisis-de-malware/147-ofuscacion-packing-y-unpacking/README.md).
+
+### Pacu
+
+Framework abierto para enumerar y validar rutas de ataque en AWS con la identidad configurada; solo para entornos autorizados.
+
+**Aparece en 1 clase(s):** [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md).
 
 ### Padding
 
@@ -10539,6 +12821,12 @@ Oráculo que revela si el relleno era válido; descifra sin clave
 
 **Aparece en 2 clase(s):** [Clase 47 — Cifrado simétrico: AES y modos de operación](../classes/parte-2-criptografia-aplicada/047-cifrado-simetrico-aes-y-modos-de-operacion/README.md), [Clase 60 — Ataques criptográficos: padding oracle y timing](../classes/parte-2-criptografia-aplicada/060-ataques-criptograficos-padding-oracle-y-timing/README.md).
 
+### Pagefile
+
+Almacenamiento que puede contener páginas desplazadas.
+
+**Aparece en 1 clase(s):** [Clase 207 — Forense de memoria RAM con Volatility](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/207-forense-de-memoria-ram-con-volatility/README.md).
+
 ### Página
 
 Unidad de memoria virtual (típicamente 4 KiB)
@@ -10550,6 +12838,12 @@ Unidad de memoria virtual (típicamente 4 KiB)
 PDU de la capa de red (lleva la cabecera IP)
 
 **Aparece en 1 clase(s):** [Clase 10 — Redes TCP/IP: modelo OSI, encapsulación y capas](../classes/parte-0-fundamentos-y-prerrequisitos/010-redes-tcp-ip-modelo-osi-encapsulacion-y-capas/README.md).
+
+### Paquete de hunt
+
+Hipótesis, datos, consultas y resultados reproducibles.
+
+**Aparece en 1 clase(s):** [Clase 188 — Threat hunting: metodología](../classes/parte-8-blue-team-deteccion-y-soc/188-threat-hunting-metodologia/README.md).
 
 ### Parada de emergencia
 
@@ -10587,6 +12881,12 @@ Frameworks que convierten la query string en objetos
 
 **Aparece en 1 clase(s):** [Clase 94 — Inyección NoSQL](../classes/parte-4-seguridad-de-aplicaciones-web/094-inyeccion-nosql/README.md).
 
+### Parser
+
+Lógica que convierte texto o estructura de origen en campos.
+
+**Aparece en 2 clase(s):** [Clase 182 — Logging y fuentes de telemetría](../classes/parte-8-blue-team-deteccion-y-soc/182-logging-y-fuentes-de-telemetria/README.md), [Clase 209 — Análisis de línea de tiempo (timeline)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/209-analisis-de-linea-de-tiempo-timeline/README.md).
+
 ### Parser XML
 
 Componente que procesa el XML; suele traer entidades activas
@@ -10619,9 +12919,9 @@ Concurso que seleccionó Argon2 en 2015
 
 ### Password spraying
 
-Una contraseña común contra muchas cuentas; evade el bloqueo
+Prueba de una contraseña limitada sobre varias cuentas; no debe confundirse con fuerza bruta por cuenta.
 
-**Aparece en 2 clase(s):** [Clase 81 — Ataques a credenciales: fuerza bruta y password spraying](../classes/parte-3-hacking-etico-y-pentesting-metodologia/081-ataques-a-credenciales-fuerza-bruta-y-password-spraying/README.md), [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md).
+**Aparece en 3 clase(s):** [Clase 81 — Ataques a credenciales: fuerza bruta y password spraying](../classes/parte-3-hacking-etico-y-pentesting-metodologia/081-ataques-a-credenciales-fuerza-bruta-y-password-spraying/README.md), [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md), [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md).
 
 ### PAT
 
@@ -10721,11 +13021,11 @@ API común para lectores y tarjetas inteligentes en sistemas operativos.
 
 **Aparece en 1 clase(s):** [Clase 270 — Auditoría de RFID, NFC y credenciales de proximidad](../classes/parte-13-seguridad-movil-iot-e-inalambrica/270-ataques-a-rfid-y-nfc/README.md).
 
-### pcap
+### PCAP
 
-Formato de archivo de captura de tráfico de red
+Captura de paquetes.
 
-**Aparece en 1 clase(s):** [Clase 10 — Redes TCP/IP: modelo OSI, encapsulación y capas](../classes/parte-0-fundamentos-y-prerrequisitos/010-redes-tcp-ip-modelo-osi-encapsulacion-y-capas/README.md).
+**Aparece en 3 clase(s):** [Clase 10 — Redes TCP/IP: modelo OSI, encapsulación y capas](../classes/parte-0-fundamentos-y-prerrequisitos/010-redes-tcp-ip-modelo-osi-encapsulacion-y-capas/README.md), [Clase 191 — Análisis de logs de red y proxy](../classes/parte-8-blue-team-deteccion-y-soc/191-analisis-de-logs-de-red-y-proxy/README.md), [Clase 208 — Forense de red](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/208-forense-de-red/README.md).
 
 ### pcapng
 
@@ -10787,6 +13087,12 @@ Herramientas de análisis de PDF
 
 **Aparece en 1 clase(s):** [Clase 152 — Análisis de documentos maliciosos: macros y PDF](../classes/parte-6-analisis-de-malware/152-analisis-de-documentos-maliciosos-macros-y-pdf/README.md).
 
+### Peer review
+
+Revisión independiente del trabajo.
+
+**Aparece en 1 clase(s):** [Clase 218 — Reporte forense y aspectos legales](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/218-reporte-forense-y-aspectos-legales/README.md).
+
 ### PeerOf
 
 Relación entre entradas parecidas sin parentesco jerárquico
@@ -10827,7 +13133,7 @@ Evaluación autorizada que busca demostrar y documentar rutas de ataque dentro d
 
 **Relacionados:** Reconocimiento, Enumeración, Explotación, Post-explotación.
 
-**Entrada transversal:** sin glosario local todavía; consulta el recurso oficial enlazado.
+**Aparece en 1 clase(s):** [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md).
 
 ### PEP
 
@@ -10851,7 +13157,7 @@ Sustitución `%XX` en URLs
 
 Fracción de CVE puntuados cuya probabilidad es menor o igual a la de este
 
-**Aparece en 1 clase(s):** [Clase 369 — EPSS, CISA KEV y priorización por riesgo: qué arreglar primero](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md).
+**Aparece en 2 clase(s):** [Clase 197 — Métricas y madurez del SOC](../classes/parte-8-blue-team-deteccion-y-soc/197-metricas-y-madurez-del-soc/README.md), [Clase 369 — EPSS, CISA KEV y priorización por riesgo: qué arreglar primero](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md).
 
 ### Perezoso
 
@@ -10871,6 +13177,12 @@ Modelo que confía en todo lo que está "dentro" del firewall
 
 **Aparece en 1 clase(s):** [Clase 42 — Segmentación de red y arquitectura Zero Trust](../classes/parte-1-redes-y-seguridad-de-redes/042-segmentacion-de-red-y-arquitectura-zero-trust/README.md).
 
+### Periodicidad
+
+Repetición temporal medible.
+
+**Aparece en 1 clase(s):** [Clase 193 — Detección de C2 y beaconing](../classes/parte-8-blue-team-deteccion-y-soc/193-deteccion-de-c2-y-beaconing/README.md).
+
 ### Permiso peligroso
 
 SMS, contactos, ubicación, Accessibility
@@ -10883,11 +13195,17 @@ Permiten reconfigurar el binario del servicio
 
 **Aparece en 1 clase(s):** [Clase 77 — Escalada de privilegios en Windows](../classes/parte-3-hacking-etico-y-pentesting-metodologia/077-escalada-de-privilegios-en-windows/README.md).
 
+### Permission boundary (límite de permisos)
+
+Política que fija el máximo que las políticas de identidad pueden conceder a un usuario o rol; por sí misma no concede acceso.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
 ### Persistencia
 
-Mecanismo para sobrevivir al reinicio
+Mecanismo que permite conservar el acceso aunque se cierre la entrada inicial, como claves, roles, tareas o funciones creados por el atacante.
 
-**Aparece en 4 clase(s):** [Clase 82 — Persistencia en sistemas comprometidos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/082-persistencia-en-sistemas-comprometidos/README.md), [Clase 97 — XSS almacenado y basado en DOM](../classes/parte-4-seguridad-de-aplicaciones-web/097-xss-almacenado-y-basado-en-dom/README.md), [Clase 144 — Análisis dinámico básico y sandboxing](../classes/parte-6-analisis-de-malware/144-analisis-dinamico-basico-y-sandboxing/README.md), [Clase 148 — Análisis de comportamiento](../classes/parte-6-analisis-de-malware/148-analisis-de-comportamiento/README.md).
+**Aparece en 7 clase(s):** [Clase 82 — Persistencia en sistemas comprometidos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/082-persistencia-en-sistemas-comprometidos/README.md), [Clase 97 — XSS almacenado y basado en DOM](../classes/parte-4-seguridad-de-aplicaciones-web/097-xss-almacenado-y-basado-en-dom/README.md), [Clase 144 — Análisis dinámico básico y sandboxing](../classes/parte-6-analisis-de-malware/144-analisis-dinamico-basico-y-sandboxing/README.md), [Clase 148 — Análisis de comportamiento](../classes/parte-6-analisis-de-malware/148-analisis-de-comportamiento/README.md), [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md), [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md), [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
 
 ### Persistencia Linux
 
@@ -10900,6 +13218,24 @@ cron, systemd, rc.local, .bashrc, SSH keys
 Código en el registro o en suscripciones WMI
 
 **Aparece en 1 clase(s):** [Clase 159 — Fileless malware y living-off-the-land](../classes/parte-6-analisis-de-malware/159-fileless-malware-y-living-off-the-land/README.md).
+
+### Persistent memory
+
+Estado del agente que sobrevive a la sesión
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### Perturbation budget / presupuesto de perturbación
+
+Límite `ε` del cambio permitido
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
+### Perturbation / perturbación
+
+Cambio `δ` añadido a la entrada
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
 
 ### Peticiones en paralelo
 
@@ -10930,6 +13266,12 @@ Equivalente para PHP
 Tarjeta/objeto sin contacto en terminología ISO 14443.
 
 **Aparece en 1 clase(s):** [Clase 270 — Auditoría de RFID, NFC y credenciales de proximidad](../classes/parte-13-seguridad-movil-iot-e-inalambrica/270-ataques-a-rfid-y-nfc/README.md).
+
+### PICERL
+
+Modelo SANS de seis fases.
+
+**Aparece en 1 clase(s):** [Clase 202 — El ciclo de respuesta a incidentes (NIST y SANS)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/202-el-ciclo-de-respuesta-a-incidentes-nist-y-sans/README.md).
 
 ### pickle
 
@@ -11013,13 +13355,19 @@ Hace fallar una tubería si cualquier etapa falla
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
-**Aparece en 1 clase(s):** [Clase 347 — Rendering, visibilidad, occlusion y wallhack](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/347-rendering-visibilidad-occlusion-wallhack/README.md).
+**Aparece en 3 clase(s):** [Clase 184 — Splunk para detección](../classes/parte-8-blue-team-deteccion-y-soc/184-splunk-para-deteccion/README.md), [Clase 186 — Escritura de reglas de detección con Sigma](../classes/parte-8-blue-team-deteccion-y-soc/186-escritura-de-reglas-de-deteccion-con-sigma/README.md), [Clase 347 — Rendering, visibilidad, occlusion y wallhack](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/347-rendering-visibilidad-occlusion-wallhack/README.md).
 
 ### Pipeline de triaje
 
 Sistema que analiza muestras automáticamente
 
 **Aparece en 1 clase(s):** [Clase 158 — Emulación y unpacking automatizado](../classes/parte-6-analisis-de-malware/158-emulacion-y-unpacking-automatizado/README.md).
+
+### PIR
+
+Requerimiento prioritario de inteligencia.
+
+**Aparece en 1 clase(s):** [Clase 195 — Threat intelligence operacional](../classes/parte-8-blue-team-deteccion-y-soc/195-threat-intelligence-operacional/README.md).
 
 ### Pirámide del dolor
 
@@ -11032,6 +13380,12 @@ Jerarquía de indicadores según lo caro que es evadirlos
 Rasgo que diferencia candidatos de manera comprobable.
 
 **Aparece en 1 clase(s):** [Clase 253 — Geolocalización y análisis de imágenes](../classes/parte-12-osint-e-ingenieria-social/253-geolocalizacion-y-analisis-de-imagenes/README.md).
+
+### Pivote
+
+Consulta que sigue una entidad relacionada.
+
+**Aparece en 1 clase(s):** [Clase 188 — Threat hunting: metodología](../classes/parte-8-blue-team-deteccion-y-soc/188-threat-hunting-metodologia/README.md).
 
 ### Pivoteo de infraestructura
 
@@ -11077,6 +13431,36 @@ Conjunto acotado de observaciones ligado a una pregunta.
 
 **Aparece en 1 clase(s):** [Clase 334 — Reconocimiento y escaneo asistidos por IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/334-reconocimiento-y-escaneo-asistidos-por-ia/README.md).
 
+### Plan (terraform plan)
+
+Cálculo de los cambios que Terraform haría al comparar configuración, state y objetos reales; es el punto donde revisar y aplicar políticas antes del `apply`.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
+
+### Planner
+
+Lógica que selecciona y ordena abilities durante una operación.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
+
+### Plano de control (control plane)
+
+APIs y mecanismos que crean, configuran o eliminan recursos; una sesión con permisos aquí puede alterar la infraestructura sin pasar por la red de las cargas.
+
+**Aparece en 2 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md), [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
+### Plano de control de Kubernetes (control plane)
+
+Componentes que reciben, persisten y reconcilian el estado del clúster, como API server, etcd, scheduler y controller manager.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
+
+### Plano de datos (data plane)
+
+Vía por la que se lee, escribe o procesa el contenido de un servicio; se autoriza y registra de forma distinta a su administración.
+
+**Aparece en 2 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md), [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
 ### Plantilla como dato vs. como codigo
 
 El fallo es construir la plantilla con entrada
@@ -11107,6 +13491,18 @@ pwn.college, ROP Emporium, picoCTF, HackTheBox
 
 **Aparece en 1 clase(s):** [Clase 140 — CTFs de pwn e ingeniería inversa](../classes/parte-5-explotacion-de-sistemas-y-binarios/140-ctfs-de-pwn-e-ingenieria-inversa/README.md).
 
+### Platform
+
+Clase de sistema al que se aplica una técnica
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Playbook
+
+Coordinación de decisiones, tareas y responsables ante un escenario de incidente.
+
+**Aparece en 4 clase(s):** [Clase 181 — El SOC moderno: roles, niveles y procesos](../classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md), [Clase 196 — Automatización con SOAR](../classes/parte-8-blue-team-deteccion-y-soc/196-automatizacion-con-soar/README.md), [Clase 215 — Playbooks de respuesta a incidentes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/215-playbooks-de-respuesta-a-incidentes/README.md), [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
+
 ### PLC
 
 Controlador que ejecuta lógica sobre entradas y salidas.
@@ -11124,6 +13520,12 @@ Documento de trabajo de 2005 con más de 1.500 ejemplos reales que precedió a C
 Maquinaria que resuelve y llama a funciones externas
 
 **Aparece en 1 clase(s):** [Clase 123 — Bypass de protecciones: ret2libc](../classes/parte-5-explotacion-de-sistemas-y-binarios/123-bypass-de-protecciones-ret2libc/README.md).
+
+### Plugin
+
+Análisis específico de estructuras.
+
+**Aparece en 1 clase(s):** [Clase 207 — Forense de memoria RAM con Volatility](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/207-forense-de-memoria-ram-con-volatility/README.md).
 
 ### Plugin / NVT
 
@@ -11143,11 +13545,41 @@ Material crackeable obtenible del AP sin cliente conectado
 
 **Aparece en 1 clase(s):** [Clase 38 — Seguridad WiFi: WPA2, WPA3 y superficie de ataque](../classes/parte-1-redes-y-seguridad-de-redes/038-seguridad-wifi-wpa2-wpa3-y-superficie-de-ataque/README.md).
 
+### Pod
+
+Unidad mínima de despliegue de Kubernetes: uno o más contenedores que comparten red y pueden compartir volúmenes.
+
+**Aparece en 2 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md), [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
+### Pod Security Admission (PSA)
+
+Admission controller integrado que aplica los Pod Security Standards por namespace en modos `enforce`, `audit` y `warn`; solo `enforce` rechaza.
+
+**Aparece en 1 clase(s):** [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
+### Pod Security Standards
+
+Tres niveles (`privileged`, `baseline` y `restricted`), de menor a mayor restricción, que definen qué configuraciones de Pod se aceptan.
+
+**Aparece en 1 clase(s):** [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
+### Policy-as-code
+
+Reglas escritas como código (OPA/Rego, Sentinel) que evalúan configuraciones o planes y pueden bloquear lo no conforme; necesitan pruebas y excepciones controladas.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
+
 ### Política
 
 Mandato de alto nivel aprobado por autoridad.
 
 **Aparece en 1 clase(s):** [Clase 282 — Políticas, estándares y procedimientos](../classes/parte-14-grc-riesgo-y-cumplimiento/282-politicas-estandares-y-procedimientos/README.md).
+
+### Política de bloqueo
+
+Reglas que determinan umbrales, duración y restablecimiento tras fallos de autenticación.
+
+**Aparece en 1 clase(s):** [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md).
 
 ### Política de contraseñas
 
@@ -11160,6 +13592,12 @@ Umbral de bloqueo; decide la estrategia de spraying
 Impide que otro sitio lea el token
 
 **Aparece en 1 clase(s):** [Clase 98 — Cross-Site Request Forgery (CSRF)](../classes/parte-4-seguridad-de-aplicaciones-web/098-cross-site-request-forgery-csrf/README.md).
+
+### Política IAM (policy)
+
+Documento JSON que declara con `Effect`, `Action`, `Resource` y `Condition` qué se permite o deniega y en qué circunstancias.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
 
 ### Política por defecto
 
@@ -11253,6 +13691,12 @@ Se ejecuta al final para agregar resultados globales
 
 **Aparece en 1 clase(s):** [Clase 32 — Nmap Scripting Engine (NSE)](../classes/parte-1-redes-y-seguridad-de-redes/032-nmap-scripting-engine-nse/README.md).
 
+### Postura de seguridad (security posture)
+
+Estado de los controles de un entorno frente a lo esperado en un momento dado; cambia con cada despliegue o modificación manual.
+
+**Aparece en 1 clase(s):** [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
+
 ### Potestad para autorizar
 
 Quien firma debe poder consentir sobre el activo (nube, SaaS)
@@ -11307,17 +13751,29 @@ Preparación sobre riesgos y conducta antes de viajar.
 
 **Aparece en 1 clase(s):** [Clase 378 — Contrainteligencia empresarial y seguridad del personal](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/378-contrainteligencia-empresarial-y-seguridad-del-personal/README.md).
 
-### Precision,
+### Preautenticación
+
+Prueba previa de posesión de clave incluida en el intercambio inicial.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
+
+### Precision
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
-**Aparece en 1 clase(s):** [Clase 357 — Estadística, anomalías y falsos positivos](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/357-estadistica-anomalias-falsos-positivos/README.md).
+**Aparece en 3 clase(s):** [Clase 197 — Métricas y madurez del SOC](../classes/parte-8-blue-team-deteccion-y-soc/197-metricas-y-madurez-del-soc/README.md), [Clase 357 — Estadística, anomalías y falsos positivos](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/357-estadistica-anomalias-falsos-positivos/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
 
-### Predicción,
+### Predicción
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 2 clase(s):** [Clase 351 — Multiplayer y autoridad: nunca confiar en el cliente](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/351-multiplayer-autoridad-nunca-confiar-cliente/README.md), [Clase 352 — Seguridad del protocolo de juego](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/352-seguridad-protocolo-juego/README.md).
+
+### Prefetch
+
+Optimización que conserva metadatos de ejecución.
+
+**Aparece en 1 clase(s):** [Clase 205 — Análisis de artefactos de Windows](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/205-analisis-de-artefactos-de-windows/README.md).
 
 ### Prefijo
 
@@ -11331,6 +13787,12 @@ Encontrar una entrada que produzca un digest dado
 
 **Aparece en 1 clase(s):** [Clase 51 — Funciones hash: SHA-2, SHA-3 y sus propiedades](../classes/parte-2-criptografia-aplicada/051-funciones-hash-sha-2-sha-3-y-sus-propiedades/README.md).
 
+### Preparación
+
+Capacidades construidas antes del evento.
+
+**Aparece en 1 clase(s):** [Clase 202 — El ciclo de respuesta a incidentes (NIST y SANS)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/202-el-ciclo-de-respuesta-a-incidentes-nist-y-sans/README.md).
+
 ### Prepared statement
 
 Nombre técnico de la consulta parametrizada
@@ -11343,6 +13805,12 @@ Ganchos antes y después de la decisión de ruta (NAT)
 
 **Aparece en 1 clase(s):** [Clase 34 — Firewalls: tipos, iptables y nftables](../classes/parte-1-redes-y-seguridad-de-redes/034-firewalls-tipos-iptables-y-nftables/README.md).
 
+### Prerrequisito
+
+Estado, software, archivo o privilegio necesario antes de ejecutar.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
+
 ### Prerrequisito de explotación
 
 Condición que debe cumplir el atacante, como no tener cuenta
@@ -11354,6 +13822,12 @@ Condición que debe cumplir el atacante, como no tener cuenta
 Fase previa al escaneo; no depende de ningún host
 
 **Aparece en 1 clase(s):** [Clase 32 — Nmap Scripting Engine (NSE)](../classes/parte-1-redes-y-seguridad-de-redes/032-nmap-scripting-engine-nse/README.md).
+
+### Presentation attack
+
+Mostrar un artefacto falso al sensor biométrico.
+
+**Aparece en 1 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
 
 ### Preservación de evidencia
 
@@ -11369,7 +13843,7 @@ Nadie es culpable hasta que se pruebe.
 
 ### Presupuesto por tarea
 
-Límite de pasos, tokens y herramientas que un agente puede gastar en una ejecución.
+Límite de pasos, tokens, herramientas y gasto para una ejecución.
 
 **Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
 
@@ -11421,6 +13895,18 @@ DES, 3DES, MD5, SHA-1, RC4, ECB
 
 **Aparece en 1 clase(s):** [Clase 65 — Implementaciones seguras y errores criptográficos comunes](../classes/parte-2-criptografia-aplicada/065-implementaciones-seguras-y-errores-criptograficos-comunes/README.md).
 
+### Principal
+
+Identidad que hace una solicitud, sea persona, carga o aplicación, y respecto de la cual se evalúan las políticas.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
+### Principal de servicio (service principal)
+
+Identidad que representa a una aplicación dentro de un inquilino de Microsoft, con permisos y credenciales propias y sin una persona ni un segundo factor detrás.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
 ### Principio de Kerckhoffs
 
 Todo puede ser público salvo la clave
@@ -11438,6 +13924,12 @@ Uso vulnerable; lo correcto es `printf("%s", entrada)`
 Implementaciones concretas del ataque Potato
 
 **Aparece en 1 clase(s):** [Clase 77 — Escalada de privilegios en Windows](../classes/parte-3-hacking-etico-y-pentesting-metodologia/077-escalada-de-privilegios-en-windows/README.md).
+
+### Priority intelligence requirement (PIR)
+
+Pregunta cuya respuesta cambia una decisión
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
 
 ### Priorización
 
@@ -11457,17 +13949,35 @@ Ir donde es probable un bug pagado
 
 **Aparece en 1 clase(s):** [Clase 114 — Bug bounty: metodología y plataformas](../classes/parte-4-seguridad-de-aplicaciones-web/114-bug-bounty-metodologia-y-plataformas/README.md).
 
-### Privacidad,
+### Privacidad
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 353 — Arquitecturas Anti-Cheat](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/353-arquitecturas-anticheat/README.md).
+
+### Private Endpoint
+
+Interfaz de red privada en una VNet para llegar a un servicio PaaS; crearla no implica que el acceso público quede deshabilitado.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
+
+### Private Google Access
+
+Opción de subred que permite a máquinas sin IP externa llegar a las APIs de Google sin exponerlas a Internet.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
 
 ### Privilege creep
 
 Permisos que se acumulan al cambiar de función.
 
 **Aparece en 1 clase(s):** [Clase 378 — Contrainteligencia empresarial y seguridad del personal](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/378-contrainteligencia-empresarial-y-seguridad-del-personal/README.md).
+
+### Privilegio
+
+Protección jurídica evaluada por asesoría.
+
+**Aparece en 1 clase(s):** [Clase 218 — Reporte forense y aspectos legales](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/218-reporte-forense-y-aspectos-legales/README.md).
 
 ### Privilegios
 
@@ -11519,9 +14029,15 @@ Historia del origen, adquisición y transformaciones de una evidencia.
 
 ### Procedimiento
 
-Implementación concreta de una técnica por un actor real
+Implementación concreta de una técnica en un contexto definido.
 
-**Aparece en 2 clase(s):** [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md), [Clase 282 — Políticas, estándares y procedimientos](../classes/parte-14-grc-riesgo-y-cumplimiento/282-politicas-estandares-y-procedimientos/README.md).
+**Aparece en 4 clase(s):** [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md), [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md), [Clase 187 — Detección basada en MITRE ATT&CK](../classes/parte-8-blue-team-deteccion-y-soc/187-deteccion-basada-en-mitre-att-ck/README.md), [Clase 282 — Políticas, estándares y procedimientos](../classes/parte-14-grc-riesgo-y-cumplimiento/282-politicas-estandares-y-procedimientos/README.md).
+
+### Procedure step
+
+Uso de una técnica bajo una táctica dentro de un caso, con sucesores
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
 
 ### Proceso
 
@@ -11547,6 +14063,12 @@ Lanza el binario local
 
 **Aparece en 1 clase(s):** [Clase 120 — Buffer overflow en stack: explotación práctica](../classes/parte-5-explotacion-de-sistemas-y-binarios/120-buffer-overflow-en-stack-explotacion-practica/README.md).
 
+### Process GUID
+
+Identificador de instancia de proceso.
+
+**Aparece en 1 clase(s):** [Clase 189 — Análisis de endpoints con EDR](../classes/parte-8-blue-team-deteccion-y-soc/189-analisis-de-endpoints-con-edr/README.md).
+
 ### Process Hacker
 
 Muestra el árbol de procesos, memoria y handles
@@ -11570,6 +14092,12 @@ Registra operaciones de ficheros, registro, procesos, red
 Ejecución local / conexión al servicio del reto
 
 **Aparece en 1 clase(s):** [Clase 140 — CTFs de pwn e ingeniería inversa](../classes/parte-5-explotacion-de-sistemas-y-binarios/140-ctfs-de-pwn-e-ingenieria-inversa/README.md).
+
+### ProcessGuid
+
+Identificador estable de instancia en Sysmon.
+
+**Aparece en 1 clase(s):** [Clase 190 — Análisis de logs de Windows: Event Logs y Sysmon](../classes/parte-8-blue-team-deteccion-y-soc/190-analisis-de-logs-de-windows-event-logs-y-sysmon/README.md).
 
 ### Producto IoT
 
@@ -11607,6 +14135,12 @@ Ampliación de una asociación incorrecta a resultados posteriores.
 
 **Aparece en 1 clase(s):** [Clase 255 — Automatización de OSINT: SpiderFoot y Maltego](../classes/parte-12-osint-e-ingenieria-social/255-automatizacion-de-osint-spiderfoot-y-maltego/README.md).
 
+### Property inference / inferencia de propiedades
+
+Deducir rasgos globales del conjunto
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
 ### Propiedad de seguridad
 
 Condición verificable que debe mantenerse, incluso ante entradas hostiles.
@@ -11623,7 +14157,7 @@ Característica formulada de modo que un tercero pueda observarla o refutarla.
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
-**Aparece en 1 clase(s):** [Clase 359 — Privacidad, gobernanza, sanciones y seguridad del propio Anti-Cheat](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/359-privacidad-gobernanza-sanciones-seguridad-anticheat/README.md).
+**Aparece en 2 clase(s):** [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md), [Clase 359 — Privacidad, gobernanza, sanciones y seguridad del propio Anti-Cheat](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/359-privacidad-gobernanza-sanciones-seguridad-anticheat/README.md).
 
 ### Proportionality
 
@@ -11661,17 +14195,41 @@ Contaminar `Object.prototype` desde el que heredan todos
 
 **Aparece en 1 clase(s):** [Clase 113 — Ataques del lado del cliente: CORS, postMessage y prototype pollution](../classes/parte-4-seguridad-de-aplicaciones-web/113-ataques-del-lado-del-cliente-cors-postmessage-y-prototype-pollution/README.md).
 
+### Proveedor AMSI
+
+Componente antimalware que analiza el contenido recibido mediante la interfaz.
+
+**Aparece en 1 clase(s):** [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md).
+
 ### Provenance
 
 Evidencia de materiales, builder y pasos que produjeron un artefacto.
 
-**Aparece en 1 clase(s):** [Clase 246 — Supply chain security: SBOM y SLSA](../classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md).
+**Aparece en 5 clase(s):** [Clase 195 — Threat intelligence operacional](../classes/parte-8-blue-team-deteccion-y-soc/195-threat-intelligence-operacional/README.md), [Clase 198 — Casos de estudio de detección](../classes/parte-8-blue-team-deteccion-y-soc/198-casos-de-estudio-de-deteccion/README.md), [Clase 209 — Análisis de línea de tiempo (timeline)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/209-analisis-de-linea-de-tiempo-timeline/README.md), [Clase 246 — Supply chain security: SBOM y SLSA](../classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
 
 ### Provenance de informe
 
 Relación entre afirmación, fuente, transformación y aprobador.
 
 **Aparece en 1 clase(s):** [Clase 338 — Generación de informes y flujos de trabajo con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/338-generacion-de-informes-y-flujos-de-trabajo-con-ia/README.md).
+
+### Provenance / procedencia
+
+Historia verificable de origen y transformaciones
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
+### Provider
+
+En el Reglamento de IA, quien desarrolla y comercializa bajo su nombre.
+
+**Aparece en 2 clase(s):** [Clase 190 — Análisis de logs de Windows: Event Logs y Sysmon](../classes/parte-8-blue-team-deteccion-y-soc/190-analisis-de-logs-de-windows-event-logs-y-sysmon/README.md), [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+
+### Provider (proveedor de Terraform)
+
+Plugin que traduce recursos de Terraform en llamadas a una API; es código de terceros que actúa con las credenciales del pipeline.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
 
 ### Provisioning
 
@@ -11685,6 +14243,12 @@ Forzar el fallo para que se invoque el Handler
 
 **Aparece en 1 clase(s):** [Clase 129 — Explotación en Windows: manejo de SEH](../classes/parte-5-explotacion-de-sistemas-y-binarios/129-explotacion-en-windows-manejo-de-seh/README.md).
 
+### Prowler
+
+Herramienta abierta que ejecuta comprobaciones sobre nubes como AWS, Azure y GCP y sobre Kubernetes, y las mapea a marcos como CIS.
+
+**Aparece en 1 clase(s):** [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
+
 ### Proxy
 
 Intermediario que reenvía tráfico en nombre de otro
@@ -11696,6 +14260,12 @@ Intermediario que reenvía tráfico en nombre de otro
 Se sitúa entre navegador y servidor para ver y editar el tráfico
 
 **Aparece en 1 clase(s):** [Clase 88 — Burp Suite: configuración y flujo de trabajo](../classes/parte-4-seguridad-de-aplicaciones-web/088-burp-suite-configuracion-y-flujo-de-trabajo/README.md).
+
+### Proxy explícito
+
+Intermediario configurado por el cliente.
+
+**Aparece en 1 clase(s):** [Clase 191 — Análisis de logs de red y proxy](../classes/parte-8-blue-team-deteccion-y-soc/191-analisis-de-logs-de-red-y-proxy/README.md).
 
 ### Proxy hacia dentro
 
@@ -11727,6 +14297,18 @@ Agrupación de binarios en Ghidra
 
 **Aparece en 1 clase(s):** [Clase 131 — Ghidra para ingeniería inversa](../classes/parte-5-explotacion-de-sistemas-y-binarios/131-ghidra-para-ingenieria-inversa/README.md).
 
+### Proyecto (project)
+
+Unidad de Google Cloud para APIs, cuotas, facturación y aislamiento administrativo, que hereda políticas de los niveles superiores.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
+### Prueba atómica
+
+Acción pequeña y enfocada que ejercita un procedimiento determinado.
+
+**Aparece en 2 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md), [Clase 200 — Purple team desde el lado defensivo](../classes/parte-8-blue-team-deteccion-y-soc/200-purple-team-desde-el-lado-defensivo/README.md).
+
 ### Prueba de concepto
 
 Código que demuestra que una vulnerabilidad es explotable, sin implicar uso hostil
@@ -11737,7 +14319,7 @@ Código que demuestra que una vulnerabilidad es explotable, sin implicar uso hos
 
 Prueba automática que detecta si un defecto ya corregido reaparece
 
-**Aparece en 1 clase(s):** [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
+**Aparece en 2 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md), [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
 
 ### Prueba lógica
 
@@ -11781,6 +14363,12 @@ Estándar de facto en siete fases para estructurar un pentest
 
 **Aparece en 1 clase(s):** [Clase 66 — Metodología de pentesting: PTES y OSSTMM](../classes/parte-3-hacking-etico-y-pentesting-metodologia/066-metodologia-de-pentesting-ptes-y-osstmm/README.md).
 
+### PtH
+
+Reutilización de un hash NT para autenticarse mediante NTLM.
+
+**Aparece en 1 clase(s):** [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md).
+
 ### ptmalloc
 
 Allocator por defecto de glibc
@@ -11792,6 +14380,12 @@ Allocator por defecto de glibc
 Syscall usada para detectar depuradores en Linux
 
 **Aparece en 2 clase(s):** [Clase 23 — Sistemas operativos: procesos, memoria y syscalls](../classes/parte-0-fundamentos-y-prerrequisitos/023-sistemas-operativos-procesos-memoria-y-syscalls/README.md), [Clase 135 — Ofuscación y técnicas anti-reversing](../classes/parte-5-explotacion-de-sistemas-y-binarios/135-ofuscacion-y-tecnicas-anti-reversing/README.md).
+
+### PtT
+
+Reutilización de un ticket Kerberos obtenido de otra sesión o contexto.
+
+**Aparece en 1 clase(s):** [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md).
 
 ### Puente a heap overflow
 
@@ -11829,11 +14423,23 @@ Enlaces de las listas; objetivo de la corrupción
 
 **Aparece en 1 clase(s):** [Clase 126 — Explotación de heap: fundamentos](../classes/parte-5-explotacion-de-sistemas-y-binarios/126-explotacion-de-heap-fundamentos/README.md).
 
+### Punto ciego (blind spot)
+
+Actividad que no se puede observar por falta de generación, cobertura, retención o acceso; conviene declararlo y priorizarlo por riesgo.
+
+**Aparece en 1 clase(s):** [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
+
+### Punto de control
+
+Cambio defensivo capaz de interrumpir una o varias rutas.
+
+**Aparece en 1 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
+
 ### Punto de entrada
 
-Lugar por donde el atacante introduce datos
+Identidad o activo considerado inicialmente controlado.
 
-**Aparece en 1 clase(s):** [Clase 86 — Arquitectura web moderna y superficie de ataque](../classes/parte-4-seguridad-de-aplicaciones-web/086-arquitectura-web-moderna-y-superficie-de-ataque/README.md).
+**Aparece en 2 clase(s):** [Clase 86 — Arquitectura web moderna y superficie de ataque](../classes/parte-4-seguridad-de-aplicaciones-web/086-arquitectura-web-moderna-y-superficie-de-ataque/README.md), [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
 
 ### Punto de estrangulamiento
 
@@ -11870,6 +14476,12 @@ Ajuste de la base por madurez de explotación y corrección
 Colaboración en tiempo real de Red y Blue para mejorar detecciones
 
 **Aparece en 1 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md).
+
+### Purple teaming
+
+Colaboración iterativa para validar y mejorar controles con comportamiento adversario controlado.
+
+**Aparece en 2 clase(s):** [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md), [Clase 200 — Purple team desde el lado defensivo](../classes/parte-8-blue-team-deteccion-y-soc/200-purple-team-desde-el-lado-defensivo/README.md).
 
 ### push / pop
 
@@ -11937,6 +14549,12 @@ Emula CPU y SO; ejecuta binarios completos
 
 **Aparece en 1 clase(s):** [Clase 158 — Emulación y unpacking automatizado](../classes/parte-6-analisis-de-malware/158-emulacion-y-unpacking-automatizado/README.md).
 
+### Quarantine / cuarentena
+
+Aislar lo sospechoso hasta decidir
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
 ### Qubit
 
 Unidad cuántica que puede estar en superposición de estados
@@ -11961,11 +14579,23 @@ Consulta que expresa un patrón de vulnerabilidad
 
 **Aparece en 2 clase(s):** [Clase 111 — Seguridad de APIs GraphQL](../classes/parte-4-seguridad-de-aplicaciones-web/111-seguridad-de-apis-graphql/README.md), [Clase 137 — Descubrimiento de vulnerabilidades en código](../classes/parte-5-explotacion-de-sistemas-y-binarios/137-descubrimiento-de-vulnerabilidades-en-codigo/README.md).
 
+### Query budget / presupuesto de consultas
+
+Consultas disponibles para el atacante
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
 ### QUIC
 
 Transporte sobre UDP que sustenta HTTP/3 y reduce latencia.
 
 **Aparece en 1 clase(s):** [Clase 13 — HTTP, HTTPS y la arquitectura de la web moderna](../classes/parte-0-fundamentos-y-prerrequisitos/013-http-https-y-la-arquitectura-de-la-web-moderna/README.md).
+
+### Quota / cupo
+
+Máximo acumulado en un periodo
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
 
 ## R
 
@@ -11986,6 +14616,12 @@ Ransomware as a Service: modelo de alquiler del malware
 Explotar la ventana entre comprobar y actuar
 
 **Aparece en 1 clase(s):** [Clase 109 — Vulnerabilidades de lógica de negocio](../classes/parte-4-seguridad-de-aplicaciones-web/109-vulnerabilidades-de-logica-de-negocio/README.md).
+
+### RACI
+
+Matriz de responsable, aprobador, consultado e informado.
+
+**Aparece en 1 clase(s):** [Clase 181 — El SOC moderno: roles, niveles y procesos](../classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md).
 
 ### radare2 / rizin
 
@@ -12010,6 +14646,14 @@ Imagen interna que permite ver componentes ocultos sin abrir el dispositivo.
 Metadatos de captura como canal, tasa y RSSI aportados por el driver.
 
 **Aparece en 1 clase(s):** [Clase 272 — Auditoría WiFi avanzada: Evil Twin, PMKID y defensa](../classes/parte-13-seguridad-movil-iot-e-inalambrica/272-ataques-wifi-avanzados-evil-twin-y-pmkid/README.md).
+
+### RAG (generación aumentada con recuperación)
+
+Arquitectura que recupera información y la añade al contexto antes de generar.
+
+**Claves de búsqueda normalizadas:** `rag`, `rag retrieval augmented generation`, `retrieval augmented generation`.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
 
 ### Rainbow table
 
@@ -12065,6 +14709,12 @@ Restricción de frecuencia; debe considerar identidad, operación y coste.
 
 **Aparece en 1 clase(s):** [Clase 247 — Seguridad de APIs en el ciclo de desarrollo](../classes/parte-11-devsecops-y-seguridad-del-sdlc/247-seguridad-de-apis-en-el-ciclo-de-desarrollo/README.md).
 
+### Rate limit / límite de ritmo
+
+Máximo de peticiones por unidad de tiempo
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
 ### Rate limiting
 
 Limitar llamadas; crítico en consumo programático
@@ -12103,9 +14753,15 @@ El mismo registro en 64, 32, 16 y 8 bits
 
 ### RBAC
 
-Control de acceso basado en roles
+Control de acceso basado en roles: los permisos se agrupan en roles que se vinculan a identidades; su efecto depende del ámbito de cada vínculo.
 
-**Aparece en 1 clase(s):** [Clase 1 — Qué es la ciberseguridad: tríada CIA, AAA, superficie de ataque y defensa en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/001-que-es-la-ciberseguridad-triada-cia-aaa-superficie-de-ataque-y-defensa-en-profundidad/README.md).
+**Aparece en 3 clase(s):** [Clase 1 — Qué es la ciberseguridad: tríada CIA, AAA, superficie de ataque y defensa en profundidad](../classes/parte-0-fundamentos-y-prerrequisitos/001-que-es-la-ciberseguridad-triada-cia-aaa-superficie-de-ataque-y-defensa-en-profundidad/README.md), [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md), [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
+### RBCD
+
+Delegación Kerberos donde el recurso destino especifica principales autorizados.
+
+**Aparece en 1 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md).
 
 ### RBP
 
@@ -12169,6 +14825,30 @@ El allocator entrega el chunk liberado a otra petición
 
 **Aparece en 1 clase(s):** [Clase 127 — Heap: use-after-free y double free](../classes/parte-5-explotacion-de-sistemas-y-binarios/127-heap-use-after-free-y-double-free/README.md).
 
+### Reassembly
+
+Reconstrucción del flujo TCP.
+
+**Aparece en 1 clase(s):** [Clase 208 — Forense de red](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/208-forense-de-red/README.md).
+
+### Recaída
+
+Reaparición de actividad relacionada.
+
+**Aparece en 1 clase(s):** [Clase 216 — Contención, erradicación y recuperación](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md).
+
+### Recall
+
+Proporción de positivos reales detectados.
+
+**Aparece en 2 clase(s):** [Clase 197 — Métricas y madurez del SOC](../classes/parte-8-blue-team-deteccion-y-soc/197-metricas-y-madurez-del-soc/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
+### Received
+
+Salto añadido por servidores de transporte.
+
+**Aparece en 1 clase(s):** [Clase 210 — Forense de navegadores y correo](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/210-forense-de-navegadores-y-correo/README.md).
+
 ### Reciclar el chunk
 
 Pedir memoria del mismo tamaño para controlar el contenido
@@ -12181,7 +14861,7 @@ Sentimiento de deber de devolver un favor recibido.
 
 **Aparece en 1 clase(s):** [Clase 372 — Psicología de la manipulación y resistencia a la presión](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/372-psicologia-de-la-manipulacion-y-resistencia-a-la-presion/README.md).
 
-### Recoil,
+### Recoil
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -12211,6 +14891,12 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 **Aparece en 1 clase(s):** [Clase 354 — Server-side Anti-Cheat y diseño autoritativo](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/354-server-side-anticheat-diseno-autoritativo/README.md).
 
+### Reconciliación (reconciliation)
+
+Bucle con el que los controladores comparan el estado deseado con el real y actúan para igualarlos; un cambio malicioso en lo deseado también se aplica.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
+
 ### Reconocimiento activo
 
 Recolección enviando tráfico directo al objetivo
@@ -12235,11 +14921,23 @@ Regenerar la tabla de imports del binario volcado
 
 **Aparece en 1 clase(s):** [Clase 147 — Ofuscación, packing y unpacking](../classes/parte-6-analisis-de-malware/147-ofuscacion-packing-y-unpacking/README.md).
 
+### Recovery
+
+Retorno controlado a operación.
+
+**Aparece en 2 clase(s):** [Clase 216 — Contención, erradicación y recuperación](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/216-contencion-erradicacion-y-recuperacion/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
 ### Recruitment
 
 Propuesta que formaliza la colaboración.
 
 **Aparece en 1 clase(s):** [Clase 374 — Captación de fuentes humanas y ciclo de reclutamiento](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/374-captacion-de-fuentes-humanas-y-ciclo-de-reclutamiento/README.md).
+
+### Recuperación
+
+Retorno controlado a la operación, con validación del servicio, de las credenciales antiguas y de las detecciones.
+
+**Aparece en 2 clase(s):** [Clase 202 — El ciclo de respuesta a incidentes (NIST y SANS)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/202-el-ciclo-de-respuesta-a-incidentes-nist-y-sans/README.md), [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
 
 ### Recuperación a userland
 
@@ -12276,6 +14974,12 @@ Servicios que confían en el tráfico de dentro
 Emulación de un adversario con objetivo para medir detección y respuesta
 
 **Aparece en 2 clase(s):** [Clase 66 — Metodología de pentesting: PTES y OSSTMM](../classes/parte-3-hacking-etico-y-pentesting-metodologia/066-metodologia-de-pentesting-ptes-y-osstmm/README.md), [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md).
+
+### Red teaming
+
+Ejercicio autorizado que simula al adversario para encontrar fallos.
+
+**Aparece en 1 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
 
 ### Red zone
 
@@ -12361,6 +15065,12 @@ Cambiar el ID al autenticar; anula la fixation
 
 **Aparece en 1 clase(s):** [Clase 102 — Gestión de sesiones y ataques asociados](../classes/parte-4-seguridad-de-aplicaciones-web/102-gestion-de-sesiones-y-ataques-asociados/README.md).
 
+### Región (region)
+
+Ubicación geográfica en la que el proveedor ofrece servicios; elegirla afecta a latencia, residencia y jurisdicción de los datos, pero no las garantiza por sí sola.
+
+**Aparece en 1 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md).
+
 ### Registro
 
 Almacenamiento interno rapidísimo de la CPU
@@ -12378,6 +15088,12 @@ Mapeo de nombre a dirección IPv4.
 Conjunto de datos estructurados asociados a un identificador
 
 **Aparece en 1 clase(s):** [Clase 367 — CVE: identificar vulnerabilidades concretas](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md).
+
+### Registro del operador
+
+Bitácora protegida con hora, activo, acción, resultado y responsable.
+
+**Aparece en 1 clase(s):** [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md).
 
 ### Registro (GPR)
 
@@ -12397,11 +15113,23 @@ MX, TXT, SPF que revelan infraestructura
 
 **Aparece en 1 clase(s):** [Clase 68 — Reconocimiento pasivo e inteligencia de fuentes abiertas](../classes/parte-3-hacking-etico-y-pentesting-metodologia/068-reconocimiento-pasivo-e-inteligencia-de-fuentes-abiertas/README.md).
 
+### Registry hive
+
+Archivo que almacena una rama del registro.
+
+**Aparece en 1 clase(s):** [Clase 205 — Análisis de artefactos de Windows](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/205-analisis-de-artefactos-de-windows/README.md).
+
 ### Regla
 
 Unidad de YARA: meta, strings y condition
 
 **Aparece en 1 clase(s):** [Clase 156 — Reglas YARA para detección](../classes/parte-6-analisis-de-malware/156-reglas-yara-para-deteccion/README.md).
+
+### Regla de detección (detection rule)
+
+Lógica que convierte un patrón de eventos de fuentes concretas en una alerta, con severidad, excepciones, respuesta y prueba.
+
+**Aparece en 1 clase(s):** [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
 
 ### Regla por familia
 
@@ -12427,6 +15155,24 @@ Lenguaje declarativo usado por OPA.
 
 **Aparece en 1 clase(s):** [Clase 244 — Políticas como código con OPA](../classes/parte-11-devsecops-y-seguridad-del-sdlc/244-politicas-como-codigo-con-opa/README.md).
 
+### Regresión
+
+Repetición periódica para comprobar que el control sigue funcionando.
+
+**Aparece en 3 clase(s):** [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md), [Clase 198 — Casos de estudio de detección](../classes/parte-8-blue-team-deteccion-y-soc/198-casos-de-estudio-de-deteccion/README.md), [Clase 200 — Purple team desde el lado defensivo](../classes/parte-8-blue-team-deteccion-y-soc/200-purple-team-desde-el-lado-defensivo/README.md).
+
+### Regresión continua
+
+Repetición gobernada de pruebas para comprobar controles a lo largo del tiempo.
+
+**Aparece en 1 clase(s):** [Clase 180 — Adversary emulation con Atomic Red Team y Caldera](../classes/parte-7-red-team-y-operaciones-ofensivas/180-adversary-emulation-con-atomic-red-team-y-caldera/README.md).
+
+### Regression detection
+
+Analítica que verifica una mejora posterior.
+
+**Aparece en 1 clase(s):** [Clase 220 — Caso completo de respuesta a incidentes end-to-end](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/220-caso-completo-de-respuesta-a-incidentes-end-to-end/README.md).
+
 ### Regshot
 
 Diff del registro antes y después
@@ -12444,6 +15190,12 @@ Recalcular el hash de contraseña con parámetros más fuertes
 Estado de un registro que ya no debe usarse pero permanece en la lista
 
 **Aparece en 1 clase(s):** [Clase 367 — CVE: identificar vulnerabilidades concretas](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md).
+
+### Relación transitoria
+
+Arista dependiente de un estado cambiante.
+
+**Aparece en 1 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
 
 ### RELATED
 
@@ -12465,9 +15217,9 @@ Protege la GOT (partial: escribible; full: solo lectura)
 
 ### Remediación
 
-Consultas parametrizadas, igual que en la inyección directa
+Cambio que corrige la causa y el estado efectivo de un problema, en el recurso y en su fuente declarativa, y que se comprueba después.
 
-**Aparece en 1 clase(s):** [Clase 92 — Inyección SQL avanzada y ciega (blind)](../classes/parte-4-seguridad-de-aplicaciones-web/092-inyeccion-sql-avanzada-y-ciega-blind/README.md).
+**Aparece en 2 clase(s):** [Clase 92 — Inyección SQL avanzada y ciega (blind)](../classes/parte-4-seguridad-de-aplicaciones-web/092-inyeccion-sql-avanzada-y-ciega-blind/README.md), [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
 
 ### Remediación accionable
 
@@ -12493,6 +15245,12 @@ Puerto de vuelta cuando el pivote no puede salir
 
 **Aparece en 1 clase(s):** [Clase 79 — Pivoting y reenvío de puertos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/079-pivoting-y-reenvio-de-puertos/README.md).
 
+### Remote Services
+
+Técnica ATT&CK T1021.
+
+**Aparece en 1 clase(s):** [Clase 192 — Detección de movimiento lateral](../classes/parte-8-blue-team-deteccion-y-soc/192-deteccion-de-movimiento-lateral/README.md).
+
 ### Remoto
 
 Copia del repo en otra máquina
@@ -12517,11 +15275,23 @@ Reenvío manual y reproducible de peticiones
 
 **Aparece en 1 clase(s):** [Clase 88 — Burp Suite: configuración y flujo de trabajo](../classes/parte-4-seguridad-de-aplicaciones-web/088-burp-suite-configuracion-y-flujo-de-trabajo/README.md).
 
-### Replay,
+### Replay
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 352 — Seguridad del protocolo de juego](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/352-seguridad-protocolo-juego/README.md).
+
+### Replicación
+
+Propagación de cambios entre controladores de dominio.
+
+**Aparece en 1 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
+
+### Replicación de directorio
+
+Intercambio de cambios entre controladores para mantener AD DS coherente.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
 
 ### Reporte
 
@@ -12540,6 +15310,12 @@ Documento que comunica los resultados del análisis
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 344 — Estado del juego, memoria y manipulación controlada](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/344-estado-juego-memoria-manipulacion-controlada/README.md).
+
+### Request ID
+
+Identificador de una operación API.
+
+**Aparece en 1 clase(s):** [Clase 212 — Forense en la nube](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/212-forense-en-la-nube/README.md).
 
 ### Request smuggling
 
@@ -12564,6 +15340,18 @@ Pregunta ligada a una decisión y a un alcance.
 Identificador reservado que ya es citado públicamente sin registro publicado
 
 **Aparece en 1 clase(s):** [Clase 367 — CVE: identificar vulnerabilidades concretas](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/367-cve-identificar-vulnerabilidades-concretas/README.md).
+
+### Residual risk
+
+Exposición que permanece tras los controles y que alguien debe aceptar.
+
+**Aparece en 2 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md), [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Residual risk / riesgo residual
+
+Exposición que permanece tras aplicar controles
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
 
 ### Resistencia a manipulación
 
@@ -12613,6 +15401,12 @@ Donde están los datos protegidos
 
 **Aparece en 1 clase(s):** [Clase 104 — Seguridad de OAuth 2.0 y OpenID Connect](../classes/parte-4-seguridad-de-aplicaciones-web/104-seguridad-de-oauth-2-0-y-openid-connect/README.md).
 
+### Responsabilidad compartida (shared responsibility)
+
+Reparto de las tareas de seguridad entre proveedor y cliente, que cambia según el servicio y el contrato; sirve para saber quién configura, vigila y corrige cada control.
+
+**Aparece en 1 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md).
+
 ### Respuesta a incidentes
 
 Necesita IOCs accionables para contener
@@ -12633,9 +15427,9 @@ Eliminación de cargas, credenciales, datos y cambios tras la prueba.
 
 ### Resumen ejecutivo
 
-Sección para la dirección; riesgo de negocio, sin jerga
+Síntesis del escenario, impacto y prioridades sin detalle operativo innecesario.
 
-**Aparece en 2 clase(s):** [Clase 85 — Reporte profesional de pentest](../classes/parte-3-hacking-etico-y-pentesting-metodologia/085-reporte-profesional-de-pentest/README.md), [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md).
+**Aparece en 3 clase(s):** [Clase 85 — Reporte profesional de pentest](../classes/parte-3-hacking-etico-y-pentesting-metodologia/085-reporte-profesional-de-pentest/README.md), [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md), [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md).
 
 ### ret como pegamento
 
@@ -12673,6 +15467,12 @@ Redirigir RIP a una función "ganadora" del propio binario
 
 **Aparece en 1 clase(s):** [Clase 120 — Buffer overflow en stack: explotación práctica](../classes/parte-5-explotacion-de-sistemas-y-binarios/120-buffer-overflow-en-stack-explotacion-practica/README.md).
 
+### Retención
+
+Tiempo y nivel de almacenamiento durante los que se conservan los registros; limita hasta dónde puede llegar una investigación.
+
+**Aparece en 2 clase(s):** [Clase 182 — Logging y fuentes de telemetría](../classes/parte-8-blue-team-deteccion-y-soc/182-logging-y-fuentes-de-telemetria/README.md), [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
+
 ### Retención/deducible
 
 Parte inicial de pérdida asumida por asegurado.
@@ -12702,6 +15502,12 @@ Familia matemática base de ML-KEM y ML-DSA
 Declarar tipos para que la decompilación sea legible
 
 **Aparece en 1 clase(s):** [Clase 131 — Ghidra para ingeniería inversa](../classes/parte-5-explotacion-de-sistemas-y-binarios/131-ghidra-para-ingenieria-inversa/README.md).
+
+### Retiro
+
+Desactivación documentada.
+
+**Aparece en 1 clase(s):** [Clase 199 — Ingeniería de detección como disciplina](../classes/parte-8-blue-team-deteccion-y-soc/199-ingenieria-de-deteccion-como-disciplina/README.md).
 
 ### Retransmisión
 
@@ -12779,15 +15585,21 @@ Entender un programa desde su forma compilada
 
 ### Revocación
 
-Invalidar una clave o certificado comprometido
+Invalidación de una credencial o certificado antes de su caducidad; ante una filtración va antes de limpiar el historial.
 
-**Aparece en 2 clase(s):** [Clase 54 — Firmas digitales](../classes/parte-2-criptografia-aplicada/054-firmas-digitales/README.md), [Clase 241 — Secretos en el código y pre-commit hooks](../classes/parte-11-devsecops-y-seguridad-del-sdlc/241-secretos-en-el-codigo-y-pre-commit-hooks/README.md).
+**Aparece en 3 clase(s):** [Clase 54 — Firmas digitales](../classes/parte-2-criptografia-aplicada/054-firmas-digitales/README.md), [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md), [Clase 241 — Secretos en el código y pre-commit hooks](../classes/parte-11-devsecops-y-seguridad-del-sdlc/241-secretos-en-el-codigo-y-pre-commit-hooks/README.md).
 
 ### Revocación de JWT
 
 Difícil antes de expirar; exige TTL cortos o lista negra
 
 **Aparece en 1 clase(s):** [Clase 103 — Ataques y seguridad de JWT](../classes/parte-4-seguridad-de-aplicaciones-web/103-ataques-y-seguridad-de-jwt/README.md).
+
+### Revocación de sesiones (session revocation)
+
+Invalidación o denegación de credenciales temporales ya emitidas; desactivar la clave que las originó no siempre las anula.
+
+**Aparece en 1 clase(s):** [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
 
 ### RFC 1918
 
@@ -12806,6 +15618,12 @@ Indicadores (cero, acarreo, signo) que rigen los saltos
 Objetivo del exploit
 
 **Aparece en 1 clase(s):** [Clase 73 — Metasploit: explotación y payloads](../classes/parte-3-hacking-etico-y-pentesting-metodologia/073-metasploit-explotacion-y-payloads/README.md).
+
+### Riesgo
+
+Escenario sobre un sistema concreto con probabilidad e impacto estimados.
+
+**Aparece en 1 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
 
 ### Riesgo de liquidez
 
@@ -12835,7 +15653,7 @@ Pérdida por privilegios, concentración o conducta de quienes controlan el proy
 
 Exposición que permanece después del tratamiento.
 
-**Aparece en 31 clase(s):** [Clase 245 — Gestión de vulnerabilidades a escala](../classes/parte-11-devsecops-y-seguridad-del-sdlc/245-gestion-de-vulnerabilidades-a-escala/README.md), [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md), [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md), [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md), [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md), [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md), [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md), [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md), [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md), [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md) y 21 más.
+**Aparece en 25 clase(s):** [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md), [Clase 245 — Gestión de vulnerabilidades a escala](../classes/parte-11-devsecops-y-seguridad-del-sdlc/245-gestion-de-vulnerabilidades-a-escala/README.md), [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md), [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md), [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md), [Clase 311 — Clasificación y ciclo de vida de los datos](../classes/parte-17-profundizacion-para-certificaciones/311-clasificacion-y-ciclo-de-vida-de-los-datos/README.md), [Clase 312 — Retención, destrucción segura de datos y DLP](../classes/parte-17-profundizacion-para-certificaciones/312-retencion-destruccion-segura-de-datos-y-dlp/README.md), [Clase 313 — Gestión del ciclo de vida de identidades (IAM empresarial)](../classes/parte-17-profundizacion-para-certificaciones/313-gestion-del-ciclo-de-vida-de-identidades-iam-empresarial/README.md), [Clase 314 — Federación, SSO, SAML y OpenID Connect](../classes/parte-17-profundizacion-para-certificaciones/314-federacion-sso-saml-y-openid-connect/README.md), [Clase 315 — MFA y gestión de accesos privilegiados (PAM)](../classes/parte-17-profundizacion-para-certificaciones/315-mfa-y-gestion-de-accesos-privilegiados-pam/README.md) y 15 más.
 
 ### Rigidez (rigidity)
 
@@ -12855,6 +15673,18 @@ Puntero de instrucción; controlarlo controla la ejecución
 
 **Aparece en 2 clase(s):** [Clase 24 — Arquitectura de computadores: CPU, registros y memoria](../classes/parte-0-fundamentos-y-prerrequisitos/024-arquitectura-de-computadores-cpu-registros-y-memoria/README.md), [Clase 116 — Arquitectura x86/x64 y lenguaje ensamblador](../classes/parte-5-explotacion-de-sistemas-y-binarios/116-arquitectura-x86-x64-y-lenguaje-ensamblador/README.md).
 
+### Risk appetite
+
+Nivel de exposición que la organización acepta, en términos medibles.
+
+**Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+
+### Risk scenario
+
+Descripción de actor, acceso, acción, activo y consecuencia.
+
+**Aparece en 1 clase(s):** [Clase 300 — Gobernanza y ética de la IA segura](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md).
+
 ### Robo de sesión
 
 Enviar `document.cookie` al atacante para suplantar
@@ -12867,23 +15697,29 @@ Lista rutas que el dueño no quiere indexar
 
 **Aparece en 1 clase(s):** [Clase 90 — Mapeo, spidering y descubrimiento de contenido](../classes/parte-4-seguridad-de-aplicaciones-web/090-mapeo-spidering-y-descubrimiento-de-contenido/README.md).
 
+### Robust accuracy / exactitud robusta
+
+Aciertos bajo un ataque definido
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
 ### Robustez
 
-Desempeño bajo variaciones definidas, no inmunidad universal.
+Fiabilidad del exploit; sin badchars, consistente
 
-**Aparece en 2 clase(s):** [Clase 138 — Desarrollo de exploits moderno](../classes/parte-5-explotacion-de-sistemas-y-binarios/138-desarrollo-de-exploits-moderno/README.md), [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+**Aparece en 1 clase(s):** [Clase 138 — Desarrollo de exploits moderno](../classes/parte-5-explotacion-de-sistemas-y-binarios/138-desarrollo-de-exploits-moderno/README.md).
+
+### Robustness / robustez
+
+Desempeño bajo variaciones definidas
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
 
 ### rockyou
 
 Diccionario clásico de contraseñas filtradas
 
 **Aparece en 1 clase(s):** [Clase 80 — Cracking de contraseñas con John y Hashcat](../classes/parte-3-hacking-etico-y-pentesting-metodologia/080-cracking-de-contrasenas-con-john-y-hashcat/README.md).
-
-### RoE
-
-Reglas de engagement: ventanas, técnicas y límites operativos
-
-**Aparece en 2 clase(s):** [Clase 25 — Ética, legalidad, alcance y divulgación responsable](../classes/parte-0-fundamentos-y-prerrequisitos/025-etica-legalidad-alcance-y-divulgacion-responsable/README.md), [Clase 67 — Reglas de engagement, alcance y contratos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/067-reglas-de-engagement-alcance-y-contratos/README.md).
 
 ### Rogue AP
 
@@ -12896,6 +15732,42 @@ AP no autorizado conectado o presente según política; no siempre es Evil Twin.
 Posición jurídica u operativa que determina obligaciones.
 
 **Aparece en 1 clase(s):** [Clase 281 — Cumplimiento: GDPR, HIPAA y PCI-DSS](../classes/parte-14-grc-riesgo-y-cumplimiento/281-cumplimiento-gdpr-hipaa-y-pci-dss/README.md).
+
+### Rol de ejecución (execution role)
+
+Identidad IAM que la función usa al ejecutarse; sus permisos determinan qué puede hacer quien la comprometa.
+
+**Aparece en 1 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
+
+### Rol de instancia (instance role)
+
+Rol asociado a una máquina virtual cuyas credenciales temporales usan sus aplicaciones; sus permisos fijan el impacto si alguien las roba.
+
+**Aparece en 2 clase(s):** [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md), [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
+
+### Rol predefinido
+
+Conjunto de permisos que Google mantiene para una función; suele ser más acotado que los roles básicos Owner, Editor y Viewer.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
+### Rol (role)
+
+En AWS, identidad sin credencial permanente propia que un principal autorizado asume para recibir credenciales temporales con sus permisos.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
+### Rollback
+
+Reversión de una acción.
+
+**Aparece en 1 clase(s):** [Clase 196 — Automatización con SOAR](../classes/parte-8-blue-team-deteccion-y-soc/196-automatizacion-con-soar/README.md).
+
+### Rollback / retorno
+
+Volver a una versión conocida y aprobada
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
 
 ### Rolling code
 
@@ -13003,15 +15875,15 @@ Herramientas que buscan gadgets en el binario
 
 ### Rotación
 
-Sustitución controlada de una credencial y actualización de consumidores.
+Sustitución controlada de una credencial por una versión nueva, con migración de consumidores y retiro de la anterior.
 
-**Aparece en 3 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md), [Clase 164 — Diseño de infraestructura de comando y control (C2)](../classes/parte-7-red-team-y-operaciones-ofensivas/164-diseno-de-infraestructura-de-comando-y-control-c2/README.md), [Clase 241 — Secretos en el código y pre-commit hooks](../classes/parte-11-devsecops-y-seguridad-del-sdlc/241-secretos-en-el-codigo-y-pre-commit-hooks/README.md).
+**Aparece en 5 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md), [Clase 164 — Diseño de infraestructura de comando y control (C2)](../classes/parte-7-red-team-y-operaciones-ofensivas/164-diseno-de-infraestructura-de-comando-y-control-c2/README.md), [Clase 194 — Deception: honeypots y honeytokens](../classes/parte-8-blue-team-deteccion-y-soc/194-deception-honeypots-y-honeytokens/README.md), [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md), [Clase 241 — Secretos en el código y pre-commit hooks](../classes/parte-11-devsecops-y-seguridad-del-sdlc/241-secretos-en-el-codigo-y-pre-commit-hooks/README.md).
 
 ### Rotación de claves
 
-Renovar periódicamente la clave del MAC
+Sustitución controlada de secretos y retirada de valores anteriores.
 
-**Aparece en 1 clase(s):** [Clase 52 — HMAC y autenticación de mensajes](../classes/parte-2-criptografia-aplicada/052-hmac-y-autenticacion-de-mensajes/README.md).
+**Aparece en 2 clase(s):** [Clase 52 — HMAC y autenticación de mensajes](../classes/parte-2-criptografia-aplicada/052-hmac-y-autenticacion-de-mensajes/README.md), [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
 
 ### Rotar credencial
 
@@ -13107,37 +15979,41 @@ Tiempo objetivo para restaurar una capacidad.
 
 Riesgo de promotor/liquidez o abandono; no es sinónimo de phishing ni de drainer.
 
-**Aparece en 1 clase(s):** [Clase 259 — Defensa contra la ingeniería social](../classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md).
-
-### Rules of engagement
-
-Reglas de autorización, tiempo, objetivos y parada.
-
-**Aparece en 2 clase(s):** [Clase 303 — Capstone: laboratorio completo de pentest](../classes/parte-16-capstones-y-preparacion-de-certificaciones/303-capstone-laboratorio-completo-de-pentest/README.md), [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md).
+**Aparece en 4 clase(s):** [Clase 259 — Defensa contra la ingeniería social](../classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md), [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md), [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md), [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
 
 ### Rules of Engagement (RoE)
 
-Contrato que fija alcance, técnicas permitidas, ventanas y contactos
+Acuerdo escrito que fija cuentas, regiones, identidades, técnicas prohibidas, límites de costo y contactos de una prueba; delimita lo que está autorizado.
 
-**Aparece en 1 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md).
+**Claves de búsqueda normalizadas:** `reglas de enfrentamiento`, `roe`, `rules of engagement`.
+
+**Aparece en 6 clase(s):** [Clase 25 — Ética, legalidad, alcance y divulgación responsable](../classes/parte-0-fundamentos-y-prerrequisitos/025-etica-legalidad-alcance-y-divulgacion-responsable/README.md), [Clase 67 — Reglas de engagement, alcance y contratos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/067-reglas-de-engagement-alcance-y-contratos/README.md), [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md), [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md), [Clase 303 — Capstone: laboratorio completo de pentest](../classes/parte-16-capstones-y-preparacion-de-certificaciones/303-capstone-laboratorio-completo-de-pentest/README.md), [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md).
+
+### Ruleset
+
+Conjunto versionado de reglas.
+
+**Aparece en 1 clase(s):** [Clase 185 — Elastic Stack y Wazuh](../classes/parte-8-blue-team-deteccion-y-soc/185-elastic-stack-y-wazuh/README.md).
 
 ### Run key
 
-Clave del Registro que ejecuta algo al iniciar sesión
-
-**Aparece en 1 clase(s):** [Clase 8 — Windows esencial para seguridad: arquitectura, registro y servicios](../classes/parte-0-fundamentos-y-prerrequisitos/008-windows-esencial-para-seguridad-arquitectura-registro-y-servicios/README.md).
-
-### Run keys
-
 Claves del registro que ejecutan en el inicio de sesión
 
-**Aparece en 1 clase(s):** [Clase 82 — Persistencia en sistemas comprometidos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/082-persistencia-en-sistemas-comprometidos/README.md).
+**Claves de búsqueda normalizadas:** `run keys`.
+
+**Aparece en 2 clase(s):** [Clase 8 — Windows esencial para seguridad: arquitectura, registro y servicios](../classes/parte-0-fundamentos-y-prerrequisitos/008-windows-esencial-para-seguridad-arquitectura-registro-y-servicios/README.md), [Clase 82 — Persistencia en sistemas comprometidos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/082-persistencia-en-sistemas-comprometidos/README.md).
 
 ### Run keys / servicios / tareas / WMI
 
 Vectores de persistencia
 
 **Aparece en 1 clase(s):** [Clase 148 — Análisis de comportamiento](../classes/parte-6-analisis-de-malware/148-analisis-de-comportamiento/README.md).
+
+### Runbook
+
+Instrucciones repetibles, paso a paso, para una tarea concreta; reducen errores bajo presión.
+
+**Aparece en 3 clase(s):** [Clase 181 — El SOC moderno: roles, niveles y procesos](../classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md), [Clase 215 — Playbooks de respuesta a incidentes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/215-playbooks-de-respuesta-a-incidentes/README.md), [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
 
 ### Runner
 
@@ -13183,6 +16059,18 @@ Mueve el cursor a una dirección
 
 **Aparece en 1 clase(s):** [Clase 132 — IDA Pro y radare2](../classes/parte-5-explotacion-de-sistemas-y-binarios/132-ida-pro-y-radare2/README.md).
 
+### S3 Block Public Access (BPA)
+
+Controles aplicables en varios ámbitos que impiden el acceso público a S3; no limitan accesos excesivos de principales autenticados.
+
+**Aparece en 1 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md).
+
+### SaaS (Software as a Service)
+
+Aplicación completa operada por el proveedor; al cliente le quedan cuentas, permisos, configuración, compartición, dispositivos y gobierno de datos según el contrato.
+
+**Aparece en 1 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md).
+
 ### Safe harbor
 
 Protección declarada condicionada al cumplimiento de política.
@@ -13201,23 +16089,19 @@ Valida que el manejador sea legítimo
 
 **Aparece en 1 clase(s):** [Clase 129 — Explotación en Windows: manejo de SEH](../classes/parte-5-explotacion-de-sistemas-y-binarios/129-explotacion-en-windows-manejo-de-seh/README.md).
 
-### Sal
+### Safety
 
-Valor aleatorio único por contraseña que se mezcla antes de calcular el hash
+Ausencia de daño inaceptable, con o sin adversario
 
-**Aparece en 1 clase(s):** [Clase 364 — Familias CWE (2): identidad, acceso, criptografía y exposición de información](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md).
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
 
 ### Sal (salt)
 
-Valor aleatorio por contraseña contra tablas precomputadas
+Valor aleatorio único por contraseña que se mezcla antes de calcular el hash
 
-**Aparece en 1 clase(s):** [Clase 21 — Criptografía: conceptos fundamentales e intuición](../classes/parte-0-fundamentos-y-prerrequisitos/021-criptografia-conceptos-fundamentales-e-intuicion/README.md).
+**Claves de búsqueda normalizadas:** `sal`, `salt`.
 
-### Salt
-
-Valor aleatorio único por usuario, almacenado en claro
-
-**Aparece en 2 clase(s):** [Clase 57 — Almacenamiento seguro de contraseñas: bcrypt, scrypt y Argon2](../classes/parte-2-criptografia-aplicada/057-almacenamiento-seguro-de-contrasenas-bcrypt-scrypt-y-argon2/README.md), [Clase 80 — Cracking de contraseñas con John y Hashcat](../classes/parte-3-hacking-etico-y-pentesting-metodologia/080-cracking-de-contrasenas-con-john-y-hashcat/README.md).
+**Aparece en 4 clase(s):** [Clase 21 — Criptografía: conceptos fundamentales e intuición](../classes/parte-0-fundamentos-y-prerrequisitos/021-criptografia-conceptos-fundamentales-e-intuicion/README.md), [Clase 57 — Almacenamiento seguro de contraseñas: bcrypt, scrypt y Argon2](../classes/parte-2-criptografia-aplicada/057-almacenamiento-seguro-de-contrasenas-bcrypt-scrypt-y-argon2/README.md), [Clase 80 — Cracking de contraseñas con John y Hashcat](../classes/parte-3-hacking-etico-y-pentesting-metodologia/080-cracking-de-contrasenas-con-john-y-hashcat/README.md), [Clase 364 — Familias CWE (2): identidad, acceso, criptografía y exposición de información](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md).
 
 ### Salto corto (jmp short)
 
@@ -13230,6 +16114,12 @@ Redirige desde nSEH al shellcode
 Destino calculado en ejecución; invisible en estático
 
 **Aparece en 1 clase(s):** [Clase 133 — Análisis estático de binarios](../classes/parte-5-explotacion-de-sistemas-y-binarios/133-analisis-estatico-de-binarios/README.md).
+
+### Salud de replicación
+
+Estado que confirma que los DC intercambian cambios correctamente.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
 
 ### Salvaguarda
 
@@ -13367,7 +16257,7 @@ Service Control Manager (gestor de servicios)
 
 Activos autorizados; fuera de él es acceso no autorizado
 
-**Aparece en 1 clase(s):** [Clase 114 — Bug bounty: metodología y plataformas](../classes/parte-4-seguridad-de-aplicaciones-web/114-bug-bounty-metodologia-y-plataformas/README.md).
+**Aparece en 3 clase(s):** [Clase 114 — Bug bounty: metodología y plataformas](../classes/parte-4-seguridad-de-aplicaciones-web/114-bug-bounty-metodologia-y-plataformas/README.md), [Clase 188 — Threat hunting: metodología](../classes/parte-8-blue-team-deteccion-y-soc/188-threat-hunting-metodologia/README.md), [Clase 220 — Caso completo de respuesta a incidentes end-to-end](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/220-caso-completo-de-respuesta-a-incidentes-end-to-end/README.md).
 
 ### Scope creep
 
@@ -13375,11 +16265,35 @@ Ampliar el alcance sobre la marcha; riesgo legal
 
 **Aparece en 1 clase(s):** [Clase 67 — Reglas de engagement, alcance y contratos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/067-reglas-de-engagement-alcance-y-contratos/README.md).
 
+### Scope drift
+
+Deriva de alcance: el agente se aparta del objetivo o de los destinos autorizados.
+
+**Aparece en 2 clase(s):** [Clase 339 — Riesgos, guardrails, OPSEC y ética del hacking con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md), [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### Scorecard
+
+Evidencia separada por capa.
+
+**Aparece en 1 clase(s):** [Clase 200 — Purple team desde el lado defensivo](../classes/parte-8-blue-team-deteccion-y-soc/200-purple-team-desde-el-lado-defensivo/README.md).
+
+### ScoutSuite
+
+Auditor abierto multinube que recoge la configuración por API y genera un informe HTML navegable.
+
+**Aparece en 1 clase(s):** [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md).
+
+### SCP (Service Control Policy)
+
+Guardarraíl de AWS Organizations que limita los permisos máximos disponibles en las cuentas; no concede ninguno.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
 ### Script Block Logging
 
-Registro del contenido de los bloques ejecutados
+Registro de bloques de PowerShell procesados, útil como fuente independiente de AMSI.
 
-**Aparece en 2 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md), [Clase 153 — Análisis de malware en scripts: PowerShell y JavaScript](../classes/parte-6-analisis-de-malware/153-analisis-de-malware-en-scripts-powershell-y-javascript/README.md).
+**Aparece en 3 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md), [Clase 153 — Análisis de malware en scripts: PowerShell y JavaScript](../classes/parte-6-analisis-de-malware/153-analisis-de-malware-en-scripts-powershell-y-javascript/README.md), [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md).
 
 ### Script de Zeek
 
@@ -13411,6 +16325,12 @@ Herramientas de reconstrucción de la IAT
 
 **Aparece en 1 clase(s):** [Clase 147 — Ofuscación, packing y unpacking](../classes/parte-6-analisis-de-malware/147-ofuscacion-packing-y-unpacking/README.md).
 
+### SDProp
+
+Proceso que compara y propaga descriptores de seguridad a objetos protegidos.
+
+**Aparece en 1 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md).
+
 ### Sección
 
 Parte del binario con un propósito (.text, .rodata…)
@@ -13423,11 +16343,23 @@ Código que solo un hilo debe ejecutar a la vez
 
 **Aparece en 1 clase(s):** [Clase 365 — Familias CWE (3): memoria, enteros, concurrencia y recursos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/365-familias-cwe-memoria-enteros-concurrencia-recursos/README.md).
 
+### Seccomp
+
+Filtro del kernel que restringe las llamadas al sistema de un proceso; Docker aplica un perfil predeterminado cuando la plataforma lo soporta.
+
+**Aparece en 1 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
+
 ### SecLists
 
 Colección de referencia de rutas, parámetros y payloads
 
 **Aparece en 1 clase(s):** [Clase 90 — Mapeo, spidering y descubrimiento de contenido](../classes/parte-4-seguridad-de-aplicaciones-web/090-mapeo-spidering-y-descubrimiento-de-contenido/README.md).
+
+### Secret de Kubernetes
+
+Objeto para datos sensibles; su representación en base64 no es cifrado, y el cifrado en reposo se configura aparte.
+
+**Aparece en 1 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md).
 
 ### Secretariado
 
@@ -13437,9 +16369,9 @@ Organización que mantiene la infraestructura del programa CVE
 
 ### Secreto
 
-Material que permite autenticar, firmar, descifrar o autorizar.
+Información cuya posesión permite autenticar, firmar, descifrar o autorizar, como una contraseña, un token o una clave privada.
 
-**Aparece en 1 clase(s):** [Clase 241 — Secretos en el código y pre-commit hooks](../classes/parte-11-devsecops-y-seguridad-del-sdlc/241-secretos-en-el-codigo-y-pre-commit-hooks/README.md).
+**Aparece en 2 clase(s):** [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md), [Clase 241 — Secretos en el código y pre-commit hooks](../classes/parte-11-devsecops-y-seguridad-del-sdlc/241-secretos-en-el-codigo-y-pre-commit-hooks/README.md).
 
 ### Secreto compartido
 
@@ -13449,9 +16381,9 @@ Material que permite autenticar, firmar, descifrar o autorizar.
 
 ### Secreto dinámico
 
-Credencial creada al vuelo, con TTL corto y revocación
+Credencial generada bajo demanda para un consumidor, con TTL corto y revocación, en lugar de una contraseña compartida y permanente.
 
-**Aparece en 1 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md).
+**Aparece en 2 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md), [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md).
 
 ### Secreto en el código
 
@@ -13501,11 +16433,23 @@ Construir software seguro por diseño, no por parche
 
 **Aparece en 1 clase(s):** [Clase 115 — Secure coding y defensa de aplicaciones web](../classes/parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md).
 
+### Secure deletion
+
+Sobrescritura o descarte criptográfico.
+
+**Aparece en 1 clase(s):** [Clase 213 — Anti-forense y sus contramedidas](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/213-anti-forense-y-sus-contramedidas/README.md).
+
 ### Secure element
 
 Chip que guarda claves y firma sin revelarlas, con protecciones físicas propias.
 
 **Aparece en 1 clase(s):** [Clase 267 — Hacking de firmware](../classes/parte-13-seguridad-movil-iot-e-inalambrica/267-hacking-de-firmware/README.md).
+
+### Secure Score
+
+Puntuación de Defender for Cloud basada en sus recomendaciones; ayuda a priorizar, pero no mide por sí sola el riesgo del negocio.
+
+**Aparece en 1 clase(s):** [Clase 224 — Seguridad en Azure](../classes/parte-10-seguridad-en-la-nube-y-contenedores/224-seguridad-en-azure/README.md).
 
 ### Security champion
 
@@ -13513,11 +16457,29 @@ Miembro del equipo que facilita prácticas y conexión con especialistas.
 
 **Aparece en 1 clase(s):** [Clase 248 — Cultura DevSecOps y security champions](../classes/parte-11-devsecops-y-seguridad-del-sdlc/248-cultura-devsecops-y-security-champions/README.md).
 
+### Security Command Center (SCC)
+
+Servicio de Google Cloud que muestra hallazgos de postura y amenazas según el nivel contratado y los servicios habilitados.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
 ### Security culture
 
 Modo habitual de actuar respecto a la protección.
 
 **Aparece en 1 clase(s):** [Clase 378 — Contrainteligencia empresarial y seguridad del personal](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/378-contrainteligencia-empresarial-y-seguridad-del-personal/README.md).
+
+### Security Group (SG)
+
+Firewall stateful de AWS sobre interfaces de red; solo contiene reglas de permiso y admite automáticamente el tráfico de respuesta.
+
+**Aparece en 1 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md).
+
+### Security Hub
+
+Servicio de AWS que agrega hallazgos y evalúa estándares de seguridad; centraliza la visión, pero no corrige por sí solo.
+
+**Aparece en 1 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md).
 
 ### Security Onion
 
@@ -13525,11 +16487,23 @@ Distribución que integra Suricata, Zeek y análisis para NSM
 
 **Aparece en 1 clase(s):** [Clase 43 — Network Security Monitoring (NSM): fundamentos](../classes/parte-1-redes-y-seguridad-de-redes/043-network-security-monitoring-nsm-fundamentos/README.md).
 
+### securityContext
+
+Campos del Pod o contenedor que fijan usuario, escalada de privilegios, capabilities, seccomp o filesystem de solo lectura.
+
+**Aparece en 1 clase(s):** [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
 ### Segmentación
 
 Separar una red en subredes para limitar el alcance de un ataque.
 
 **Aparece en 3 clase(s):** [Clase 14 — Direccionamiento IP y subnetting](../classes/parte-0-fundamentos-y-prerrequisitos/014-direccionamiento-ip-y-subnetting/README.md), [Clase 42 — Segmentación de red y arquitectura Zero Trust](../classes/parte-1-redes-y-seguridad-de-redes/042-segmentacion-de-red-y-arquitectura-zero-trust/README.md), [Clase 79 — Pivoting y reenvío de puertos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/079-pivoting-y-reenvio-de-puertos/README.md).
+
+### Segmentación multi-tenant
+
+Impedir que un cliente lea o altere datos de otro.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
 
 ### Segmento
 
@@ -13609,23 +16583,31 @@ Selecciona propiedades o un número de objetos
 
 **Aparece en 1 clase(s):** [Clase 9 — PowerShell para seguridad ofensiva y defensiva](../classes/parte-0-fundamentos-y-prerrequisitos/009-powershell-para-seguridad-ofensiva-y-defensiva/README.md).
 
+### Selection
+
+Condiciones sobre campos.
+
+**Aparece en 1 clase(s):** [Clase 186 — Escritura de reglas de detección con Sigma](../classes/parte-8-blue-team-deteccion-y-soc/186-escritura-de-reglas-de-deteccion-con-sigma/README.md).
+
 ### Sellado / desellado
 
 Arranque de Vault con claves repartidas entre personas
 
 **Aparece en 1 clase(s):** [Clase 63 — Gestión de secretos: Vault y KMS](../classes/parte-2-criptografia-aplicada/063-gestion-de-secretos-vault-y-kms/README.md).
 
-### Semilla
+### Semántica de arista
 
-Entidad inicial autorizada desde la que comienza la expansión.
+Condiciones exactas bajo las que una relación representa capacidad o estado.
 
-**Aparece en 1 clase(s):** [Clase 255 — Automatización de OSINT: SpiderFoot y Maltego](../classes/parte-12-osint-e-ingenieria-social/255-automatizacion-de-osint-spiderfoot-y-maltego/README.md).
+**Aparece en 1 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
 
 ### Semilla (seed)
 
-Valor inicial del generador; si es adivinable, todo lo es
+Entidad inicial autorizada desde la que comienza la expansión.
 
-**Aparece en 1 clase(s):** [Clase 58 — Generación de aleatoriedad segura (CSPRNG)](../classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md).
+**Claves de búsqueda normalizadas:** `semilla`.
+
+**Aparece en 2 clase(s):** [Clase 58 — Generación de aleatoriedad segura (CSPRNG)](../classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md), [Clase 255 — Automatización de OSINT: SpiderFoot y Maltego](../classes/parte-12-osint-e-ingenieria-social/255-automatizacion-de-osint-spiderfoot-y-maltego/README.md).
 
 ### send
 
@@ -13645,6 +16627,12 @@ Cambio del resultado al variar un supuesto.
 
 **Aparece en 1 clase(s):** [Clase 277 — Gestión de riesgos: cuantitativa y cualitativa](../classes/parte-14-grc-riesgo-y-cumplimiento/277-gestion-de-riesgos-cuantitativa-y-cualitativa/README.md).
 
+### Sensor
+
+Componente que obtiene una señal concreta del sistema.
+
+**Aparece en 1 clase(s):** [Clase 168 — Evasión de defensas: antivirus y EDR](../classes/parte-7-red-team-y-operaciones-ofensivas/168-evasion-de-defensas-antivirus-y-edr/README.md).
+
 ### Separar código y datos
 
 Parametrizar, no invocar shell, no deserializar input
@@ -13656,6 +16644,36 @@ Parametrizar, no invocar shell, no deserializar input
 Convertir un objeto en bytes para guardar o transmitir
 
 **Aparece en 1 clase(s):** [Clase 106 — Deserialización insegura](../classes/parte-4-seguridad-de-aplicaciones-web/106-deserializacion-insegura/README.md).
+
+### Serverless
+
+Modelo en el que el proveedor administra los servidores y el cliente despliega código o servicios; su seguridad se concentra en código, identidad, eventos, configuración y datos.
+
+**Aparece en 1 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
+
+### Service account
+
+Identidad técnica limitada.
+
+**Aparece en 1 clase(s):** [Clase 196 — Automatización con SOAR](../classes/parte-8-blue-team-deteccion-y-soc/196-automatizacion-con-soar/README.md).
+
+### Service account (cuenta de servicio)
+
+Identidad que representa a una carga o automatización en Google Cloud; sus claves descargables son secretos reutilizables que conviene evitar.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
+### Service agent
+
+Agente con identidad y permisos propios de un flujo
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### ServiceAccount
+
+Identidad de Kubernetes para las cargas, propia de un namespace; quien compromete el Pod puede actuar con los permisos concedidos a ella.
+
+**Aparece en 2 clase(s):** [Clase 228 — Seguridad de Kubernetes: arquitectura](../classes/parte-10-seguridad-en-la-nube-y-contenedores/228-seguridad-de-kubernetes-arquitectura/README.md), [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
 
 ### Servicio
 
@@ -13681,6 +16699,12 @@ El que tiene la verdad de una zona DNS
 
 **Aparece en 1 clase(s):** [Clase 41 — Seguridad de DNS: envenenamiento, DNSSEC y tunneling](../classes/parte-1-redes-y-seguridad-de-redes/041-seguridad-de-dns-envenenamiento-dnssec-y-tunneling/README.md).
 
+### Servidor MCP
+
+Programa que ofrece herramientas y datos a una aplicación mediante MCP.
+
+**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+
 ### Sesgo estadístico
 
 Desviación de la uniformidad que acaba siendo explotable
@@ -13693,11 +16717,23 @@ Estado que recuerda la identidad del usuario entre peticiones
 
 **Aparece en 6 clase(s):** [Clase 13 — HTTP, HTTPS y la arquitectura de la web moderna](../classes/parte-0-fundamentos-y-prerrequisitos/013-http-https-y-la-arquitectura-de-la-web-moderna/README.md), [Clase 72 — Metasploit Framework: arquitectura y uso](../classes/parte-3-hacking-etico-y-pentesting-metodologia/072-metasploit-framework-arquitectura-y-uso/README.md), [Clase 73 — Metasploit: explotación y payloads](../classes/parte-3-hacking-etico-y-pentesting-metodologia/073-metasploit-explotacion-y-payloads/README.md), [Clase 102 — Gestión de sesiones y ataques asociados](../classes/parte-4-seguridad-de-aplicaciones-web/102-gestion-de-sesiones-y-ataques-asociados/README.md), [Clase 165 — Frameworks C2: Cobalt Strike, Sliver y Mythic](../classes/parte-7-red-team-y-operaciones-ofensivas/165-frameworks-c2-cobalt-strike-sliver-y-mythic/README.md), [Clase 364 — Familias CWE (2): identidad, acceso, criptografía y exposición de información](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md).
 
+### Sesión AMSI
+
+Contexto que permite correlacionar varias solicitudes de análisis relacionadas.
+
+**Aparece en 1 clase(s):** [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md).
+
 ### Sesión nula
 
 Conexión SMB sin credenciales que puede filtrar usuarios y shares
 
 **Aparece en 2 clase(s):** [Clase 33 — Enumeración de servicios de red](../classes/parte-1-redes-y-seguridad-de-redes/033-enumeracion-de-servicios-de-red/README.md), [Clase 70 — Enumeración: SMB, SNMP, SMTP y LDAP](../classes/parte-3-hacking-etico-y-pentesting-metodologia/070-enumeracion-smb-snmp-smtp-y-ldap/README.md).
+
+### Sesión privilegiada
+
+Contexto autenticado con derechos elevados que requiere aislamiento adicional.
+
+**Aparece en 1 clase(s):** [Clase 172 — Active Directory: Pass-the-Hash y Pass-the-Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/172-active-directory-pass-the-hash-y-pass-the-ticket/README.md).
 
 ### Session fixation
 
@@ -13722,6 +16758,12 @@ Identificador que equivale a la contraseña durante la sesión
 Invalidación de sesiones y tokens ya emitidos.
 
 **Aparece en 1 clase(s):** [Clase 259 — Defensa contra la ingeniería social](../classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md).
+
+### Sessionization
+
+Agrupación de paquetes o eventos en conversaciones.
+
+**Aparece en 1 clase(s):** [Clase 208 — Forense de red](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/208-forense-de-red/README.md).
 
 ### set
 
@@ -13773,9 +16815,9 @@ Separar identificadores sin eliminar toda posibilidad de enlace.
 
 ### Severidad
 
-Cuán grave sería explotar la vulnerabilidad, bajo ciertos supuestos
+Estimación técnica de gravedad que asigna una regla o un producto; orienta, pero la prioridad añade exposición, datos, privilegio y negocio.
 
-**Aparece en 1 clase(s):** [Clase 368 — CVSS v3.1 y v4.0: qué mide la severidad y cómo se calcula](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md).
+**Aparece en 2 clase(s):** [Clase 231 — Cloud Security Posture Management (CSPM)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/231-cloud-security-posture-management-cspm/README.md), [Clase 368 — CVSS v3.1 y v4.0: qué mide la severidad y cómo se calcula](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md).
 
 ### Sexpionage
 
@@ -13825,11 +16867,23 @@ Construcción de esponja; inmune a extensión de longitud
 
 **Aparece en 1 clase(s):** [Clase 51 — Funciones hash: SHA-2, SHA-3 y sus propiedades](../classes/parte-2-criptografia-aplicada/051-funciones-hash-sha-2-sha-3-y-sus-propiedades/README.md).
 
+### Shadow admin
+
+Principal con capacidad administrativa indirecta sin membresía privilegiada evidente.
+
+**Aparece en 1 clase(s):** [Clase 175 — Persistencia en Active Directory](../classes/parte-7-red-team-y-operaciones-ofensivas/175-persistencia-en-active-directory/README.md).
+
 ### Shadow copies
 
 Copias de Windows que el ransomware borra
 
 **Aparece en 1 clase(s):** [Clase 150 — Ransomware: anatomía y análisis](../classes/parte-6-analisis-de-malware/150-ransomware-anatomia-y-analisis/README.md).
+
+### SharpHound
+
+Recolector oficial de datos de Active Directory para BloodHound.
+
+**Aparece en 1 clase(s):** [Clase 173 — BloodHound y análisis de rutas de ataque](../classes/parte-7-red-team-y-operaciones-ofensivas/173-bloodhound-y-analisis-de-rutas-de-ataque/README.md).
 
 ### SHAttered
 
@@ -13875,9 +16929,9 @@ Generador de shellcode de pwntools
 
 ### Shift-left
 
-Retroalimentar seguridad antes, sin prometer eliminar los fallos de producción.
+Llevar los controles a fases tempranas, como la revisión y el pipeline, para detectar fallos antes de desplegar.
 
-**Aparece en 1 clase(s):** [Clase 236 — Secure SDLC y filosofía shift-left](../classes/parte-11-devsecops-y-seguridad-del-sdlc/236-secure-sdlc-y-filosofia-shift-left/README.md).
+**Aparece en 2 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md), [Clase 236 — Secure SDLC y filosofía shift-left](../classes/parte-11-devsecops-y-seguridad-del-sdlc/236-secure-sdlc-y-filosofia-shift-left/README.md).
 
 ### Shift-right
 
@@ -13890,6 +16944,12 @@ Validar hipótesis mediante observación y respuesta durante la operación.
 Encoder popular; su patrón está en las firmas de AV
 
 **Aparece en 1 clase(s):** [Clase 75 — msfvenom: generación de payloads](../classes/parte-3-hacking-etico-y-pentesting-metodologia/075-msfvenom-generacion-de-payloads/README.md).
+
+### Shimcache
+
+Caché de compatibilidad de aplicaciones.
+
+**Aparece en 1 clase(s):** [Clase 205 — Análisis de artefactos de Windows](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/205-analisis-de-artefactos-de-windows/README.md).
 
 ### Shodan / Censys
 
@@ -13905,9 +16965,9 @@ Canal rápido para trabajo interactivo
 
 ### SID
 
-Identificador único de seguridad de un principal
+Identificador de un principal de seguridad utilizado en autorización.
 
-**Aparece en 1 clase(s):** [Clase 8 — Windows esencial para seguridad: arquitectura, registro y servicios](../classes/parte-0-fundamentos-y-prerrequisitos/008-windows-esencial-para-seguridad-arquitectura-registro-y-servicios/README.md).
+**Aparece en 2 clase(s):** [Clase 8 — Windows esencial para seguridad: arquitectura, registro y servicios](../classes/parte-0-fundamentos-y-prerrequisitos/008-windows-esencial-para-seguridad-arquitectura-registro-y-servicios/README.md), [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md).
 
 ### sid / rev
 
@@ -13915,19 +16975,37 @@ Identificador y versión de la regla; el rango local empieza en 1000000
 
 **Aparece en 1 clase(s):** [Clase 35 — IDS/IPS con Snort y Suricata](../classes/parte-1-redes-y-seguridad-de-redes/035-ids-ips-con-snort-y-suricata/README.md).
 
+### Side channel / canal lateral
+
+Información filtrada por tiempo, tamaño u otras señales
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
+### Sidecar de secretos
+
+Proceso auxiliar junto a la aplicación, como Vault Agent, que obtiene y renueva secretos y se los entrega sin incluirlos en el código.
+
+**Aparece en 1 clase(s):** [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md).
+
 ### SIEM — Security Information and Event Management
 
-Sistema central de eventos, fuera del alcance del atacante
+Plataforma que reúne eventos de varias fuentes, los correlaciona y genera alertas; solo puede detectar sobre lo que recibe.
 
 **Claves de búsqueda normalizadas:** `siem`.
 
-**Aparece en 1 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md).
+**Aparece en 2 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md), [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
 
 ### SIGKILL
 
 Señal 9: terminación forzada e inmediata
 
 **Aparece en 1 clase(s):** [Clase 6 — Línea de comandos Linux avanzada: grep, sed, awk, pipes y procesos](../classes/parte-0-fundamentos-y-prerrequisitos/006-linea-de-comandos-linux-avanzada-grep-sed-awk-pipes-y-procesos/README.md).
+
+### Sigma
+
+Formato abierto para escribir reglas de detección portables; cada backend y fuente requiere conversión y validación.
+
+**Aparece en 1 clase(s):** [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md).
 
 ### Signed / unsigned
 
@@ -13953,6 +17031,18 @@ Candidato de isogenias roto en 2022 con un portátil
 
 **Aparece en 1 clase(s):** [Clase 62 — Criptografía post-cuántica](../classes/parte-2-criptografia-aplicada/062-criptografia-post-cuantica/README.md).
 
+### Silver Ticket
+
+Ticket de servicio forjado con la clave de una cuenta de servicio.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
+
+### SIM/eSIM
+
+Identidad de suscripción móvil.
+
+**Aparece en 1 clase(s):** [Clase 211 — Forense móvil](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/211-forense-movil/README.md).
+
 ### Simulación
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
@@ -13961,9 +17051,9 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 ### Sink
 
-Función que interpreta el dato como código o HTML
+Punto donde un dato produce un efecto irreversible o sale
 
-**Aparece en 1 clase(s):** [Clase 97 — XSS almacenado y basado en DOM](../classes/parte-4-seguridad-de-aplicaciones-web/097-xss-almacenado-y-basado-en-dom/README.md).
+**Aparece en 2 clase(s):** [Clase 97 — XSS almacenado y basado en DOM](../classes/parte-4-seguridad-de-aplicaciones-web/097-xss-almacenado-y-basado-en-dom/README.md), [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
 
 ### Sink peligroso
 
@@ -13988,6 +17078,12 @@ Redirigir los dominios DGA a un servidor controlado
 `mov rax, 5`; destino primero
 
 **Aparece en 1 clase(s):** [Clase 116 — Arquitectura x86/x64 y lenguaje ensamblador](../classes/parte-5-explotacion-de-sistemas-y-binarios/116-arquitectura-x86-x64-y-lenguaje-ensamblador/README.md).
+
+### Síntoma
+
+Manifestación observable del problema.
+
+**Aparece en 1 clase(s):** [Clase 217 — Análisis de causa raíz](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/217-analisis-de-causa-raiz/README.md).
 
 ### SIS
 
@@ -14031,11 +17127,17 @@ Compromiso temporal condicionado por riesgo y proceso definido.
 
 **Aparece en 1 clase(s):** [Clase 245 — Gestión de vulnerabilidades a escala](../classes/parte-11-devsecops-y-seguridad-del-sdlc/245-gestion-de-vulnerabilidades-a-escala/README.md).
 
+### SLA (Service Level Agreement)
+
+Compromiso contractual sobre el nivel de servicio del proveedor; no demuestra que la arquitectura del cliente cumpla sus requisitos de seguridad.
+
+**Aparece en 1 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md).
+
 ### Slack space
 
-Espacio sobrante de un bloque de disco
+Bytes no usados dentro de una unidad asignada.
 
-**Aparece en 1 clase(s):** [Clase 64 — Esteganografía y ocultación de datos](../classes/parte-2-criptografia-aplicada/064-esteganografia-y-ocultacion-de-datos/README.md).
+**Aparece en 2 clase(s):** [Clase 64 — Esteganografía y ocultación de datos](../classes/parte-2-criptografia-aplicada/064-esteganografia-y-ocultacion-de-datos/README.md), [Clase 204 — Forense de sistemas de archivos: NTFS y ext4](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/204-forense-de-sistemas-de-archivos-ntfs-y-ext4/README.md).
 
 ### SLEEP / pgsleep / WAITFOR
 
@@ -14103,7 +17205,7 @@ Impide al kernel ejecutar memoria de usuario
 
 **Aparece en 1 clase(s):** [Clase 139 — Kernel exploitation: introducción](../classes/parte-5-explotacion-de-sistemas-y-binarios/139-kernel-exploitation-introduccion/README.md).
 
-### Snap,
+### Snap
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -14117,9 +17219,11 @@ Bytes que se guardan de cada paquete
 
 ### Snapshot
 
-Imagen de interfaz que puede persistir al pasar a segundo plano.
+Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
-**Aparece en 4 clase(s):** [Clase 4 — Montaje del laboratorio: virtualización, Kali, snapshots y aislamiento de red](../classes/parte-0-fundamentos-y-prerrequisitos/004-montaje-del-laboratorio-virtualizacion-kali-snapshots-y-aislamiento-de-red/README.md), [Clase 134 — Análisis dinámico y debugging de binarios](../classes/parte-5-explotacion-de-sistemas-y-binarios/134-analisis-dinamico-y-debugging-de-binarios/README.md), [Clase 142 — Laboratorio seguro de análisis de malware](../classes/parte-6-analisis-de-malware/142-laboratorio-seguro-de-analisis-de-malware/README.md), [Clase 264 — Pentest de aplicaciones iOS](../classes/parte-13-seguridad-movil-iot-e-inalambrica/264-pentest-de-aplicaciones-ios/README.md).
+**Claves de búsqueda normalizadas:** `snapshots`.
+
+**Aparece en 7 clase(s):** [Clase 4 — Montaje del laboratorio: virtualización, Kali, snapshots y aislamiento de red](../classes/parte-0-fundamentos-y-prerrequisitos/004-montaje-del-laboratorio-virtualizacion-kali-snapshots-y-aislamiento-de-red/README.md), [Clase 134 — Análisis dinámico y debugging de binarios](../classes/parte-5-explotacion-de-sistemas-y-binarios/134-analisis-dinamico-y-debugging-de-binarios/README.md), [Clase 142 — Laboratorio seguro de análisis de malware](../classes/parte-6-analisis-de-malware/142-laboratorio-seguro-de-analisis-de-malware/README.md), [Clase 212 — Forense en la nube](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/212-forense-en-la-nube/README.md), [Clase 264 — Pentest de aplicaciones iOS](../classes/parte-13-seguridad-movil-iot-e-inalambrica/264-pentest-de-aplicaciones-ios/README.md), [Clase 352 — Seguridad del protocolo de juego](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/352-seguridad-protocolo-juego/README.md), [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
 
 ### Snapshot de VM
 
@@ -14127,11 +17231,11 @@ Restaurar estado del generador y repetir valores
 
 **Aparece en 1 clase(s):** [Clase 58 — Generación de aleatoriedad segura (CSPRNG)](../classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md).
 
-### Snapshots,
+### Snapshot de volumen
 
-Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
+Copia puntual de un disco administrada por el proveedor; sirve para analizarlo, pero no captura la memoria.
 
-**Aparece en 1 clase(s):** [Clase 352 — Seguridad del protocolo de juego](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/352-seguridad-protocolo-juego/README.md).
+**Aparece en 1 clase(s):** [Clase 235 — Respuesta a incidentes en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md).
 
 ### SNAT
 
@@ -14175,6 +17279,18 @@ Statement of Applicability: justificación de controles ISO aplicados
 
 **Aparece en 2 clase(s):** [Clase 3 — Frameworks de seguridad: NIST CSF, ISO 27001, MITRE ATT&CK y Diamond Model](../classes/parte-0-fundamentos-y-prerrequisitos/003-frameworks-de-seguridad-nist-csf-iso-27001-mitre-att-ck-y-diamond-model/README.md), [Clase 278 — ISO/IEC 27001 e implantación de un SGSI](../classes/parte-14-grc-riesgo-y-cumplimiento/278-iso-iec-27001-e-implantacion-de-un-sgsi/README.md).
 
+### SOAR
+
+Orquestación, automatización y respuesta.
+
+**Aparece en 1 clase(s):** [Clase 196 — Automatización con SOAR](../classes/parte-8-blue-team-deteccion-y-soc/196-automatizacion-con-soar/README.md).
+
+### Sobreajuste
+
+Regla tan específica a la muestra que no detecta variantes equivalentes.
+
+**Aparece en 1 clase(s):** [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md).
+
 ### Sobrescritura de la GOT
 
 Objetivo clásico: redirigir una función de libc
@@ -14213,6 +17329,12 @@ Extremo de comunicación (IP + puerto) gestionado por el kernel
 
 **Aparece en 1 clase(s):** [Clase 16 — Python para seguridad: sockets y programación de red](../classes/parte-0-fundamentos-y-prerrequisitos/016-python-para-seguridad-sockets-y-programacion-de-red/README.md).
 
+### Socket de Docker (Docker socket)
+
+Interfaz del daemon Docker; montarla en un contenedor le permite dar órdenes al daemon y, con ello, comprometer el host.
+
+**Aparece en 1 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
+
 ### SOCKS
 
 Protocolo de proxy genérico; transporta TCP con conexión completa
@@ -14230,6 +17352,12 @@ Módulo de Metasploit que levanta un SOCKS local
 Tipo de socket orientado a flujo fiable (TCP)
 
 **Aparece en 1 clase(s):** [Clase 16 — Python para seguridad: sockets y programación de red](../classes/parte-0-fundamentos-y-prerrequisitos/016-python-para-seguridad-sockets-y-programacion-de-red/README.md).
+
+### Soft binding
+
+Marca de agua o huella perceptual que ayuda a reencontrar el manifiesto.
+
+**Aparece en 1 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
 
 ### Software (Sxxxx)
 
@@ -14272,6 +17400,18 @@ Opción de Linux que entrega al servidor el PID, UID y GID del proceso conectado
 Dato controlable por el atacante (`location.hash`, referrer)
 
 **Aparece en 1 clase(s):** [Clase 97 — XSS almacenado y basado en DOM](../classes/parte-4-seguridad-de-aplicaciones-web/097-xss-almacenado-y-basado-en-dom/README.md).
+
+### Source reliability
+
+Historial de acierto de quien informa
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
+### Sourcetype
+
+Clasificación que guía cómo interpretar eventos.
+
+**Aparece en 1 clase(s):** [Clase 184 — Splunk para detección](../classes/parte-8-blue-team-deteccion-y-soc/184-splunk-para-deteccion/README.md).
 
 ### SOW
 
@@ -14327,7 +17467,13 @@ Descubrimiento siguiendo enlaces visibles
 
 **Aparece en 1 clase(s):** [Clase 90 — Mapeo, spidering y descubrimiento de contenido](../classes/parte-4-seguridad-de-aplicaciones-web/090-mapeo-spidering-y-descubrimiento-de-contenido/README.md).
 
-### Split,
+### SPL
+
+Lenguaje de búsqueda de Splunk.
+
+**Aparece en 1 clase(s):** [Clase 184 — Splunk para detección](../classes/parte-8-blue-team-deteccion-y-soc/184-splunk-para-deteccion/README.md).
+
+### Split
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -14338,6 +17484,12 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 Enrutar solo parte del tráfico por el túnel
 
 **Aparece en 1 clase(s):** [Clase 36 — VPN y túneles: IPsec, WireGuard y OpenVPN](../classes/parte-1-redes-y-seguridad-de-redes/036-vpn-y-tuneles-ipsec-wireguard-y-openvpn/README.md).
+
+### SPN
+
+Identificador que asocia una instancia de servicio con la cuenta bajo la que se ejecuta.
+
+**Aparece en 2 clase(s):** [Clase 170 — Active Directory: enumeración](../classes/parte-7-red-team-y-operaciones-ofensivas/170-active-directory-enumeracion/README.md), [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
 
 ### Spotting
 
@@ -14413,9 +17565,9 @@ Renderizado en servidor; cada acción pide una página nueva
 
 ### SSRF
 
-La aplicación hace una petición a una URL que controla el atacante
+Server-Side Request Forgery: fallo que permite hacer que el servidor envíe peticiones a destinos elegidos por el atacante, como el servicio de metadatos.
 
-**Aparece en 2 clase(s):** [Clase 99 — Server-Side Request Forgery (SSRF)](../classes/parte-4-seguridad-de-aplicaciones-web/099-server-side-request-forgery-ssrf/README.md), [Clase 363 — Familias CWE (1): entradas no confiables](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/363-familias-cwe-entradas-no-confiables/README.md).
+**Aparece en 3 clase(s):** [Clase 99 — Server-Side Request Forgery (SSRF)](../classes/parte-4-seguridad-de-aplicaciones-web/099-server-side-request-forgery-ssrf/README.md), [Clase 226 — Ataques y pentest en entornos cloud](../classes/parte-10-seguridad-en-la-nube-y-contenedores/226-ataques-y-pentest-en-entornos-cloud/README.md), [Clase 363 — Familias CWE (1): entradas no confiables](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/363-familias-cwe-entradas-no-confiables/README.md).
 
 ### SSRF ciega
 
@@ -14507,6 +17659,18 @@ Valor que ata petición y respuesta; anti-CSRF
 
 **Aparece en 1 clase(s):** [Clase 104 — Seguridad de OAuth 2.0 y OpenID Connect](../classes/parte-4-seguridad-de-aplicaciones-web/104-seguridad-de-oauth-2-0-y-openid-connect/README.md).
 
+### State de Terraform
+
+Registro que vincula las direcciones del código con los objetos reales y sus atributos; puede contener secretos y debe protegerse.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
+
+### State handle
+
+Referencia explícita a un estado entre llamadas MCP
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
 ### stderr (fd 2)
 
 Canal de mensajes de error y diagnóstico
@@ -14547,7 +17711,7 @@ Restringe el borrado en un directorio a cada propietario
 
 Formato estándar para describir amenazas
 
-**Aparece en 2 clase(s):** [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md), [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md).
+**Aparece en 3 clase(s):** [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md), [Clase 160 — Reporte de análisis de malware](../classes/parte-6-analisis-de-malware/160-reporte-de-analisis-de-malware/README.md), [Clase 195 — Threat intelligence operacional](../classes/parte-8-blue-team-deteccion-y-soc/195-threat-intelligence-operacional/README.md).
 
 ### STIX/TAXII
 
@@ -14597,6 +17761,12 @@ Binario sin símbolos; solo direcciones
 
 **Aparece en 1 clase(s):** [Clase 130 — Ingeniería inversa: introducción](../classes/parte-5-explotacion-de-sistemas-y-binarios/130-ingenieria-inversa-introduccion/README.md).
 
+### STS (Security Token Service)
+
+Servicio de AWS que emite credenciales temporales, por ejemplo al asumir un rol; caducan, pero si se roban sirven mientras sigan válidas.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
+
 ### Stub
 
 Desempaquetador que revela el código en ejecución
@@ -14614,6 +17784,24 @@ Código que descomprime el binario real al ejecutarse
 Mensaje "cannot be run in DOS mode"
 
 **Aparece en 1 clase(s):** [Clase 145 — El formato PE de Windows](../classes/parte-6-analisis-de-malware/145-el-formato-pe-de-windows/README.md).
+
+### Sub-agent
+
+Ejecución creada por otro agente para una subtarea
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### Sub-technique
+
+Especialización de una técnica, con relaciones propias
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Sub-technique / subtécnica
+
+Variante concreta de una técnica
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
 
 ### subclasses
 
@@ -14651,6 +17839,12 @@ Porción de una red mayor delimitada por una máscara.
 
 **Aparece en 1 clase(s):** [Clase 14 — Direccionamiento IP y subnetting](../classes/parte-0-fundamentos-y-prerrequisitos/014-direccionamiento-ip-y-subnetting/README.md).
 
+### Subred (subnet)
+
+Porción del rango de direcciones de una VPC; que sea pública o privada depende de sus rutas y gateway, no de su nombre.
+
+**Aparece en 1 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md).
+
 ### SUBSTRING / SUBSTR
 
 Aísla un carácter del dato buscado
@@ -14661,7 +17855,7 @@ Aísla un carácter del dato buscado
 
 Variante específica de una técnica (`Txxxx.00x`)
 
-**Aparece en 1 clase(s):** [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md).
+**Aparece en 2 clase(s):** [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md), [Clase 187 — Detección basada en MITRE ATT&CK](../classes/parte-8-blue-team-deteccion-y-soc/187-deteccion-basada-en-mitre-att-ck/README.md).
 
 ### sudo -l
 
@@ -14681,6 +17875,12 @@ Operación sensible que puede convertir esos datos en impacto.
 
 **Aparece en 1 clase(s):** [Clase 238 — SAST: análisis estático de código](../classes/parte-11-devsecops-y-seguridad-del-sdlc/238-sast-analisis-estatico-de-codigo/README.md).
 
+### Super-timeline
+
+Integración de múltiples fuentes.
+
+**Aparece en 1 clase(s):** [Clase 209 — Análisis de línea de tiempo (timeline)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/209-analisis-de-linea-de-tiempo-timeline/README.md).
+
 ### Superficie de ataque
 
 Conjunto de puntos por los que un atacante puede interactuar con un sistema
@@ -14693,11 +17893,23 @@ syscalls, ioctl y drivers
 
 **Aparece en 1 clase(s):** [Clase 139 — Kernel exploitation: introducción](../classes/parte-5-explotacion-de-sistemas-y-binarios/139-kernel-exploitation-introduccion/README.md).
 
+### Superficie expuesta
+
+Activos y servicios alcanzables desde el punto de partida autorizado.
+
+**Aparece en 1 clase(s):** [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md).
+
 ### Superficie humana
 
 Empleados como vector de ingeniería social
 
 **Aparece en 1 clase(s):** [Clase 68 — Reconocimiento pasivo e inteligencia de fuentes abiertas](../classes/parte-3-hacking-etico-y-pentesting-metodologia/068-reconocimiento-pasivo-e-inteligencia-de-fuentes-abiertas/README.md).
+
+### Supervised classification
+
+Modelo entrenado con ejemplos etiquetados para asignar categorías.
+
+**Aparece en 1 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
 
 ### Suposición del desarrollador
 
@@ -14705,11 +17917,23 @@ Premisa no verificada que el atacante viola
 
 **Aparece en 1 clase(s):** [Clase 109 — Vulnerabilidades de lógica de negocio](../classes/parte-4-seguridad-de-aplicaciones-web/109-vulnerabilidades-de-logica-de-negocio/README.md).
 
+### Supply chain / cadena de suministro
+
+Componentes y servicios de terceros y su entrega
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
 ### Supuesto
 
 Condición declarada de la que depende una conclusión.
 
 **Aparece en 20 clase(s):** [Clase 311 — Clasificación y ciclo de vida de los datos](../classes/parte-17-profundizacion-para-certificaciones/311-clasificacion-y-ciclo-de-vida-de-los-datos/README.md), [Clase 312 — Retención, destrucción segura de datos y DLP](../classes/parte-17-profundizacion-para-certificaciones/312-retencion-destruccion-segura-de-datos-y-dlp/README.md), [Clase 313 — Gestión del ciclo de vida de identidades (IAM empresarial)](../classes/parte-17-profundizacion-para-certificaciones/313-gestion-del-ciclo-de-vida-de-identidades-iam-empresarial/README.md), [Clase 314 — Federación, SSO, SAML y OpenID Connect](../classes/parte-17-profundizacion-para-certificaciones/314-federacion-sso-saml-y-openid-connect/README.md), [Clase 315 — MFA y gestión de accesos privilegiados (PAM)](../classes/parte-17-profundizacion-para-certificaciones/315-mfa-y-gestion-de-accesos-privilegiados-pam/README.md), [Clase 316 — Modelos de seguridad y arquitectura (Bell-LaPadula, Biba, Clark-Wilson)](../classes/parte-17-profundizacion-para-certificaciones/316-modelos-de-seguridad-y-arquitectura/README.md), [Clase 317 — Seguridad física y ambiental](../classes/parte-17-profundizacion-para-certificaciones/317-seguridad-fisica-y-ambiental/README.md), [Clase 318 — Gestión del programa de vulnerabilidades](../classes/parte-17-profundizacion-para-certificaciones/318-gestion-del-programa-de-vulnerabilidades/README.md), [Clase 319 — Análisis avanzado de phishing y correo malicioso](../classes/parte-17-profundizacion-para-certificaciones/319-analisis-avanzado-de-phishing-y-correo-malicioso/README.md), [Clase 320 — Gobierno, aspectos legales/regulatorios y gestión del programa](../classes/parte-17-profundizacion-para-certificaciones/320-gobierno-aspectos-legales-regulatorios-y-gestion-del-programa/README.md) y 10 más.
+
+### Surrogate model / modelo sustituto
+
+Copia sobre la que se prepara el ataque
+
+**Aparece en 2 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md), [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
 
 ### Sustitución
 
@@ -14747,6 +17971,12 @@ Negociar un trunk haciéndose pasar por switch para ver todas las VLAN
 
 **Aparece en 1 clase(s):** [Clase 39 — Ataques de capa 2: ARP spoofing y VLAN hopping](../classes/parte-1-redes-y-seguridad-de-redes/039-ataques-de-capa-2-arp-spoofing-y-vlan-hopping/README.md).
 
+### Symbol table
+
+Descripción de tipos y estructuras del kernel.
+
+**Aparece en 1 clase(s):** [Clase 207 — Forense de memoria RAM con Volatility](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/207-forense-de-memoria-ram-con-volatility/README.md).
+
 ### Symbol tree / bookmarks
 
 Organización del trabajo en binarios grandes
@@ -14782,6 +18012,12 @@ Escaneo semiabierto; requiere *raw sockets* y privilegios
 Nombre técnico del token anti-CSRF
 
 **Aparece en 1 clase(s):** [Clase 98 — Cross-Site Request Forgery (CSRF)](../classes/parte-4-seguridad-de-aplicaciones-web/098-cross-site-request-forgery-csrf/README.md).
+
+### Synthetic content
+
+Texto, imagen, audio o vídeo generado o alterado significativamente por un sistema.
+
+**Aparece en 1 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
 
 ### Syscall
 
@@ -14869,11 +18105,29 @@ Tabla de nftables que cubre IPv4 e IPv6 con un solo conjunto de reglas
 
 **Aparece en 1 clase(s):** [Clase 34 — Firewalls: tipos, iptables y nftables](../classes/parte-1-redes-y-seguridad-de-redes/034-firewalls-tipos-iptables-y-nftables/README.md).
 
+### Tabletop exercise
+
+Simulación conversacional de decisiones.
+
+**Aparece en 1 clase(s):** [Clase 219 — Ejercicios de mesa (tabletop)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/219-ejercicios-de-mesa-tabletop/README.md).
+
+### Tactic
+
+Objetivo que persigue el adversario en un paso
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Tactic / táctica
+
+Objetivo inmediato del adversario
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+
 ### Táctica
 
 Objetivo del adversario; el "por qué" (14 en Enterprise)
 
-**Aparece en 2 clase(s):** [Clase 3 — Frameworks de seguridad: NIST CSF, ISO 27001, MITRE ATT&CK y Diamond Model](../classes/parte-0-fundamentos-y-prerrequisitos/003-frameworks-de-seguridad-nist-csf-iso-27001-mitre-att-ck-y-diamond-model/README.md), [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md).
+**Aparece en 3 clase(s):** [Clase 3 — Frameworks de seguridad: NIST CSF, ISO 27001, MITRE ATT&CK y Diamond Model](../classes/parte-0-fundamentos-y-prerrequisitos/003-frameworks-de-seguridad-nist-csf-iso-27001-mitre-att-ck-y-diamond-model/README.md), [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md), [Clase 187 — Detección basada en MITRE ATT&CK](../classes/parte-8-blue-team-deteccion-y-soc/187-deteccion-basada-en-mitre-att-ck/README.md).
 
 ### Tag
 
@@ -14892,6 +18146,12 @@ Etiqueta que detecta cualquier manipulación
 Entrar a un área restringida aprovechando que otra persona abre la puerta.
 
 **Aparece en 1 clase(s):** [Clase 373 — Pretexting, impersonation y elicitation desde la defensa](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/373-pretexting-impersonation-y-elicitation-desde-la-defensa/README.md).
+
+### Taint
+
+Etiqueta de no confiable que se hereda a lo derivado
+
+**Aparece en 2 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
 
 ### Taint analysis
 
@@ -14922,6 +18182,12 @@ Los enteros no representan cualquier valor
 Diseño que deja evidencia de apertura; no impide la apertura.
 
 **Aparece en 1 clase(s):** [Clase 267 — Hacking de firmware](../classes/parte-13-seguridad-movil-iot-e-inalambrica/267-hacking-de-firmware/README.md).
+
+### Tamper protection
+
+Controles destinados a impedir cambios no autorizados en componentes de seguridad.
+
+**Aparece en 1 clase(s):** [Clase 169 — Ofuscación de payloads y bypass de AMSI](../classes/parte-7-red-team-y-operaciones-ofensivas/169-ofuscacion-de-payloads-y-bypass-de-amsi/README.md).
 
 ### Tamper script (--tamper)
 
@@ -14959,17 +18225,29 @@ Dominios autorizados; limita las herramientas automáticas
 
 **Aparece en 1 clase(s):** [Clase 88 — Burp Suite: configuración y flujo de trabajo](../classes/parte-4-seguridad-de-aplicaciones-web/088-burp-suite-configuracion-y-flujo-de-trabajo/README.md).
 
+### Targeted attack / ataque dirigido
+
+Busca una salida concreta
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
 ### Tasa de clic
 
 Porcentaje de objetivos que abrieron el enlace; métrica central de la campaña
 
 **Aparece en 1 clase(s):** [Clase 166 — Phishing y entrega de payloads](../classes/parte-7-red-team-y-operaciones-ofensivas/166-phishing-y-entrega-de-payloads/README.md).
 
+### Tasa de éxito de ataque
+
+Éxitos del adversario dividido entre intentos, para un criterio definido.
+
+**Aparece en 1 clase(s):** [Clase 296 — Prompt injection y jailbreaks](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md).
+
 ### TAXII
 
 Protocolo para transportar CTI (STIX)
 
-**Aparece en 1 clase(s):** [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md).
+**Aparece en 2 clase(s):** [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md), [Clase 195 — Threat intelligence operacional](../classes/parte-8-blue-team-deteccion-y-soc/195-threat-intelligence-operacional/README.md).
 
 ### Taxonomía
 
@@ -14995,7 +18273,7 @@ Sobrescribir el `next` del tcache para malloc arbitrario
 
 **Aparece en 1 clase(s):** [Clase 127 — Heap: use-after-free y double free](../classes/parte-5-explotacion-de-sistemas-y-binarios/127-heap-use-after-free-y-double-free/README.md).
 
-### TCP,
+### TCP
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -15037,11 +18315,23 @@ Servidor central que gestiona implantes y operadores; nunca se expone
 
 **Aparece en 1 clase(s):** [Clase 164 — Diseño de infraestructura de comando y control (C2)](../classes/parte-7-red-team-y-operaciones-ofensivas/164-diseno-de-infraestructura-de-comando-y-control-c2/README.md).
 
+### Technique
+
+Manera concreta de perseguir ese objetivo
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Technique / técnica
+
+Forma de lograr el objetivo
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+
 ### Técnica
 
 Manera concreta de lograr una táctica (el cómo), con ID `Txxxx`
 
-**Aparece en 2 clase(s):** [Clase 3 — Frameworks de seguridad: NIST CSF, ISO 27001, MITRE ATT&CK y Diamond Model](../classes/parte-0-fundamentos-y-prerrequisitos/003-frameworks-de-seguridad-nist-csf-iso-27001-mitre-att-ck-y-diamond-model/README.md), [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md).
+**Aparece en 3 clase(s):** [Clase 3 — Frameworks de seguridad: NIST CSF, ISO 27001, MITRE ATT&CK y Diamond Model](../classes/parte-0-fundamentos-y-prerrequisitos/003-frameworks-de-seguridad-nist-csf-iso-27001-mitre-att-ck-y-diamond-model/README.md), [Clase 162 — MITRE ATT&CK como lenguaje ofensivo](../classes/parte-7-red-team-y-operaciones-ofensivas/162-mitre-att-ck-como-lenguaje-ofensivo/README.md), [Clase 187 — Detección basada en MITRE ATT&CK](../classes/parte-8-blue-team-deteccion-y-soc/187-deteccion-basada-en-mitre-att-ck/README.md).
 
 ### Técnica prohibida
 
@@ -15051,15 +18341,27 @@ DoS, ingeniería social, escaneo agresivo (habitual)
 
 ### Telemetría
 
-Rastro que el recon activo deja para un SOC
+Eventos y medidas recogidos antes de aplicar una decisión de detección.
 
-**Aparece en 1 clase(s):** [Clase 69 — Reconocimiento activo](../classes/parte-3-hacking-etico-y-pentesting-metodologia/069-reconocimiento-activo/README.md).
+**Aparece en 2 clase(s):** [Clase 69 — Reconocimiento activo](../classes/parte-3-hacking-etico-y-pentesting-metodologia/069-reconocimiento-activo/README.md), [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md).
+
+### Telemetría de autenticación
+
+Registros de intentos, resultados, origen, dispositivo y contexto de inicio de sesión.
+
+**Aparece en 1 clase(s):** [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md).
 
 ### Telemetría resistente
 
 Registro que la manipulación local no puede alterar
 
 **Aparece en 1 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md).
+
+### Telemetry
+
+Eventos registrados por los componentes para observar y reconstruir su actividad.
+
+**Aparece en 2 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
 
 ### telescope
 
@@ -15090,6 +18392,12 @@ Aplicar la fórmula sin relleno; determinista y maleable
 Mensaje legible / resultado de cifrarlo
 
 **Aparece en 1 clase(s):** [Clase 46 — Historia y fundamentos de la criptografía](../classes/parte-2-criptografia-aplicada/046-historia-y-fundamentos-de-la-criptografia/README.md).
+
+### TGT
+
+Ticket reutilizable para solicitar otros tickets durante su vigencia.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
 
 ### TGT / TGS
 
@@ -15127,17 +18435,47 @@ Ejercicio guiado por la inteligencia de un adversario real
 
 **Aparece en 1 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md).
 
+### Threat intelligence
+
+Información evaluada y aplicada a un entorno para decidir
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+
 ### Threat intelligence (CTI)
 
 Conocimiento accionable sobre los adversarios
 
 **Aparece en 1 clase(s):** [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md).
 
+### Threat model
+
+Descripción revisable de activos, atacantes, amenazas y controles
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Threat model / modelo de amenazas
+
+Descripción razonada de actores, accesos, técnicas y controles
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+
 ### threshold / suppress
 
 Limitar repeticiones y silenciar orígenes conocidos
 
 **Aparece en 1 clase(s):** [Clase 35 — IDS/IPS con Snort y Suricata](../classes/parte-1-redes-y-seguridad-de-redes/035-ids-ips-con-snort-y-suricata/README.md).
+
+### Ticket de servicio
+
+Credencial Kerberos presentada a una instancia identificada por un SPN.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
+
+### Ticket Granting Service
+
+Función del KDC que emite tickets para servicios concretos.
+
+**Aparece en 1 clase(s):** [Clase 171 — Active Directory: Kerberoasting y ataques a Kerberos](../classes/parte-7-red-team-y-operaciones-ofensivas/171-active-directory-kerberoasting-y-ataques-a-kerberos/README.md).
 
 ### Tiempo constante
 
@@ -15157,6 +18495,24 @@ Nivel de madurez del proceso de gestión de riesgo (1 a 4)
 
 **Aparece en 2 clase(s):** [Clase 3 — Frameworks de seguridad: NIST CSF, ISO 27001, MITRE ATT&CK y Diamond Model](../classes/parte-0-fundamentos-y-prerrequisitos/003-frameworks-de-seguridad-nist-csf-iso-27001-mitre-att-ck-y-diamond-model/README.md), [Clase 279 — NIST Cybersecurity Framework](../classes/parte-14-grc-riesgo-y-cumplimiento/279-nist-cybersecurity-framework/README.md).
 
+### Time skew
+
+Diferencia entre reloj observado y referencia.
+
+**Aparece en 1 clase(s):** [Clase 209 — Análisis de línea de tiempo (timeline)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/209-analisis-de-linea-de-tiempo-timeline/README.md).
+
+### Time to detect (TTD)
+
+intervalo entre inicio y primera alerta
+
+**Aparece en 1 clase(s):** [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
+### Timeline
+
+Secuencia normalizada de eventos.
+
+**Aparece en 2 clase(s):** [Clase 198 — Casos de estudio de detección](../classes/parte-8-blue-team-deteccion-y-soc/198-casos-de-estudio-de-deteccion/README.md), [Clase 209 — Análisis de línea de tiempo (timeline)](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/209-analisis-de-linea-de-tiempo-timeline/README.md).
+
 ### Timeout
 
 Tiempo máximo de espera de una operación de red
@@ -15167,7 +18523,7 @@ Tiempo máximo de espera de una operación de red
 
 Falsear las marcas de tiempo de un fichero
 
-**Aparece en 1 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md).
+**Aparece en 2 clase(s):** [Clase 84 — Anti-forense y borrado de huellas (concepto y límites)](../classes/parte-3-hacking-etico-y-pentesting-metodologia/084-anti-forense-y-borrado-de-huellas-concepto-y-limites/README.md), [Clase 213 — Anti-forense y sus contramedidas](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/213-anti-forense-y-sus-contramedidas/README.md).
 
 ### TIMEWAIT
 
@@ -15187,6 +18543,12 @@ Hipervisor que corre sobre un sistema operativo anfitrión
 
 **Aparece en 1 clase(s):** [Clase 4 — Montaje del laboratorio: virtualización, Kali, snapshots y aislamiento de red](../classes/parte-0-fundamentos-y-prerrequisitos/004-montaje-del-laboratorio-virtualizacion-kali-snapshots-y-aislamiento-de-red/README.md).
 
+### TLP
+
+Reglas FIRST para compartir información.
+
+**Aparece en 1 clase(s):** [Clase 195 — Threat intelligence operacional](../classes/parte-8-blue-team-deteccion-y-soc/195-threat-intelligence-operacional/README.md).
+
 ### TLS
 
 Protocolo que da confidencialidad, integridad y autenticación al canal
@@ -15198,6 +18560,12 @@ Protocolo que da confidencialidad, integridad y autenticación al canal
 Código ejecutado antes del entry point; anti-debug
 
 **Aparece en 1 clase(s):** [Clase 145 — El formato PE de Windows](../classes/parte-6-analisis-de-malware/145-el-formato-pe-de-windows/README.md).
+
+### TLS fingerprint
+
+Huella del handshake observado.
+
+**Aparece en 1 clase(s):** [Clase 191 — Análisis de logs de red y proxy](../classes/parte-8-blue-team-deteccion-y-soc/191-analisis-de-logs-de-red-y-proxy/README.md).
 
 ### TOCTOU
 
@@ -15247,11 +18615,29 @@ Debe ser impredecible, corto y de un solo uso
 
 **Aparece en 1 clase(s):** [Clase 101 — Fallos de autenticación y bypass](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md).
 
-### Tool boundary
+### Token de ServiceAccount
 
-Frontera donde texto puede provocar una operación.
+Credencial (JWT) con la que un Pod se identifica ante la API; robada, permite actuar como ese ServiceAccount mientras sea válida.
 
-**Aparece en 1 clase(s):** [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md).
+**Aparece en 1 clase(s):** [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
+### Token passthrough
+
+Aceptar y reenviar un token no emitido para el servidor
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### Tool poisoning
+
+Envenenamiento de herramientas: definición, código o respuestas manipuladas de una herramienta.
+
+**Aparece en 2 clase(s):** [Clase 339 — Riesgos, guardrails, OPSEC y ética del hacking con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md), [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+
+### Tool shadowing
+
+Una definición altera el uso de otra herramienta
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
 
 ### top chunk
 
@@ -15276,6 +18662,12 @@ Información con valor por no ser conocida y protegida con medidas razonables.
 Métodos de un servicio de inteligencia para operar sin ser detectado.
 
 **Aparece en 1 clase(s):** [Clase 371 — Mapa de disciplinas: espionaje, inteligencia y contrainteligencia](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/371-mapa-de-disciplinas-espionaje-inteligencia-y-contrainteligencia/README.md).
+
+### Traffic Light Protocol (TLP)
+
+Marcas que limitan la redistribución
+
+**Aparece en 1 clase(s):** [Clase 385 — Inteligencia de amenazas de IA y casos oficiales de ATLAS](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
 
 ### Tráfico este-oeste
 
@@ -15307,11 +18699,29 @@ Cuerpo por chunks; termina con un chunk vacío
 
 **Aparece en 1 clase(s):** [Clase 112 — Web cache poisoning y HTTP request smuggling](../classes/parte-4-seguridad-de-aplicaciones-web/112-web-cache-poisoning-y-http-request-smuggling/README.md).
 
+### Transfer learning / aprendizaje por transferencia
+
+Reutilizar un modelo base y ajustarlo
+
+**Aparece en 1 clase(s):** [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
+### Transferability / transferibilidad
+
+Que una entrada fabricada para un modelo engañe a otro
+
+**Aparece en 1 clase(s):** [Clase 292 — Ataques adversariales a modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md).
+
 ### Transform/módulo
 
 Operación que consulta o deriva relaciones.
 
 **Aparece en 1 clase(s):** [Clase 255 — Automatización de OSINT: SpiderFoot y Maltego](../classes/parte-12-osint-e-ingenieria-social/255-automatizacion-de-osint-spiderfoot-y-maltego/README.md).
+
+### Transformación
+
+Operación que resume o cambia el conjunto de resultados.
+
+**Aparece en 1 clase(s):** [Clase 184 — Splunk para detección](../classes/parte-8-blue-team-deteccion-y-soc/184-splunk-para-deteccion/README.md).
 
 ### Transition mode
 
@@ -15331,7 +18741,7 @@ Ejecuta código ante señales o al salir del script
 
 **Aparece en 1 clase(s):** [Clase 7 — Bash scripting para tareas de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/007-bash-scripting-para-tareas-de-seguridad/README.md).
 
-### Trayectoria,
+### Trayectoria
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -15339,17 +18749,17 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 ### Trazabilidad
 
-Capacidad de reconstruir de dónde sale cada dato y cada decisión
+Capacidad de reconstruir quién pidió qué, qué se decidió y qué se ejecutó.
 
-**Aparece en 3 clase(s):** [Clase 85 — Reporte profesional de pentest](../classes/parte-3-hacking-etico-y-pentesting-metodologia/085-reporte-profesional-de-pentest/README.md), [Clase 177 — Red teaming físico](../classes/parte-7-red-team-y-operaciones-ofensivas/177-red-teaming-fisico/README.md), [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
+**Aparece en 4 clase(s):** [Clase 85 — Reporte profesional de pentest](../classes/parte-3-hacking-etico-y-pentesting-metodologia/085-reporte-profesional-de-pentest/README.md), [Clase 177 — Red teaming físico](../classes/parte-7-red-team-y-operaciones-ofensivas/177-red-teaming-fisico/README.md), [Clase 297 — Seguridad de aplicaciones con LLM: RAG y agentes](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md), [Clase 370 — Ciclo completo: de la debilidad a la corrección verificada](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md).
 
 ### Triage
 
-Clasificación inicial que determina alcance, urgencia y respuesta.
+Clasificación inicial de una alerta para decidir si es real, qué alcance y urgencia tiene y quién responde.
 
 **Claves de búsqueda normalizadas:** `triaje`.
 
-**Aparece en 4 clase(s):** [Clase 114 — Bug bounty: metodología y plataformas](../classes/parte-4-seguridad-de-aplicaciones-web/114-bug-bounty-metodologia-y-plataformas/README.md), [Clase 130 — Ingeniería inversa: introducción](../classes/parte-5-explotacion-de-sistemas-y-binarios/130-ingenieria-inversa-introduccion/README.md), [Clase 259 — Defensa contra la ingeniería social](../classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md), [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md).
+**Aparece en 8 clase(s):** [Clase 114 — Bug bounty: metodología y plataformas](../classes/parte-4-seguridad-de-aplicaciones-web/114-bug-bounty-metodologia-y-plataformas/README.md), [Clase 130 — Ingeniería inversa: introducción](../classes/parte-5-explotacion-de-sistemas-y-binarios/130-ingenieria-inversa-introduccion/README.md), [Clase 181 — El SOC moderno: roles, niveles y procesos](../classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md), [Clase 234 — Logging y detección en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md), [Clase 259 — Defensa contra la ingeniería social](../classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md), [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md), [Clase 380 — Investigación de incidentes humanos, ética y legalidad](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md), [Clase 384 — Detección y respuesta a incidentes en sistemas de IA](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
 
 ### Triage / dedup
 
@@ -15369,6 +18779,24 @@ Examen de un activo para detectar si ya fue comprometido
 
 **Aparece en 1 clase(s):** [Clase 369 — EPSS, CISA KEV y priorización por riesgo: qué arreglar primero](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md).
 
+### Trigger
+
+Condición que inicia el flujo.
+
+**Aparece en 1 clase(s):** [Clase 215 — Playbooks de respuesta a incidentes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/215-playbooks-de-respuesta-a-incidentes/README.md).
+
+### Trigger (disparador)
+
+Fuente que invoca una función, como una petición HTTP, un mensaje en cola o un objeto subido; define quién puede hacerle llegar datos.
+
+**Aparece en 2 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md), [Clase 293 — Envenenamiento de datos y modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md).
+
+### TRIM
+
+Indicación de bloques liberados a un SSD.
+
+**Aparece en 1 clase(s):** [Clase 214 — Recuperación de datos y file carving](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/214-recuperacion-de-datos-y-file-carving/README.md).
+
 ### Troubleshooting
 
 Depurar fallos, casi siempre de configuración
@@ -15381,6 +18809,12 @@ Se disfraza de software legítimo
 
 **Aparece en 1 clase(s):** [Clase 141 — Introducción al malware: tipos y taxonomía](../classes/parte-6-analisis-de-malware/141-introduccion-al-malware-tipos-y-taxonomia/README.md).
 
+### True positive
+
+Alerta que corresponde correctamente al comportamiento probado.
+
+**Aparece en 1 clase(s):** [Clase 178 — Purple teaming](../classes/parte-7-red-team-y-operaciones-ofensivas/178-purple-teaming/README.md).
+
 ### Truncamiento
 
 Asignar a un tipo más pequeño descarta bits altos
@@ -15392,6 +18826,24 @@ Asignar a un tipo más pequeño descarta bits altos
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 341 — Introducción a Game Security y modelo de amenazas](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/341-introduccion-game-security-modelo-amenazas/README.md).
+
+### Trust boundary
+
+Límite de confianza: punto donde un dato cambia de zona y de autoridad y debe validarse.
+
+**Aparece en 2 clase(s):** [Clase 339 — Riesgos, guardrails, OPSEC y ética del hacking con IA](../classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md), [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+
+### Trust boundary / frontera de confianza
+
+Punto donde datos u órdenes cambian de nivel de confianza
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+
+### Trust policy (política de confianza)
+
+Política de un rol que establece qué principales o servicios pueden asumirlo; un cambio indebido abre una vía de acceso.
+
+**Aparece en 1 clase(s):** [Clase 222 — IAM en la nube: identidades, roles y permisos](../classes/parte-10-seguridad-en-la-nube-y-contenedores/222-iam-en-la-nube-identidades-roles-y-permisos/README.md).
 
 ### Trusted agent
 
@@ -15423,9 +18875,9 @@ Wireshark en línea de comandos; mismo lenguaje de filtros
 
 ### TTD
 
-Tiempo a detección: cuánto tarda la defensa en ver la actividad
+Intervalo definido entre un hito de actividad y el hito acordado de detección.
 
-**Aparece en 1 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md).
+**Aparece en 2 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md), [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md).
 
 ### TTL
 
@@ -15439,6 +18891,12 @@ Tiempo que una respuesta puede permanecer en caché.
 
 **Aparece en 1 clase(s):** [Clase 12 — DNS, DHCP y ARP: funcionamiento y riesgos](../classes/parte-0-fundamentos-y-prerrequisitos/012-dns-dhcp-y-arp-funcionamiento-y-riesgos/README.md).
 
+### TTL (Time To Live)
+
+Vida máxima asignada a una credencial; acortarla reduce el tiempo de abuso, pero exige renovación fiable.
+
+**Aparece en 1 clase(s):** [Clase 233 — Gestión de secretos en la nube](../classes/parte-10-seguridad-en-la-nube-y-contenedores/233-gestion-de-secretos-en-la-nube/README.md).
+
 ### TTP / ATT&CK
 
 Comportamiento mapeado a la taxonomía
@@ -15451,13 +18909,13 @@ Tácticas, técnicas y procedimientos; la firma comportamental de un actor
 
 **Claves de búsqueda normalizadas:** `ttp`, `ttps`.
 
-**Aparece en 4 clase(s):** [Clase 2 — El panorama de amenazas moderno: actores, motivaciones y Cyber Kill Chain](../classes/parte-0-fundamentos-y-prerrequisitos/002-el-panorama-de-amenazas-moderno-actores-motivaciones-y-cyber-kill-chain/README.md), [Clase 153 — Análisis de malware en scripts: PowerShell y JavaScript](../classes/parte-6-analisis-de-malware/153-analisis-de-malware-en-scripts-powershell-y-javascript/README.md), [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md), [Clase 163 — Emulación de adversarios](../classes/parte-7-red-team-y-operaciones-ofensivas/163-emulacion-de-adversarios/README.md).
+**Aparece en 5 clase(s):** [Clase 2 — El panorama de amenazas moderno: actores, motivaciones y Cyber Kill Chain](../classes/parte-0-fundamentos-y-prerrequisitos/002-el-panorama-de-amenazas-moderno-actores-motivaciones-y-cyber-kill-chain/README.md), [Clase 153 — Análisis de malware en scripts: PowerShell y JavaScript](../classes/parte-6-analisis-de-malware/153-analisis-de-malware-en-scripts-powershell-y-javascript/README.md), [Clase 157 — Threat intelligence a partir de malware](../classes/parte-6-analisis-de-malware/157-threat-intelligence-a-partir-de-malware/README.md), [Clase 163 — Emulación de adversarios](../classes/parte-7-red-team-y-operaciones-ofensivas/163-emulacion-de-adversarios/README.md), [Clase 195 — Threat intelligence operacional](../classes/parte-8-blue-team-deteccion-y-soc/195-threat-intelligence-operacional/README.md).
 
 ### TTR
 
-Tiempo a respuesta: cuánto tarda en contener la actividad
+Intervalo entre detección y un hito explícito de respuesta.
 
-**Aparece en 1 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md).
+**Aparece en 2 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md), [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md).
 
 ### Túnel
 
@@ -15527,6 +18985,12 @@ Escaneo UDP; lento y ambiguo, pero cubre DNS, SNMP y NTP
 
 **Aparece en 1 clase(s):** [Clase 30 — Nmap: escaneo de puertos y tipos de escaneo](../classes/parte-1-redes-y-seguridad-de-redes/030-nmap-escaneo-de-puertos-y-tipos-de-escaneo/README.md).
 
+### UEBA
+
+Líneas base por identidad o activo para detectar desviaciones.
+
+**Aparece en 1 clase(s):** [Clase 298 — IA aplicada a la defensa: detección y SOC](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md).
+
 ### UEFI bootkit
 
 Se instala en el firmware; sobrevive al formateo
@@ -15557,6 +19021,12 @@ Máscara que resta permisos a los archivos nuevos
 
 **Aparece en 1 clase(s):** [Clase 5 — Linux esencial para seguridad: filesystem, permisos y usuarios](../classes/parte-0-fundamentos-y-prerrequisitos/005-linux-esencial-para-seguridad-filesystem-permisos-y-usuarios/README.md).
 
+### Unallocated
+
+Espacio no asignado a un objeto activo.
+
+**Aparece en 1 clase(s):** [Clase 204 — Forense de sistemas de archivos: NTFS y ext4](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/204-forense-de-sistemas-de-archivos-ntfs-y-ext4/README.md).
+
 ### Unicode
 
 Catálogo universal de code points
@@ -15581,6 +19051,12 @@ Emula solo la CPU; ideal para fragmentos
 
 **Aparece en 1 clase(s):** [Clase 91 — Inyección SQL: fundamentos](../classes/parte-4-seguridad-de-aplicaciones-web/091-inyeccion-sql-fundamentos/README.md).
 
+### Unit file
+
+Definición de servicio o temporizador systemd.
+
+**Aparece en 1 clase(s):** [Clase 206 — Análisis de artefactos de Linux](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/206-analisis-de-artefactos-de-linux/README.md).
+
 ### Universal link
 
 Enlace web asociado criptográficamente con una aplicación y dominio.
@@ -15592,6 +19068,12 @@ Enlace web asociado criptográficamente con una aplicación y dominio.
 Entrada que afecta a la respuesta pero no a la clave
 
 **Aparece en 1 clase(s):** [Clase 112 — Web cache poisoning y HTTP request smuggling](../classes/parte-4-seguridad-de-aplicaciones-web/112-web-cache-poisoning-y-http-request-smuggling/README.md).
+
+### Unknown
+
+Aspecto que la evidencia no resuelve.
+
+**Aparece en 1 clase(s):** [Clase 220 — Caso completo de respuesta a incidentes end-to-end](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/220-caso-completo-de-respuesta-a-incidentes-end-to-end/README.md).
 
 ### Unpacking
 
@@ -15647,23 +19129,31 @@ Packer común que se deshace con un comando
 
 **Aparece en 2 clase(s):** [Clase 135 — Ofuscación y técnicas anti-reversing](../classes/parte-5-explotacion-de-sistemas-y-binarios/135-ofuscacion-y-tecnicas-anti-reversing/README.md), [Clase 147 — Ofuscación, packing y unpacking](../classes/parte-6-analisis-de-malware/147-ofuscacion-packing-y-unpacking/README.md).
 
-### Use after free
+### Use-after-free (UAF)
 
 Uso de memoria liberada a través de un puntero que quedó colgando
 
-**Aparece en 1 clase(s):** [Clase 365 — Familias CWE (3): memoria, enteros, concurrencia y recursos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/365-familias-cwe-memoria-enteros-concurrencia-recursos/README.md).
+**Claves de búsqueda normalizadas:** `uaf`, `use after free`.
 
-### Use-after-free (UAF)
+**Aparece en 2 clase(s):** [Clase 127 — Heap: use-after-free y double free](../classes/parte-5-explotacion-de-sistemas-y-binarios/127-heap-use-after-free-y-double-free/README.md), [Clase 365 — Familias CWE (3): memoria, enteros, concurrencia y recursos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/365-familias-cwe-memoria-enteros-concurrencia-recursos/README.md).
 
-Usar un puntero a memoria ya liberada
+### User-delegated access
 
-**Aparece en 1 clase(s):** [Clase 127 — Heap: use-after-free y double free](../classes/parte-5-explotacion-de-sistemas-y-binarios/127-heap-use-after-free-y-double-free/README.md).
+Permisos prestados por una persona y recortados a la tarea
+
+**Aparece en 1 clase(s):** [Clase 383 — Seguridad de agentes autónomos, sistemas multiagente y MCP](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
 
 ### User-mode
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
 **Aparece en 1 clase(s):** [Clase 353 — Arquitecturas Anti-Cheat](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/353-arquitecturas-anticheat/README.md).
+
+### User namespace
+
+Namespace que permite que root dentro del contenedor corresponda a un usuario sin privilegios en el host.
+
+**Aparece en 1 clase(s):** [Clase 227 — Seguridad de contenedores: Docker](../classes/parte-10-seguridad-en-la-nube-y-contenedores/227-seguridad-de-contenedores-docker/README.md).
 
 ### Uso para mapear
 
@@ -15703,6 +19193,12 @@ Crear el mutex para engañar al malware
 
 **Aparece en 1 clase(s):** [Clase 144 — Análisis dinámico básico y sandboxing](../classes/parte-6-analisis-de-malware/144-analisis-dinamico-basico-y-sandboxing/README.md).
 
+### VAD
+
+Descriptor de rangos virtuales de un proceso Windows.
+
+**Aparece en 1 clase(s):** [Clase 207 — Forense de memoria RAM con Volatility](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/207-forense-de-memoria-ram-con-volatility/README.md).
+
 ### Validación activa
 
 Interacción directa con el servicio, sujeta a autorización.
@@ -15714,6 +19210,12 @@ Interacción directa con el servicio, sujeta a autorización.
 Rechazar lo que no encaja, con allowlists
 
 **Aparece en 1 clase(s):** [Clase 115 — Secure coding y defensa de aplicaciones web](../classes/parte-4-seguridad-de-aplicaciones-web/115-secure-coding-y-defensa-de-aplicaciones-web/README.md).
+
+### Validación de esquema
+
+Comprobación de que un evento tiene los campos, tipos y tamaños esperados antes de procesarlo; no sustituye a la autorización.
+
+**Aparece en 1 clase(s):** [Clase 232 — Seguridad serverless](../classes/parte-10-seguridad-en-la-nube-y-contenedores/232-seguridad-serverless/README.md).
 
 ### Validación de Referer
 
@@ -15757,6 +19259,12 @@ Ajuste con el que el producto llega de fábrica
 
 **Aparece en 1 clase(s):** [Clase 366 — Familias CWE (4): configuración, dependencias, contenedores, APIs, nube y sistemas operativos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md).
 
+### Valor sensitive
+
+Marca de Terraform que oculta un valor en la salida de la CLI; por sí sola no impide que se guarde en el state.
+
+**Aparece en 1 clase(s):** [Clase 230 — Seguridad de Infrastructure as Code (Terraform)](../classes/parte-10-seguridad-en-la-nube-y-contenedores/230-seguridad-de-infrastructure-as-code-terraform/README.md).
+
 ### Variable de entorno
 
 Mejor que el código, pero visible en procesos y volcados
@@ -15793,6 +19301,12 @@ Cadena con las métricas y valores que originan una puntuación
 
 **Aparece en 1 clase(s):** [Clase 368 — CVSS v3.1 y v4.0: qué mide la severidad y cómo se calcula](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md).
 
+### Vector de acceso
+
+Camino concreto que conecta una condición inicial con la entrada al entorno.
+
+**Aparece en 1 clase(s):** [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md).
+
 ### Vector de ataque (AV)
 
 Desde dónde puede atacarse: red, adyacente, local o físico
@@ -15805,7 +19319,7 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 **Aparece en 1 clase(s):** [Clase 348 — Matemática de un aimbot](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/348-matematica-aimbot/README.md).
 
-### Velocidad,
+### Velocidad
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -15817,17 +19331,41 @@ Concepto de esta clase aplicado al Game Security Range y a su frontera de confia
 
 **Aparece en 1 clase(s):** [Clase 356 — Detección de aimbot y automatización por comportamiento](../classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/356-deteccion-aimbot-automatizacion-comportamiento/README.md).
 
+### Ventana de observación
+
+Periodo dentro del cual se busca y evalúa una reacción.
+
+**Aparece en 1 clase(s):** [Clase 179 — Reporte y métricas de Red Team](../classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md).
+
 ### Ventana de pruebas
 
 Franja horaria autorizada para operar
 
 **Aparece en 1 clase(s):** [Clase 67 — Reglas de engagement, alcance y contratos](../classes/parte-3-hacking-etico-y-pentesting-metodologia/067-reglas-de-engagement-alcance-y-contratos/README.md).
 
+### Ventana solapada
+
+Rango que vuelve a consultar parte del periodo anterior.
+
+**Aparece en 1 clase(s):** [Clase 184 — Splunk para detección](../classes/parte-8-blue-team-deteccion-y-soc/184-splunk-para-deteccion/README.md).
+
 ### venv
 
 Entorno virtual que aísla dependencias por proyecto.
 
 **Aparece en 1 clase(s):** [Clase 15 — Python para seguridad: fundamentos del lenguaje](../classes/parte-0-fundamentos-y-prerrequisitos/015-python-para-seguridad-fundamentos-del-lenguaje/README.md).
+
+### Verbos bind y escalate
+
+Permisos RBAC que permiten enlazar roles o ampliarlos con capacidades que el sujeto no posee; son vías de escalada según su ámbito.
+
+**Aparece en 1 clase(s):** [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
+### Verificación
+
+Comparación documentada de integridad.
+
+**Aparece en 1 clase(s):** [Clase 203 — Adquisición forense: discos e imágenes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/203-adquisicion-forense-discos-e-imagenes/README.md).
 
 ### Verificación en tiempo constante
 
@@ -15871,6 +19409,12 @@ Desactivar la validación de certificados; anula TLS
 
 **Aparece en 1 clase(s):** [Clase 65 — Implementaciones seguras y errores criptográficos comunes](../classes/parte-2-criptografia-aplicada/065-implementaciones-seguras-y-errores-criptograficos-comunes/README.md).
 
+### Versionado
+
+Historial controlado de cambios.
+
+**Aparece en 1 clase(s):** [Clase 215 — Playbooks de respuesta a incidentes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/215-playbooks-de-respuesta-a-incidentes/README.md).
+
 ### Versionado del cifrado
 
 Guardar algoritmo y parámetros junto al dato
@@ -15912,6 +19456,12 @@ La API acepta JSON y el atacante controla la estructura
 Valores declarados por el dispositivo para fabricante/producto; útiles para inventario, falsificables.
 
 **Aparece en 1 clase(s):** [Clase 177 — Red teaming físico](../classes/parte-7-red-team-y-operaciones-ofensivas/177-red-teaming-fisico/README.md).
+
+### Vida máxima del ticket
+
+Periodo configurado durante el cual un ticket puede aceptarse.
+
+**Aparece en 1 clase(s):** [Clase 174 — Compromiso total de dominio: DCSync y Golden Ticket](../classes/parte-7-red-team-y-operaciones-ofensivas/174-compromiso-total-de-dominio-dcsync-y-golden-ticket/README.md).
 
 ### Vigenère
 
@@ -15963,9 +19513,9 @@ Comando de pwndbg que visualiza el heap
 
 ### Vishing
 
-Ingeniería social mediante voz o telefonía.
+Ingeniería social mediante llamada o mensaje de voz.
 
-**Aparece en 2 clase(s):** [Clase 257 — Pretexting y vishing](../classes/parte-12-osint-e-ingenieria-social/257-pretexting-y-vishing/README.md), [Clase 373 — Pretexting, impersonation y elicitation desde la defensa](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/373-pretexting-impersonation-y-elicitation-desde-la-defensa/README.md).
+**Aparece en 3 clase(s):** [Clase 257 — Pretexting y vishing](../classes/parte-12-osint-e-ingenieria-social/257-pretexting-y-vishing/README.md), [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md), [Clase 373 — Pretexting, impersonation y elicitation desde la defensa](../classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/373-pretexting-impersonation-y-elicitation-desde-la-defensa/README.md).
 
 ### Vista
 
@@ -16027,6 +19577,12 @@ Mapa de memoria del proceso con permisos
 
 **Aparece en 1 clase(s):** [Clase 118 — Debugging con GDB y pwndbg](../classes/parte-5-explotacion-de-sistemas-y-binarios/118-debugging-con-gdb-y-pwndbg/README.md).
 
+### Voice cloning
+
+Síntesis que imita las características de un hablante.
+
+**Aparece en 1 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
+
 ### Volatility
 
 Framework de forense de memoria
@@ -16056,6 +19612,24 @@ Extraer solo lo necesario para probar el impacto
 Almacenamiento persistente fuera del contenedor
 
 **Aparece en 1 clase(s):** [Clase 22 — Docker y contenedores para laboratorios de seguridad](../classes/parte-0-fundamentos-y-prerrequisitos/022-docker-y-contenedores-para-laboratorios-de-seguridad/README.md).
+
+### Volumen hostPath
+
+Montaje de una ruta del nodo dentro de un Pod; puede exponer datos o credenciales del host y facilitar el escape.
+
+**Aparece en 1 clase(s):** [Clase 229 — Kubernetes: hardening y ataques](../classes/parte-10-seguridad-en-la-nube-y-contenedores/229-kubernetes-hardening-y-ataques/README.md).
+
+### VPC Service Controls
+
+Perímetro alrededor de servicios compatibles que reduce la exfiltración con credenciales válidas; no sustituye a IAM ni es un firewall general.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
+### VPC (Virtual Private Cloud)
+
+Red virtual aislada dentro de una nube, con sus subredes, rutas y reglas; define qué recursos pueden conectarse entre sí y con el exterior.
+
+**Aparece en 2 clase(s):** [Clase 223 — Seguridad en AWS](../classes/parte-10-seguridad-en-la-nube-y-contenedores/223-seguridad-en-aws/README.md), [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
 
 ### VPN
 
@@ -16103,13 +19677,19 @@ Tabla de punteros a métodos virtuales de un objeto
 
 Ocurrencia concreta de una debilidad en un producto, explotable con impacto en CIA
 
-**Aparece en 1 clase(s):** [Clase 361 — CWE: qué es, quién lo mantiene y cómo está construido](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md).
+**Aparece en 2 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md), [Clase 361 — CWE: qué es, quién lo mantiene y cómo está construido](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md).
 
 ### Vulnerabilidad candidata
 
 Source que alcanza un sink sin validación
 
 **Aparece en 1 clase(s):** [Clase 137 — Descubrimiento de vulnerabilidades en código](../classes/parte-5-explotacion-de-sistemas-y-binarios/137-descubrimiento-de-vulnerabilidades-en-codigo/README.md).
+
+### Vulnerability
+
+Instancia en un producto, identificada con CVE
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
 
 ### Vulnerability Assessment (VA)
 
@@ -16157,11 +19737,29 @@ Pausa cuando una posición de memoria cambia
 
 **Aparece en 1 clase(s):** [Clase 118 — Debugging con GDB y pwndbg](../classes/parte-5-explotacion-de-sistemas-y-binarios/118-debugging-con-gdb-y-pwndbg/README.md).
 
+### Watermark
+
+Señal incrustada en el contenido para identificarlo o relacionarlo.
+
+**Aparece en 1 clase(s):** [Clase 299 — IA ofensiva y deepfakes](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
+
+### Watermark / marca de agua
+
+Señal para sostener autoría o procedencia
+
+**Aparece en 1 clase(s):** [Clase 294 — Robo y extracción de modelos](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md).
+
 ### Watermarking
 
 Marca de agua robusta para trazar procedencia
 
 **Aparece en 1 clase(s):** [Clase 64 — Esteganografía y ocultación de datos](../classes/parte-2-criptografia-aplicada/064-esteganografia-y-ocultacion-de-datos/README.md).
+
+### Weakness
+
+Clase de error catalogada en CWE
+
+**Aparece en 1 clase(s):** [Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
 
 ### Weaponization
 
@@ -16209,11 +19807,17 @@ Acceso total a código y arquitectura
 
 **Aparece en 1 clase(s):** [Clase 66 — Metodología de pentesting: PTES y OSSTMM](../classes/parte-3-hacking-etico-y-pentesting-metodologia/066-metodologia-de-pentesting-ptes-y-osstmm/README.md).
 
+### White-box / caja blanca
+
+Acceso a arquitectura, pesos y gradientes
+
+**Aparece en 1 clase(s):** [Clase 291 — Introducción a la seguridad de IA y ML](../classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md).
+
 ### White cell
 
-Equipo que conoce y controla el ejercicio, alcance y condiciones de parada.
+Grupo que conoce y gobierna el ejercicio, gestiona seguridad y resuelve incidentes.
 
-**Aparece en 3 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md), [Clase 166 — Phishing y entrega de payloads](../classes/parte-7-red-team-y-operaciones-ofensivas/166-phishing-y-entrega-de-payloads/README.md), [Clase 177 — Red teaming físico](../classes/parte-7-red-team-y-operaciones-ofensivas/177-red-teaming-fisico/README.md).
+**Aparece en 5 clase(s):** [Clase 161 — Red Team vs pentest: filosofía y objetivos](../classes/parte-7-red-team-y-operaciones-ofensivas/161-red-team-vs-pentest-filosofia-y-objetivos/README.md), [Clase 166 — Phishing y entrega de payloads](../classes/parte-7-red-team-y-operaciones-ofensivas/166-phishing-y-entrega-de-payloads/README.md), [Clase 167 — Acceso inicial: técnicas](../classes/parte-7-red-team-y-operaciones-ofensivas/167-acceso-inicial-tecnicas/README.md), [Clase 176 — OPSEC ofensiva](../classes/parte-7-red-team-y-operaciones-ofensivas/176-opsec-ofensiva/README.md), [Clase 177 — Red teaming físico](../classes/parte-7-red-team-y-operaciones-ofensivas/177-red-teaming-fisico/README.md).
 
 ### White hat
 
@@ -16299,6 +19903,12 @@ Receta automatizada de CI/CD que se dispara por eventos de un repositorio
 
 **Aparece en 1 clase(s):** [Clase 366 — Familias CWE (4): configuración, dependencias, contenedores, APIs, nube y sistemas operativos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md).
 
+### Workload Identity Federation
+
+Mecanismo con el que una carga usa su identidad de origen para obtener credenciales temporales de Google Cloud, sin claves descargadas.
+
+**Aparece en 1 clase(s):** [Clase 225 — Seguridad en Google Cloud Platform](../classes/parte-10-seguridad-en-la-nube-y-contenedores/225-seguridad-en-google-cloud-platform/README.md).
+
 ### Workspace
 
 Aislamiento de los datos por cliente o fase
@@ -16334,6 +19944,12 @@ El valor da la vuelta al superar el máximo del tipo
 Un entero que supera su máximo vuelve a empezar desde cero
 
 **Aparece en 1 clase(s):** [Clase 365 — Familias CWE (3): memoria, enteros, concurrencia y recursos](../classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/365-familias-cwe-memoria-enteros-concurrencia-recursos/README.md).
+
+### Write blocker
+
+Control que impide escrituras al medio.
+
+**Aparece en 1 clase(s):** [Clase 203 — Adquisición forense: discos e imágenes](../classes/parte-9-forense-digital-y-respuesta-a-incidentes/203-adquisicion-forense-discos-e-imagenes/README.md).
 
 ### Writeup
 
@@ -16469,7 +20085,7 @@ Lenguaje para describir patrones que identifican malware
 
 **Aparece en 1 clase(s):** [Clase 156 — Reglas YARA para detección](../classes/parte-6-analisis-de-malware/156-reglas-yara-para-deteccion/README.md).
 
-### Yaw,
+### Yaw
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -16489,7 +20105,7 @@ Desviación respecto de la mediana medida en unidades de σ = 1,4826·MAD; resis
 
 **Aparece en 1 clase(s):** [Clase 295 — OWASP Top 10 para aplicaciones con LLM](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md).
 
-### Z-score,
+### Z-score
 
 Concepto de esta clase aplicado al Game Security Range y a su frontera de confianza.
 
@@ -16507,6 +20123,12 @@ Extrae columnas de los logs por nombre, para análisis por CLI
 
 **Aparece en 1 clase(s):** [Clase 44 — Zeek para análisis de red a gran escala](../classes/parte-1-redes-y-seguridad-de-redes/044-zeek-para-analisis-de-red-a-gran-escala/README.md).
 
+### Zeek UID
+
+Identificador para unir logs de una conexión.
+
+**Aparece en 1 clase(s):** [Clase 191 — Análisis de logs de red y proxy](../classes/parte-8-blue-team-deteccion-y-soc/191-analisis-de-logs-de-red-y-proxy/README.md).
+
 ### Zero Trust
 
 Modelo que elimina la confianza implícita por ubicación de red
@@ -16518,3 +20140,9 @@ Modelo que elimina la confianza implícita por ubicación de red
 Agrupación y comunicación controlada según riesgo y función.
 
 **Aparece en 1 clase(s):** [Clase 273 — Seguridad de sistemas de control industrial (ICS/SCADA)](../classes/parte-13-seguridad-movil-iot-e-inalambrica/273-seguridad-de-sistemas-de-control-industrial-ics-scada/README.md).
+
+### Zona de disponibilidad (availability zone)
+
+Dominio de fallo separado dentro de una región; repartir cargas entre zonas tolera ciertos fallos, no un borrado lógico ni una credencial comprometida.
+
+**Aparece en 1 clase(s):** [Clase 221 — Fundamentos de seguridad en la nube y responsabilidad compartida](../classes/parte-10-seguridad-en-la-nube-y-contenedores/221-fundamentos-de-seguridad-en-la-nube-y-responsabilidad-compartida/README.md).

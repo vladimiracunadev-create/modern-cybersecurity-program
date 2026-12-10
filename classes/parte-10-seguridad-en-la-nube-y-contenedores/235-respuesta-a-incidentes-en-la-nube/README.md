@@ -72,6 +72,25 @@ Erradicación incluye claves, sesiones, roles, trust policies, reglas, funciones
 
 La validación comprueba acceso denegado para credenciales antiguas, servicio saludable, logging activo, detecciones nuevas y ausencia de comportamientos conocidos durante una ventana justificada. El informe declara puntos ciegos y riesgo residual.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| Playbook | Coordinación de decisiones, tareas y responsables ante un escenario de incidente. |
+| Runbook | Instrucciones repetibles, paso a paso, para una tarea concreta; reducen errores bajo presión. |
+| Contención | Acciones para limitar el alcance y detener el daño de un incidente sin destruir la evidencia necesaria. |
+| Cuarentena (quarantine) | Aislamiento de un recurso sin destruirlo, por ejemplo restringiendo su red; hay que comprobar qué rutas y llamadas a APIs siguen abiertas. |
+| Revocación de sesiones (session revocation) | Invalidación o denegación de credenciales temporales ya emitidas; desactivar la clave que las originó no siempre las anula. |
+| Rol de instancia (instance role) | Rol asociado a una máquina virtual cuyas credenciales temporales usan sus aplicaciones; sus permisos fijan el impacto si alguien las roba. |
+| Persistencia | Mecanismo que permite conservar el acceso aunque se cierre la entrada inicial, como claves, roles, tareas o funciones creados por el atacante. |
+| Erradicación | Eliminación de los accesos, la persistencia y las condiciones explotadas dentro del alcance conocido del incidente. |
+| Recuperación | Retorno controlado a la operación, con validación del servicio, de las credenciales antiguas y de las detecciones. |
+| Evidencia volátil (volatile evidence) | Datos que se pierden al apagar o reemplazar un recurso, como la memoria o las conexiones; condicionan el orden de las acciones. |
+| Snapshot de volumen | Copia puntual de un disco administrada por el proveedor; sirve para analizarlo, pero no captura la memoria. |
+| Cadena de custodia (chain of custody) | Registro continuo de quién obtuvo y tuvo cada evidencia, cuándo y en qué estado; permite sostener su integridad. |
+| IaC (Infrastructure as Code) | Definición de la infraestructura en archivos versionados que una herramienta aplica; permite revisarla antes de desplegar, pero un error se replica a escala. |
+| Riesgo residual | Exposición que permanece después del tratamiento; el informe la declara junto con los puntos ciegos. |
+
 ## 📖 Definiciones y características
 
 - **Playbook/runbook:** procedimiento paso a paso para un tipo de incidente. *Clave:* reduce el tiempo de respuesta y errores bajo presión.

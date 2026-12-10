@@ -75,6 +75,37 @@ aliases("Hack The Box (HTB)", "HTB", "Hack The Box")
 aliases("TryHackMe (THM)", "THM", "TryHackMe")
 aliases("Web Security Academy", "PortSwigger Web Security Academy", "WSA")
 aliases("CyLab Security Academy", "picoCTF", "picoCTF/CyLab")
+# Plurales y formas con la sigla entre paréntesis. Solo equivalencias revisadas una a una:
+# fusionar automáticamente juntaría conceptos distintos («IP» e «IPS», «Registro» y «Registro (GPR)»).
+aliases("Activo", "Activos")
+aliases("Alerta", "Alertas")
+aliases("Alcance", "Alcance (scope)")
+aliases("Agrupación", "Agrupación (Grouping)")
+aliases("Attack success rate (ASR)", "Attack success rate", "ASR", "Tasa de éxito del ataque")
+aliases("BEC (Business Email Compromise)", "BEC")
+aliases("Bloqueo de cuenta", "Bloqueo de cuentas")
+aliases("Byte", "Bytes")
+aliases("Dataset", "Datasets", "Conjunto de datos")
+aliases("DLP (Data Loss Prevention)", "DLP")
+aliases("Entregable", "Entregables")
+aliases("Metadato", "Metadatos")
+aliases("Out-of-band (OOB)", "Out-of-band")
+aliases("Rules of Engagement (RoE)", "Rules of engagement", "Reglas de enfrentamiento", "RoE")
+aliases("Run key", "Run keys")
+aliases("Sal (salt)", "Sal", "Salt")
+aliases("Semilla (seed)", "Semilla")
+aliases("Snapshot", "Snapshots")
+aliases("Use-after-free (UAF)", "Use after free", "UAF")
+# Vocabulario de seguridad de IA: la misma idea aparece en español y en inglés.
+aliases("Inyección de prompts (prompt injection)", "Prompt injection", "Inyección de prompts", "Inyección de prompt")
+aliases("Inyección indirecta de prompts", "Indirect prompt injection", "Inyección indirecta")
+aliases("Envenenamiento de datos (data poisoning)", "Data poisoning", "Envenenamiento de datos")
+aliases("Extracción de modelos (model extraction)", "Model extraction", "Extracción de modelo", "Extracción de modelos", "Robo de modelos")
+aliases("Inferencia de pertenencia (membership inference)", "Membership inference", "Inferencia de pertenencia")
+aliases("Ejemplo adversarial (adversarial example)", "Adversarial example", "Ejemplo adversarial", "Ejemplos adversariales")
+aliases("RAG (generación aumentada con recuperación)", "RAG", "Retrieval-Augmented Generation", "RAG (Retrieval-Augmented Generation)")
+aliases("MCP (Model Context Protocol)", "MCP", "Model Context Protocol")
+aliases("Guardrail", "Guardrails")
 
 
 SUPPLEMENTAL = {
@@ -171,8 +202,25 @@ def parse_glossary_table(block: str) -> list[tuple[str, str]]:
     return rows
 
 
+# «- **Término:** definición» o «- **Término** — definición», con líneas de continuación.
+LIST_RE = re.compile(
+    r"^[-*]\s+\*\*(?P<term>[^*\n]+?)(?::\*\*|\*\*\s*[:—–])\s*(?P<definition>.+(?:\n[ \t]+\S.*)*)",
+    re.MULTILINE,
+)
+
+
+def parse_glossary(block: str) -> list[tuple[str, str]]:
+    """Admite los dos formatos que usan las clases: tabla y lista."""
+    rows = parse_glossary_table(block)
+    for match in LIST_RE.finditer(block):
+        definition = " ".join(match["definition"].split())
+        rows.append((match["term"].strip(), definition[:1].upper() + definition[1:]))
+    return rows
+
+
 def canonical_name(term: str) -> str:
-    return CANONICAL.get(normalize(term), plain(term))
+    # La puntuación final («Activos,») no forma parte del término.
+    return CANONICAL.get(normalize(term), plain(term).rstrip(" ,;:."))
 
 
 def collect(classes_dir: Path = CLASSES) -> tuple[dict[str, Entry], int]:
@@ -190,7 +238,7 @@ def collect(classes_dir: Path = CLASSES) -> tuple[dict[str, Entry], int]:
         scanned += 1
         rel = path.relative_to(ROOT).as_posix()
         for block in blocks:
-            for term, definition in parse_glossary_table(block):
+            for term, definition in parse_glossary(block):
                 name = canonical_name(term)
                 key = normalize(name)
                 entry = entries[key]

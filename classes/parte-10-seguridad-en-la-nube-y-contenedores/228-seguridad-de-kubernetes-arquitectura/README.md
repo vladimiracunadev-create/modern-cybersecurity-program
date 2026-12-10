@@ -76,6 +76,25 @@ kubelet ejecuta Pods asignados y expone APIs operativas. Autenticación, autoriz
 
 Namespaces organizan nombres, cuotas, RBAC y políticas namespaced; no crean aislamiento de kernel ni red automáticamente. NetworkPolicy funciona solo si el plugin de red la implementa y selecciona Pods por etiquetas. Una política default-deny sin allow de DNS o dependencias puede romper la aplicación; el diseño se deriva de flujos observados y requisitos.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| Plano de control de Kubernetes (control plane) | Componentes que reciben, persisten y reconcilian el estado del clúster, como API server, etcd, scheduler y controller manager. |
+| API server (kube-apiserver) | Punto de entrada de la API de Kubernetes, donde cada solicitud pasa por autenticación, autorización y admisión; el tráfico entre aplicaciones no pasa por él. |
+| etcd | Almacén clave-valor consistente donde Kubernetes persiste el estado del clúster, Secrets incluidos; quien lo lee directamente elude los controles de la API. |
+| kubelet | Agente de cada nodo que ejecuta los Pods asignados y expone una API operativa; sin autenticación y autorización permite actuar sobre ellos. |
+| Nodo (node) | Máquina que ejecuta Pods; comprometerla puede exponer las cargas y credenciales que aloja. |
+| Pod | Unidad mínima de despliegue de Kubernetes: uno o más contenedores que comparten red y pueden compartir volúmenes. |
+| Admission controller | Componente que valida o modifica un objeto ya autorizado antes de persistirlo; permite rechazar configuraciones inseguras al crearlas. |
+| RBAC | Control de acceso basado en roles: los permisos se agrupan en roles que se vinculan a identidades; su efecto depende del ámbito de cada vínculo. |
+| ServiceAccount | Identidad de Kubernetes para las cargas, propia de un namespace; quien compromete el Pod puede actuar con los permisos concedidos a ella. |
+| Namespace de Kubernetes | Agrupación lógica de objetos que delimita nombres, cuotas, permisos y políticas; por sí sola no aísla el kernel ni la red. |
+| NetworkPolicy | Objeto que restringe la conectividad L3/L4 de los Pods seleccionados; solo tiene efecto si el plugin de red lo implementa. |
+| CNI (Container Network Interface) | Interfaz y plugins que proporcionan la red de los Pods; del plugin elegido depende que las NetworkPolicy se apliquen. |
+| Secret de Kubernetes | Objeto para datos sensibles; su representación en base64 no es cifrado, y el cifrado en reposo se configura aparte. |
+| Reconciliación (reconciliation) | Bucle con el que los controladores comparan el estado deseado con el real y actúan para igualarlos; un cambio malicioso en lo deseado también se aplica. |
+
 ## 📖 Definiciones y características
 
 - **API server:** frontend del plano de control para operaciones de recursos Kubernetes. *Clave:* procesa autenticación, autorización y admission; el tráfico de aplicación no sigue necesariamente esa ruta.

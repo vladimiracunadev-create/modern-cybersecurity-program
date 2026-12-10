@@ -69,6 +69,24 @@ El plano de control crea, cambia o elimina recursos; el plano de datos procesa c
 
 Región describe una ubicación geográfica ofrecida por el proveedor; zonas dentro de ella aportan dominios de fallo separados según el servicio. Desplegar en dos zonas mejora tolerancia a ciertos fallos, pero no protege automáticamente contra borrado lógico, credencial comprometida o dependencia regional compartida. Residencia, transferencia, jurisdicción y backup deben analizarse por tipo de dato y servicio, no solo por el nombre de la región.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| Responsabilidad compartida (shared responsibility) | Reparto de las tareas de seguridad entre proveedor y cliente, que cambia según el servicio y el contrato; sirve para saber quién configura, vigila y corrige cada control. |
+| IaaS (Infrastructure as a Service) | Modelo en el que el proveedor entrega cómputo, red y almacenamiento virtualizados; el cliente suele administrar sistema invitado, aplicaciones, identidades y reglas. |
+| PaaS (Platform as a Service) | Modelo en el que el proveedor opera además el sistema operativo y el entorno de ejecución o motor; el cliente sigue decidiendo accesos, configuración y protección de datos. |
+| SaaS (Software as a Service) | Aplicación completa operada por el proveedor; al cliente le quedan cuentas, permisos, configuración, compartición, dispositivos y gobierno de datos según el contrato. |
+| IAM (Identity and Access Management) | Conjunto de identidades, políticas y mecanismos que deciden quién puede hacer qué sobre cada recurso; en la nube es crítico porque las acciones administrativas llegan por API. |
+| Plano de control (control plane) | APIs y mecanismos que crean, configuran o eliminan recursos; una sesión con permisos aquí puede alterar la infraestructura sin pasar por la red de las cargas. |
+| Plano de datos (data plane) | Vía por la que se lee, escribe o procesa el contenido de un servicio; se autoriza y registra de forma distinta a su administración. |
+| Configuración insegura (misconfiguration) | Estado efectivo de un recurso que lo expone o debilita respecto de lo requerido, venga de un valor por defecto, un cambio manual, IaC, herencia o una excepción. |
+| Región (region) | Ubicación geográfica en la que el proveedor ofrece servicios; elegirla afecta a latencia, residencia y jurisdicción de los datos, pero no las garantiza por sí sola. |
+| Zona de disponibilidad (availability zone) | Dominio de fallo separado dentro de una región; repartir cargas entre zonas tolera ciertos fallos, no un borrado lógico ni una credencial comprometida. |
+| MFA | Autenticación multifactor: exige dos o más factores independientes, de modo que una contraseña robada no baste, sobre todo en cuentas raíz y administradoras. |
+| Blast radius | Alcance del daño posible si un recurso o una identidad se compromete; se reduce separando cuentas y redes y aplicando mínimo privilegio. |
+| SLA (Service Level Agreement) | Compromiso contractual sobre el nivel de servicio del proveedor; no demuestra que la arquitectura del cliente cumpla sus requisitos de seguridad. |
+
 ## 📖 Definiciones y características
 
 - **Responsabilidad compartida:** modelo donde el proveedor asegura la infraestructura subyacente y el cliente asegura lo que despliega encima. *Característica clave:* la línea divisoria depende del servicio contratado.

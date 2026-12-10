@@ -70,6 +70,25 @@ El escáner relaciona paquetes con bases de vulnerabilidades y puede producir fa
 
 Se ejecuta como usuario no root, filesystem de solo lectura, capabilities eliminadas y recursos limitados. Docker aplica un perfil seccomp predeterminado cuando la plataforma lo soporta; AppArmor o SELinux agregan restricciones. Cada excepción se prueba: si la app necesita escribir, se monta solo la ruta y capacidad necesarias, en lugar de desactivar el perfil completo.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| Contenedor | Conjunto de procesos aislados por mecanismos del kernel y empaquetados con su filesystem; comparte el kernel del host, por lo que no aísla como una máquina virtual. |
+| Namespace | Mecanismo del kernel de Linux que da a un grupo de procesos su propia vista de PID, red, montajes, IPC, hostname o usuarios; es la base del aislamiento. |
+| cgroup | Mecanismo del kernel que limita y contabiliza CPU, memoria o número de procesos; reduce el abuso de recursos. |
+| Capability de Linux | Porción de los privilegios de root que el kernel concede por separado; retirar las innecesarias limita lo que puede hacer un proceso comprometido. |
+| Contenedor privilegiado (privileged) | Contenedor al que se amplían dispositivos y capabilities y se relajan controles; facilita llegar al host y exige una justificación excepcional. |
+| User namespace | Namespace que permite que root dentro del contenedor corresponda a un usuario sin privilegios en el host. |
+| Seccomp | Filtro del kernel que restringe las llamadas al sistema de un proceso; Docker aplica un perfil predeterminado cuando la plataforma lo soporta. |
+| AppArmor / SELinux | Módulos de control de acceso obligatorio de Linux que añaden restricciones sobre archivos y operaciones, incluso a procesos que corren como root. |
+| Capa de imagen (layer) | Conjunto de cambios de filesystem que compone una imagen; lo escrito en una capa sigue recuperable aunque otra posterior lo borre. |
+| Digest | Identificador criptográfico del contenido exacto de una imagen; fijarlo asegura que se despliegan esos mismos bytes, no que sean seguros. |
+| Multi-stage build | Construcción en varias etapas que copia a la imagen final solo los artefactos elegidos; reduce herramientas, pero no garantiza ausencia de vulnerabilidades ni secretos. |
+| Firma de imagen (image signing) | Vinculación verificable entre una identidad y el digest de una imagen; permite comprobar quién la respaldó, no que su contenido sea seguro. |
+| Escáner de imágenes (image scanner) | Herramienta que cruza los paquetes de una imagen con bases de vulnerabilidades; puede dar falsos positivos y no mide por sí sola la explotabilidad. |
+| Socket de Docker (Docker socket) | Interfaz del daemon Docker; montarla en un contenedor le permite dar órdenes al daemon y, con ello, comprometer el host. |
+
 ## 📖 Definiciones y características
 
 - **Namespace:** aísla la vista de un proceso (PID, red, montajes, usuarios). *Clave:* es el mecanismo central de aislamiento del contenedor.

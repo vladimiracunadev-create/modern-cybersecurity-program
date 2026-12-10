@@ -69,6 +69,24 @@ Envelope encryption usa una data key para el contenido y una key-encryption key 
 
 Un escáner usa patrones, entropía y validación opcional. Puede omitir formatos propios y señalar datos falsos. Los escaneos pre-commit, CI e historial se complementan. Al hallar un secreto, borrarlo del último commit no basta: se revoca o rota primero, se determina alcance y uso, se sanea historial cuando corresponda y se buscan copias en forks, artefactos y logs.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| Secreto | Información cuya posesión permite autenticar, firmar, descifrar o autorizar, como una contraseña, un token o una clave privada. |
+| Gestor de secretos (secrets manager) | Servicio que guarda secretos cifrados, controla por identidad quién los lee y audita los accesos. |
+| Identidad de carga (workload identity) | Identidad que la plataforma asigna a una aplicación o servicio para autenticarse sin un secreto inicial que el equipo tenga que guardar. |
+| Rotación | Sustitución controlada de una credencial por una versión nueva, con migración de consumidores y retiro de la anterior. |
+| Revocación | Invalidación de una credencial o certificado antes de su caducidad; ante una filtración va antes de limpiar el historial. |
+| TTL (Time To Live) | Vida máxima asignada a una credencial; acortarla reduce el tiempo de abuso, pero exige renovación fiable. |
+| Secreto dinámico | Credencial generada bajo demanda para un consumidor, con TTL corto y revocación, en lugar de una contraseña compartida y permanente. |
+| Envelope encryption (cifrado de sobre) | Los datos se cifran con una clave de datos y esa clave se cifra con otra administrada por KMS; separa el control de la clave maestra del contenido. |
+| KMS | Servicio gestionado de claves que controla quién puede administrarlas y usarlas, y registra su uso. |
+| Sidecar de secretos | Proceso auxiliar junto a la aplicación, como Vault Agent, que obtiene y renueva secretos y se los entrega sin incluirlos en el código. |
+| HashiCorp Vault | Gestor de secretos que autentica identidades, aplica políticas por ruta y puede emitir credenciales dinámicas; quien lo despliega debe operarlo y protegerlo. |
+| Escáner de secretos (secret scanner) | Herramienta que busca secretos en código e historial mediante patrones y entropía; puede omitir formatos propios y dar falsos positivos. |
+| OIDC federation | Intercambio de un token de identidad verificable, por ejemplo el de un pipeline, por credenciales temporales del proveedor, sin guardar claves de larga duración. |
+
 ## 📖 Definiciones y características
 
 - **Gestor de secretos:** servicio que almacena secretos cifrados con control de acceso y auditoría. *Clave:* acceso por identidad, no por secreto compartido.

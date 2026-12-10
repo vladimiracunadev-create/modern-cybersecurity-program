@@ -66,6 +66,25 @@ Key Vault conserva claves, secretos y certificados con modelos de autorización 
 
 Defender for Cloud combina recomendaciones de postura con planes de protección de cargas. Secure Score prioriza mejoras según el modelo del producto, no cuantifica por sí solo el riesgo empresarial. Sentinel ingiere datos, ejecuta analíticas y coordina incidentes; su capacidad depende de conectores, esquema, retención, reglas y respuesta. El diseño une Activity Log, Entra sign-in/audit logs y logs de recurso sin asumir que uno contiene todo.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| Microsoft Entra ID | Servicio de identidad y directorio de Microsoft (antes Azure AD) que autentica personas y cargas dentro de un inquilino (tenant); sus roles de directorio son distintos de los roles sobre recursos. |
+| Azure RBAC | Sistema de autorización sobre recursos de Azure; cada asignación une un principal, una definición de rol y un ámbito. |
+| Ámbito (scope) | Nivel en el que se aplica una asignación o política (management group, suscripción, grupo de recursos o recurso); lo asignado arriba se hereda hacia abajo. |
+| Management Group (grupo de administración) | Contenedor jerárquico de suscripciones que permite heredar políticas y accesos en toda la organización. |
+| Azure Policy | Reglas que evalúan propiedades de los recursos y, según su efecto, auditan, deniegan, modifican o despliegan configuración; no conceden permisos. |
+| Plano de control (control plane) | APIs y mecanismos que crean, configuran o eliminan recursos; una sesión con permisos aquí puede alterar la infraestructura sin pasar por la red de las cargas. |
+| Plano de datos (data plane) | Vía por la que se lee, escribe o procesa el contenido de un servicio; se autoriza y registra de forma distinta a su administración. |
+| NSG (Network Security Group) | Filtro stateful sobre una subred o NIC; sus reglas se aplican por prioridad y el número menor se evalúa antes. |
+| Private Endpoint | Interfaz de red privada en una VNet para llegar a un servicio PaaS; crearla no implica que el acceso público quede deshabilitado. |
+| Key Vault | Almacén gestionado de Azure para claves, secretos y certificados, con autorización y registro de accesos. |
+| Managed identity (identidad administrada) | Identidad que Azure gestiona para una carga y con la que esta obtiene tokens sin guardar un secreto; sigue necesitando permisos mínimos. |
+| Defender for Cloud | Servicio de Microsoft que da recomendaciones de postura y, según los planes habilitados, protección de cargas. |
+| Secure Score | Puntuación de Defender for Cloud basada en sus recomendaciones; ayuda a priorizar, pero no mide por sí sola el riesgo del negocio. |
+| Microsoft Sentinel | SIEM/SOAR en la nube que ingiere datos, ejecuta analíticas y coordina incidentes; solo ve lo que sus conectores le entregan. |
+
 ## 📖 Definiciones y características
 
 - **Microsoft Entra ID:** servicio de identidad y directorio. *Clave:* autenticación, Conditional Access y gobierno de identidades complementan la autorización Azure RBAC.

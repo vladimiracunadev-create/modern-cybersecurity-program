@@ -88,6 +88,25 @@ Hasta ahora hemos tratado las identidades como personas y cuentas de servicio pr
 
 **Principio común.** Sean personas, cuentas de servicio o aplicaciones de terceros, **las identidades privilegiadas se inventarían, se restringen por origen y se revisan**; el caso de octubre de 2026 muestra qué ocurre cuando una de ellas queda fuera del inventario.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| IAM (Identity and Access Management) | Conjunto de identidades, políticas y mecanismos que deciden quién puede hacer qué sobre cada recurso; en la nube es crítico porque las acciones administrativas llegan por API. |
+| Principal | Identidad que hace una solicitud, sea persona, carga o aplicación, y respecto de la cual se evalúan las políticas. |
+| Rol (role) | En AWS, identidad sin credencial permanente propia que un principal autorizado asume para recibir credenciales temporales con sus permisos. |
+| STS (Security Token Service) | Servicio de AWS que emite credenciales temporales, por ejemplo al asumir un rol; caducan, pero si se roban sirven mientras sigan válidas. |
+| Política IAM (policy) | Documento JSON que declara con `Effect`, `Action`, `Resource` y `Condition` qué se permite o deniega y en qué circunstancias. |
+| Denegación implícita y explícita | En AWS toda solicitud parte denegada: hace falta un `Allow` aplicable, y un `Deny` explícito aplicable prevalece sobre él. |
+| Permission boundary (límite de permisos) | Política que fija el máximo que las políticas de identidad pueden conceder a un usuario o rol; por sí misma no concede acceso. |
+| SCP (Service Control Policy) | Guardarraíl de AWS Organizations que limita los permisos máximos disponibles en las cuentas; no concede ninguno. |
+| Trust policy (política de confianza) | Política de un rol que establece qué principales o servicios pueden asumirlo; un cambio indebido abre una vía de acceso. |
+| Mínimo privilegio (least privilege) | Conceder solo las acciones, recursos y condiciones que la tarea necesita y revisarlos con los registros de uso; limita lo que se puede hacer con una identidad comprometida. |
+| Escalada de privilegios (privilege escalation) | Cadena de acciones con la que un principal obtiene capacidades superiores a las previstas; para afirmarla hay que demostrar la ruta completa, no un permiso aislado. |
+| Federación (federation) | Acceso con identidades de un proveedor externo, como el directorio corporativo, que obtienen sesiones temporales sin crear credenciales locales. |
+| Principal de servicio (service principal) | Identidad que representa a una aplicación dentro de un inquilino de Microsoft, con permisos y credenciales propias y sin una persona ni un segundo factor detrás. |
+| Consentimiento de aplicación (consent) | Autorización con la que un inquilino concede permisos a una aplicación; dura hasta que se revoca, así que define lo que puede hacer quien comprometa a ese proveedor. |
+
 ## 📖 Definiciones y características
 
 - **Usuario IAM:** identidad de larga duración con credenciales propias. *Clave:* preferir roles; los usuarios con claves estáticas son un riesgo si se filtran.

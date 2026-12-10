@@ -66,6 +66,25 @@ Un atacante o error puede generar invocaciones, fan-out o bucles entre servicios
 
 Variables de entorno pueden cifrarse en reposo, pero suelen ser legibles para identidades con permisos de configuración o para el proceso. Se usa un gestor y cache controlado con rotación. Dependencias y layers se fijan, escanean y reconstruyen. Logs evitan payloads y secretos, conservan request/correlation ID, identidad, resultado, latencia y errores; trazas explican llamadas distribuidas con muestreo conocido.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| Serverless | Modelo en el que el proveedor administra los servidores y el cliente despliega código o servicios; su seguridad se concentra en código, identidad, eventos, configuración y datos. |
+| FaaS (Function as a Service) | Forma de serverless en la que se ejecutan funciones bajo demanda como respuesta a eventos. |
+| Trigger (disparador) | Fuente que invoca una función, como una petición HTTP, un mensaje en cola o un objeto subido; define quién puede hacerle llegar datos. |
+| Rol de ejecución (execution role) | Identidad IAM que la función usa al ejecutarse; sus permisos determinan qué puede hacer quien la comprometa. |
+| Event injection (inyección por eventos) | Uso de campos de un evento no confiable para alterar una operación posterior, como una consulta o un comando. |
+| Validación de esquema | Comprobación de que un evento tiene los campos, tipos y tamaños esperados antes de procesarlo; no sustituye a la autorización. |
+| Idempotencia | Propiedad de una operación que, repetida, no produce efectos adicionales; es necesaria cuando los eventos se reintentan o llegan duplicados. |
+| DLQ (Dead-Letter Queue) | Cola donde se apartan los mensajes que no se pudieron procesar, para investigarlos sin bloquear el flujo. |
+| Límite de concurrencia (concurrency limit) | Tope de ejecuciones simultáneas de una función; acota el costo y la presión sobre dependencias, a cambio de posibles rechazos o esperas. |
+| Denial-of-wallet | Abuso o error que multiplica el consumo facturable para disparar el costo; puede provocar además limitación (throttling) o caída. |
+| Cold start (arranque en frío) | Preparación de un entorno de ejecución nuevo antes de atender una invocación; añade latencia que hay que prever en los tiempos límite. |
+| Layer (capa de función) | Paquete de código o bibliotecas que comparten varias funciones; quien puede modificarlo cambia lo que ejecutan. |
+| Gestor de secretos (secrets manager) | Servicio que guarda secretos cifrados, controla por identidad quién los lee y audita los accesos. |
+| Blast radius | Alcance del daño posible si un recurso o una identidad se compromete; se reduce separando cuentas y redes y aplicando mínimo privilegio. |
+
 ## 📖 Definiciones y características
 
 - **Función como servicio (FaaS):** código que corre bajo demanda sin gestionar servidores. *Clave:* no parcheas SO, pero sí el código y sus permisos.

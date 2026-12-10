@@ -71,6 +71,25 @@ Kubernetes documenta que crear workloads puede permitir montar Secrets, usar Ser
 
 Default-deny cambia el namespace a aislamiento por selección, pero necesita un CNI compatible y reglas explícitas para DNS, ingress controllers y dependencias. El acceso directo a kubelet o etcd puede evitar controles esperados del API server; se restringe por red, certificados, autenticación, autorización y administración del proveedor. En servicios gestionados, el cliente verifica qué componentes controla y qué evidencia entrega el proveedor.
 
+## 📔 Glosario
+
+| Término | Definición |
+|---|---|
+| CIS Benchmark | Guía de configuración segura del Center for Internet Security, versionada por tecnología; sirve de línea base, no evalúa toda la arquitectura. |
+| kube-bench | Herramienta que comprueba la configuración de un clúster contra el CIS Kubernetes Benchmark; no evalúa la aplicación ni todas las rutas de ataque. |
+| Pod Security Standards | Tres niveles (`privileged`, `baseline` y `restricted`), de menor a mayor restricción, que definen qué configuraciones de Pod se aceptan. |
+| Pod Security Admission (PSA) | Admission controller integrado que aplica los Pod Security Standards por namespace en modos `enforce`, `audit` y `warn`; solo `enforce` rechaza. |
+| securityContext | Campos del Pod o contenedor que fijan usuario, escalada de privilegios, capabilities, seccomp o filesystem de solo lectura. |
+| Pod | Unidad mínima de despliegue de Kubernetes: uno o más contenedores que comparten red y pueden compartir volúmenes. |
+| Contenedor privilegiado (privileged) | Contenedor al que se amplían dispositivos y capabilities y se relajan controles; facilita llegar al host y exige una justificación excepcional. |
+| Escape de contenedor (container escape) | Obtención de acceso o capacidades en el nodo fuera del aislamiento previsto; lo facilitan configuraciones privilegiadas, montajes y vulnerabilidades. |
+| Volumen hostPath | Montaje de una ruta del nodo dentro de un Pod; puede exponer datos o credenciales del host y facilitar el escape. |
+| RBAC | Control de acceso basado en roles: los permisos se agrupan en roles que se vinculan a identidades; su efecto depende del ámbito de cada vínculo. |
+| Verbos bind y escalate | Permisos RBAC que permiten enlazar roles o ampliarlos con capacidades que el sujeto no posee; son vías de escalada según su ámbito. |
+| ServiceAccount | Identidad de Kubernetes para las cargas, propia de un namespace; quien compromete el Pod puede actuar con los permisos concedidos a ella. |
+| Token de ServiceAccount | Credencial (JWT) con la que un Pod se identifica ante la API; robada, permite actuar como ese ServiceAccount mientras sea válida. |
+| NetworkPolicy default-deny | Política que aísla los Pods seleccionados y bloquea el tráfico no permitido expresamente; hay que prever DNS y dependencias. |
+
 ## 📖 Definiciones y características
 
 - **Pod Security Admission (PSA):** admission controller con niveles `privileged`/`baseline`/`restricted`. *Clave:* `restricted` bloquea pods peligrosos por namespace.
