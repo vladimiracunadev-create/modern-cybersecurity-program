@@ -7,7 +7,7 @@
 **Fuentes de referencia de esta parte:**
 
 - **OWASP Top 10 for Large Language Model Applications** (OWASP Foundation, 2023–2025) — taxonomía de riesgos de aplicaciones con LLM.
-- **MITRE ATLAS™** (Adversarial Threat Landscape for Artificial-Intelligence Systems) — matriz de tácticas y técnicas contra sistemas de ML.
+- **MITRE ATLAS™** (*Adversarial Threat Landscape for AI Systems*) — tácticas, técnicas, mitigaciones y casos de adversarios contra sistemas de IA y con IA; la instantánea vigente y su consulta sin conexión están en [`knowledge/mitre-atlas`](../../knowledge/mitre-atlas/README.md).
 - **NIST AI Risk Management Framework (AI RMF 1.0, NIST AI 100-1)** y su perfil de IA generativa (NIST AI 600-1).
 - Biggio & Roli, *"Wild Patterns: Ten Years After the Rise of Adversarial Machine Learning"* (Pattern Recognition, 2018).
 - Goodfellow, Shlens & Szegedy, *"Explaining and Harnessing Adversarial Examples"* (ICLR, 2015).
@@ -106,6 +106,13 @@ Las clases 291–294 construyen el modelo de amenaza desde el ciclo de datos has
 ### Conexiones del LLMjacking con otras partes
 
 El tema vive en la 295, pero se practica donde cada competencia es natural: detección con métricas (clase 199, Parte 8), contención y preservación de evidencia (216, Parte 9), permisos de invocación de modelos (222, Parte 10), claves como secretos de alto valor (241, Parte 11), escenarios de estrés económico (277, Parte 14) y agentes que consumen inferencia (332, Parte 18). Cada una añade una nota breve que remite a la 295 para no duplicar el desarrollo.
+
+## 🔬 Práctica y continuación
+
+El laboratorio [`atlas-ia-defense`](../../labs/atlas-ia-defense/README.md) mide robustez, replicación,
+integridad, contención de agentes y detección sobre datos sintéticos. La
+[Parte 22](../parte-22-defensa-avanzada-de-ia-con-mitre-atlas/README.md) continúa esta parte con
+modelado a fondo, agentes autónomos, respuesta a incidentes e inteligencia con casos oficiales.
 
 ## ▶️ Empezar
 

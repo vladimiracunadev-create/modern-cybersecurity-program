@@ -1,0 +1,14 @@
+{
+  "tipo": "capas",
+  "titulo": "RAG y agente: de la pregunta al efecto",
+  "descripcion": "Cinco bandas de arriba abajo: entradas, recuperación con permisos, modelo, pasarela de herramientas y herramientas, cuyos resultados vuelven al modelo.",
+  "flechas": true,
+  "capas": [
+    {"color": "aviso", "titulo": "Entradas", "items": ["Documentos, web y correo, que pasan por ingesta e índice", "Petición de un usuario autenticado"]},
+    {"color": "dato", "titulo": "Recuperación", "items": ["Busca solo lo que ese usuario puede leer"]},
+    {"color": "modelo", "titulo": "Modelo", "items": ["Lee la petición junto a los fragmentos recuperados", "Lee y escribe memoria, que reaparece después", "Recibe los resultados de las herramientas"]},
+    {"color": "control", "titulo": "Pasarela de herramientas", "items": ["Autoriza cada llamada fuera del modelo"]},
+    {"color": "neutro", "titulo": "Herramientas y servidores MCP", "items": ["Producen el efecto", "Su resultado vuelve al modelo como contenido no confiable"]}
+  ],
+  "nota": "Tres caminos llegan al modelo con texto que nadie de confianza escribió: las fuentes, la memoria y los resultados de herramientas."
+}

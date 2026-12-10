@@ -1,0 +1,13 @@
+{
+  "tipo": "flujo",
+  "titulo": "El daño es la decisión: dónde se puede cortar el fraude",
+  "descripcion": "Cinco eslabones: reconocimiento, capacidad y fabricación fuera de la organización; contacto filtrable en parte; decisión bajo control propio.",
+  "subtitulo": "Rojo: fuera de tu alcance. Ámbar: filtrable en parte. Verde: lo controlas tú.",
+  "pasos": [
+    {"titulo": "Reconocimiento", "texto": "Nombres, voz, imagen y procesos. Casi no se puede impedir.", "color": "ataque"},
+    {"titulo": "Capacidad", "texto": "Modelo o herramienta generativa en manos del adversario.", "color": "ataque"},
+    {"titulo": "Fabricación", "texto": "Texto, voz, vídeo o identidad sintéticos: hoy es barato y escalable.", "color": "ataque"},
+    {"titulo": "Contacto", "texto": "Correo, llamada, videollamada o chat. Se puede filtrar en parte.", "color": "aviso"},
+    {"titulo": "Decisión: pagar, restablecer, aceptar", "texto": "Con verificación independiente se detiene y se reporta. Con confianza en el medio hay pérdida de dinero, acceso o reputación.", "color": "control"}
+  ]
+}

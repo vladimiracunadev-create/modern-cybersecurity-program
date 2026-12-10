@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="324" viewBox="0 0 680 324" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>La defensa cuesta exactitud limpia y se paga bajo ataque</title>
+<desc>Con ε 0 el modelo normal acierta 100 % y el adversarial 82 %. Con ε 0,2 quedan en 64,5 % y 64,3 %. Con ε 0,3 quedan en 13,7 % y 54,2 %.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="323" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">La defensa cuesta exactitud limpia y se paga bajo ataque</text>
+<text x="20" y="52" font-size="13.5" fill="#4a5560">Exactitud del modelo normal y del entrenado de forma adversarial según el presupuesto ε</text>
+<text x="20" y="85" font-size="13.5" fill="#17202a">ε = 0 · normal</text>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="580" y="85" font-size="13.5" fill="#17202a" font-weight="700">100 %</text>
+<text x="20" y="119" font-size="13.5" fill="#17202a">ε = 0 · adversarial</text>
+<rect x="250" y="105" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="105" width="262" height="18" rx="4" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="580" y="119" font-size="13.5" fill="#17202a" font-weight="700">82 %</text>
+<text x="20" y="153" font-size="13.5" fill="#17202a">ε = 0,2 · normal</text>
+<rect x="250" y="139" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="139" width="206" height="18" rx="4" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="580" y="153" font-size="13.5" fill="#17202a" font-weight="700">64,5 %</text>
+<text x="20" y="187" font-size="13.5" fill="#17202a">ε = 0,2 · adversarial</text>
+<rect x="250" y="173" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="173" width="206" height="18" rx="4" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="580" y="187" font-size="13.5" fill="#17202a" font-weight="700">64,3 %</text>
+<text x="20" y="221" font-size="13.5" fill="#17202a">ε = 0,3 · normal</text>
+<rect x="250" y="207" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="207" width="44" height="18" rx="4" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="580" y="221" font-size="13.5" fill="#17202a" font-weight="700">13,7 %</text>
+<text x="20" y="255" font-size="13.5" fill="#17202a">ε = 0,3 · adversarial</text>
+<rect x="250" y="241" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="241" width="173" height="18" rx="4" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="580" y="255" font-size="13.5" fill="#17202a" font-weight="700">54,2 %</text>
+<text x="20" y="289" font-size="12.5" fill="#4a5560">Salida de python atlas_lab.py robustez: modelo lineal, ocho dimensiones, datos inventados. Con ε = 0,5</text>
+<text x="20" y="305" font-size="12.5" fill="#4a5560">las cifras son 0 % y 37,2 %.</text>
+</svg>

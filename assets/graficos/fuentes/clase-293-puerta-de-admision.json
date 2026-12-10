@@ -1,0 +1,12 @@
+{
+  "tipo": "flujo",
+  "titulo": "Puerta de admisión: tres preguntas antes de registrar",
+  "descripcion": "Cinco pasos: comprobar integridad, comprobar código, comprobar comportamiento, registrar y desplegar. Cualquier fallo en las tres preguntas envía el candidato a cuarentena.",
+  "pasos": [
+    {"color": "aviso", "titulo": "¿Origen y digest coinciden con lo esperado?", "texto": "Integridad. Si no: cuarentena e investigación."},
+    {"color": "aviso", "titulo": "¿Análisis estático completo y sin hallazgos?", "texto": "Código. Si hay hallazgos o no se pudo analizar: cuarentena."},
+    {"color": "aviso", "titulo": "¿Supera la validación contra la línea base?", "texto": "Comportamiento. Si no: cuarentena."},
+    {"color": "control", "titulo": "Registro con AI-BOM, firma y versión fija", "texto": "Solo llega aquí lo que superó las tres preguntas."},
+    {"color": "control", "titulo": "Despliegue con retorno a la versión anterior", "texto": "Si aparece un problema, se vuelve a una versión aprobada."}
+  ]
+}

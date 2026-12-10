@@ -1,0 +1,14 @@
+{
+  "tipo": "flujo",
+  "titulo": "La cadena que el modelo no sustituye",
+  "descripcion": "Seis pasos en orden: telemetría, detección, correlación, triage, investigación y decisión humana; el veredicto vuelve como etiqueta a la detección.",
+  "pasos": [
+    {"titulo": "Telemetría", "texto": "Eventos con identidad y tiempo. Lo que no se registró no se puede detectar.", "color": "dato"},
+    {"titulo": "Detección", "texto": "Regla, anomalía o clasificador sobre esos eventos.", "color": "dato"},
+    {"titulo": "Correlación", "texto": "Agrupa por sesión o entidad. Sobre alertas ruidosas, solo ordena ruido.", "color": "dato"},
+    {"titulo": "Triage", "texto": "Hipótesis priorizada: dice dónde mirar, no qué ocurrió.", "color": "aviso"},
+    {"titulo": "Investigación", "texto": "Contrasta la hipótesis con la evidencia original.", "color": "neutro"},
+    {"titulo": "Decisión humana", "texto": "Contener, cerrar o escalar.", "color": "control"}
+  ],
+  "nota": "Retorno del paso 6 al 2: el veredicto del analista se guarda como etiqueta y alimenta el siguiente ajuste de la detección."
+}

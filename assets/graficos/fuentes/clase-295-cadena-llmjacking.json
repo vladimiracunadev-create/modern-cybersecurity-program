@@ -1,0 +1,13 @@
+{
+  "tipo": "cadena",
+  "titulo": "LLMjacking: cada fase ofrece un punto de corte",
+  "descripcion": "Cinco fases de la intrusión en la columna izquierda y, frente a cada una, el control que la corta: preventivo, detectivo o correctivo.",
+  "encabezados": ["Fase del atacante", "Qué la corta"],
+  "filas": [
+    {"ataque": {"titulo": "1. Acceso inicial", "texto": "Clave en un repositorio, token robado o endpoint expuesto."}, "control": {"titulo": "Preventivo", "texto": "Secretos fuera del código, mínimo privilegio, autenticación en endpoints."}},
+    {"ataque": {"titulo": "2. Validación", "texto": "Solicitudes mínimas, con max_tokens bajo, para saber si el acceso sirve."}, "control": {"titulo": "Detectivo", "texto": "Alerta ante barridos mínimos: todavía no se ha gastado casi nada."}},
+    {"ataque": {"titulo": "3. Reconocimiento", "texto": "Cuotas, modelos disponibles y configuración de registro."}, "control": {"titulo": "Preventivo y detectivo", "texto": "Denegar por defecto el acceso a modelos y registrar cada llamada."}},
+    {"ataque": {"titulo": "4. Persistencia y escalada", "texto": "Claves y cuentas nuevas, servicios habilitados."}, "control": {"titulo": "Detectivo", "texto": "Alertas ante cambios de permisos y modelos nuevos."}},
+    {"ataque": {"titulo": "5. Monetización", "texto": "Reventa, mixers o uso propio de la capacidad."}, "control": {"titulo": "Límite en línea y correctivo", "texto": "Cuotas de gasto, revocar, rotar y preservar evidencia."}}
+  ]
+}

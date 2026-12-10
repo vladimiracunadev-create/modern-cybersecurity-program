@@ -1,0 +1,13 @@
+{
+  "tipo": "capas",
+  "titulo": "La autoridad aparece fuera del modelo, no dentro",
+  "descripcion": "Cuatro bandas de arriba abajo: entradas sin autoridad, contexto y modelo, propuesta no confiable y política fuera del modelo que permite o deniega.",
+  "flechas": true,
+  "capas": [
+    {"color": "aviso", "titulo": "Entradas sin autoridad", "items": ["Mensaje del usuario", "Documentos, web y correo", "Respuestas de herramientas y memoria"]},
+    {"color": "modelo", "titulo": "Contexto y modelo", "items": ["Todo es una sola secuencia: el modelo no puede ser quien recuerde qué era fiable"]},
+    {"color": "aviso", "titulo": "Propuesta", "items": ["Texto o llamada a herramienta: se trata como dato no confiable"]},
+    {"color": "control", "titulo": "Política fuera del modelo", "items": ["Decide con identidad autenticada, procedencia y argumentos, en código", "Permitida: llega a la herramienta o a la pantalla", "Denegada: registro y aviso"]}
+  ],
+  "nota": "La procedencia de cada fragmento viaja por fuera del modelo, en metadatos que conserva la aplicación."
+}

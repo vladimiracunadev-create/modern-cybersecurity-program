@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="655" viewBox="0 0 680 655" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Cada fase del ciclo de vida abre una entrada distinta</title>
+<desc>Seis fases en orden: datos, entrenamiento, registro del modelo, despliegue, inferencia y acciones. Cada una indica quién la alcanza o qué se ataca y la técnica de MITRE ATLAS correspondiente.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="654" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Cada fase del ciclo de vida abre una entrada distinta</text>
+<rect x="60" y="50" width="600" height="76" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="72" y="74" font-size="15" fill="#17202a" font-weight="700">Recolección y etiquetado de datos</text>
+<text x="72" y="93" font-size="13.5" fill="#4a5560">Proveedor de datos, etiquetador o usuario que retroalimenta.</text>
+<text x="72" y="111" font-size="12" fill="#1f5fbf" font-weight="700">AML.T0020 Training Data Poisoning</text>
+<circle cx="35" cy="72" r="14" fill="#1f5fbf"/>
+<text x="35" y="77" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<line x1="35" y1="88" x2="35" y2="146" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="142" width="600" height="76" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="72" y="166" font-size="15" fill="#17202a" font-weight="700">Entrenamiento y ajuste fino</text>
+<text x="72" y="185" font-size="13.5" fill="#4a5560">Quien altera datos o proceso consigue que el modelo aprenda otra conducta.</text>
+<text x="72" y="204" font-size="12" fill="#6b3fa0" font-weight="700">AML.T0147 Poison AI Model</text>
+<circle cx="35" cy="164" r="14" fill="#6b3fa0"/>
+<text x="35" y="169" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<line x1="35" y1="180" x2="35" y2="239" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="235" width="600" height="76" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="72" y="259" font-size="15" fill="#17202a" font-weight="700">Empaquetado y registro del modelo</text>
+<text x="72" y="277" font-size="13.5" fill="#4a5560">Repositorio, registro interno o quien publica el artefacto.</text>
+<text x="72" y="296" font-size="12" fill="#6b3fa0" font-weight="700">AML.T0018 Manipulate AI Model Artifact</text>
+<circle cx="35" cy="257" r="14" fill="#6b3fa0"/>
+<text x="35" y="262" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<line x1="35" y1="273" x2="35" y2="331" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="327" width="600" height="76" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="72" y="351" font-size="15" fill="#17202a" font-weight="700">Despliegue como API o producto</text>
+<text x="72" y="370" font-size="13.5" fill="#4a5560">Atacante convencional que busca credenciales e infraestructura.</text>
+<text x="72" y="388" font-size="12" fill="#57606a" font-weight="700">AML.T0055 Unsecured Credentials</text>
+<circle cx="35" cy="349" r="14" fill="#57606a"/>
+<text x="35" y="354" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<line x1="35" y1="365" x2="35" y2="423" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="419" width="600" height="76" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="72" y="443" font-size="15" fill="#17202a" font-weight="700">Inferencia</text>
+<text x="72" y="462" font-size="13.5" fill="#4a5560">Entradas, respuestas de la API y contexto de un LLM.</text>
+<text x="72" y="480" font-size="12" fill="#6b3fa0" font-weight="700">AML.T0015 · AML.T0024 · AML.T0051</text>
+<circle cx="35" cy="441" r="14" fill="#6b3fa0"/>
+<text x="35" y="446" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<line x1="35" y1="457" x2="35" y2="515" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="511" width="600" height="76" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="72" y="535" font-size="15" fill="#17202a" font-weight="700">Acciones de agentes y personas</text>
+<text x="72" y="554" font-size="13.5" fill="#4a5560">Quien consiga influir en el agente usa sus herramientas.</text>
+<text x="72" y="573" font-size="12" fill="#9a6700" font-weight="700">AML.T0053 AI Agent Tool Invocation</text>
+<circle cx="35" cy="533" r="14" fill="#9a6700"/>
+<text x="35" y="538" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<text x="20" y="620" font-size="12.5" fill="#4a5560">Dos entradas no son una fase: los terceros (datasets, modelos, bibliotecas, herramientas) llegan a</text>
+<text x="20" y="637" font-size="12.5" fill="#4a5560">varias, y la retroalimentación devuelve lo de producción a los datos.</text>
+</svg>

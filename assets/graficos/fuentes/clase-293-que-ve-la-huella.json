@@ -1,0 +1,16 @@
+{
+  "tipo": "tabla",
+  "titulo": "Dónde entra la manipulación y qué ve la huella del archivo",
+  "descripcion": "Tabla que recorre la cadena de entrenamiento e indica, para cada punto de manipulación, si verificar el archivo guardado en el registro lo detecta. Solo detecta el archivo sustituido o editado.",
+  "columnas": ["Punto de la cadena", "Manipulación", "¿Lo detecta verificar el archivo del registro?"],
+  "anchos": [3, 3, 4],
+  "filas": [
+    ["Fuentes de datos y retroalimentación", "Datos alterados (AML.T0020)", "No: el archivo es fiel a un entrenamiento contaminado"],
+    ["Entrenamiento: código y configuración", "Proceso manipulado (AML.T0147.001)", "No: el modelo sale mal antes de calcular la huella"],
+    ["Modelo base de terceros", "Conducta heredada", "No: ya está dentro del archivo que se registra"],
+    ["Artefacto en el registro", "Archivo sustituido o editado (AML.T0018)", "Sí: deja de coincidir con la referencia"],
+    ["Modelo cargado en producción", "Memoria modificada (AML.T0149)", "No: el archivo no cambió"]
+  ],
+  "colores_fila": ["ataque", "ataque", "ataque", "control", "ataque"],
+  "nota": "El «sí» exige verificar todos los archivos que se usan: pesos, tokenizador, plantillas y configuración."
+}

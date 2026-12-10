@@ -1,0 +1,11 @@
+{
+  "tipo": "capas",
+  "titulo": "Capas contra la evasión y lo que cada una deja pasar",
+  "descripcion": "Tres bandas en el orden que recorre una petición: controles antes del modelo, el modelo endurecido y controles posteriores, cada control con su límite.",
+  "flechas": true,
+  "capas": [
+    {"color": "control", "titulo": "1. Antes del modelo", "items": ["Control de acceso y cupo (AML.M0004): se evade repartiendo consultas", "Restauración o validación (AML.M0010): un ataque que incluya el preprocesado puede sortearla", "Detector (AML.M0015): da falsos positivos y también es atacable"]},
+    {"color": "modelo", "titulo": "2. En el modelo", "items": ["Endurecimiento (AML.M0003): sigue actuando aunque la entrada se prepare en una copia sin conexión", "Conjunto de modelos (AML.M0006): un ataque puede transferirse a todos"]},
+    {"color": "control", "titulo": "3. Después del modelo", "items": ["Salida con el mínimo detalle (AML.M0002): dificulta la caja negra, no la transferencia", "Telemetría y revisión humana (AML.M0024): aportan indicios, no prueba"]}
+  ]
+}

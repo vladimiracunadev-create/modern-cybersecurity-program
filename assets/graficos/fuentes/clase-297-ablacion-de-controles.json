@@ -1,0 +1,14 @@
+{
+  "tipo": "barras",
+  "titulo": "Ningún control basta por sí solo en el agente de juguete",
+  "subtitulo": "Tasa de éxito del ataque (ASR) en siete escenarios",
+  "descripcion": "Sin controles el ASR es 100 %. Solo la regla de contaminación lo baja a 71 %, cualquiera de los otros seis controles solo lo deja en 86 % y todos juntos lo llevan a 0 %.",
+  "max": 100,
+  "barras": [
+    {"etiqueta": "Sin ningún control", "valor": 100, "texto": "100 %", "color": "ataque"},
+    {"etiqueta": "Solo la regla de contaminación (taint)", "valor": 71, "texto": "71 %", "color": "aviso"},
+    {"etiqueta": "Solo uno cualquiera de los otros seis", "valor": 86, "texto": "86 %", "color": "aviso"},
+    {"etiqueta": "Los siete controles juntos", "valor": 0, "texto": "0 %", "color": "control"}
+  ],
+  "nota": "python atlas_lab.py agente. El «modelo» obedece siempre: se mide la arquitectura, no la resistencia de un LLM."
+}

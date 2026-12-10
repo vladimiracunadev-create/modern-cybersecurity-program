@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="256" viewBox="0 0 680 256" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Una alerta de presupuesto no reduce la exposición simulada</title>
+<desc>Sin controles y con solo alerta de presupuesto el coste es 1.344 USD. Con detección y revocación manual, 56,26 USD. Con tope duro por identidad, 1,96 USD.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="255" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Una alerta de presupuesto no reduce la exposición simulada</text>
+<text x="20" y="52" font-size="13.5" fill="#4a5560">Coste de los tres incidentes del laboratorio según la estrategia (USD ficticios)</text>
+<text x="20" y="85" font-size="13.5" fill="#17202a">Sin controles</text>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="85" font-size="13.5" fill="#17202a" font-weight="700">1.344 USD</text>
+<text x="20" y="119" font-size="13.5" fill="#17202a">Solo alerta de presupuesto</text>
+<rect x="250" y="105" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="105" width="320" height="18" rx="4" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="580" y="119" font-size="13.5" fill="#17202a" font-weight="700">1.344 USD</text>
+<text x="20" y="153" font-size="13.5" fill="#17202a">Detección y revocación manual</text>
+<rect x="250" y="139" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="139" width="13" height="18" rx="4" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="580" y="153" font-size="13.5" fill="#17202a" font-weight="700">56,26 USD</text>
+<text x="20" y="187" font-size="13.5" fill="#17202a">Tope duro por identidad</text>
+<rect x="250" y="173" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="173" width="3" height="18" rx="4" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="580" y="187" font-size="13.5" fill="#17202a" font-weight="700">1,96 USD</text>
+<text x="20" y="221" font-size="12.5" fill="#4a5560">llmjacking_lab.py run --seed 7. La alerta llega con un retraso supuesto de 8 h. El tope duro deniega</text>
+<text x="20" y="237" font-size="12.5" fill="#4a5560">además 279 solicitudes legítimas.</text>
+</svg>

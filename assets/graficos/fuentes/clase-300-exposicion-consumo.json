@@ -1,0 +1,15 @@
+{
+  "tipo": "barras",
+  "titulo": "Contener pronto y topar el gasto acotan la exposición",
+  "descripcion": "Exposición en USD al contener en 1, 8 o 72 horas: sin tope 900, 7 200 y 64 800; con tope diario de 5 000, 900, 5 000 y 15 000.",
+  "subtitulo": "Escenario ficticio: 900 USD por hora. Rojo, sin tope. Verde, con tope duro diario de 5 000 USD.",
+  "barras": [
+    {"etiqueta": "Contener en 1 h, sin tope", "valor": 900, "color": "ataque", "texto": "900"},
+    {"etiqueta": "Contener en 1 h, con tope", "valor": 900, "color": "control", "texto": "900"},
+    {"etiqueta": "Contener en 8 h, sin tope", "valor": 7200, "color": "ataque", "texto": "7 200"},
+    {"etiqueta": "Contener en 8 h, con tope", "valor": 5000, "color": "control", "texto": "5 000"},
+    {"etiqueta": "Contener en 72 h, sin tope", "valor": 64800, "color": "ataque", "texto": "64 800"},
+    {"etiqueta": "Contener en 72 h, con tope", "valor": 15000, "color": "control", "texto": "15 000"}
+  ],
+  "nota": "72 horas tocan tres días de facturación. Un tope duro también puede interrumpir un servicio legítimo."
+}

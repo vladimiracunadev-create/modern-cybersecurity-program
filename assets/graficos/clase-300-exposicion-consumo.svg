@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="307" viewBox="0 0 680 307" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Contener pronto y topar el gasto acotan la exposición</title>
+<desc>Exposición en USD al contener en 1, 8 o 72 horas: sin tope 900, 7 200 y 64 800; con tope diario de 5 000, 900, 5 000 y 15 000.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="306" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Contener pronto y topar el gasto acotan la exposición</text>
+<text x="20" y="52" font-size="13.5" fill="#4a5560">Escenario ficticio: 900 USD por hora. Rojo, sin tope. Verde, con tope duro diario de 5 000 USD.</text>
+<text x="20" y="85" font-size="13.5" fill="#17202a">Contener en 1 h, sin tope</text>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="71" width="4" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="85" font-size="13.5" fill="#17202a" font-weight="700">900</text>
+<text x="20" y="119" font-size="13.5" fill="#17202a">Contener en 1 h, con tope</text>
+<rect x="250" y="105" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="105" width="4" height="18" rx="4" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="580" y="119" font-size="13.5" fill="#17202a" font-weight="700">900</text>
+<text x="20" y="153" font-size="13.5" fill="#17202a">Contener en 8 h, sin tope</text>
+<rect x="250" y="139" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="139" width="36" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="153" font-size="13.5" fill="#17202a" font-weight="700">7 200</text>
+<text x="20" y="187" font-size="13.5" fill="#17202a">Contener en 8 h, con tope</text>
+<rect x="250" y="173" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="173" width="25" height="18" rx="4" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="580" y="187" font-size="13.5" fill="#17202a" font-weight="700">5 000</text>
+<text x="20" y="221" font-size="13.5" fill="#17202a">Contener en 72 h, sin tope</text>
+<rect x="250" y="207" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="207" width="320" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="221" font-size="13.5" fill="#17202a" font-weight="700">64 800</text>
+<text x="20" y="255" font-size="13.5" fill="#17202a">Contener en 72 h, con tope</text>
+<rect x="250" y="241" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="241" width="74" height="18" rx="4" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="580" y="255" font-size="13.5" fill="#17202a" font-weight="700">15 000</text>
+<text x="20" y="289" font-size="12.5" fill="#4a5560">72 horas tocan tres días de facturación. Un tope duro también puede interrumpir un servicio legítimo.</text>
+</svg>

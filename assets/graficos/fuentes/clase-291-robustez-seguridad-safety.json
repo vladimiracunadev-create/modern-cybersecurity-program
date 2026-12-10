@@ -1,0 +1,10 @@
+{
+  "tipo": "columnas",
+  "titulo": "Tres preguntas sobre el mismo reconocedor de señales",
+  "descripcion": "Comparación de robustez, seguridad y safety con un sistema de visión que reconoce señales de tráfico.",
+  "columnas": [
+    {"color": "modelo", "titulo": "Robustez", "items": ["Mantener el desempeño ante variaciones definidas de la entrada", "Señal con lluvia, desenfoque o una perturbación calculada", "Se mide"]},
+    {"color": "control", "titulo": "Seguridad (security)", "items": ["Resistir a alguien que quiere causar un daño", "Calcomanía diseñada para que se lea mal, o archivo del modelo sustituido", "Exige pensar en objetivos, acceso y adaptación del atacante"]},
+    {"color": "aviso", "titulo": "Safety", "items": ["No causar daño a las personas, haya o no adversario", "Qué hace el vehículo cuando el clasificador duda", "Cuenta también el error sin intención"]}
+  ]
+}

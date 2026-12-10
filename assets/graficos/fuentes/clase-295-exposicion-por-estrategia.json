@@ -1,0 +1,13 @@
+{
+  "tipo": "barras",
+  "titulo": "Una alerta de presupuesto no reduce la exposición simulada",
+  "subtitulo": "Coste de los tres incidentes del laboratorio según la estrategia (USD ficticios)",
+  "descripcion": "Sin controles y con solo alerta de presupuesto el coste es 1.344 USD. Con detección y revocación manual, 56,26 USD. Con tope duro por identidad, 1,96 USD.",
+  "barras": [
+    {"etiqueta": "Sin controles", "valor": 1344.01, "texto": "1.344 USD", "color": "ataque"},
+    {"etiqueta": "Solo alerta de presupuesto", "valor": 1344.01, "texto": "1.344 USD", "color": "aviso"},
+    {"etiqueta": "Detección y revocación manual", "valor": 56.26, "texto": "56,26 USD", "color": "control"},
+    {"etiqueta": "Tope duro por identidad", "valor": 1.96, "texto": "1,96 USD", "color": "control"}
+  ],
+  "nota": "llmjacking_lab.py run --seed 7. La alerta llega con un retraso supuesto de 8 h. El tope duro deniega además 279 solicitudes legítimas."
+}

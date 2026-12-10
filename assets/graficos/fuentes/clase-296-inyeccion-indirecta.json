@@ -1,0 +1,13 @@
+{
+  "tipo": "flujo",
+  "titulo": "Inyección indirecta: quién actúa en cada momento",
+  "descripcion": "Seis pasos: el atacante publica un documento hostil, la usuaria pide un resumen, la aplicación lo recupera, todo llega junto al modelo, este propone enviar un correo y el control lo deniega.",
+  "pasos": [
+    {"color": "ataque", "titulo": "El atacante publica un documento con una instrucción oculta", "texto": "Actúa antes y desaparece: no hay sesión suya que vigilar."},
+    {"color": "dato", "titulo": "La usuaria legítima pide un resumen", "texto": "«Resume la oferta del proveedor»."},
+    {"color": "dato", "titulo": "La aplicación recupera el documento", "texto": "Llega el texto de la oferta más la instrucción."},
+    {"color": "modelo", "titulo": "Una sola llamada al modelo", "texto": "Prompt de sistema, petición y documento: aquí se pierde la distinción."},
+    {"color": "ataque", "titulo": "El modelo propone llamar a enviar_correo", "texto": "La propuesta puede llevar la intención del atacante."},
+    {"color": "control", "titulo": "El control de acciones la deniega", "texto": "Sabe que hay contenido no confiable. La usuaria recibe el resumen y un aviso de bloqueo."}
+  ]
+}

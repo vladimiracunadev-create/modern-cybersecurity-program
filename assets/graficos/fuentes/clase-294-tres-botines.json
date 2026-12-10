@@ -1,0 +1,11 @@
+{
+  "tipo": "columnas",
+  "titulo": "Tres botines distintos, tres defensas distintas",
+  "descripcion": "Comparación entre robar el artefacto, replicar el comportamiento y obtener información de los datos de entrenamiento: qué se lleva, por dónde sale, técnica de ATLAS y defensa.",
+  "columnas": [
+    {"color": "modelo", "titulo": "El artefacto", "items": ["El archivo con arquitectura y pesos", "Sale copiando un fichero de un almacén, repositorio o aplicación", "ATLAS: AML.T0035, AML.T0044", "Defensa: no entregarlo, controlar el acceso, cifrar en reposo"]},
+    {"color": "ataque", "titulo": "El comportamiento", "items": ["Responder como él sin tener sus pesos", "Sale por la API: las respuestas entrenan un sustituto", "ATLAS: AML.T0024, AML.T0005", "Defensa: cupos, salida mínima y monitorización"]},
+    {"color": "dato", "titulo": "Información sobre los datos", "items": ["Quién estaba, cómo era el conjunto o fragmentos del contenido", "Sale por las respuestas del propio modelo", "ATLAS: AML.T0137", "Defensa: privacidad en el entrenamiento y menos detalle"]}
+  ],
+  "nota": "Cuarto abuso, que no se lleva nada pero cuesta dinero: usar tu servicio a tu costa (AML.T0034) o saturarlo (AML.T0029)."
+}

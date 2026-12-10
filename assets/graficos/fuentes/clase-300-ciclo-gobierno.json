@@ -1,0 +1,15 @@
+{
+  "tipo": "capas",
+  "titulo": "Gobernar es un ciclo, no una entrega",
+  "descripcion": "Inventario, evaluación, controles, evidencia, indicadores y decisión según el apetito de riesgo, en orden descendente y con vuelta a evaluación.",
+  "flechas": true,
+  "capas": [
+    {"titulo": "1. Inventario", "items": ["Qué existe, para qué y quién responde"], "color": "dato"},
+    {"titulo": "2. Evaluación", "items": ["Qué puede pasar: escenarios con dueño"], "color": "aviso"},
+    {"titulo": "3. Controles", "items": ["Qué hacemos para evitarlo"], "color": "control"},
+    {"titulo": "4. Evidencia", "items": ["Prueba atribuible y fechada de que funciona"], "color": "dato"},
+    {"titulo": "5. Indicadores", "items": ["Avisan de si sigue funcionando"], "color": "dato"},
+    {"titulo": "6. ¿Dentro del apetito?", "items": ["Sí: operar y revisar", "No: tratar, aceptar por escrito o retirar"], "color": "aviso"}
+  ],
+  "nota": "Un cambio de modelo, una herramienta nueva o un incidente devuelven el sistema al paso 2, también después de la decisión."
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="235" viewBox="0 0 680 235" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>La tasa base: de cada doce alertas, once son ruido</title>
+<desc>Con 100 eventos maliciosos entre un millón, el detector acierta 90, deja escapar 10 y produce cerca de 1 000 falsos positivos.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="234" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">La tasa base: de cada doce alertas, once son ruido</text>
+<text x="20" y="52" font-size="13.5" fill="#4a5560">Ejemplo ficticio de un día: 1 000 000 de eventos, 100 maliciosos, exhaustividad 90 %, falsos</text>
+<text x="20" y="70" font-size="13.5" fill="#4a5560">positivos 0,1 %.</text>
+<text x="20" y="100" font-size="13.5" fill="#17202a">Alertas reales (verdaderos</text>
+<text x="20" y="118" font-size="13.5" fill="#17202a">positivos)</text>
+<rect x="250" y="95" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="95" width="29" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="109" font-size="13.5" fill="#17202a" font-weight="700">90</text>
+<text x="20" y="149" font-size="13.5" fill="#17202a">Alertas falsas (falsos positivos)</text>
+<rect x="250" y="135" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="135" width="320" height="18" rx="4" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="580" y="149" font-size="13.5" fill="#17202a" font-weight="700">≈ 1 000</text>
+<text x="20" y="183" font-size="13.5" fill="#17202a">Ataques que se escapan</text>
+<rect x="250" y="169" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="169" width="3" height="18" rx="4" fill="#57606a" stroke="#57606a" stroke-width="1.2"/>
+<text x="580" y="183" font-size="13.5" fill="#17202a" font-weight="700">10</text>
+<text x="20" y="217" font-size="12.5" fill="#4a5560">Precisión: 90 ÷ 1 090 ≈ 8,3 %. Exactitud ≈ 99,9 %, menor que la de no alertar nunca (99,99 %).</text>
+</svg>

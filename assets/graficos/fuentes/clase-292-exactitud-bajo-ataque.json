@@ -1,0 +1,16 @@
+{
+  "tipo": "barras",
+  "titulo": "La defensa cuesta exactitud limpia y se paga bajo ataque",
+  "subtitulo": "Exactitud del modelo normal y del entrenado de forma adversarial según el presupuesto ε",
+  "descripcion": "Con ε 0 el modelo normal acierta 100 % y el adversarial 82 %. Con ε 0,2 quedan en 64,5 % y 64,3 %. Con ε 0,3 quedan en 13,7 % y 54,2 %.",
+  "max": 100,
+  "barras": [
+    {"etiqueta": "ε = 0 · normal", "valor": 100, "texto": "100 %", "color": "modelo"},
+    {"etiqueta": "ε = 0 · adversarial", "valor": 82, "texto": "82 %", "color": "control"},
+    {"etiqueta": "ε = 0,2 · normal", "valor": 64.5, "texto": "64,5 %", "color": "modelo"},
+    {"etiqueta": "ε = 0,2 · adversarial", "valor": 64.3, "texto": "64,3 %", "color": "control"},
+    {"etiqueta": "ε = 0,3 · normal", "valor": 13.7, "texto": "13,7 %", "color": "modelo"},
+    {"etiqueta": "ε = 0,3 · adversarial", "valor": 54.2, "texto": "54,2 %", "color": "control"}
+  ],
+  "nota": "Salida de python atlas_lab.py robustez: modelo lineal, ocho dimensiones, datos inventados. Con ε = 0,5 las cifras son 0 % y 37,2 %."
+}

@@ -1,0 +1,15 @@
+{
+  "tipo": "barras",
+  "titulo": "Cuánto imita la copia según el control de la API",
+  "subtitulo": "Fidelidad del sustituto en el laboratorio (más barra, más éxito del atacante)",
+  "descripcion": "Sin controles y con dos decimales la fidelidad es 100 %. Con un decimal, 91,9 %. Con cupo de 5 y una identidad no hay copia, pero con dos identidades vuelve a 100 %.",
+  "max": 100,
+  "barras": [
+    {"etiqueta": "Sin controles (9 consultas)", "valor": 100, "texto": "100 %", "color": "ataque"},
+    {"etiqueta": "Redondeo a 2 decimales", "valor": 100, "texto": "100 %", "color": "ataque"},
+    {"etiqueta": "Redondeo a 1 decimal", "valor": 91.9, "texto": "91,9 %", "color": "ataque"},
+    {"etiqueta": "Cupo de 5, una identidad", "valor": 0, "texto": "sin copia", "color": "control"},
+    {"etiqueta": "Cupo de 5, dos identidades", "valor": 100, "texto": "100 %", "color": "ataque"}
+  ],
+  "nota": "Regresión logística de 8 atributos con datos sintéticos (python atlas_lab.py api y la rotación del paso 3). No predice cuánto se copiaría de una red grande."
+}

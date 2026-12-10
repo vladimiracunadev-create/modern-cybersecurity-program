@@ -1,0 +1,14 @@
+{
+  "tipo": "flujo",
+  "titulo": "Cada fase del ciclo de vida abre una entrada distinta",
+  "descripcion": "Seis fases en orden: datos, entrenamiento, registro del modelo, despliegue, inferencia y acciones. Cada una indica quién la alcanza o qué se ataca y la técnica de MITRE ATLAS correspondiente.",
+  "pasos": [
+    {"color": "dato", "titulo": "Recolección y etiquetado de datos", "texto": "Proveedor de datos, etiquetador o usuario que retroalimenta.", "id": "AML.T0020 Training Data Poisoning"},
+    {"color": "modelo", "titulo": "Entrenamiento y ajuste fino", "texto": "Quien altera datos o proceso consigue que el modelo aprenda otra conducta.", "id": "AML.T0147 Poison AI Model"},
+    {"color": "modelo", "titulo": "Empaquetado y registro del modelo", "texto": "Repositorio, registro interno o quien publica el artefacto.", "id": "AML.T0018 Manipulate AI Model Artifact"},
+    {"color": "neutro", "titulo": "Despliegue como API o producto", "texto": "Atacante convencional que busca credenciales e infraestructura.", "id": "AML.T0055 Unsecured Credentials"},
+    {"color": "modelo", "titulo": "Inferencia", "texto": "Entradas, respuestas de la API y contexto de un LLM.", "id": "AML.T0015 · AML.T0024 · AML.T0051"},
+    {"color": "aviso", "titulo": "Acciones de agentes y personas", "texto": "Quien consiga influir en el agente usa sus herramientas.", "id": "AML.T0053 AI Agent Tool Invocation"}
+  ],
+  "nota": "Dos entradas no son una fase: los terceros (datasets, modelos, bibliotecas, herramientas) llegan a varias, y la retroalimentación devuelve lo de producción a los datos."
+}

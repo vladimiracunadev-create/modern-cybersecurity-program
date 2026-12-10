@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="520" viewBox="0 0 680 520" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Gobernar es un ciclo, no una entrega</title>
+<desc>Inventario, evaluación, controles, evidencia, indicadores y decisión según el apetito de riesgo, en orden descendente y con vuelta a evaluación.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="519" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Gobernar es un ciclo, no una entrega</text>
+<rect x="20" y="50" width="640" height="44" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="44" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">1. Inventario</text>
+<text x="224" y="74" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Qué existe, para qué y quién responde</text>
+<line x1="340" y1="95" x2="340" y2="113" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="116" width="640" height="44" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="116" width="7" height="44" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="141" font-size="15" fill="#17202a" font-weight="700">2. Evaluación</text>
+<text x="224" y="140" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="140" font-size="13.5" fill="#4a5560">Qué puede pasar: escenarios con dueño</text>
+<line x1="340" y1="161" x2="340" y2="179" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="182" width="640" height="44" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="182" width="7" height="44" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="207" font-size="15" fill="#17202a" font-weight="700">3. Controles</text>
+<text x="224" y="206" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="206" font-size="13.5" fill="#4a5560">Qué hacemos para evitarlo</text>
+<line x1="340" y1="227" x2="340" y2="245" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="248" width="640" height="44" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="248" width="7" height="44" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="273" font-size="15" fill="#17202a" font-weight="700">4. Evidencia</text>
+<text x="224" y="272" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="272" font-size="13.5" fill="#4a5560">Prueba atribuible y fechada de que funciona</text>
+<line x1="340" y1="293" x2="340" y2="311" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="314" width="640" height="44" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="314" width="7" height="44" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="339" font-size="15" fill="#17202a" font-weight="700">5. Indicadores</text>
+<text x="224" y="338" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="338" font-size="13.5" fill="#4a5560">Avisan de si sigue funcionando</text>
+<line x1="340" y1="360" x2="340" y2="378" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="381" width="640" height="66" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="381" width="7" height="66" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="406" font-size="15" fill="#17202a" font-weight="700">6. ¿Dentro del</text>
+<text x="38" y="426" font-size="15" fill="#17202a" font-weight="700">apetito?</text>
+<text x="224" y="404" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="404" font-size="13.5" fill="#4a5560">Sí: operar y revisar</text>
+<text x="224" y="426" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="426" font-size="13.5" fill="#4a5560">No: tratar, aceptar por escrito o retirar</text>
+<text x="20" y="485" font-size="12.5" fill="#4a5560">Un cambio de modelo, una herramienta nueva o un incidente devuelven el sistema al paso 2, también</text>
+<text x="20" y="502" font-size="12.5" fill="#4a5560">después de la decisión.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="391" viewBox="0 0 680 391" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Tres botines distintos, tres defensas distintas</title>
+<desc>Comparación entre robar el artefacto, replicar el comportamiento y obtener información de los datos de entrenamiento: qué se lleva, por dónde sale, técnica de ATLAS y defensa.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="390" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Tres botines distintos, tres defensas distintas</text>
+<rect x="20" y="50" width="205" height="281" rx="10" fill="#ffffff" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="50" width="205" height="58" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="32" y="73" font-size="15" fill="#17202a" font-weight="700">El artefacto</text>
+<text x="31" y="130" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="42" y="130" font-size="13.5" fill="#4a5560">El archivo con</text>
+<text x="42" y="148" font-size="13.5" fill="#4a5560">arquitectura y pesos</text>
+<text x="31" y="174" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="42" y="174" font-size="13.5" fill="#4a5560">Sale copiando un fichero</text>
+<text x="42" y="192" font-size="13.5" fill="#4a5560">de un almacén,</text>
+<text x="42" y="210" font-size="13.5" fill="#4a5560">repositorio o aplicación</text>
+<text x="31" y="236" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="42" y="236" font-size="13.5" fill="#4a5560">ATLAS: AML.T0035,</text>
+<text x="42" y="254" font-size="13.5" fill="#4a5560">AML.T0044</text>
+<text x="31" y="280" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="42" y="280" font-size="13.5" fill="#4a5560">Defensa: no entregarlo,</text>
+<text x="42" y="299" font-size="13.5" fill="#4a5560">controlar el acceso,</text>
+<text x="42" y="317" font-size="13.5" fill="#4a5560">cifrar en reposo</text>
+<rect x="237" y="50" width="205" height="281" rx="10" fill="#ffffff" stroke="#b3261e" stroke-width="1.2"/>
+<rect x="237" y="50" width="205" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="249" y="73" font-size="15" fill="#17202a" font-weight="700">El comportamiento</text>
+<text x="248" y="130" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="259" y="130" font-size="13.5" fill="#4a5560">Responder como él sin</text>
+<text x="259" y="148" font-size="13.5" fill="#4a5560">tener sus pesos</text>
+<text x="248" y="174" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="259" y="174" font-size="13.5" fill="#4a5560">Sale por la API: las</text>
+<text x="259" y="192" font-size="13.5" fill="#4a5560">respuestas entrenan un</text>
+<text x="259" y="210" font-size="13.5" fill="#4a5560">sustituto</text>
+<text x="248" y="236" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="259" y="236" font-size="13.5" fill="#4a5560">ATLAS: AML.T0024,</text>
+<text x="259" y="254" font-size="13.5" fill="#4a5560">AML.T0005</text>
+<text x="248" y="280" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="259" y="280" font-size="13.5" fill="#4a5560">Defensa: cupos, salida</text>
+<text x="259" y="299" font-size="13.5" fill="#4a5560">mínima y monitorización</text>
+<rect x="455" y="50" width="205" height="281" rx="10" fill="#ffffff" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="455" y="50" width="205" height="58" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="467" y="73" font-size="15" fill="#17202a" font-weight="700">Información sobre los</text>
+<text x="467" y="93" font-size="15" fill="#17202a" font-weight="700">datos</text>
+<text x="466" y="130" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="477" y="130" font-size="13.5" fill="#4a5560">Quién estaba, cómo era el</text>
+<text x="477" y="148" font-size="13.5" fill="#4a5560">conjunto o fragmentos</text>
+<text x="477" y="166" font-size="13.5" fill="#4a5560">del contenido</text>
+<text x="466" y="192" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="477" y="192" font-size="13.5" fill="#4a5560">Sale por las respuestas</text>
+<text x="477" y="210" font-size="13.5" fill="#4a5560">del propio modelo</text>
+<text x="466" y="236" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="477" y="236" font-size="13.5" fill="#4a5560">ATLAS: AML.T0137</text>
+<text x="466" y="262" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="477" y="262" font-size="13.5" fill="#4a5560">Defensa: privacidad en el</text>
+<text x="477" y="280" font-size="13.5" fill="#4a5560">entrenamiento y menos</text>
+<text x="477" y="299" font-size="13.5" fill="#4a5560">detalle</text>
+<text x="20" y="356" font-size="12.5" fill="#4a5560">Cuarto abuso, que no se lleva nada pero cuesta dinero: usar tu servicio a tu costa (AML.T0034) o</text>
+<text x="20" y="372" font-size="12.5" fill="#4a5560">saturarlo (AML.T0029).</text>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "tipo": "barras",
+  "titulo": "La tasa base: de cada doce alertas, once son ruido",
+  "descripcion": "Con 100 eventos maliciosos entre un millón, el detector acierta 90, deja escapar 10 y produce cerca de 1 000 falsos positivos.",
+  "subtitulo": "Ejemplo ficticio de un día: 1 000 000 de eventos, 100 maliciosos, exhaustividad 90 %, falsos positivos 0,1 %.",
+  "max": 1000,
+  "barras": [
+    {"etiqueta": "Alertas reales (verdaderos positivos)", "valor": 90, "color": "ataque", "texto": "90"},
+    {"etiqueta": "Alertas falsas (falsos positivos)", "valor": 1000, "color": "aviso", "texto": "≈ 1 000"},
+    {"etiqueta": "Ataques que se escapan", "valor": 10, "color": "neutro", "texto": "10"}
+  ],
+  "nota": "Precisión: 90 ÷ 1 090 ≈ 8,3 %. Exactitud ≈ 99,9 %, menor que la de no alertar nunca (99,99 %)."
+}
