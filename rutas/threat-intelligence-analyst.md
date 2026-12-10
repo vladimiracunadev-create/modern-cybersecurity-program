@@ -52,6 +52,16 @@ autoridad investigadora: conserva hechos públicos y telemetría autorizada, y e
 - Cierra con una evaluación posterior: qué decisión cambió, qué indicador caducó y qué brecha de
   colección permanece.
 
+### 🔧 Ampliación: defensa de IA con MITRE ATLAS (analista de inteligencia)
+
+Los incidentes contra sistemas de IA se publican con calidad muy desigual. Aprendes a separar incidente real de ejercicio o demostración, a usar los casos oficiales de ATLAS como evidencia graduada y a convertirlos en requisitos de inteligencia sin inflar la atribución.
+
+- **Clases:** [382](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md), [385](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md), [299](../classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md).
+- **Prerrequisitos:** Es posterior a la Parte 12 y a la 291.
+- **Práctica:** `python scripts/atlas_kb.py casos` y `mostrar` para recorrer la base local, y el [explorador de ATLAS](../knowledge/mitre-atlas/README.md).
+- **Evidencia de aprendizaje:** Una ficha de caso que distinga hecho publicado, inferencia y recomendación, con identificadores verificados y nivel de confianza.
+- **Progresión:** De fichar casos a mantener el perfil de amenazas de IA de la organización y avisar cuando una publicación de ATLAS lo cambia.
+
 ## 🎓 Certificaciones
 
 Security+, CySA+ o formación de análisis de inteligencia pueden aportar base, pero ninguna etiqueta

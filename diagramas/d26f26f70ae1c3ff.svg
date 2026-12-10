@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="280" viewBox="0 0 680 280" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Ningún control basta por sí solo en el agente de juguete</title>
+<desc>Sin controles el ASR es 100 %. Solo la regla de contaminación lo baja a 71 %, cualquiera de los otros seis controles solo lo deja en 86 % y todos juntos lo llevan a 0 %.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="279" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Ningún control basta por sí solo en el agente de juguete</text>
+<text x="20" y="52" font-size="13.5" fill="#4a5560">Tasa de éxito del ataque (ASR) en siete escenarios</text>
+<text x="20" y="85" font-size="13.5" fill="#17202a">Sin ningún control</text>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="85" font-size="13.5" fill="#17202a" font-weight="700">100 %</text>
+<text x="20" y="116" font-size="13.5" fill="#17202a">Solo la regla de contaminación</text>
+<text x="20" y="134" font-size="13.5" fill="#17202a">(taint)</text>
+<rect x="250" y="111" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="111" width="227" height="18" rx="4" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="580" y="125" font-size="13.5" fill="#17202a" font-weight="700">71 %</text>
+<text x="20" y="162" font-size="13.5" fill="#17202a">Solo uno cualquiera de los otros</text>
+<text x="20" y="180" font-size="13.5" fill="#17202a">seis</text>
+<rect x="250" y="157" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="157" width="275" height="18" rx="4" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="580" y="171" font-size="13.5" fill="#17202a" font-weight="700">86 %</text>
+<text x="20" y="211" font-size="13.5" fill="#17202a">Los siete controles juntos</text>
+<rect x="250" y="198" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<text x="580" y="212" font-size="13.5" fill="#17202a" font-weight="700">0 %</text>
+<text x="20" y="245" font-size="12.5" fill="#4a5560">python atlas_lab.py agente. El «modelo» obedece siempre: se mide la arquitectura, no la resistencia de</text>
+<text x="20" y="262" font-size="12.5" fill="#4a5560">un LLM.</text>
+</svg>

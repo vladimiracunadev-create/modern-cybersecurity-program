@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="430" viewBox="0 0 680 430" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Flujos y límites de confianza del asistente ficticio</title>
+<desc>Tres zonas: actores externos que entregan datos, modelos o peticiones; la plataforma del asistente; y los sistemas con autoridad, correo y archivos.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="429" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Flujos y límites de confianza del asistente ficticio</text>
+<rect x="20" y="50" width="640" height="128" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="128" rx="3" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">Fuera de la</text>
+<text x="38" y="95" font-size="15" fill="#17202a" font-weight="700">organización</text>
+<text x="224" y="74" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Proveedor de datos → orquestador y modelo</text>
+<text x="224" y="96" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="236" y="96" font-size="13.5" fill="#4a5560">Repositorio de modelos → orquestador y modelo</text>
+<text x="224" y="118" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="236" y="118" font-size="13.5" fill="#4a5560">Autor de correos y documentos → ingesta e índice, sin</text>
+<text x="236" y="136" font-size="13.5" fill="#4a5560">autenticarse nunca</text>
+<text x="224" y="158" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="236" y="158" font-size="13.5" fill="#4a5560">Cliente de la API → API de inferencia</text>
+<line x1="340" y1="180" x2="340" y2="198" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="201" width="640" height="88" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="201" width="7" height="88" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="226" font-size="15" fill="#17202a" font-weight="700">Plataforma del</text>
+<text x="38" y="246" font-size="15" fill="#17202a" font-weight="700">asistente</text>
+<text x="224" y="224" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="224" font-size="13.5" fill="#4a5560">Ingesta y API → orquestador y modelo</text>
+<text x="224" y="246" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="246" font-size="13.5" fill="#4a5560">Modelo ↔ memoria: lo escrito hoy se lee mañana</text>
+<text x="224" y="268" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="268" font-size="13.5" fill="#4a5560">Modelo → pasarela de herramientas</text>
+<line x1="340" y1="290" x2="340" y2="308" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="311" width="640" height="62" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="311" width="7" height="62" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="336" font-size="15" fill="#17202a" font-weight="700">Sistemas con</text>
+<text x="38" y="356" font-size="15" fill="#17202a" font-weight="700">autoridad</text>
+<text x="224" y="334" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="334" font-size="13.5" fill="#4a5560">Pasarela → correo y archivos: aquí una frase se convierte en un</text>
+<text x="236" y="352" font-size="13.5" fill="#4a5560">efecto</text>
+<text x="20" y="412" font-size="12.5" fill="#4a5560">El empleado pregunta directamente al orquestador y modelo.</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="394" viewBox="0 0 680 394" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Dónde entra la manipulación y qué ve la huella del archivo</title>
+<desc>Tabla que recorre la cadena de entrenamiento e indica, para cada punto de manipulación, si verificar el archivo guardado en el registro lo detecta. Solo detecta el archivo sustituido o editado.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="393" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Dónde entra la manipulación y qué ve la huella del archivo</text>
+<rect x="20" y="50" width="192" height="50" rx="0" fill="#e9edf1" stroke="#c9d1d9" stroke-width="1"/>
+<text x="28" y="70" font-size="13.5" fill="#17202a" font-weight="700">Punto de la cadena</text>
+<rect x="212" y="50" width="192" height="50" rx="0" fill="#e9edf1" stroke="#c9d1d9" stroke-width="1"/>
+<text x="220" y="70" font-size="13.5" fill="#17202a" font-weight="700">Manipulación</text>
+<rect x="404" y="50" width="256" height="50" rx="0" fill="#e9edf1" stroke="#c9d1d9" stroke-width="1"/>
+<text x="412" y="70" font-size="13.5" fill="#17202a" font-weight="700">¿Lo detecta verificar el archivo</text>
+<text x="412" y="88" font-size="13.5" fill="#17202a" font-weight="700">del registro?</text>
+<rect x="20" y="100" width="192" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="28" y="120" font-size="13.5" fill="#17202a" font-weight="700">Fuentes de datos y</text>
+<text x="28" y="138" font-size="13.5" fill="#17202a" font-weight="700">retroalimentación</text>
+<rect x="212" y="100" width="192" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="220" y="120" font-size="13.5" fill="#17202a">Datos alterados</text>
+<text x="220" y="138" font-size="13.5" fill="#17202a">(AML.T0020)</text>
+<rect x="404" y="100" width="256" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="412" y="120" font-size="13.5" fill="#17202a">No: el archivo es fiel a un</text>
+<text x="412" y="138" font-size="13.5" fill="#17202a">entrenamiento contaminado</text>
+<rect x="20" y="150" width="192" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="28" y="170" font-size="13.5" fill="#17202a" font-weight="700">Entrenamiento: código y</text>
+<text x="28" y="188" font-size="13.5" fill="#17202a" font-weight="700">configuración</text>
+<rect x="212" y="150" width="192" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="220" y="170" font-size="13.5" fill="#17202a">Proceso manipulado</text>
+<text x="220" y="188" font-size="13.5" fill="#17202a">(AML.T0147.001)</text>
+<rect x="404" y="150" width="256" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="412" y="170" font-size="13.5" fill="#17202a">No: el modelo sale mal antes de</text>
+<text x="412" y="188" font-size="13.5" fill="#17202a">calcular la huella</text>
+<rect x="20" y="201" width="192" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="28" y="220" font-size="13.5" fill="#17202a" font-weight="700">Modelo base de terceros</text>
+<rect x="212" y="201" width="192" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="220" y="220" font-size="13.5" fill="#17202a">Conducta heredada</text>
+<rect x="404" y="201" width="256" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="412" y="220" font-size="13.5" fill="#17202a">No: ya está dentro del archivo que</text>
+<text x="412" y="238" font-size="13.5" fill="#17202a">se registra</text>
+<rect x="20" y="251" width="192" height="50" rx="0" fill="#e7f4ec" stroke="#c9d1d9" stroke-width="1"/>
+<text x="28" y="270" font-size="13.5" fill="#17202a" font-weight="700">Artefacto en el registro</text>
+<rect x="212" y="251" width="192" height="50" rx="0" fill="#e7f4ec" stroke="#c9d1d9" stroke-width="1"/>
+<text x="220" y="270" font-size="13.5" fill="#17202a">Archivo sustituido o</text>
+<text x="220" y="288" font-size="13.5" fill="#17202a">editado (AML.T0018)</text>
+<rect x="404" y="251" width="256" height="50" rx="0" fill="#e7f4ec" stroke="#c9d1d9" stroke-width="1"/>
+<text x="412" y="270" font-size="13.5" fill="#17202a">Sí: deja de coincidir con la</text>
+<text x="412" y="288" font-size="13.5" fill="#17202a">referencia</text>
+<rect x="20" y="301" width="192" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="28" y="321" font-size="13.5" fill="#17202a" font-weight="700">Modelo cargado en</text>
+<text x="28" y="339" font-size="13.5" fill="#17202a" font-weight="700">producción</text>
+<rect x="212" y="301" width="192" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="220" y="321" font-size="13.5" fill="#17202a">Memoria modificada</text>
+<text x="220" y="339" font-size="13.5" fill="#17202a">(AML.T0149)</text>
+<rect x="404" y="301" width="256" height="50" rx="0" fill="#fdecea" stroke="#c9d1d9" stroke-width="1"/>
+<text x="412" y="321" font-size="13.5" fill="#17202a">No: el archivo no cambió</text>
+<text x="20" y="376" font-size="12.5" fill="#4a5560">El «sí» exige verificar todos los archivos que se usan: pesos, tokenizador, plantillas y configuración.</text>
+</svg>

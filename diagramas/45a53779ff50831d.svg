@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="544" viewBox="0 0 680 544" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>LLMjacking: dónde se puede cortar la cadena</title>
+<desc>Cinco pasos del caso AML.CS0030 frente a controles propuestos por el programa: parchear, credenciales temporales, correlación, alerta de sondeo y topes.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="543" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">LLMjacking: dónde se puede cortar la cadena</text>
+<text x="22" y="65" font-size="14" fill="#b3261e" font-weight="700">Paso del caso AML.CS0030</text>
+<text x="360" y="65" font-size="14" fill="#1f6f47" font-weight="700">Corte propuesto por el programa</text>
+<rect x="20" y="76" width="302" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="32" y="100" font-size="15" fill="#17202a" font-weight="700">S00</text>
+<text x="32" y="119" font-size="13.5" fill="#4a5560">Explota una aplicación expuesta.</text>
+<rect x="358" y="76" width="302" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="370" y="99" font-size="13.5" fill="#4a5560">Parchear lo expuesto.</text>
+<line x1="354" y1="105" x2="328" y2="105" stroke="#1f6f47" stroke-width="1.8" marker-end="url(#punta)"/>
+<line x1="171" y1="134" x2="171" y2="152" stroke="#b3261e" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="156" width="302" height="74" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="32" y="180" font-size="15" fill="#17202a" font-weight="700">S01</text>
+<text x="32" y="199" font-size="13.5" fill="#4a5560">Encuentra credenciales sin proteger.</text>
+<rect x="358" y="156" width="302" height="74" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="370" y="179" font-size="13.5" fill="#4a5560">Sustituir claves estáticas por</text>
+<text x="370" y="197" font-size="13.5" fill="#4a5560">credenciales temporales de mínimo</text>
+<text x="370" y="215" font-size="13.5" fill="#4a5560">privilegio.</text>
+<line x1="354" y1="193" x2="328" y2="193" stroke="#1f6f47" stroke-width="1.8" marker-end="url(#punta)"/>
+<line x1="171" y1="231" x2="171" y2="249" stroke="#b3261e" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="253" width="302" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="32" y="277" font-size="15" fill="#17202a" font-weight="700">S03</text>
+<text x="32" y="295" font-size="13.5" fill="#4a5560">Usa cuentas válidas en la nube.</text>
+<rect x="358" y="253" width="302" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="370" y="275" font-size="13.5" fill="#4a5560">Correlacionar identidad, origen e</text>
+<text x="370" y="293" font-size="13.5" fill="#4a5560">historial.</text>
+<line x1="354" y1="282" x2="328" y2="282" stroke="#1f6f47" stroke-width="1.8" marker-end="url(#punta)"/>
+<line x1="171" y1="311" x2="171" y2="329" stroke="#b3261e" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="333" width="302" height="74" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="32" y="357" font-size="15" fill="#17202a" font-weight="700">S05</text>
+<text x="32" y="375" font-size="13.5" fill="#4a5560">Descubre modelos y cuotas.</text>
+<rect x="358" y="333" width="302" height="74" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="370" y="355" font-size="13.5" fill="#4a5560">Registrar invocaciones; alertar del</text>
+<text x="370" y="373" font-size="13.5" fill="#4a5560">sondeo y de consultas a la configuración</text>
+<text x="370" y="391" font-size="13.5" fill="#4a5560">de registro.</text>
+<line x1="354" y1="370" x2="328" y2="370" stroke="#1f6f47" stroke-width="1.8" marker-end="url(#punta)"/>
+<line x1="171" y1="407" x2="171" y2="425" stroke="#b3261e" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="429" width="302" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="32" y="453" font-size="15" fill="#17202a" font-weight="700">S08</text>
+<text x="32" y="472" font-size="13.5" fill="#4a5560">Daño financiero al titular.</text>
+<rect x="358" y="429" width="302" height="58" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="370" y="452" font-size="13.5" fill="#4a5560">Cuotas y topes: la detección llega después</text>
+<text x="370" y="470" font-size="13.5" fill="#4a5560">del primer uso.</text>
+<line x1="354" y1="458" x2="328" y2="458" stroke="#1f6f47" stroke-width="1.8" marker-end="url(#punta)"/>
+<text x="20" y="526" font-size="12.5" fill="#4a5560">No se muestran S02 (compromiso de cuentas) ni la preparación propia del adversario (S04, S06 y S07).</text>
+</svg>

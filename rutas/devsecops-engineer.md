@@ -374,6 +374,16 @@ público por naturaleza:
 - ¿Cómo consigues adopción sin obligar por decreto?
 - Se filtró un token en el historial de Git. ¿Cuál es el orden exacto de tus acciones?
 
+### 🔧 Ampliación: defensa de IA con MITRE ATLAS (ingeniería DevSecOps)
+
+Modelos, conjuntos de datos, plantillas de prompt y servidores MCP son dependencias: llegan de fuera, cambian y pueden ejecutar código al cargarse. Aprendes a inventariarlos, fijar su huella y bloquear en el pipeline lo que no se puede verificar.
+
+- **Clases:** [293](../classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md), [383](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md), [382](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md).
+- **Prerrequisitos:** Es posterior a la Parte 11.
+- **Práctica:** [`atlas-ia-defense`](../labs/atlas-ia-defense/README.md), comandos `datos` y `artefacto`: manifiesto de huellas, etiquetas envenenadas e inspección de un pickle sin cargarlo.
+- **Evidencia de aprendizaje:** Un gate de admisión de modelos y herramientas con su política de excepciones y una prueba que falla ante un artefacto alterado.
+- **Progresión:** De verificar artefactos a gobernar la cadena de suministro de IA, incluidas procedencia y firma.
+
 ## 🎓 Certificaciones
 
 Con archivo en el programa:

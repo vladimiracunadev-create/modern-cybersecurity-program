@@ -2486,3 +2486,109 @@ Lleva la cuenta de todas las clases del programa en [`progreso.html`](progreso.h
 **Correcta: b) Que la junta de NVIDIA anunció una investigación independiente y afirmó no tener razón para creer que se comprometieron secretos.** El comunicado del 8 de noviembre de 2026 es una declaración de parte, verificable como tal. La atribución a un servicio extranjero y el daño a secretos no están probados públicamente, y la cifra de otros objetivos procede de una fuente única en una columna de opinión.
 
 </details>
+
+## Parte 22 — Defensa avanzada de IA con MITRE ATLAS
+
+**1. Una intrusión roba credenciales de nube y luego las usa para consumir un modelo alojado. ¿Cómo se describe correctamente?**
+
+- a) Solo con ATLAS, porque el objetivo es un sistema de IA
+- b) Combinando ATT&CK para el acceso y las credenciales con ATLAS para los pasos específicos de IA
+- c) Solo con ATT&CK, porque ATLAS no tiene tácticas
+- d) Con una puntuación CVSS para cada técnica
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: b) Combinando ATT&CK para el acceso y las credenciales con ATLAS para los pasos específicos de IA.** ATLAS complementa a ATT&CK, no lo reemplaza: cada paso se describe con la matriz que lo cubre. CVSS puntúa vulnerabilidades concretas, no técnicas.
+
+</details>
+
+**2. Un informe dice que la cobertura de mitigaciones ATLAS de un sistema es del 70 %. ¿Qué permite afirmar eso por sí solo?**
+
+- a) Que el 70 % de los ataques serán bloqueados
+- b) Que quedan un 30 % de riesgo
+- c) Que ese porcentaje de las mitigaciones consideradas está declarado según la fórmula usada, sin demostrar su eficacia
+- d) Que el sistema cumple NIST AI RMF
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: c) Que ese porcentaje de las mitigaciones consideradas está declarado según la fórmula usada, sin demostrar su eficacia.** Declarar o implantar una mitigación no mide su eficacia. Hay que conocer el numerador, el denominador y la prueba que respalda cada control.
+
+</details>
+
+**3. Un agente lee un correo que contiene instrucciones y acaba enviando datos fuera. ¿Qué control corta la cadena sin depender de que el modelo acierte?**
+
+- a) Pedir en el prompt de sistema que ignore instrucciones maliciosas
+- b) Autorizar cada herramienta fuera del modelo y restringir las acciones derivadas de contenido no confiable
+- c) Usar un modelo más grande
+- d) Registrar la conversación
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: b) Autorizar cada herramienta fuera del modelo y restringir las acciones derivadas de contenido no confiable.** El texto de un prompt de sistema es una petición, no una frontera. La autorización y el control del origen de los datos se aplican en código que el modelo no puede reescribir. El registro ayuda a investigar, pero no impide.
+
+</details>
+
+**4. ¿Qué distingue a la inyección de prompts indirecta (AML.T0051.001) de la directa (AML.T0051.000)?**
+
+- a) La indirecta solo afecta a modelos de imagen
+- b) En la indirecta las instrucciones llegan por contenido externo que el sistema ingiere, no por lo que teclea quien lo ataca
+- c) La indirecta requiere acceso a los pesos
+- d) La indirecta no puede ejecutar herramientas
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: b) En la indirecta las instrucciones llegan por contenido externo que el sistema ingiere, no por lo que teclea quien lo ataca.** El atacante deja las instrucciones en un documento, página o correo que el sistema procesará en la sesión de otra persona.
+
+</details>
+
+**5. En un incidente se sospecha que la memoria de un agente fue envenenada. ¿Qué conviene hacer antes de borrarla?**
+
+- a) Nada: borrar es siempre lo primero
+- b) Preservar la memoria, las trazas de herramientas y las versiones de modelo y prompt, conteniendo el agente mientras tanto
+- c) Preguntar al agente qué ocurrió y usar su respuesta como evidencia
+- d) Reentrenar el modelo
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: b) Preservar la memoria, las trazas de herramientas y las versiones de modelo y prompt, conteniendo el agente mientras tanto.** Borrar destruye la evidencia y el alcance deja de poder determinarse. La respuesta del modelo sobre sí mismo no es un registro fiable.
+
+</details>
+
+**6. La base de ATLAS 2026.11 clasifica sus casos como incidente, ejercicio o investigación. ¿Por qué importa al priorizar?**
+
+- a) No importa: todos son ataques reales
+- b) Porque un ejercicio demuestra viabilidad y un incidente documenta que ocurrió; no son la misma evidencia de actividad adversaria
+- c) Porque los ejercicios no usan técnicas de ATLAS
+- d) Porque solo los incidentes tienen mitigaciones
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: b) Porque un ejercicio demuestra viabilidad y un incidente documenta que ocurrió; no son la misma evidencia de actividad adversaria.** En esa publicación hay más ejercicios que incidentes. Presentar una demostración como ataque observado infla la amenaza.
+
+</details>
+
+**7. Una regla de detección escrita con ATLAS 2026.07 cita un identificador que la publicación actual ya no contiene. ¿Qué procede?**
+
+- a) Dejarlo: los identificadores nunca cambian
+- b) Eliminar la regla
+- c) Consultar el historial de cambios, comprobar el sustituto declarado, revisar que la regla siga representando lo mismo y actualizar la referencia
+- d) Inventar un identificador equivalente
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: c) Consultar el historial de cambios, comprobar el sustituto declarado, revisar que la regla siga representando lo mismo y actualizar la referencia.** Los identificadores dependen de la versión. En el paso de 2026.07 a 2026.11, por ejemplo, la extracción del prompt de sistema pasó a describirse como AML.T0085.003; la sustitución se revisa, no se aplica a ciegas.
+
+</details>
+
+**8. ¿Qué demuestra que un control de un agente aporta algo en el laboratorio?**
+
+- a) Que aparece en la lista de mitigaciones
+- b) Que al retirarlo vuelve a tener éxito al menos un escenario que antes se bloqueaba, sin romper las peticiones legítimas
+- c) Que el modelo dice que lo respeta
+- d) Que no produce registros
+
+<details><summary>Ver respuesta</summary>
+
+**Correcta: b) Que al retirarlo vuelve a tener éxito al menos un escenario que antes se bloqueaba, sin romper las peticiones legítimas.** La ablación mide el efecto marginal del control sobre escenarios concretos. Es evidencia sobre esos escenarios, no sobre todo ataque posible.
+
+</details>

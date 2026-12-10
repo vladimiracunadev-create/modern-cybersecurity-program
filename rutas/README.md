@@ -1,6 +1,6 @@
 # 🧭 Rutas guiadas por rol
 
-El programa tiene 381 clases; **no todas son para todos a la vez**. Estas rutas ordenan el
+El programa tiene 385 clases; **no todas son para todos a la vez**. Estas rutas ordenan el
 recorrido según el rol al que apuntas: qué partes hacer, en qué orden, con qué laboratorios
 practicar y a qué certificación apuntar. Todas asumen que **empiezas por la Parte 0**
 (fundamentos): es el cimiento común.
@@ -587,6 +587,19 @@ desarrollo → pipeline → nube → producción → monitoreo → incidente →
 > ingeniero o a los dos en la misma persona. Lee la oferta buscando el verbo —*analizar y priorizar*
 > frente a *implementar y automatizar*— y consulta la
 > [tabla de equivalencias de la guía del Ingeniero DevSecOps](devsecops-engineer.md).
+
+## 🧠 Trayecto transversal: defensa de IA (AI Security y ML Security)
+
+No es un cargo aparte en este programa: es una competencia que se añade a una ruta ya empezada. Requiere Python, la Parte 0 y una base en la disciplina de origen (aplicaciones, detección, nube, riesgo).
+
+| Perfil de origen | Recorrido | Práctica | Evidencia |
+|---|---|---|---|
+| ML Security (datos y modelos) | 291 → 292 → 293 → 294 → 382 | `atlas_lab.py robustez`, `api`, `datos`, `artefacto` | Evaluación de robustez, privacidad de la API y procedencia, con sus límites |
+| AI Security (aplicaciones y agentes) | 291 → 295 → 296 → 297 → 383 | `atlas_lab.py agente` | Controles fuera del modelo con pruebas de regresión |
+| Detección y respuesta | 298 → 382 → 384 → 385 | `atlas_lab.py soc` | Regla, triaje y playbook ensayado |
+| Arquitectura y gobierno | 300 → 382 → 385 | `atlas_lab.py amenazas` | Modelo de amenazas y decisión de riesgo documentada |
+
+Las clases 291–300 están en la [Parte 15](../classes/parte-15-seguridad-de-ia-y-machine-learning/README.md) y las 382–385 en la [Parte 22](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/README.md). El laboratorio es [`atlas-ia-defense`](../labs/atlas-ia-defense/README.md).
 
 ## Después de tu ruta
 

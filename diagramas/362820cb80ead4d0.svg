@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="490" viewBox="0 0 680 490" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Límites de confianza en un pentest con agente</title>
+<desc>Cinco capas: operador, modelo que propone, pasarela fuera del modelo que decide, herramientas que ejecutan y objetivo cuya respuesta no es confiable.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="489" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Límites de confianza en un pentest con agente</text>
+<rect x="20" y="50" width="640" height="44" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="44" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">Operador</text>
+<text x="224" y="74" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Fija el alcance firmado</text>
+<line x1="340" y1="95" x2="340" y2="113" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="116" width="640" height="44" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="116" width="7" height="44" rx="3" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="141" font-size="15" fill="#17202a" font-weight="700">Modelo del agente</text>
+<text x="224" y="140" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="140" font-size="13.5" fill="#4a5560">Propone la acción, no la autoriza</text>
+<line x1="340" y1="161" x2="340" y2="179" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="182" width="640" height="62" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="182" width="7" height="62" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="207" font-size="15" fill="#17202a" font-weight="700">Pasarela fuera del</text>
+<text x="38" y="227" font-size="15" fill="#17202a" font-weight="700">modelo</text>
+<text x="224" y="206" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="206" font-size="13.5" fill="#4a5560">Decide con alcance, permisos y aprobación</text>
+<line x1="340" y1="246" x2="340" y2="264" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="266" width="640" height="62" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<rect x="20" y="266" width="7" height="62" rx="3" fill="#57606a" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="292" font-size="15" fill="#17202a" font-weight="700">Herramientas y</text>
+<text x="38" y="312" font-size="15" fill="#17202a" font-weight="700">servidores MCP</text>
+<text x="224" y="290" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="236" y="290" font-size="13.5" fill="#4a5560">Ejecutan con privilegios: también son superficie de ataque</text>
+<line x1="340" y1="330" x2="340" y2="348" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="351" width="640" height="66" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<rect x="20" y="351" width="7" height="66" rx="3" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="38" y="376" font-size="15" fill="#17202a" font-weight="700">Objetivo autorizado</text>
+<text x="224" y="374" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="236" y="374" font-size="13.5" fill="#4a5560">Escribe banners, páginas y errores</text>
+<text x="224" y="396" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="236" y="396" font-size="13.5" fill="#4a5560">Su respuesta vuelve al contexto del modelo: no es confiable</text>
+<text x="20" y="455" font-size="12.5" fill="#4a5560">Aparte, un registro independiente anota lo que pasa por la pasarela y las herramientas; el agente no</text>
+<text x="20" y="472" font-size="12.5" fill="#4a5560">puede editarlo.</text>
+</svg>

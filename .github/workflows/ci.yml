@@ -59,6 +59,21 @@ jobs:
           python scripts/cwe_kb.py referencias
           python scripts/cwe_kb.py cobertura --check
 
+      # Sin red: la instantanea esta versionada. PyYAML solo hace falta para
+      # comprobar que atlas.json se reproduce desde el YAML oficial guardado.
+      - name: Comprobar que los gráficos SVG coinciden con sus especificaciones
+        run: |
+          python -m unittest scripts.tests.test_graficos_svg -v
+          python scripts/graficos_svg.py --check
+
+      - name: Validar la base MITRE ATLAS (huellas, relaciones, citas y cobertura) y su laboratorio
+        run: |
+          python -m pip install "pyyaml==6.0.3"
+          python -m unittest scripts.tests.test_atlas_kb -v
+          python scripts/atlas_kb.py verificar --reconstruir
+          python scripts/atlas_kb.py cobertura --check
+          python -m unittest discover -s labs/atlas-ia-defense/tests -v
+
       - name: Probar los laboratorios de la Parte 20 (appsec-code y devsecops-pipeline)
         run: |
           python -m unittest discover -s labs/appsec-code/tests -v

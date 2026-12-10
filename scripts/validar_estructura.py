@@ -56,8 +56,9 @@ SECCIONES_REQUERIDAS = [
 SECCIONES_PROFUNDAS = [
     "## 🧠 Explicación en profundidad",
     "## 📔 Glosario",
-    "```mermaid",
 ]
+# Un diagrama propio de la clase: Mermaid o un gráfico SVG de assets/graficos.
+MARCAS_DE_DIAGRAMA = ("```mermaid", "assets/graficos/")
 PARTES_ESTANDAR_PROFUNDO = (
     "parte-0-fundamentos-y-prerrequisitos",
     "parte-1-redes-y-seguridad-de-redes",
@@ -68,9 +69,11 @@ PARTES_ESTANDAR_PROFUNDO = (
     "parte-6-analisis-de-malware",
     "parte-7-red-team-y-operaciones-ofensivas",
     "parte-8-blue-team-deteccion-y-soc",
+    "parte-15-seguridad-de-ia-y-machine-learning",
     "parte-19-seguridad-de-videojuegos-cheats-y-anticheat",
     "parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss",
     "parte-21-ingenieria-social-espionaje-y-contrainteligencia",
+    "parte-22-defensa-avanzada-de-ia-con-mitre-atlas",
 )
 
 
@@ -135,6 +138,8 @@ def main() -> int:
                 if parte in PARTES_ESTANDAR_PROFUNDO:
                     exigidas += SECCIONES_PROFUNDAS
                 faltan = [s for s in exigidas if s not in contenido]
+                if parte in PARTES_ESTANDAR_PROFUNDO and not any(m in contenido for m in MARCAS_DE_DIAGRAMA):
+                    faltan.append("un diagrama (mermaid o assets/graficos)")
                 if faltan:
                     errores.append(
                         f"Secciones faltantes en {parte}/{clase}/README.md: "

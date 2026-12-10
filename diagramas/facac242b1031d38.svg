@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="289" viewBox="0 0 680 289" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Tres preguntas sobre el mismo reconocedor de señales</title>
+<desc>Comparación de robustez, seguridad y safety con un sistema de visión que reconoce señales de tráfico.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="288" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Tres preguntas sobre el mismo reconocedor de señales</text>
+<rect x="20" y="50" width="205" height="217" rx="10" fill="#ffffff" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="50" width="205" height="38" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="32" y="73" font-size="15" fill="#17202a" font-weight="700">Robustez</text>
+<text x="31" y="110" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="42" y="110" font-size="13.5" fill="#4a5560">Mantener el desempeño</text>
+<text x="42" y="128" font-size="13.5" fill="#4a5560">ante variaciones</text>
+<text x="42" y="146" font-size="13.5" fill="#4a5560">definidas de la entrada</text>
+<text x="31" y="172" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="42" y="172" font-size="13.5" fill="#4a5560">Señal con lluvia,</text>
+<text x="42" y="190" font-size="13.5" fill="#4a5560">desenfoque o una</text>
+<text x="42" y="208" font-size="13.5" fill="#4a5560">perturbación calculada</text>
+<text x="31" y="234" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="42" y="234" font-size="13.5" fill="#4a5560">Se mide</text>
+<rect x="237" y="50" width="205" height="217" rx="10" fill="#ffffff" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="237" y="50" width="205" height="38" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="249" y="73" font-size="15" fill="#17202a" font-weight="700">Seguridad (security)</text>
+<text x="248" y="110" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="259" y="110" font-size="13.5" fill="#4a5560">Resistir a alguien que</text>
+<text x="259" y="128" font-size="13.5" fill="#4a5560">quiere causar un daño</text>
+<text x="248" y="154" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="259" y="154" font-size="13.5" fill="#4a5560">Calcomanía diseñada para</text>
+<text x="259" y="172" font-size="13.5" fill="#4a5560">que se lea mal, o archivo</text>
+<text x="259" y="190" font-size="13.5" fill="#4a5560">del modelo sustituido</text>
+<text x="248" y="216" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="259" y="216" font-size="13.5" fill="#4a5560">Exige pensar en</text>
+<text x="259" y="234" font-size="13.5" fill="#4a5560">objetivos, acceso y</text>
+<text x="259" y="252" font-size="13.5" fill="#4a5560">adaptación del atacante</text>
+<rect x="455" y="50" width="205" height="217" rx="10" fill="#ffffff" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="455" y="50" width="205" height="38" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="467" y="73" font-size="15" fill="#17202a" font-weight="700">Safety</text>
+<text x="466" y="110" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="477" y="110" font-size="13.5" fill="#4a5560">No causar daño a las</text>
+<text x="477" y="128" font-size="13.5" fill="#4a5560">personas, haya o no</text>
+<text x="477" y="146" font-size="13.5" fill="#4a5560">adversario</text>
+<text x="466" y="172" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="477" y="172" font-size="13.5" fill="#4a5560">Qué hace el vehículo</text>
+<text x="477" y="190" font-size="13.5" fill="#4a5560">cuando el clasificador</text>
+<text x="477" y="208" font-size="13.5" fill="#4a5560">duda</text>
+<text x="466" y="234" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="477" y="234" font-size="13.5" fill="#4a5560">Cuenta también el error</text>
+<text x="477" y="252" font-size="13.5" fill="#4a5560">sin intención</text>
+</svg>

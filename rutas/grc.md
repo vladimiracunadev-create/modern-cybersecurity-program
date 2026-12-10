@@ -145,6 +145,16 @@ Práctica: [`labs/hardware-tamper-defense`](../labs/hardware-tamper-defense/READ
 
 **Evidencia de aprendizaje:** Lista de verificación de auditoría de un revendedor con evidencias solicitadas por control y una entrada de registro de riesgos con su escenario de estrés.
 
+### 🔧 Ampliación: defensa de IA con MITRE ATLAS (GRC)
+
+Gobernar IA exige saber qué sistemas existen, quién responde por cada uno y qué evidencia demuestra que sus controles funcionan. ATLAS aporta el catálogo de amenazas; NIST AI RMF, la estructura de gestión. No se sustituyen entre sí.
+
+- **Clases:** [300](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md), [382](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md), [385](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+- **Prerrequisitos:** Es posterior a la Parte 14.
+- **Práctica:** `python labs/atlas-ia-defense/atlas_lab.py amenazas`: modelo de amenazas ficticio con la cobertura de mitigaciones calculada; revisa qué mide y qué no ese porcentaje.
+- **Evidencia de aprendizaje:** Un inventario de sistemas de IA con propietario, riesgos, mitigaciones evaluadas y KRI con fórmula y denominador.
+- **Progresión:** De mantener el inventario a presidir la revisión de riesgo de nuevos usos de IA.
+
 ## 🎓 Certificaciones
 
 Con archivo en el programa (enlazan a su ficha):

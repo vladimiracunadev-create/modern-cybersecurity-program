@@ -175,6 +175,16 @@ Práctica: [`labs/hardware-tamper-defense`](../labs/hardware-tamper-defense/READ
 
 **Evidencia de aprendizaje:** Nota de triaje de un caso de dispositivo sospechoso: qué se sabe, qué no, a quién se escala y qué se pide al usuario (no inicializar, conservar el embalaje).
 
+### 🔧 Ampliación: defensa de IA con MITRE ATLAS (Analista SOC)
+
+Un asistente corporativo o un agente generan señales que un SIEM no trae de serie: herramientas invocadas, documentos recuperados, consumo de inferencia. Aprendes a pedir esa telemetría, a reconocer una inyección indirecta o un abuso de recursos y a escalar sin tratar la respuesta del modelo como evidencia.
+
+- **Clases:** [298](../classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md), [296](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md), [384](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+- **Prerrequisitos:** Es posterior a la Parte 8; la 291 da el vocabulario.
+- **Práctica:** [`atlas-ia-defense`](../labs/atlas-ia-defense/README.md), comando `soc`: telemetría sintética, cinco reglas y sus verdaderos y falsos positivos.
+- **Evidencia de aprendizaje:** Una regla de detección sobre actividad de IA con su fuente de datos, el identificador de ATLAS que pretende cubrir, los casos que no ve y el triaje de una alerta.
+- **Progresión:** De triar alertas de IA a diseñar su cobertura (clase 382) y mantener las reglas.
+
 ## 🎓 Certificaciones
 
 Con archivo en el programa (mapean a partes concretas):

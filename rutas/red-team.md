@@ -122,6 +122,16 @@ Refuerzo desde las Partes 6 y 5:
 Practica siempre **contra tu propio laboratorio**. Probar payloads o evasiones fuera de un
 entorno autorizado no es aprender, es cometer un delito.
 
+### 🔧 Ampliación: defensa de IA con MITRE ATLAS (Red Team)
+
+Probar un sistema con IA no es acumular jailbreaks: es demostrar, dentro de un alcance autorizado, que un texto no confiable llega a provocar una acción con consecuencias, y dejar una prueba repetible de que el control la impide.
+
+- **Clases:** [296](../classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md), [297](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md), [383](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+- **Prerrequisitos:** Exige alcance escrito y entorno propio; es posterior a la Parte 7 y a la 295.
+- **Práctica:** [`atlas-ia-defense`](../labs/atlas-ia-defense/README.md), comando `agente`: siete escenarios sobre un modelo simulado que obedece lo que lee, y ablación de controles. No ataca servicios de terceros.
+- **Evidencia de aprendizaje:** Un informe con la cadena de técnicas, la precondición, el efecto observado, el control que la corta y la prueba de regresión.
+- **Progresión:** De ejercicios aislados a un plan de emulación basado en casos oficiales (clase 385), compartido con el equipo defensor.
+
 ## 🎓 Certificaciones
 
 Con archivo en el programa (mapean a partes concretas):

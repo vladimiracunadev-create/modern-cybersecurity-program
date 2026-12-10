@@ -172,6 +172,7 @@ Aparecen como **mencionados** (no se afirma que se enseñen). Si alguno debe cub
 | CWE-456 | Missing Initialization of a Variable | 1 |
 | CWE-470 | Use of Externally-Controlled Input to Select Classes or Code | 8 |
 | CWE-477 | Use of Obsolete Function | 1 |
+| CWE-522 | Insufficiently Protected Credentials | 1 |
 | CWE-526 | Cleartext Storage of Sensitive Information in an Environment Variable | 5 |
 | CWE-547 | Use of Hard-coded, Security-relevant Constants | 1 |
 | CWE-552 | Files or Directories Accessible to External Parties | 1 |
@@ -219,6 +220,8 @@ Aparecen como **mencionados** (no se afirma que se enseñen). Si alguno debe cub
 | CWE-1392 | Use of Default Credentials | 10 |
 | CWE-1393 | Use of Default Password | 4 |
 | CWE-1394 | Use of Default Cryptographic Key | 1 |
+| CWE-1426 | Improper Validation of Generative AI Output | 1 |
+| CWE-1427 | Improper Neutralization of Input Used for LLM Prompting | 6 |
 | CWE-1436 | OWASP Top Ten 2025 Category A01:2025 - Broken Access Control | 7 |
 | CWE-1437 | OWASP Top Ten 2025 Category A02:2025 - Security Misconfiguration | 2 |
 | CWE-1438 | OWASP Top Ten 2025 Category A03:2025 - Software Supply Chain Failures | 1 |

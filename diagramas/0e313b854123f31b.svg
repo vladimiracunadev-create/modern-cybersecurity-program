@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="477" viewBox="0 0 680 477" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Capas contra la evasión y lo que cada una deja pasar</title>
+<desc>Tres bandas en el orden que recorre una petición: controles antes del modelo, el modelo endurecido y controles posteriores, cada control con su límite.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="476" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Capas contra la evasión y lo que cada una deja pasar</text>
+<rect x="20" y="50" width="640" height="143" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="143" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">1. Antes del modelo</text>
+<text x="224" y="74" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Control de acceso y cupo (AML.M0004): se evade repartiendo</text>
+<text x="236" y="92" font-size="13.5" fill="#4a5560">consultas</text>
+<text x="224" y="114" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="114" font-size="13.5" fill="#4a5560">Restauración o validación (AML.M0010): un ataque que incluya</text>
+<text x="236" y="132" font-size="13.5" fill="#4a5560">el preprocesado puede sortearla</text>
+<text x="224" y="154" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="154" font-size="13.5" fill="#4a5560">Detector (AML.M0015): da falsos positivos y también es</text>
+<text x="236" y="172" font-size="13.5" fill="#4a5560">atacable</text>
+<line x1="340" y1="194" x2="340" y2="212" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="215" width="640" height="102" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="215" width="7" height="102" rx="3" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="240" font-size="15" fill="#17202a" font-weight="700">2. En el modelo</text>
+<text x="224" y="238" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="238" font-size="13.5" fill="#4a5560">Endurecimiento (AML.M0003): sigue actuando aunque la</text>
+<text x="236" y="256" font-size="13.5" fill="#4a5560">entrada se prepare en una copia sin conexión</text>
+<text x="224" y="278" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="278" font-size="13.5" fill="#4a5560">Conjunto de modelos (AML.M0006): un ataque puede</text>
+<text x="236" y="296" font-size="13.5" fill="#4a5560">transferirse a todos</text>
+<line x1="340" y1="318" x2="340" y2="336" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="339" width="640" height="102" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="339" width="7" height="102" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="364" font-size="15" fill="#17202a" font-weight="700">3. Después del modelo</text>
+<text x="224" y="363" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="363" font-size="13.5" fill="#4a5560">Salida con el mínimo detalle (AML.M0002): dificulta la caja</text>
+<text x="236" y="381" font-size="13.5" fill="#4a5560">negra, no la transferencia</text>
+<text x="224" y="403" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="403" font-size="13.5" fill="#4a5560">Telemetría y revisión humana (AML.M0024): aportan indicios,</text>
+<text x="236" y="421" font-size="13.5" fill="#4a5560">no prueba</text>
+</svg>

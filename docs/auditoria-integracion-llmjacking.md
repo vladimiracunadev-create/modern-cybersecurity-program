@@ -71,3 +71,9 @@ Ver el informe final de la sesión y el historial del commit: pruebas del labora
 - La **carga del NDJSON en Elastic** no se probó.
 - El detector se afinó con el mismo generador que lo evalúa: las métricas validan la lógica, no el rendimiento real.
 - No se ejecutó en local la exportación web de Expo ni la compilación del APK: las cubre el CI.
+
+## 7. Actualización del 2026-12-10: identificadores MITRE ATLAS
+
+La limitación declarada en las secciones 2 y 6 quedó resuelta al incorporar una instantánea verificable de ATLAS 2026.11 en [`knowledge/mitre-atlas/`](../knowledge/mitre-atlas/README.md). Las dos secciones se conservan como registro de lo que se sabía en la revisión original.
+
+El laboratorio `llmjacking-defense` declara ahora en [`cobertura-atlas.json`](../labs/llmjacking-defense/cobertura-atlas.json) qué prueba ejercita cada identificador. Es una correspondencia hecha por este programa, no por MITRE, y no cambia el código ni las métricas del laboratorio. Ver la [auditoría de integración de ATLAS](auditoria-integracion-atlas.md).

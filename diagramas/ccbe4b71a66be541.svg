@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="471" viewBox="0 0 680 471" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>El daño es la decisión: dónde se puede cortar el fraude</title>
+<desc>Cinco eslabones: reconocimiento, capacidad y fabricación fuera de la organización; contacto filtrable en parte; decisión bajo control propio.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="470" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">El daño es la decisión: dónde se puede cortar el fraude</text>
+<text x="20" y="52" font-size="13.5" fill="#4a5560">Rojo: fuera de tu alcance. Ámbar: filtrable en parte. Verde: lo controlas tú.</text>
+<rect x="60" y="68" width="600" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="72" y="92" font-size="15" fill="#17202a" font-weight="700">Reconocimiento</text>
+<text x="72" y="111" font-size="13.5" fill="#4a5560">Nombres, voz, imagen y procesos. Casi no se puede impedir.</text>
+<circle cx="35" cy="90" r="14" fill="#b3261e"/>
+<text x="35" y="95" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<line x1="35" y1="106" x2="35" y2="146" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="142" width="600" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="72" y="166" font-size="15" fill="#17202a" font-weight="700">Capacidad</text>
+<text x="72" y="185" font-size="13.5" fill="#4a5560">Modelo o herramienta generativa en manos del adversario.</text>
+<circle cx="35" cy="164" r="14" fill="#b3261e"/>
+<text x="35" y="169" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<line x1="35" y1="180" x2="35" y2="221" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="217" width="600" height="58" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="72" y="241" font-size="15" fill="#17202a" font-weight="700">Fabricación</text>
+<text x="72" y="259" font-size="13.5" fill="#4a5560">Texto, voz, vídeo o identidad sintéticos: hoy es barato y escalable.</text>
+<circle cx="35" cy="239" r="14" fill="#b3261e"/>
+<text x="35" y="244" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<line x1="35" y1="255" x2="35" y2="295" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="291" width="600" height="58" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="72" y="315" font-size="15" fill="#17202a" font-weight="700">Contacto</text>
+<text x="72" y="333" font-size="13.5" fill="#4a5560">Correo, llamada, videollamada o chat. Se puede filtrar en parte.</text>
+<circle cx="35" cy="313" r="14" fill="#9a6700"/>
+<text x="35" y="318" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<line x1="35" y1="329" x2="35" y2="369" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="60" y="365" width="600" height="76" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="72" y="389" font-size="15" fill="#17202a" font-weight="700">Decisión: pagar, restablecer, aceptar</text>
+<text x="72" y="408" font-size="13.5" fill="#4a5560">Con verificación independiente se detiene y se reporta. Con confianza en el medio hay</text>
+<text x="72" y="426" font-size="13.5" fill="#4a5560">pérdida de dinero, acceso o reputación.</text>
+<circle cx="35" cy="387" r="14" fill="#1f6f47"/>
+<text x="35" y="392" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+</svg>

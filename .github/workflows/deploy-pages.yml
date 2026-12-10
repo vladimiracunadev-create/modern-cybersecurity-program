@@ -23,6 +23,10 @@ on:
       - "ctf/**"
       - "templates/**"
       - "manual/MANUAL.pdf"
+      # La base ATLAS alimenta el explorador del sitio.
+      - "knowledge/mitre-atlas/**"
+      - "scripts/atlas_*.py"
+      - "scripts/generar_atlas_web.py"
       # Los diagramas se incrustan en las páginas: si cambian, el sitio publicado
       # se queda con los de antes hasta que otro cambio lo reconstruya.
       - "diagramas/**"

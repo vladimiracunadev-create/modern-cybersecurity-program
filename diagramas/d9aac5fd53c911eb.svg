@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="290" viewBox="0 0 680 290" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>Cuánto imita la copia según el control de la API</title>
+<desc>Sin controles y con dos decimales la fidelidad es 100 %. Con un decimal, 91,9 %. Con cupo de 5 y una identidad no hay copia, pero con dos identidades vuelve a 100 %.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="289" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">Cuánto imita la copia según el control de la API</text>
+<text x="20" y="52" font-size="13.5" fill="#4a5560">Fidelidad del sustituto en el laboratorio (más barra, más éxito del atacante)</text>
+<text x="20" y="85" font-size="13.5" fill="#17202a">Sin controles (9 consultas)</text>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="71" width="320" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="85" font-size="13.5" fill="#17202a" font-weight="700">100 %</text>
+<text x="20" y="119" font-size="13.5" fill="#17202a">Redondeo a 2 decimales</text>
+<rect x="250" y="105" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="105" width="320" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="119" font-size="13.5" fill="#17202a" font-weight="700">100 %</text>
+<text x="20" y="153" font-size="13.5" fill="#17202a">Redondeo a 1 decimal</text>
+<rect x="250" y="139" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="139" width="294" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="153" font-size="13.5" fill="#17202a" font-weight="700">91,9 %</text>
+<text x="20" y="187" font-size="13.5" fill="#17202a">Cupo de 5, una identidad</text>
+<rect x="250" y="173" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<text x="580" y="187" font-size="13.5" fill="#17202a" font-weight="700">sin copia</text>
+<text x="20" y="221" font-size="13.5" fill="#17202a">Cupo de 5, dos identidades</text>
+<rect x="250" y="207" width="320" height="18" rx="4" fill="#eef1f4" stroke="#eef1f4" stroke-width="1.2"/>
+<rect x="250" y="207" width="320" height="18" rx="4" fill="#b3261e" stroke="#b3261e" stroke-width="1.2"/>
+<text x="580" y="221" font-size="13.5" fill="#17202a" font-weight="700">100 %</text>
+<text x="20" y="255" font-size="12.5" fill="#4a5560">Regresión logística de 8 atributos con datos sintéticos (python atlas_lab.py api y la rotación del paso 3).</text>
+<text x="20" y="271" font-size="12.5" fill="#4a5560">No predice cuánto se copiaría de una red grande.</text>
+</svg>

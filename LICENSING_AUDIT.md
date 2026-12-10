@@ -24,7 +24,7 @@ No se modificó la funcionalidad ni se ampliaron capacidades ofensivas. Las revi
 
 Las cifras de esta sección y de «Validación ejecutada» son la instantánea histórica
 tomada para la auditoría de licencias, inmediatamente antes de añadir la Parte 19.
-El catálogo vigente tiene 22 partes y 381 clases; conservar la instantánea permite
+El catálogo vigente tiene 23 partes y 385 clases; conservar la instantánea permite
 reproducir qué árbol se examinó para adoptar la nueva política.
 
 - 2.393 archivos versionados y 115 commits del historial local;

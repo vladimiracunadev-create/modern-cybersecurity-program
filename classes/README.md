@@ -1,6 +1,6 @@
 # Indice del curriculo
 
-**381 clases - 22 partes numeradas 0-21** - numeracion secuencial 001-381. La Parte 0 es la primera unidad y la Parte 21, la vigésima segunda. Cada parte tiene su propio README con la narrativa completa (de que trata, que problemas resuelve, resultados de aprendizaje, estructura tematica y prerrequisitos).
+**385 clases - 23 partes numeradas 0-22** - numeracion secuencial 001-385. La Parte 0 es la primera unidad y la Parte 22, la vigésima tercera. Cada parte tiene su propio README con la narrativa completa (de que trata, que problemas resuelve, resultados de aprendizaje, estructura tematica y prerrequisitos).
 
 | Parte | Tema | Clases | README de la parte |
 |---|---|---:|---|
@@ -26,6 +26,7 @@
 | 19 | Seguridad de videojuegos, cheats y anti-cheat | 20 (341-360) | [leer parte 19](parte-19-seguridad-de-videojuegos-cheats-y-anticheat/README.md) |
 | 20 | Debilidades y vulnerabilidades: CWE, CVE, CVSS y su gestion | 10 (361-370) | [leer parte 20](parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/README.md) |
 | 21 | Ingenieria social, espionaje y contrainteligencia | 11 (371-381) | [leer parte 21](parte-21-ingenieria-social-espionaje-y-contrainteligencia/README.md) |
+| 22 | Defensa avanzada de IA con MITRE ATLAS | 4 (382-385) | [leer parte 22](parte-22-defensa-avanzada-de-ia-con-mitre-atlas/README.md) |
 
 ---
 
@@ -477,3 +478,10 @@ A continuacion, el indice plano de las clases. Si buscas la narrativa de una par
 - [379 - Protección de ejecutivos y personas con acceso estratégico](parte-21-ingenieria-social-espionaje-y-contrainteligencia/379-proteccion-de-ejecutivos-y-personas-con-acceso-estrategico/README.md)
 - [380 - Investigación de incidentes humanos, ética y legalidad](parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md)
 - [381 - Caso NVIDIA y análisis comparado (capstone)](parte-21-ingenieria-social-espionaje-y-contrainteligencia/381-caso-nvidia-y-analisis-comparado-capstone/README.md)
+
+## [Parte 22 - Defensa avanzada de IA con MITRE ATLAS](parte-22-defensa-avanzada-de-ia-con-mitre-atlas/README.md)
+
+- [382 - MITRE ATLAS a fondo: modelado de amenazas y cobertura](parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md)
+- [383 - Seguridad de agentes autónomos, sistemas multiagente y MCP](parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md)
+- [384 - Detección y respuesta a incidentes en sistemas de IA](parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md)
+- [385 - Inteligencia de amenazas de IA y casos oficiales de ATLAS](parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md)

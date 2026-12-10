@@ -302,6 +302,16 @@ aprobado: es exactamente el error que este puesto debe evitar.
 9. ¿Qué haces si el modelo funciona peor para un grupo de clientes?
 10. ¿Qué parte de este trabajo crees que no debería llamarse «AI CISO»?
 
+### 🔧 Ampliación: defensa de IA con MITRE ATLAS (AI CISO)
+
+La dirección necesita saber qué usos de IA pueden causar daño, qué está cubierto y qué no. Aprendes a leer una matriz de cobertura sin confundir material formativo con controles que funcionan, y a decidir inversión con esa diferencia a la vista.
+
+- **Clases:** [300](../classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md), [382](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md), [383](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md), [384](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+- **Prerrequisitos:** Se apoya en la Parte 14 y en la 291.
+- **Práctica:** La [matriz de cobertura](../docs/matriz-cobertura-atlas.md) y el comando `amenazas` del laboratorio [`atlas-ia-defense`](../labs/atlas-ia-defense/README.md).
+- **Evidencia de aprendizaje:** Una decisión de riesgo documentada para un agente con acceso a datos: opciones, riesgo residual, responsable y fecha de revisión.
+- **Progresión:** De aprobar casos sueltos a fijar el apetito de riesgo de IA y los indicadores que lo vigilan.
+
 ## 🎓 Certificaciones
 
 **No existe todavía una certificación consolidada de referencia para este puesto, y esta guía no

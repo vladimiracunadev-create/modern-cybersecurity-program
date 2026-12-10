@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "verified_on": "2026-12-02",
+ "verified_on": "2026-12-10",
  "min_uso_declarado_pct": 66.0,
  "policy": "Toda afirmacion del programa se apoya en una entrada de este registro. Ninguna entrada se acepta sin localizador verificable: ISBN-13 para libros, DOI para articulos, URL https de la fuente primaria para normas y documentacion oficial. Lo que no se pudo comprobar queda como \"pendiente\" con el motivo, nunca borrado ni rellenado por intuicion.",
  "entries": [
@@ -3050,19 +3050,20 @@
   {
    "id": "c2pa-org",
    "type": "reference",
-   "title": "C2PA (Coalition for Content Provenance and Authenticity)",
-   "locator": "https://c2pa.org/",
+   "title": "C2PA Technical Specification 2.5",
+   "locator": "https://spec.c2pa.org/specifications/specifications/2.5/specs/C2PA_Specification.html",
    "authority": "c2pa.org",
    "status": "verificada",
-   "notes": "Locator comprobado en red el 2026-08-19: responde 200 sin redireccion.",
+   "notes": "Se cita la especificación técnica en lugar de la portada. Comprobado en red el 2026-12-10: responde 200.",
    "seed": "auto",
    "matches": {
     "url_prefixes": [
-     "https://c2pa.org"
+     "https://c2pa.org",
+     "https://spec.c2pa.org"
     ],
     "text_patterns": []
    },
-   "accessed": "2026-08-19",
+   "accessed": "2026-12-10",
    "used_in": [
     "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md"
    ],
@@ -3859,7 +3860,8 @@
    "accessed": "2026-08-19",
    "used_in": [
     "classes/parte-11-devsecops-y-seguridad-del-sdlc/245-gestion-de-vulnerabilidades-a-escala/README.md",
-    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md"
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md"
    ],
    "authors": []
   },
@@ -4581,6 +4583,7 @@
     "classes/parte-0-fundamentos-y-prerrequisitos/019-expresiones-regulares-para-analisis-de-logs-y-datos/README.md",
     "classes/parte-0-fundamentos-y-prerrequisitos/020-sistemas-de-numeracion-y-encoding-binario-hex-base64-y-url/README.md",
     "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md",
     "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/363-familias-cwe-entradas-no-confiables/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md"
@@ -5338,11 +5341,23 @@
    "used_in": [
     "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md",
     "classes/parte-13-seguridad-movil-iot-e-inalambrica/269-radio-definida-por-software-sdr/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md",
     "classes/parte-16-capstones-y-preparacion-de-certificaciones/308-capstone-campana-de-bug-bounty/README.md",
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md",
+    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md",
     "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/100-xml-external-entities-xxe/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/204-forense-de-sistemas-de-archivos-ntfs-y-ext4/README.md",
@@ -5526,18 +5541,19 @@
    "id": "github-com-azure-pyrit",
    "type": "reference",
    "title": "PyRIT (Microsoft)",
-   "locator": "https://github.com/Azure/PyRIT",
+   "locator": "https://github.com/microsoft/PyRIT",
    "authority": "github.com",
    "status": "verificada",
-   "notes": "Locator comprobado en red el 2026-08-19: responde 200 sin redireccion.",
+   "notes": "El repositorio pasó de Azure/PyRIT a microsoft/PyRIT. Locator comprobado en red el 2026-12-10: responde 200.",
    "seed": "auto",
    "matches": {
     "url_prefixes": [
-     "https://github.com/Azure/PyRIT"
+     "https://github.com/Azure/PyRIT",
+     "https://github.com/microsoft/PyRIT"
     ],
     "text_patterns": []
    },
-   "accessed": "2026-08-19",
+   "accessed": "2026-12-10",
    "used_in": [
     "classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md"
    ],
@@ -9607,8 +9623,11 @@
    },
    "accessed": "2026-08-19",
    "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md",
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md",
-    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/333-kali-mcp-orquestar-herramientas-de-kali-desde-un-agente-de-ia/README.md"
+    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/333-kali-mcp-orquestar-herramientas-de-kali-desde-un-agente-de-ia/README.md",
+    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md"
    ],
    "authors": []
   },
@@ -10454,7 +10473,8 @@
    },
    "accessed": "2026-08-19",
    "used_in": [
-    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/331-ia-generativa-y-llms-en-ciberseguridad-panorama-y-limites/README.md"
+    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/331-ia-generativa-y-llms-en-ciberseguridad-panorama-y-limites/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md"
    ],
    "authors": []
   },
@@ -10716,6 +10736,7 @@
     "classes/parte-0-fundamentos-y-prerrequisitos/014-direccionamiento-ip-y-subnetting/README.md",
     "classes/parte-0-fundamentos-y-prerrequisitos/016-python-para-seguridad-sockets-y-programacion-de-red/README.md",
     "classes/parte-0-fundamentos-y-prerrequisitos/017-python-para-seguridad-manipulacion-de-paquetes-con-scapy/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/201-fundamentos-de-dfir-y-cadena-de-custodia/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/203-adquisicion-forense-discos-e-imagenes/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/207-forense-de-memoria-ram-con-volatility/README.md",
@@ -11170,8 +11191,10 @@
    "accessed": "2026-08-19",
    "used_in": [
     "classes/parte-10-seguridad-en-la-nube-y-contenedores/234-logging-y-deteccion-en-la-nube/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md",
     "classes/parte-16-capstones-y-preparacion-de-certificaciones/306-capstone-deteccion-blue-team-end-to-end/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/327-ingenieria-de-deteccion-avanzada-y-validacion/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md",
     "classes/parte-8-blue-team-deteccion-y-soc/186-escritura-de-reglas-de-deteccion-con-sigma/README.md",
     "classes/parte-8-blue-team-deteccion-y-soc/199-ingenieria-de-deteccion-como-disciplina/README.md"
    ],
@@ -11240,7 +11263,8 @@
    },
    "accessed": "2026-08-19",
    "used_in": [
-    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md"
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md"
    ],
    "authors": []
   },
@@ -12598,6 +12622,7 @@
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/087-owasp-top-10-panorama-general/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md",
@@ -12654,8 +12679,7 @@
     "classes/parte-12-osint-e-ingenieria-social/256-fundamentos-de-ingenieria-social/README.md",
     "classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md",
     "classes/parte-14-grc-riesgo-y-cumplimiento/288-seguros-ciberneticos/README.md",
-    "classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md",
-    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md"
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md"
    ],
    "authors": [],
    "vigencia": "vigente"
@@ -12680,7 +12704,7 @@
    },
    "accessed": "2026-08-19",
    "used_in": [
-    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md"
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md"
    ],
    "authors": [],
    "vigencia": "vigente"
@@ -12714,6 +12738,7 @@
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/071-analisis-de-vulnerabilidades-con-nessus-y-openvas/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/085-reporte-profesional-de-pentest/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md",
@@ -12772,6 +12797,7 @@
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/071-analisis-de-vulnerabilidades-con-nessus-y-openvas/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/099-server-side-request-forgery-ssrf/README.md"
    ],
@@ -12828,7 +12854,8 @@
    "used_in": [
     "classes/parte-14-grc-riesgo-y-cumplimiento/281-cumplimiento-gdpr-hipaa-y-pci-dss/README.md",
     "classes/parte-14-grc-riesgo-y-cumplimiento/289-privacidad-y-proteccion-de-datos/README.md",
-    "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md"
+    "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md"
    ],
    "authors": [],
    "vigencia": "vigente"
@@ -13211,22 +13238,22 @@
    "id": "mitre-atlas",
    "type": "standard",
    "title": "MITRE ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems",
-   "identifier": "MITRE ATLAS v2026.07",
-   "version": "v2026.07",
+   "identifier": "MITRE ATLAS v2026.11",
+   "version": "v2026.11",
    "published": "2026",
    "locator": "https://atlas.mitre.org/",
    "authority": "MITRE Corporation",
    "status": "verificada",
-   "notes": "Version de los datos en el momento de la verificacion: v2026.07, publicada el 2026-08-07 (release mitre-atlas/atlas-data en GitHub). Igual que en ATT&CK, los identificadores de tecnica dependen de la version.",
+   "notes": "Version de los datos en el momento de la verificacion: v2026.11, publicada el 2026-11-27 (release mitre-atlas/atlas-data en GitHub, formato 6.2.0). Instantanea local con huellas en knowledge/mitre-atlas/instantanea/PROCEDENCIA.json. Igual que en ATT&CK, los identificadores de tecnica dependen de la version: algunos se retiran o se renumeran entre publicaciones.",
    "matches": {
     "url_prefixes": [
      "https://atlas.mitre.org"
     ],
     "text_patterns": [
-     "atlas"
+     "mitre atlas"
     ]
    },
-   "accessed": "2026-08-19",
+   "accessed": "2026-12-10",
    "used_in": [
     "classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md",
     "classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md",
@@ -13237,8 +13264,11 @@
     "classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md",
     "classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md",
     "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md",
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md",
-    "classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md"
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md"
    ],
    "authors": [],
    "vigencia": "vigente"
@@ -13287,6 +13317,8 @@
     "classes/parte-12-osint-e-ingenieria-social/258-campanas-de-phishing-con-gophish/README.md",
     "classes/parte-13-seguridad-movil-iot-e-inalambrica/267-hacking-de-firmware/README.md",
     "classes/parte-13-seguridad-movil-iot-e-inalambrica/273-seguridad-de-sistemas-de-control-industrial-ics-scada/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md",
     "classes/parte-16-capstones-y-preparacion-de-certificaciones/305-capstone-operacion-red-team-end-to-end/README.md",
     "classes/parte-16-capstones-y-preparacion-de-certificaciones/306-capstone-deteccion-blue-team-end-to-end/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/322-threat-intelligence-operacional-avanzada/README.md",
@@ -13300,6 +13332,7 @@
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/375-trampas-romanticas-honey-trap-kompromat-y-estafas-de-romance/README.md",
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/377-amenazas-internas-indicadores-programas-y-limites/README.md",
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/379-proteccion-de-ejecutivos-y-personas-con-acceso-estrategico/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/066-metodologia-de-pentesting-ptes-y-osstmm/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/067-reglas-de-engagement-alcance-y-contratos/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/070-enumeracion-smb-snmp-smtp-y-ldap/README.md",
@@ -13438,6 +13471,8 @@
    "accessed": "2026-10-30",
    "used_in": [
     "classes/parte-11-devsecops-y-seguridad-del-sdlc/238-sast-analisis-estatico-de-codigo/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/323-pruebas-de-seguridad-del-software-y-evaluacion/README.md",
     "classes/parte-2-criptografia-aplicada/058-generacion-de-aleatoriedad-segura-csprng/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/361-cwe-que-es-y-como-esta-construido/README.md",
@@ -13448,6 +13483,7 @@
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/087-owasp-top-10-panorama-general/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md",
@@ -13563,7 +13599,8 @@
    "notes": "",
    "matches": {
     "url_prefixes": [
-     "https://www.nist.gov/itl/ai-risk-management-framework"
+     "https://www.nist.gov/itl/ai-risk-management-framework",
+     "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf"
     ],
     "text_patterns": [
      "ai rmf"
@@ -13572,13 +13609,12 @@
    "accessed": "2026-08-19",
    "used_in": [
     "classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md",
-    "classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md",
-    "classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md",
     "classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md",
-    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md",
     "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md",
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/331-ia-generativa-y-llms-en-ciberseguridad-panorama-y-limites/README.md",
-    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md"
+    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md"
    ],
    "authors": [],
    "vigencia": "vigente"
@@ -13610,6 +13646,8 @@
     "classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md",
     "classes/parte-14-grc-riesgo-y-cumplimiento/279-nist-cybersecurity-framework/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/320-gobierno-aspectos-legales-regulatorios-y-gestion-del-programa/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md",
     "classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/202-el-ciclo-de-respuesta-a-incidentes-nist-y-sans/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/215-playbooks-de-respuesta-a-incidentes/README.md",
@@ -13641,6 +13679,7 @@
     "classes/parte-1-redes-y-seguridad-de-redes/042-segmentacion-de-red-y-arquitectura-zero-trust/README.md",
     "classes/parte-13-seguridad-movil-iot-e-inalambrica/270-ataques-a-rfid-y-nfc/README.md",
     "classes/parte-13-seguridad-movil-iot-e-inalambrica/272-ataques-wifi-avanzados-evil-twin-y-pmkid/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md",
     "classes/parte-2-criptografia-aplicada/046-historia-y-fundamentos-de-la-criptografia/README.md"
    ],
    "authors": [],
@@ -14300,7 +14339,8 @@
    },
    "accessed": "2026-08-19",
    "used_in": [
-    "classes/parte-11-devsecops-y-seguridad-del-sdlc/236-secure-sdlc-y-filosofia-shift-left/README.md"
+    "classes/parte-11-devsecops-y-seguridad-del-sdlc/236-secure-sdlc-y-filosofia-shift-left/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md"
    ],
    "authors": [],
    "vigencia": "vigente"
@@ -14543,6 +14583,7 @@
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/373-pretexting-impersonation-y-elicitation-desde-la-defensa/README.md",
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/377-amenazas-internas-indicadores-programas-y-limites/README.md",
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/378-contrainteligencia-empresarial-y-seguridad-del-personal/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
     "classes/parte-7-red-team-y-operaciones-ofensivas/177-red-teaming-fisico/README.md",
     "classes/parte-8-blue-team-deteccion-y-soc/182-logging-y-fuentes-de-telemetria/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/215-playbooks-de-respuesta-a-incidentes/README.md"
@@ -14648,7 +14689,10 @@
    "accessed": "2026-08-24",
    "used_in": [
     "classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md",
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md",
     "classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md",
     "classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md",
     "classes/parte-8-blue-team-deteccion-y-soc/196-automatizacion-con-soar/README.md",
@@ -14689,9 +14733,12 @@
    "accessed": "2026-08-19",
    "used_in": [
     "classes/parte-10-seguridad-en-la-nube-y-contenedores/235-respuesta-a-incidentes-en-la-nube/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/298-ia-aplicada-a-la-defensa-deteccion-y-soc/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md",
     "classes/parte-16-capstones-y-preparacion-de-certificaciones/307-capstone-respuesta-a-incidentes-dfir-end-to-end/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/321-comunicacion-y-reporte-para-analistas-de-seguridad/README.md",
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md",
     "classes/parte-7-red-team-y-operaciones-ofensivas/179-reporte-y-metricas-de-red-team/README.md",
     "classes/parte-8-blue-team-deteccion-y-soc/181-el-soc-moderno-roles-niveles-y-procesos/README.md",
     "classes/parte-8-blue-team-deteccion-y-soc/196-automatizacion-con-soar/README.md",
@@ -14750,7 +14797,8 @@
    },
    "accessed": "2026-08-24",
    "used_in": [
-    "classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md"
+    "classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md"
    ],
    "authors": []
   },
@@ -14776,6 +14824,7 @@
    "used_in": [
     "classes/parte-0-fundamentos-y-prerrequisitos/018-git-y-control-de-versiones-para-profesionales-de-seguridad/README.md",
     "classes/parte-12-osint-e-ingenieria-social/259-defensa-contra-la-ingenieria-social/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md",
     "classes/parte-17-profundizacion-para-certificaciones/315-mfa-y-gestion-de-accesos-privilegiados-pam/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/080-cracking-de-contrasenas-con-john-y-hashcat/README.md"
    ],
@@ -14855,6 +14904,7 @@
    "accessed": "2026-08-19",
    "used_in": [
     "classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/380-investigacion-de-incidentes-humanos-etica-y-legalidad/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/201-fundamentos-de-dfir-y-cadena-de-custodia/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/203-adquisicion-forense-discos-e-imagenes/README.md",
     "classes/parte-9-forense-digital-y-respuesta-a-incidentes/206-analisis-de-artefactos-de-linux/README.md",
@@ -15063,6 +15113,7 @@
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/363-familias-cwe-entradas-no-confiables/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/364-familias-cwe-identidad-acceso-criptografia-informacion/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/370-ciclo-completo-de-la-debilidad-a-la-correccion-verificada/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/080-cracking-de-contrasenas-con-john-y-hashcat/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/081-ataques-a-credenciales-fuerza-bruta-y-password-spraying/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/091-inyeccion-sql-fundamentos/README.md",
@@ -15290,7 +15341,9 @@
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/332-agentes-de-ia-y-el-model-context-protocol-mcp-para-seguridad/README.md",
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/337-ia-para-el-lado-defensivo-soc-triaje-y-forense/README.md",
     "classes/parte-18-ia-aplicada-a-la-ciberseguridad/339-riesgos-guardrails-opsec-y-etica-del-hacking-con-ia/README.md",
-    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/340-capstone-pentest-autorizado-asistido-por-ia-con-mcp/README.md"
+    "classes/parte-18-ia-aplicada-a-la-ciberseguridad/340-capstone-pentest-autorizado-asistido-por-ia-con-mcp/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md"
    ],
    "authors": [],
    "vigencia": "vigente"
@@ -18217,6 +18270,7 @@
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/366-familias-cwe-configuracion-dependencias-contenedores-apis-nube-so/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/368-cvss-v3-1-y-v4-0-severidad/README.md",
     "classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/369-epss-cisa-kev-y-priorizacion-por-riesgo/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
     "classes/parte-3-hacking-etico-y-pentesting-metodologia/076-escalada-de-privilegios-en-linux/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md",
     "classes/parte-4-seguridad-de-aplicaciones-web/099-server-side-request-forgery-ssrf/README.md",
@@ -20048,6 +20102,805 @@
    "accessed": "2026-12-02",
    "used_in": [
     "classes/parte-11-devsecops-y-seguridad-del-sdlc/246-supply-chain-security-sbom-y-slsa/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-2311-17035",
+   "type": "paper",
+   "title": "Scalable Extraction of Training Data from (Production) Language Models",
+   "authors": [
+    "Milad Nasr",
+    "Nicholas Carlini",
+    "Jonathan Hayase",
+    "Matthew Jagielski",
+    "A. Feder Cooper",
+    "Daphne Ippolito",
+    "Christopher A. Choquette-Choo",
+    "Eric Wallace",
+    "Florian Tramèr",
+    "Katherine Lee"
+   ],
+   "published": "2023",
+   "doi": "10.48550/arXiv.2311.17035",
+   "locator": "https://doi.org/10.48550/arXiv.2311.17035",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/2311.17035"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-1802-00420",
+   "type": "paper",
+   "title": "Obfuscated Gradients Give a False Sense of Security: Circumventing Defenses to Adversarial Examples",
+   "authors": [
+    "Anish Athalye",
+    "Nicholas Carlini",
+    "David Wagner"
+   ],
+   "published": "2018",
+   "doi": "10.48550/arXiv.1802.00420",
+   "locator": "https://doi.org/10.48550/arXiv.1802.00420",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/1802.00420"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-1804-00792",
+   "type": "paper",
+   "title": "Poison Frogs! Targeted Clean-Label Poisoning Attacks on Neural Networks",
+   "authors": [
+    "Ali Shafahi",
+    "W. Ronny Huang",
+    "Mahyar Najibi",
+    "Octavian Suciu",
+    "Christoph Studer",
+    "Tudor Dumitras",
+    "Tom Goldstein"
+   ],
+   "published": "2018",
+   "doi": "10.48550/arXiv.1804.00792",
+   "locator": "https://doi.org/10.48550/arXiv.1804.00792",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/1804.00792"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-1607-00133",
+   "type": "paper",
+   "title": "Deep Learning with Differential Privacy",
+   "authors": [
+    "Martín Abadi",
+    "Andy Chu",
+    "Ian Goodfellow",
+    "H. Brendan McMahan",
+    "Ilya Mironov",
+    "Kunal Talwar",
+    "Li Zhang"
+   ],
+   "published": "2016",
+   "doi": "10.48550/arXiv.1607.00133",
+   "locator": "https://doi.org/10.48550/arXiv.1607.00133",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/1607.00133"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-1609-05807",
+   "type": "paper",
+   "title": "Inherent Trade-Offs in the Fair Determination of Risk Scores",
+   "authors": [
+    "Jon Kleinberg",
+    "Sendhil Mullainathan",
+    "Manish Raghavan"
+   ],
+   "published": "2016",
+   "doi": "10.48550/arXiv.1609.05807",
+   "locator": "https://doi.org/10.48550/arXiv.1609.05807",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/1609.05807"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-1902-02918",
+   "type": "paper",
+   "title": "Certified Adversarial Robustness via Randomized Smoothing",
+   "authors": [
+    "Jeremy M Cohen",
+    "Elan Rosenfeld",
+    "J. Zico Kolter"
+   ],
+   "published": "2019",
+   "doi": "10.48550/arXiv.1902.02918",
+   "locator": "https://doi.org/10.48550/arXiv.1902.02918",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/1902.02918"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-1707-08945",
+   "type": "paper",
+   "title": "Robust Physical-World Attacks on Deep Learning Models",
+   "authors": [
+    "Kevin Eykholt",
+    "Ivan Evtimov",
+    "Earlence Fernandes",
+    "Bo Li",
+    "Amir Rahmati",
+    "Chaowei Xiao",
+    "Atul Prakash",
+    "Tadayoshi Kohno",
+    "Dawn Song"
+   ],
+   "published": "2017",
+   "doi": "10.48550/arXiv.1707.08945",
+   "locator": "https://doi.org/10.48550/arXiv.1707.08945",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/1707.08945"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-1805-12152",
+   "type": "paper",
+   "title": "Robustness May Be at Odds with Accuracy",
+   "authors": [
+    "Dimitris Tsipras",
+    "Shibani Santurkar",
+    "Logan Engstrom",
+    "Alexander Turner",
+    "Aleksander Madry"
+   ],
+   "published": "2018",
+   "doi": "10.48550/arXiv.1805.12152",
+   "locator": "https://doi.org/10.48550/arXiv.1805.12152",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/1805.12152"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-2012-07805",
+   "type": "paper",
+   "title": "Extracting Training Data from Large Language Models",
+   "authors": [
+    "Nicholas Carlini",
+    "Florian Tramer",
+    "Eric Wallace",
+    "Matthew Jagielski",
+    "Ariel Herbert-Voss",
+    "Katherine Lee",
+    "Adam Roberts",
+    "Tom Brown",
+    "Dawn Song",
+    "Ulfar Erlingsson",
+    "Alina Oprea",
+    "Colin Raffel"
+   ],
+   "published": "2020",
+   "doi": "10.48550/arXiv.2012.07805",
+   "locator": "https://doi.org/10.48550/arXiv.2012.07805",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/2012.07805"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-2401-05566",
+   "type": "paper",
+   "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+   "authors": [
+    "Evan Hubinger",
+    "Carson Denison",
+    "Jesse Mu",
+    "Mike Lambert",
+    "Meg Tong",
+    "Monte MacDiarmid",
+    "Tamera Lanham",
+    "Daniel M. Ziegler",
+    "Tim Maxwell",
+    "Newton Cheng",
+    "Adam Jermyn",
+    "Amanda Askell",
+    "Ansh Radhakrishnan",
+    "Cem Anil",
+    "David Duvenaud",
+    "Deep Ganguli",
+    "Fazl Barez",
+    "Jack Clark",
+    "Kamal Ndousse",
+    "Kshitij Sachan",
+    "Michael Sellitto",
+    "Mrinank Sharma",
+    "Nova DasSarma",
+    "Roger Grosse",
+    "Shauna Kravec",
+    "Yuntao Bai",
+    "Zachary Witten",
+    "Marina Favaro",
+    "Jan Brauner",
+    "Holden Karnofsky",
+    "Paul Christiano",
+    "Samuel R. Bowman",
+    "Logan Graham",
+    "Jared Kaplan",
+    "Sören Mindermann",
+    "Ryan Greenblatt",
+    "Buck Shlegeris",
+    "Nicholas Schiefer",
+    "Ethan Perez"
+   ],
+   "published": "2024",
+   "doi": "10.48550/arXiv.2401.05566",
+   "locator": "https://doi.org/10.48550/arXiv.2401.05566",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/2401.05566"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-2112-03570",
+   "type": "paper",
+   "title": "Membership Inference Attacks From First Principles",
+   "authors": [
+    "Nicholas Carlini",
+    "Steve Chien",
+    "Milad Nasr",
+    "Shuang Song",
+    "Andreas Terzis",
+    "Florian Tramer"
+   ],
+   "published": "2021",
+   "doi": "10.48550/arXiv.2112.03570",
+   "locator": "https://doi.org/10.48550/arXiv.2112.03570",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/2112.03570"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-1805-02628",
+   "type": "paper",
+   "title": "PRADA: Protecting against DNN Model Stealing Attacks",
+   "authors": [
+    "Mika Juuti",
+    "Sebastian Szyller",
+    "Samuel Marchal",
+    "N. Asokan"
+   ],
+   "published": "2018",
+   "doi": "10.48550/arXiv.1805.02628",
+   "locator": "https://doi.org/10.48550/arXiv.1805.02628",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/1805.02628"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-2003-01690",
+   "type": "paper",
+   "title": "Reliable evaluation of adversarial robustness with an ensemble of diverse parameter-free attacks",
+   "authors": [
+    "Francesco Croce",
+    "Matthias Hein"
+   ],
+   "published": "2020",
+   "doi": "10.48550/arXiv.2003.01690",
+   "locator": "https://doi.org/10.48550/arXiv.2003.01690",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/2003.01690"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-1703-00056",
+   "type": "paper",
+   "title": "Fair prediction with disparate impact: A study of bias in recidivism prediction instruments",
+   "authors": [
+    "Alexandra Chouldechova"
+   ],
+   "published": "2017",
+   "doi": "10.48550/arXiv.1703.00056",
+   "locator": "https://doi.org/10.48550/arXiv.1703.00056",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/1703.00056"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md"
+   ]
+  },
+  {
+   "id": "arxiv-2302-10149",
+   "type": "paper",
+   "title": "Poisoning Web-Scale Training Datasets is Practical",
+   "authors": [
+    "Nicholas Carlini",
+    "Matthew Jagielski",
+    "Christopher A. Choquette-Choo",
+    "Daniel Paleka",
+    "Will Pearce",
+    "Hyrum Anderson",
+    "Andreas Terzis",
+    "Kurt Thomas",
+    "Florian Tramèr"
+   ],
+   "published": "2023",
+   "doi": "10.48550/arXiv.2302.10149",
+   "locator": "https://doi.org/10.48550/arXiv.2302.10149",
+   "authority": "arXiv",
+   "status": "verificada",
+   "notes": "Título y autores obtenidos de la API de arXiv el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://arxiv.org/abs/2302.10149"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/293-envenenamiento-de-datos-y-modelos/README.md"
+   ]
+  },
+  {
+   "id": "nist-ai-600-1",
+   "type": "standard",
+   "title": "AI Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+   "authors": [
+    "NIST"
+   ],
+   "published": "2024",
+   "locator": "https://doi.org/10.6028/NIST.AI.600-1",
+   "authority": "NIST",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://doi.org/10.6028/NIST.AI.600-1"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md"
+   ]
+  },
+  {
+   "id": "nist-ai-100-2e2025",
+   "type": "standard",
+   "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+   "authors": [
+    "NIST"
+   ],
+   "published": "2025",
+   "locator": "https://doi.org/10.6028/NIST.AI.100-2e2025",
+   "authority": "NIST",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://doi.org/10.6028/NIST.AI.100-2e2025"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/292-ataques-adversariales-a-modelos/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/296-prompt-injection-y-jailbreaks/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md"
+   ]
+  },
+  {
+   "id": "nist-ai-100-4",
+   "type": "standard",
+   "title": "Reducing Risks Posed by Synthetic Content (NIST AI 100-4)",
+   "authors": [
+    "NIST"
+   ],
+   "published": "2024",
+   "locator": "https://doi.org/10.6028/NIST.AI.100-4",
+   "authority": "NIST",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://doi.org/10.6028/NIST.AI.100-4"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md"
+   ]
+  },
+  {
+   "id": "microsoft-adversarial-ml-threat-matrix-2020",
+   "type": "reference",
+   "title": "Cyberattacks against machine learning systems are more common than you think",
+   "authors": [
+    "Microsoft"
+   ],
+   "published": "2020",
+   "locator": "https://www.microsoft.com/security/blog/2020/10/22/cyberattacks-against-machine-learning-systems-are-more-common-than-you-think",
+   "authority": "Microsoft",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.microsoft.com/security/blog/2020/10/22/cyberattacks-against-machine-learning-systems-are-more-common-than-you-think"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/291-introduccion-a-la-seguridad-de-ia-y-ml/README.md"
+   ]
+  },
+  {
+   "id": "nist-si-rmf-2-borrador-2026",
+   "type": "reference",
+   "title": "NIST Drafts Updated Super Intelligence Risk Management Framework (anuncio del borrador 2.0)",
+   "authors": [
+    "NIST"
+   ],
+   "published": "2026",
+   "locator": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "authority": "NIST",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md"
+   ]
+  },
+  {
+   "id": "hk-lcq9-deepfake-2024",
+   "type": "reference",
+   "title": "LCQ9: Combating frauds involving deepfake",
+   "authors": [
+    "Gobierno de Hong Kong"
+   ],
+   "published": "2024",
+   "locator": "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm",
+   "authority": "Gobierno de Hong Kong",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.info.gov.hk/gia/general/202406/26/P2024062600192.htm"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md"
+   ]
+  },
+  {
+   "id": "eu-reglamento-2024-1689",
+   "type": "standard",
+   "title": "Reglamento (UE) 2024/1689 (Reglamento de Inteligencia Artificial)",
+   "authors": [
+    "Unión Europea"
+   ],
+   "published": "2024",
+   "locator": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "authority": "Unión Europea",
+   "status": "pendiente",
+   "notes": "EUR-Lex responde 202 sin entregar el texto a la comprobación automática (2026-12-10). Falta la lectura humana del texto oficial.",
+   "matches": {
+    "url_prefixes": [
+     "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md"
+   ]
+  },
+  {
+   "id": "eu-reglamento-2026-1744",
+   "type": "standard",
+   "title": "Reglamento (UE) 2026/1744 (modifica fechas y obligaciones del Reglamento de IA)",
+   "authors": [
+    "Unión Europea"
+   ],
+   "published": "2026",
+   "locator": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
+   "authority": "Unión Europea",
+   "status": "pendiente",
+   "notes": "EUR-Lex responde 202 sin entregar el texto a la comprobación automática (2026-12-10). Falta la lectura humana del texto oficial.",
+   "matches": {
+    "url_prefixes": [
+     "https://eur-lex.europa.eu/eli/reg/2026/1744/oj"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/299-ia-ofensiva-y-deepfakes/README.md",
+    "classes/parte-15-seguridad-de-ia-y-machine-learning/300-gobernanza-y-etica-de-la-ia-segura/README.md"
+   ]
+  },
+  {
+   "id": "oligo-shadowray-2024",
+   "type": "reference",
+   "title": "ShadowRay: AI workloads actively exploited in the wild",
+   "authors": [
+    "Oligo Security"
+   ],
+   "published": "2024",
+   "locator": "https://www.oligo.security/blog/shadowray-attack-ai-workloads-actively-exploited-in-the-wild",
+   "authority": "Oligo Security",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://www.oligo.security/blog/shadowray-attack-ai-workloads-actively-exploited-in-the-wild"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md"
+   ]
+  },
+  {
+   "id": "postmark-mcp-aviso-2025",
+   "type": "reference",
+   "title": "Information regarding malicious postmark-mcp package",
+   "authors": [
+    "Postmark"
+   ],
+   "published": "2025",
+   "locator": "https://postmarkapp.com/blog/information-regarding-malicious-postmark-mcp-package",
+   "authority": "Postmark",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://postmarkapp.com/blog/information-regarding-malicious-postmark-mcp-package"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md",
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md"
+   ]
+  },
+  {
+   "id": "promptarmor-slack-ai-2024",
+   "type": "reference",
+   "title": "Data exfiltration from Slack AI via indirect prompt injection",
+   "authors": [
+    "PromptArmor"
+   ],
+   "published": "2024",
+   "locator": "https://promptarmor.substack.com/p/data-exfiltration-from-slack-ai-via",
+   "authority": "PromptArmor",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://promptarmor.substack.com/p/data-exfiltration-from-slack-ai-via"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md"
+   ]
+  },
+  {
+   "id": "d3fend-api-t1190",
+   "type": "reference",
+   "title": "D3FEND: consulta de contramedidas para ATT&CK T1190",
+   "authors": [
+    "MITRE"
+   ],
+   "published": "2026",
+   "locator": "https://d3fend.mitre.org/api/offensive-technique/attack/T1190.json",
+   "authority": "MITRE",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://d3fend.mitre.org/api/offensive-technique/attack/T1190.json"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md"
+   ]
+  },
+  {
+   "id": "invariantlabs-tool-poisoning-2025",
+   "type": "reference",
+   "title": "MCP Security Notification: Tool Poisoning Attacks",
+   "authors": [
+    "Invariant Labs"
+   ],
+   "published": "2025",
+   "locator": "https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks",
+   "authority": "Invariant Labs",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md"
+   ]
+  },
+  {
+   "id": "huggingface-incidente-julio-2026",
+   "type": "reference",
+   "title": "Security incident disclosure, July 2026",
+   "authors": [
+    "Hugging Face"
+   ],
+   "published": "2026",
+   "locator": "https://huggingface.co/blog/security-incident-july-2026",
+   "authority": "Hugging Face",
+   "status": "verificada",
+   "notes": "Comprobado en red el 2026-12-10.",
+   "matches": {
+    "url_prefixes": [
+     "https://huggingface.co/blog/security-incident-july-2026"
+    ],
+    "text_patterns": []
+   },
+   "accessed": "2026-12-10",
+   "used_in": [
+    "classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 # Avisos de terceros
 
-Auditoría realizada el **2026-09-22**. Este documento es un inventario operativo, no sustituye los textos de licencia incluidos por cada proveedor. Antes de redistribuir una imagen, binario o bundle, conserva sus avisos y vuelve a comprobar la versión exacta.
+Auditoría realizada el **2026-09-22** y actualizada el **2026-12-10**. Este documento es un inventario operativo, no sustituye los textos de licencia incluidos por cada proveedor. Antes de redistribuir una imagen, binario o bundle, conserva sus avisos y vuelve a comprobar la versión exacta.
 
 El proyecto no relicencia software de terceros. `LICENSE`, `LICENSE-CONTENT.md`, `ASSET_LICENSES.md` y `DATA_LICENSES.md` solo conceden derechos que el titular del proyecto puede otorgar.
 
@@ -62,6 +62,7 @@ Los archivos Compose y Dockerfile propios están bajo Apache-2.0. Las imágenes 
 | nginx | `labs/redes-nmap` | BSD-2-Clause para el proyecto nginx; la imagen incluye además paquetes con sus propias licencias |
 | Tablas del algoritmo CVSS v4.0 de la calculadora oficial de FIRST | `labs/devsecops-pipeline/datos/cvss4` | BSD-2-Clause (© 2023 FIRST.ORG, Inc., Red Hat y colaboradores); el aviso se conserva junto a los datos |
 | Catálogo CWE 5.0 de MITRE | `knowledge/cwe` | Términos de uso de MITRE CWE (uso libre con reproducción de su copyright y licencia, en `knowledge/cwe/LICENCIA-MITRE.md`) |
+| MITRE ATLAS (`mitre-atlas/atlas-data`, v2026.11), © 2021-2026 MITRE | `knowledge/mitre-atlas/instantanea` e `historial`, y el explorador del sitio | Apache-2.0; aviso y detalle de lo modificado en `knowledge/mitre-atlas/LICENCIA-ATLAS.md` |
 | OpenSSH | `labs/redes-nmap` | licencias BSD y permisivas incluidas por OpenSSH |
 | `delfer/alpine-ftp-server`, `instrumentisto/nmap`, `linuxserver/openssh-server` | `labs/redes-nmap` | imágenes externas; revisar avisos de la etiqueta efectiva antes de redistribuir |
 | Debian y Python slim | varios Dockerfile | agregados de paquetes libres; cada paquete conserva su licencia |
@@ -91,7 +92,7 @@ Las imágenes Docker son distribuciones agregadas. Este cuadro identifica el com
 
 ## Fuentes, libros, normas y certificaciones
 
-`sources/bibliography.json` registra 765 obras externas para trazabilidad. Citarlas o enlazarlas no incorpora su texto ni las pone bajo la licencia del programa. Los nombres y objetivos de certificaciones, marcos, normas y productos permanecen sujetos a los derechos de sus titulares.
+`sources/bibliography.json` registra 868 obras externas para trazabilidad. Citarlas o enlazarlas no incorpora su texto ni las pone bajo la licencia del programa. Los nombres y objetivos de certificaciones, marcos, normas y productos permanecen sujetos a los derechos de sus titulares.
 
 ## Fuentes primarias consultadas
 
@@ -101,6 +102,7 @@ Las imágenes Docker son distribuciones agregadas. Este cuadro identifica el com
 - Nmap Public Source License: <https://nmap.org/npsl/>
 - DVWA: <https://github.com/digininja/DVWA>
 - MITRE CWE, términos de uso: <https://cwe.mitre.org/about/termsofuse.html>
+- MITRE ATLAS, datos y licencia: <https://github.com/mitre-atlas/atlas-data>
 - Calculadora oficial de CVSS v4.0 (BSD-2-Clause): <https://github.com/FIRSTdotorg/cvss-v4-calculator>
 - OWASP Juice Shop: <https://github.com/juice-shop/juice-shop>
 - Licencias concretas de paquetes Node: `mobile/package-lock.json` y los repositorios declarados allí.

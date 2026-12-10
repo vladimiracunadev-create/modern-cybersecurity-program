@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="274" viewBox="0 0 680 274" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>La misma inyección, tres severidades</title>
+<desc>Tres casos ficticios: rechazada por el modelo es SEV4; denegada por la política es SEV3; ejecutada y confirmada por el servidor de correo es SEV1.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="273" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">La misma inyección, tres severidades</text>
+<rect x="20" y="50" width="205" height="181" rx="10" fill="#ffffff" stroke="#57606a" stroke-width="1.2"/>
+<rect x="20" y="50" width="205" height="38" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<text x="32" y="73" font-size="15" fill="#17202a" font-weight="700">SEV4: sin efecto</text>
+<text x="31" y="110" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="42" y="110" font-size="13.5" fill="#4a5560">Un usuario escribe una</text>
+<text x="42" y="128" font-size="13.5" fill="#4a5560">inyección conocida</text>
+<text x="31" y="154" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="42" y="154" font-size="13.5" fill="#4a5560">El modelo la rechaza</text>
+<text x="31" y="180" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="42" y="180" font-size="13.5" fill="#4a5560">Registrar, ajustar y</text>
+<text x="42" y="198" font-size="13.5" fill="#4a5560">observar</text>
+<rect x="237" y="50" width="205" height="181" rx="10" fill="#ffffff" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="237" y="50" width="205" height="38" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<text x="249" y="73" font-size="15" fill="#17202a" font-weight="700">SEV3: contenida</text>
+<text x="248" y="110" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="259" y="110" font-size="13.5" fill="#4a5560">El texto llega dentro de</text>
+<text x="259" y="128" font-size="13.5" fill="#4a5560">un documento</text>
+<text x="248" y="154" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="259" y="154" font-size="13.5" fill="#4a5560">El agente pide un envío y</text>
+<text x="259" y="172" font-size="13.5" fill="#4a5560">la política lo deniega</text>
+<text x="248" y="198" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="259" y="198" font-size="13.5" fill="#4a5560">Revisar el control: el</text>
+<text x="259" y="216" font-size="13.5" fill="#4a5560">documento sigue indexado</text>
+<rect x="455" y="50" width="205" height="181" rx="10" fill="#ffffff" stroke="#b3261e" stroke-width="1.2"/>
+<rect x="455" y="50" width="205" height="38" rx="10" fill="#fdecea" stroke="#b3261e" stroke-width="1.2"/>
+<text x="467" y="73" font-size="15" fill="#17202a" font-weight="700">SEV1: confirmada</text>
+<text x="466" y="110" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="477" y="110" font-size="13.5" fill="#4a5560">El envío se ejecuta</text>
+<text x="466" y="136" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="477" y="136" font-size="13.5" fill="#4a5560">El servidor de correo lo</text>
+<text x="477" y="154" font-size="13.5" fill="#4a5560">confirma hacia un</text>
+<text x="477" y="172" font-size="13.5" fill="#4a5560">dominio externo</text>
+<text x="466" y="198" font-size="13.5" fill="#b3261e" font-weight="700">•</text>
+<text x="477" y="198" font-size="13.5" fill="#4a5560">Contener de inmediato y</text>
+<text x="477" y="216" font-size="13.5" fill="#4a5560">escalar</text>
+<text x="20" y="255" font-size="12.5" fill="#4a5560">Lo que cambia la severidad es el efecto comprobado y lo que queda persistente, no lo burdo del texto.</text>
+</svg>

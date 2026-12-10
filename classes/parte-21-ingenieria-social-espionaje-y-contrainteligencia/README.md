@@ -1,6 +1,6 @@
 # Parte 21 — Ingeniería social, espionaje y contrainteligencia
 
-> [⬅️ Volver al programa](../../README.md) · [📚 Índice completo](../README.md) · [⏮️ Parte anterior](../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/README.md)
+> [⬅️ Volver al programa](../../README.md) · [📚 Índice completo](../README.md) · [⏮️ Parte anterior](../parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/README.md) · [⏭️ Parte siguiente](../parte-22-defensa-avanzada-de-ia-con-mitre-atlas/README.md)
 
 **11 clases** · rango 371–381 · Manipulación de personas, inteligencia humana, espionaje industrial y su defensa
 

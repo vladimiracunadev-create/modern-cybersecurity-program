@@ -78,6 +78,10 @@ Un perfil de amenaza útil selecciona procedimientos plausibles y activos afecta
 
 Dos detecciones mapeadas a la misma técnica pueden observar fases diferentes, usar fuentes independientes o cubrir variantes distintas. Esa redundancia puede aumentar resiliencia. En cambio, una única regla con cobertura nominal puede depender de un campo frágil. La matriz debe permitir profundidad —variedad de procedimientos, datos, plataformas y pruebas— además de presencia. Por eso el objetivo no es «una regla por técnica».
 
+### La misma disciplina aplicada a sistemas de IA
+
+El criterio de esta clase —una técnica marcada no es una detección que funcione— vale igual para **MITRE ATLAS**, la matriz de amenazas a sistemas de IA. Cambia la telemetría: hacen falta registros de inferencia, de documentos recuperados y de herramientas invocadas por un agente, que un SIEM no recibe por defecto. Sin esa fuente, una celda de cobertura de IA está vacía aunque exista la regla. El diseño de esas detecciones y su respuesta se desarrollan en la [clase 384](../../parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+
 ## 📔 Glosario
 
 - **Táctica:** objetivo intermedio del adversario.

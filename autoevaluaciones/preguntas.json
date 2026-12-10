@@ -2192,6 +2192,100 @@
           "exp": "El comunicado del 8 de noviembre de 2026 es una declaración de parte, verificable como tal. La atribución a un servicio extranjero y el daño a secretos no están probados públicamente, y la cifra de otros objetivos procede de una fuente única en una columna de opinión."
         }
       ]
+    },
+    {
+      "idx": 22,
+      "titulo": "Defensa avanzada de IA con MITRE ATLAS",
+      "preguntas": [
+        {
+          "q": "Una intrusión roba credenciales de nube y luego las usa para consumir un modelo alojado. ¿Cómo se describe correctamente?",
+          "opciones": [
+            "Solo con ATLAS, porque el objetivo es un sistema de IA",
+            "Combinando ATT&CK para el acceso y las credenciales con ATLAS para los pasos específicos de IA",
+            "Solo con ATT&CK, porque ATLAS no tiene tácticas",
+            "Con una puntuación CVSS para cada técnica"
+          ],
+          "correcta": 1,
+          "exp": "ATLAS complementa a ATT&CK, no lo reemplaza: cada paso se describe con la matriz que lo cubre. CVSS puntúa vulnerabilidades concretas, no técnicas."
+        },
+        {
+          "q": "Un informe dice que la cobertura de mitigaciones ATLAS de un sistema es del 70 %. ¿Qué permite afirmar eso por sí solo?",
+          "opciones": [
+            "Que el 70 % de los ataques serán bloqueados",
+            "Que quedan un 30 % de riesgo",
+            "Que ese porcentaje de las mitigaciones consideradas está declarado según la fórmula usada, sin demostrar su eficacia",
+            "Que el sistema cumple NIST AI RMF"
+          ],
+          "correcta": 2,
+          "exp": "Declarar o implantar una mitigación no mide su eficacia. Hay que conocer el numerador, el denominador y la prueba que respalda cada control."
+        },
+        {
+          "q": "Un agente lee un correo que contiene instrucciones y acaba enviando datos fuera. ¿Qué control corta la cadena sin depender de que el modelo acierte?",
+          "opciones": [
+            "Pedir en el prompt de sistema que ignore instrucciones maliciosas",
+            "Autorizar cada herramienta fuera del modelo y restringir las acciones derivadas de contenido no confiable",
+            "Usar un modelo más grande",
+            "Registrar la conversación"
+          ],
+          "correcta": 1,
+          "exp": "El texto de un prompt de sistema es una petición, no una frontera. La autorización y el control del origen de los datos se aplican en código que el modelo no puede reescribir. El registro ayuda a investigar, pero no impide."
+        },
+        {
+          "q": "¿Qué distingue a la inyección de prompts indirecta (AML.T0051.001) de la directa (AML.T0051.000)?",
+          "opciones": [
+            "La indirecta solo afecta a modelos de imagen",
+            "En la indirecta las instrucciones llegan por contenido externo que el sistema ingiere, no por lo que teclea quien lo ataca",
+            "La indirecta requiere acceso a los pesos",
+            "La indirecta no puede ejecutar herramientas"
+          ],
+          "correcta": 1,
+          "exp": "El atacante deja las instrucciones en un documento, página o correo que el sistema procesará en la sesión de otra persona."
+        },
+        {
+          "q": "En un incidente se sospecha que la memoria de un agente fue envenenada. ¿Qué conviene hacer antes de borrarla?",
+          "opciones": [
+            "Nada: borrar es siempre lo primero",
+            "Preservar la memoria, las trazas de herramientas y las versiones de modelo y prompt, conteniendo el agente mientras tanto",
+            "Preguntar al agente qué ocurrió y usar su respuesta como evidencia",
+            "Reentrenar el modelo"
+          ],
+          "correcta": 1,
+          "exp": "Borrar destruye la evidencia y el alcance deja de poder determinarse. La respuesta del modelo sobre sí mismo no es un registro fiable."
+        },
+        {
+          "q": "La base de ATLAS 2026.11 clasifica sus casos como incidente, ejercicio o investigación. ¿Por qué importa al priorizar?",
+          "opciones": [
+            "No importa: todos son ataques reales",
+            "Porque un ejercicio demuestra viabilidad y un incidente documenta que ocurrió; no son la misma evidencia de actividad adversaria",
+            "Porque los ejercicios no usan técnicas de ATLAS",
+            "Porque solo los incidentes tienen mitigaciones"
+          ],
+          "correcta": 1,
+          "exp": "En esa publicación hay más ejercicios que incidentes. Presentar una demostración como ataque observado infla la amenaza."
+        },
+        {
+          "q": "Una regla de detección escrita con ATLAS 2026.07 cita un identificador que la publicación actual ya no contiene. ¿Qué procede?",
+          "opciones": [
+            "Dejarlo: los identificadores nunca cambian",
+            "Eliminar la regla",
+            "Consultar el historial de cambios, comprobar el sustituto declarado, revisar que la regla siga representando lo mismo y actualizar la referencia",
+            "Inventar un identificador equivalente"
+          ],
+          "correcta": 2,
+          "exp": "Los identificadores dependen de la versión. En el paso de 2026.07 a 2026.11, por ejemplo, la extracción del prompt de sistema pasó a describirse como AML.T0085.003; la sustitución se revisa, no se aplica a ciegas."
+        },
+        {
+          "q": "¿Qué demuestra que un control de un agente aporta algo en el laboratorio?",
+          "opciones": [
+            "Que aparece en la lista de mitigaciones",
+            "Que al retirarlo vuelve a tener éxito al menos un escenario que antes se bloqueaba, sin romper las peticiones legítimas",
+            "Que el modelo dice que lo respeta",
+            "Que no produce registros"
+          ],
+          "correcta": 1,
+          "exp": "La ablación mide el efecto marginal del control sobre escenarios concretos. Es evidencia sobre esos escenarios, no sobre todo ataque posible."
+        }
+      ]
     }
   ]
 }

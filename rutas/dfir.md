@@ -173,6 +173,16 @@ Práctica: [`labs/hardware-tamper-defense`](../labs/hardware-tamper-defense/READ
 
 **Evidencia de aprendizaje:** Informe forense de la MUESTRA-B del laboratorio con cadena de custodia encadenada, tres veredictos independientes (autenticidad, integridad física, custodia) y límites explícitos.
 
+### 🔧 Ampliación: defensa de IA con MITRE ATLAS (DFIR)
+
+En un incidente de IA la evidencia está en sitios que el procedimiento clásico no recoge: la memoria del agente, el índice de recuperación, las trazas de herramientas y la versión exacta del modelo y del prompt. Aprendes a preservarlos antes de contener.
+
+- **Clases:** [384](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md), [297](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md), [385](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/385-inteligencia-de-amenazas-de-ia-y-casos-oficiales-de-atlas/README.md).
+- **Prerrequisitos:** Es posterior a la Parte 9.
+- **Práctica:** [`atlas-ia-defense`](../labs/atlas-ia-defense/README.md), comandos `soc` y `agente`: reconstruye la cadena que une una entrada no confiable con la acción ejecutada.
+- **Evidencia de aprendizaje:** Una línea de tiempo con evidencia preservada, alcance, contención, erradicación de memoria o índice envenenado y criterio de recuperación.
+- **Progresión:** De responder un caso a escribir el playbook de IA y ensayarlo.
+
 ## 🎓 Certificaciones
 
 Con archivo en el programa (mapean a partes concretas):

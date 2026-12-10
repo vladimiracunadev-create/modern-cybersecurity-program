@@ -1,11 +1,12 @@
 # Licencias y procedencia de activos
 
-Inventario revisado el **2026-09-22**. Este archivo distingue activos propios, generados y externos. Una referencia o enlace no implica que el activo de terceros se distribuya en el repositorio.
+Inventario revisado el **2026-12-10**. Este archivo distingue activos propios, generados y externos. Una referencia o enlace no implica que el activo de terceros se distribuya en el repositorio.
 
 | Ruta o familia | Procedencia | Licencia o condición |
 |---|---|---|
 | `diagramas/*.svg`, `diagramas/*.png` | Generados por `scripts/mermaid_svg.py` desde diagramas Mermaid originales de las clases | `CC BY-NC-SA 4.0`, como material pedagógico derivado de su fuente |
 | `mobile/assets/diagramas/*.png` | Copias generadas de los diagramas anteriores para la aplicación | `CC BY-NC-SA 4.0` |
+| `assets/graficos/*.svg` y `assets/graficos/fuentes/*.json` | Gráficos originales del programa, generados por `scripts/graficos_svg.py` desde sus especificaciones | `CC BY-NC-SA 4.0` |
 | `docs/img/app-*.png` | Capturas de la aplicación propia, añadidas en el historial del proyecto | `CC BY-NC-SA 4.0`; pueden mostrar interfaces o nombres de terceros cubiertos solo para identificación |
 | `mobile/assets/icon.png`, `adaptive-icon.png`, `splash.png`, `favicon.png` | Activos gráficos originales del proyecto según el historial local | `CC BY-NC-SA 4.0` |
 | `classes/**/clase-*-presentacion.pptx` | Salidas generadas desde el contenido y los diagramas de cada clase | La presentación y el contenido original: `CC BY-NC-SA 4.0`; componentes de formato de terceros conservan sus términos |

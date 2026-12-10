@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="492" viewBox="0 0 680 492" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>La autoridad aparece fuera del modelo, no dentro</title>
+<desc>Cuatro bandas de arriba abajo: entradas sin autoridad, contexto y modelo, propuesta no confiable y política fuera del modelo que permite o deniega.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="491" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">La autoridad aparece fuera del modelo, no dentro</text>
+<rect x="20" y="50" width="640" height="88" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="88" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">Entradas sin</text>
+<text x="38" y="95" font-size="15" fill="#17202a" font-weight="700">autoridad</text>
+<text x="224" y="74" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Mensaje del usuario</text>
+<text x="224" y="96" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="96" font-size="13.5" fill="#4a5560">Documentos, web y correo</text>
+<text x="224" y="118" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="118" font-size="13.5" fill="#4a5560">Respuestas de herramientas y memoria</text>
+<line x1="340" y1="139" x2="340" y2="157" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="160" width="640" height="62" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="160" width="7" height="62" rx="3" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="185" font-size="15" fill="#17202a" font-weight="700">Contexto y modelo</text>
+<text x="224" y="184" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="184" font-size="13.5" fill="#4a5560">Todo es una sola secuencia: el modelo no puede ser quien</text>
+<text x="236" y="202" font-size="13.5" fill="#4a5560">recuerde qué era fiable</text>
+<line x1="340" y1="224" x2="340" y2="242" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="245" width="640" height="62" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="245" width="7" height="62" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="270" font-size="15" fill="#17202a" font-weight="700">Propuesta</text>
+<text x="224" y="268" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="268" font-size="13.5" fill="#4a5560">Texto o llamada a herramienta: se trata como dato no</text>
+<text x="236" y="286" font-size="13.5" fill="#4a5560">confiable</text>
+<line x1="340" y1="308" x2="340" y2="326" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="329" width="640" height="106" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="329" width="7" height="106" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="354" font-size="15" fill="#17202a" font-weight="700">Política fuera del</text>
+<text x="38" y="374" font-size="15" fill="#17202a" font-weight="700">modelo</text>
+<text x="224" y="352" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="352" font-size="13.5" fill="#4a5560">Decide con identidad autenticada, procedencia y argumentos,</text>
+<text x="236" y="370" font-size="13.5" fill="#4a5560">en código</text>
+<text x="224" y="392" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="392" font-size="13.5" fill="#4a5560">Permitida: llega a la herramienta o a la pantalla</text>
+<text x="224" y="415" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="415" font-size="13.5" fill="#4a5560">Denegada: registro y aviso</text>
+<text x="20" y="474" font-size="12.5" fill="#4a5560">La procedencia de cada fragmento viaja por fuera del modelo, en metadatos que conserva la aplicación.</text>
+</svg>

@@ -2,7 +2,7 @@
 
 # 🛡️ Programa de Ciberseguridad Moderna
 
-## **381 clases · 22 partes (0–21) · de fundamentos a nivel experto**
+## **385 clases · 23 partes (0–22) · de fundamentos a nivel experto**
 
 **El programa de ciberseguridad más completo en español — desde redes, criptografía y Linux hasta Red Team, DFIR, cloud security, exploit development, seguridad de IA y Game Security.**
 
@@ -10,7 +10,7 @@
 [![Security](https://github.com/vladimiracunadev-create/modern-cybersecurity-program/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/modern-cybersecurity-program/actions/workflows/security.yml)
 [![Deploy Pages](https://github.com/vladimiracunadev-create/modern-cybersecurity-program/actions/workflows/deploy-pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/modern-cybersecurity-program/actions/workflows/deploy-pages.yml)
 
-[![Clases](https://img.shields.io/badge/clases-381%20·%2022%20partes-7c5cff?style=for-the-badge)](classes/README.md)
+[![Clases](https://img.shields.io/badge/clases-385%20·%2023%20partes-7c5cff?style=for-the-badge)](classes/README.md)
 [![Nivel](https://img.shields.io/badge/nivel-fundamentos%20→%20experto-2e8b57?style=for-the-badge)](classes/README.md)
 [![Idioma](https://img.shields.io/badge/idioma-español-blue?style=for-the-badge)](README.md)
 [![Código](https://img.shields.io/badge/código-Apache--2.0-3fb950?style=for-the-badge)](LICENSE)
@@ -33,7 +33,7 @@
 
 ## 🎯 Qué es esto
 
-Un currículo modular y **secuencial** que cubre **todo el espectro de la ciberseguridad moderna**, paso a paso, en 381 clases numeradas (001→381) agrupadas en 22 partes. Cada clase es una carpeta con un `README.md` completo que incluye:
+Un currículo modular y **secuencial** que cubre **todo el espectro de la ciberseguridad moderna**, paso a paso, en 385 clases numeradas (001→385) agrupadas en 23 partes. Cada clase es una carpeta con un `README.md` completo que incluye:
 
 - 🎯 **Objetivo** y **resultados de aprendizaje verificables**.
 - 🗺️ **Temas** con el porqué de cada uno.
@@ -76,18 +76,18 @@ Eso también permite detectar cuándo una norma deja de estar vigente, que es cu
 
 | Marco / publicación | Identificador y versión | Partes que lo usan |
 |---|---|---:|
-| [MITRE ATT&CK: Adversarial Tactics, Techniques and Common…](https://attack.mitre.org/) | MITRE ATT&CK v19.2 | 15 (0, 1, 3, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 21) |
-| [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | OWASP Cheat Sheet Series | 8 (0, 2, 3, 4, 10, 11, 17, 20) |
-| [CVE Program: glosario y formato de registro](https://www.cve.org/ResourcesSupport/Glossary) | CVE Program | 6 (2, 3, 4, 13, 15, 20) |
-| [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/) | MITRE CWE 5.0 | 7 (2, 3, 4, 5, 11, 17, 20) |
+| [MITRE ATT&CK: Adversarial Tactics, Techniques and Common…](https://attack.mitre.org/) | MITRE ATT&CK v19.2 | 17 (0, 1, 3, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 21, 22) |
+| [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | OWASP Cheat Sheet Series | 9 (0, 2, 3, 4, 10, 11, 17, 20, 22) |
+| [Common Weakness Enumeration (CWE)](https://cwe.mitre.org/) | MITRE CWE 5.0 | 9 (2, 3, 4, 5, 11, 15, 17, 20, 22) |
+| [CVE Program: glosario y formato de registro](https://www.cve.org/ResourcesSupport/Glossary) | CVE Program | 7 (2, 3, 4, 13, 15, 20, 22) |
 | [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/) | OWASP WSTG v4.2 | 8 (1, 3, 4, 11, 12, 16, 17, 18) |
-| [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | CISA KEV Catalog | 9 (0, 2, 3, 4, 11, 13, 15, 17, 20) |
-| [Common Vulnerability Scoring System (CVSS)](https://www.first.org/cvss) | FIRST CVSS | 7 (2, 3, 4, 16, 17, 18, 20) |
+| [CISA Known Exploited Vulnerabilities Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | CISA KEV Catalog | 10 (0, 2, 3, 4, 11, 13, 15, 17, 20, 22) |
+| [Computer Security Incident Handling Guide](https://csrc.nist.gov/pubs/sp/800/61/r2/final) | NIST SP 800-61 Rev. 2 — **retirada** | 9 (7, 8, 9, 10, 15, 16, 17, 21, 22) |
+| [Common Vulnerability Scoring System (CVSS)](https://www.first.org/cvss) | FIRST CVSS | 8 (2, 3, 4, 16, 17, 18, 20, 22) |
+| [MITRE ATLAS: Adversarial Threat Landscape for…](https://atlas.mitre.org/) | MITRE ATLAS v2026.11 | 3 (15, 18, 22) |
+| [Security and Privacy Controls for Information Systems and…](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) | NIST SP 800-53 Rev. 5 | 9 (7, 8, 9, 13, 14, 16, 17, 21, 22) |
+| [Incident Response Recommendations and Considerations for…](https://doi.org/10.6028/NIST.SP.800-61r3) | NIST SP 800-61 Rev. 3 | 7 (7, 8, 9, 10, 15, 21, 22) |
 | [CISA: avisos, catálogos y recursos de ciberseguridad](https://www.cisa.gov/) | CISA | 8 (0, 9, 12, 13, 14, 15, 16, 17) |
-| [Security and Privacy Controls for Information Systems and…](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) | NIST SP 800-53 Rev. 5 | 8 (7, 8, 9, 13, 14, 16, 17, 21) |
-| [Computer Security Incident Handling Guide](https://csrc.nist.gov/pubs/sp/800/61/r2/final) | NIST SP 800-61 Rev. 2 — **retirada** | 7 (7, 8, 9, 10, 16, 17, 21) |
-| [MITRE ATLAS: Adversarial Threat Landscape for…](https://atlas.mitre.org/) | MITRE ATLAS v2026.07 | 3 (4, 15, 18) |
-| [Incident Response Recommendations and Considerations for…](https://doi.org/10.6028/NIST.SP.800-61r3) | NIST SP 800-61 Rev. 3 | 5 (7, 8, 9, 10, 21) |
 
 ### Normas citadas que ya no están vigentes
 
@@ -95,9 +95,9 @@ Detectado al construir el registro: el organismo que las publica las ha retirado
 
 | Publicación | Estado | Clases que la citan |
 |---|---|---:|
-| [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/pubs/sp/800/61/r2/final) | retirada | 13 |
+| [NIST SP 800-61 Rev. 2](https://csrc.nist.gov/pubs/sp/800/61/r2/final) | retirada | 16 |
 | [OWASP Top 10:2021](https://owasp.org/Top10/) | superada | 9 |
-| [NIST SP 800-63B](https://pages.nist.gov/800-63-3/sp800-63b.html) | superada | 4 |
+| [NIST SP 800-63B](https://pages.nist.gov/800-63-3/sp800-63b.html) | superada | 5 |
 | [NIST IR 8259](https://csrc.nist.gov/pubs/ir/8259/final) | retirada | 3 |
 | [NIST SP 800-161 Rev. 1](https://csrc.nist.gov/pubs/sp/800/161/r1/final) | retirada | 3 |
 | [RFC 793](https://www.rfc-editor.org/rfc/rfc793) | obsoleta | 2 |
@@ -108,16 +108,16 @@ Detectado al construir el registro: el organismo que las publica las ha retirado
 | [RFC 7489](https://www.rfc-editor.org/rfc/rfc7489) | obsoleta | 1 |
 | [RFC 8446](https://www.rfc-editor.org/rfc/rfc8446) | obsoleta | 1 |
 
-Las 839 obras que usa el programa — 61 libros, 25 artículos, 175 normas y 578 documentaciones oficiales — están en [`sources/bibliography.json`](sources/bibliography.json), cada una con su localizador. Comprobado por última vez el 2026-12-02 con [`scripts/verify-sources`](scripts/verify-sources), que corre en CI.
+Las 868 obras que usa el programa — 61 libros, 40 artículos, 180 normas y 587 documentaciones oficiales — están en [`sources/bibliography.json`](sources/bibliography.json), cada una con su localizador. Comprobado por última vez el 2026-12-10 con [`scripts/verify-sources`](scripts/verify-sources), que corre en CI.
 
 <!-- fuentes:fin -->
 
-## 🗂️ Las 22 partes, numeradas de 0 a 21
+## 🗂️ Las 23 partes, numeradas de 0 a 22
 
 Cada parte tiene su **propio README** con narrativa completa: de qué trata, resultados de aprendizaje, estructura temática y enlaces a las clases.
 
-> La Parte 0 cuenta como la primera unidad; por eso la vigésima segunda y última unidad se identifica como
-> **Parte 21**. «22 partes» expresa la cantidad.
+> La Parte 0 cuenta como la primera unidad; por eso la vigésima tercera y última unidad se identifica como
+> **Parte 22**. «23 partes» expresa la cantidad.
 
 | # | Parte | Clases | Foco | README |
 |---|---|---:|---|---|
@@ -143,24 +143,25 @@ Cada parte tiene su **propio README** con narrativa completa: de qué trata, res
 | 19 | Seguridad de videojuegos, cheats y anti-cheat | 20 (341–360) | Autoridad, memoria, ESP, aim, telemetría, detección, privacidad y RCA | [📘 leer](classes/parte-19-seguridad-de-videojuegos-cheats-y-anticheat/README.md) |
 | 20 | Debilidades y vulnerabilidades: CWE, CVE, CVSS | 10 (361–370) | Catálogo CWE, causa raíz, familias de debilidades, CVE, CVSS v3.1/v4.0, EPSS, KEV y corrección verificada | [📘 leer](classes/parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss/README.md) |
 | 21 | Ingeniería social, espionaje y contrainteligencia | 11 (371–381) | Psicología de la manipulación, elicitation, captación, trampas románticas, espionaje industrial, amenazas internas, contrainteligencia empresarial, protección de ejecutivos y caso NVIDIA | [📘 leer](classes/parte-21-ingenieria-social-espionaje-y-contrainteligencia/README.md) |
+| 22 | Defensa avanzada de IA con MITRE ATLAS | 4 (382–385) | Modelado de amenazas, agentes y MCP, detección y respuesta a incidentes de IA, inteligencia y casos oficiales | [📘 leer](classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/README.md) |
 
-➡️ **[Ver el índice plano de las 381 clases](classes/README.md)**
+➡️ **[Ver el índice plano de las 385 clases](classes/README.md)**
 
 ## 📕 Manual completo (todo el curso en un documento)
 
-¿Prefieres el curso entero en un solo sitio, para leer de corrido o estudiar sin conexión? El **manual** consolida las **381 clases** y los recursos transversales **«¿Y si cruzas la línea?»**, **«Cybercrime-as-a-Service»** y **«Modelo operativo de Game Security»**, con portada, aviso ético e índice enlazado.
+¿Prefieres el curso entero en un solo sitio, para leer de corrido o estudiar sin conexión? El **manual** consolida las **385 clases** y los recursos transversales **«¿Y si cruzas la línea?»**, **«Cybercrime-as-a-Service»** y **«Modelo operativo de Game Security»**, con portada, aviso ético e índice enlazado.
 
-- 📥 **[Descargar el manual en PDF](manual/MANUAL.pdf)** — **1.505 páginas A4** con **404 diagramas** dibujados, listas para imprimir o leer offline.
+- 📥 **[Descargar el manual en PDF](manual/MANUAL.pdf)** — **1.789 páginas A4** con **457 diagramas y gráficos** dibujados, listas para imprimir o leer offline.
 
 > Se genera con `python scripts/generar_manual.py` a partir de las clases, así que siempre refleja el contenido actual del repositorio.
 
 ## 📱 Aplicación Android y web
 
-La app **Ciberseguridad Moderna** ([`mobile/`](mobile/README.md)) embebe las **381 clases en 22 partes** y siete recursos transversales **completos** para leerlos **sin conexión**, con buscador y seguimiento de progreso local. Incluye «¿Y si cruzas la línea?», glosario, plataformas de práctica, CaaS, Game Security y las rutas de **Responsible Disclosure / CVD** e **Investigador/a de seguridad** como tarjetas visibles y buscables.
+La app **Ciberseguridad Moderna** ([`mobile/`](mobile/README.md)) embebe las **385 clases en 23 partes** y siete recursos transversales **completos** para leerlos **sin conexión**, con buscador y seguimiento de progreso local. Incluye «¿Y si cruzas la línea?», glosario, plataformas de práctica, CaaS, Game Security y las rutas de **Responsible Disclosure / CVD** e **Investigador/a de seguridad** como tarjetas visibles y buscables.
 
 - 🌐 **[Abrir la aplicación web](https://vladimiracunadev-create.github.io/modern-cybersecurity-program/app/)** — misma experiencia, publicada dentro de GitHub Pages.
 - 📥 **[Descargar Android, web y manual — release v1.3.0](https://github.com/vladimiracunadev-create/modern-cybersecurity-program/releases/tag/v1.3.0)** · verifica los tres artefactos con `SHA256SUMS.txt`.
-- 🧭 **Navegación:** Home (22 partes + progreso global) → Parte (clases + buscador) → Clase, en dos pestañas: *Teoría* (objetivo, resultados, temas, explicación en profundidad, definiciones, glosario) y *Práctica* (preparación, laboratorio, ejercicios, reto, errores comunes, preguntas frecuentes, referencias).
+- 🧭 **Navegación:** Home (23 partes + progreso global) → Parte (clases + buscador) → Clase, en dos pestañas: *Teoría* (objetivo, resultados, temas, explicación en profundidad, definiciones, glosario) y *Práctica* (preparación, laboratorio, ejercicios, reto, errores comunes, preguntas frecuentes, referencias).
 - 🔌 **Offline-first:** las clases se leen enteras sin conexión, diagramas incluidos; solo necesitan internet los enlaces al sitio y a GitHub. El progreso se guarda **solo en tu dispositivo**.
 
 <div align="center">
@@ -187,6 +188,7 @@ comando, más una colección de retos tipo CTF:
 - ₿ **[Custodia de activos digitales](labs/custodia-activos-digitales/README.md)** — caso transversal ficticio con conciliación ledger–operación–blockchain, IAM/PAM/SoD, insider risk, threat model, DFIR, ocho playbooks, dataset y tests · Partes 8, 9, 11, 14, 16 y 17; [diagnóstico y arquitectura](docs/caso-custodia-activos-digitales.md).
 - 📣 **[Lanzamientos virales y memecoins](labs/lanzamientos-virales/README.md)** — caso offline ficticio: video viral, token/sitio/cuentas/airdrop falsos, account takeover, autorización maliciosa, drainer, seed theft, clipboard y rug pull, con analizador y tests · Partes 4, 6, 9, 12 y 14; [auditoría curricular](docs/caso-lanzamientos-virales.md).
 - 🔑 **[LLMjacking: detectar y contener abuso de recursos de IA](labs/llmjacking-defense/README.md)** — simulación local y determinista de ocho escenarios (clave expuesta, validación mínima, consumo anómalo, Ollama sin autenticación, privilegios excesivos, contención y ráfaga legítima), detector con señales explicables, métricas y comparación de controles · Parte 15 (con conexiones a las Partes 8–11, 14 y 18).
+- 🧠 **[Defensa de IA con MITRE ATLAS](labs/atlas-ia-defense/README.md)** — datos sintéticos y sin red: robustez, abuso de una API de inferencia, datos envenenados, artefactos, un agente con controles medidos por ablación, reglas de SOC y cobertura de mitigaciones · Partes 15 y 22; [base ATLAS local](knowledge/mitre-atlas/README.md) y [matriz de cobertura](docs/matriz-cobertura-atlas.md).
 - 🗓️ **[Octubre de 2026: casos reales de CVE e incidentes](labs/octubre-2026-casos-reales/README.md)** — validación de destinos (SSRF), rutas y argumentos con su versión vulnerable y corregida, reglas de detección sobre identidades de aplicación, supervivencia de copias de seguridad y triaje de los 36 CVE incorporados a KEV en el mes; informe en [`docs/casos-reales/2026-10`](docs/casos-reales/2026-10/README.md) · Partes 4, 8, 9, 10 y 20
 - 🗓️ **[Noviembre de 2026: casos reales de CVE e incidentes](labs/noviembre-2026-casos-reales/README.md)** — herramientas que arman líneas de shell, cuatro confianzas mal puestas (origen de red, tipo del token, canonicalización y aleatoriedad), ganchos `.pth` y secuestro de repositorios, verificación de correcciones y vigilancia de cadena de frío; inventario de 17 226 CVE y 44 de KEV en [`docs/casos-reales/2026-11`](docs/casos-reales/2026-11/README.md) · Partes 2, 3, 4, 9, 11, 13, 15, 18 y 20
 - 🔎 **[Ingeniería inversa: triaje y comparación de versiones](labs/ingenieria-inversa-triage/README.md)** — práctica ejecutable y sin riesgo (binarios ELF sintéticos): estructura, símbolos, entropía, diff de versiones, artefactos como dato y cuaderno de hipótesis con evidencia · Parte 5, con notas en las Partes 6, 11 y 18.
@@ -207,8 +209,8 @@ comando, más una colección de retos tipo CTF:
 - 🧭 **[Rutas guiadas por rol](rutas/README.md)** — recorridos ordenados para pentester, red team, SOC/blue, **analista SecOps**, DFIR, **Threat Intelligence / CTI**, **responsable de divulgación coordinada (Responsible Disclosure)**, **investigador/a de seguridad**, **gestión de vulnerabilidades**, AppSec, **analista DevSecOps**, **ingeniero DevSecOps**, cloud, GRC, **Game Security / Anti-Cheat Engineer**, **Game Integrity / Anti-Cheat Analyst**, **analista de ciberseguridad (institución regulada)**, **analista de seguridad ofensiva**, **ingeniero SecOps / security engineer**, **seguridad de infraestructura**, **operación de plataformas (MSSP/DLP)**, **jefe de seguridad**, **jefe de infraestructura y ciberseguridad**, **CISO / director de seguridad de la información**, **arquitecto de ciberseguridad IT/OT** y **cooperación/alianzas técnicas** — más el **[ecosistema CISO](rutas/ecosistema-ciso.md)** con seis rutas propias alrededor del cargo: **Field CISO**, **vCISO**, **BISO**, **Product CISO**, **AI CISO** y **OT CISO**.
 - 🎮 **[Modelo operativo de Game Security](docs/modelo-operativo-game-security.md)** — separa ingeniería, investigación, sanción, apelación, privacidad y respuesta a incidentes; define evidencia y límites de práctica.
 - 🗺️ **[Matriz de roles SecOps y DevSecOps](docs/matriz-roles-secops-devsecops.md)** — SOC, SecOps, DevSecOps, AppSec, Cloud Security y DFIR comparados por misión, decisiones, entregables, métricas, clases y progresión, con el diagrama del ciclo desarrollo → pipeline → nube → producción → monitoreo → incidente → aprendizaje.
-- 📝 **[Autoevaluaciones](autoevaluaciones/README.md)** — 187 preguntas (una batería por parte). Versión interactiva con puntuación: [quiz](https://vladimiracunadev-create.github.io/modern-cybersecurity-program/autoevaluaciones/quiz.html).
-- ✅ **[Seguimiento de progreso](https://vladimiracunadev-create.github.io/modern-cybersecurity-program/autoevaluaciones/progreso.html)** — marca las 381 clases (se guarda en tu navegador).
+- 📝 **[Autoevaluaciones](autoevaluaciones/README.md)** — 195 preguntas (una batería por parte). Versión interactiva con puntuación: [quiz](https://vladimiracunadev-create.github.io/modern-cybersecurity-program/autoevaluaciones/quiz.html).
+- ✅ **[Seguimiento de progreso](https://vladimiracunadev-create.github.io/modern-cybersecurity-program/autoevaluaciones/progreso.html)** — marca las 385 clases (se guarda en tu navegador).
 - 🔑 **[Soluciones a los retos](soluciones/README.md)** — claves de referencia de los ejercicios y retos (Parte 2 completa; resto por lotes).
 - 🎓 **[Certificaciones](certificaciones/README.md)** — mapeo del programa a Security+, PenTest+, CySA+, OSCP, CISSP, BTL1 y SANS con **% de cobertura ponderado por dominio**.
 
@@ -311,26 +313,31 @@ El repositorio no se publica a ciegas: cada `push` y cada PR pasan por integraci
 
 | ⚙️ Workflow | Qué cubre |
 |---|---|
-| 🧪 [ci.yml](.github/workflows/ci.yml) | estructura y enlaces internos, **catálogo de rutas** (sin guías huérfanas, con sus secciones, sin clases inexistentes y sin anclas rotas), navegación bidireccional (anterior/siguiente), codificación UTF-8 sin mojibake, **trazabilidad de fuentes** (`verify-sources`), `markdownlint`, build del sitio y exportación/verificación de la aplicación web |
+| 🧪 [ci.yml](.github/workflows/ci.yml) | estructura y enlaces internos, **catálogo de rutas** (sin guías huérfanas, con sus secciones, sin clases inexistentes y sin anclas rotas), navegación bidireccional (anterior/siguiente), codificación UTF-8 sin mojibake, **trazabilidad de fuentes** (`verify-sources`), **glosario global**, **bases CWE y MITRE ATLAS**, gráficos SVG, pruebas de los laboratorios, `markdownlint`, build del sitio y exportación/verificación de la aplicación web |
 | 🔒 [security.yml](.github/workflows/security.yml) | escaneo de secretos (`gitleaks`) y análisis estático (`bandit`) de los scripts |
 | 🚀 [deploy-pages.yml](.github/workflows/deploy-pages.yml) | genera el sitio, incorpora la aplicación web y despliega ambos en GitHub Pages |
+| 🧠 [atlas-update.yml](.github/workflows/atlas-update.yml) | revisa cada semana si MITRE publicó una versión nueva de ATLAS y adjunta el informe de cambios; solo lee, no modifica el repositorio |
 | 📦 [release-android.yml](.github/workflows/release-android.yml) | compila y firma el APK, verifica el contenido embebido y publica Android, web, manual PDF y sumas SHA-256 |
 
 Los mismos validadores corren en local antes de subir:
 
 ```bash
-python scripts/validar_estructura.py       # 381 clases + enlaces .md sin rotos
+python scripts/validar_estructura.py       # 385 clases + enlaces .md sin rotos
 python scripts/validar_encoding.py          # todo UTF-8, sin mojibake
 python scripts/generar_navegacion.py --check # navegación coherente
 python scripts/verify-sources                # fuentes: registro, citas y cifras
 npx markdownlint-cli2 "**/*.md"             # estilo de Markdown
 python scripts/generar_curriculum_movil.py --check   # catálogo de la app al día
+python scripts/generar_glosario_global.py --check     # glosario global al día
+python scripts/graficos_svg.py --check                # gráficos SVG al día
+python scripts/atlas_kb.py verificar                  # base ATLAS y citas
 ```
 
 Y los generadores que llevan las clases a cada formato:
 
 ```bash
 python scripts/mermaid_svg.py                # dibuja y cachea todos los diagramas a SVG
+python scripts/graficos_svg.py               # gráficos propios desde assets/graficos/fuentes/
 python scripts/generar_sitio.py              # site/ — el curso en HTML para Pages
 python scripts/generar_manual.py             # manual/MANUAL.pdf — el curso entero
 python scripts/generar_material.py --todas   # guía PDF + presentación PPTX por clase
@@ -357,8 +364,8 @@ python scripts/generar_curriculum_movil.py   # catálogo embebido de la app móv
 
 ### ✅ Lo que sí es
 
-- 📚 un currículo **secuencial y completo** de 381 clases, de fundamentos a nivel experto;
-- 🧪 un curso con **práctica real**: 11 laboratorios ejecutables y retos tipo CTF con writeups;
+- 📚 un currículo **secuencial y completo** de 385 clases, de fundamentos a nivel experto;
+- 🧪 un curso con **práctica real**: 22 laboratorios y retos tipo CTF con writeups;
 - 🧭 una guía de **carrera por rol** con día a día, skills, certificaciones y salario orientativo;
 - 🎓 un mapeo honesto a **certificaciones** (Security+, PenTest+, CySA+, OSCP, CISSP, BTL1, SANS) con % de cobertura;
 - 🌐 material **abierto y offline-friendly** (manual PDF + sitio en Pages), en español.

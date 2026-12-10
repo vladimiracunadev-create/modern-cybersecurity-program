@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="539" viewBox="0 0 680 539" role="img" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+<title>RAG y agente: de la pregunta al efecto</title>
+<desc>Cinco bandas de arriba abajo: entradas, recuperación con permisos, modelo, pasarela de herramientas y herramientas, cuyos resultados vuelven al modelo.</desc>
+<defs><marker id="punta" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5560"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="538" rx="12" fill="#ffffff" stroke="#c9d1d9"/>
+<text x="20" y="32" font-size="18" fill="#17202a" font-weight="700">RAG y agente: de la pregunta al efecto</text>
+<rect x="20" y="50" width="640" height="66" rx="10" fill="#fdf3e0" stroke="#9a6700" stroke-width="1.2"/>
+<rect x="20" y="50" width="7" height="66" rx="3" fill="#9a6700" stroke="#9a6700" stroke-width="1.2"/>
+<text x="38" y="75" font-size="15" fill="#17202a" font-weight="700">Entradas</text>
+<text x="224" y="74" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="74" font-size="13.5" fill="#4a5560">Documentos, web y correo, que pasan por ingesta e índice</text>
+<text x="224" y="96" font-size="13.5" fill="#9a6700" font-weight="700">•</text>
+<text x="236" y="96" font-size="13.5" fill="#4a5560">Petición de un usuario autenticado</text>
+<line x1="340" y1="117" x2="340" y2="135" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="138" width="640" height="44" rx="10" fill="#e8f0fb" stroke="#1f5fbf" stroke-width="1.2"/>
+<rect x="20" y="138" width="7" height="44" rx="3" fill="#1f5fbf" stroke="#1f5fbf" stroke-width="1.2"/>
+<text x="38" y="163" font-size="15" fill="#17202a" font-weight="700">Recuperación</text>
+<text x="224" y="162" font-size="13.5" fill="#1f5fbf" font-weight="700">•</text>
+<text x="236" y="162" font-size="13.5" fill="#4a5560">Busca solo lo que ese usuario puede leer</text>
+<line x1="340" y1="183" x2="340" y2="201" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="204" width="640" height="88" rx="10" fill="#f1ecfb" stroke="#6b3fa0" stroke-width="1.2"/>
+<rect x="20" y="204" width="7" height="88" rx="3" fill="#6b3fa0" stroke="#6b3fa0" stroke-width="1.2"/>
+<text x="38" y="229" font-size="15" fill="#17202a" font-weight="700">Modelo</text>
+<text x="224" y="228" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="228" font-size="13.5" fill="#4a5560">Lee la petición junto a los fragmentos recuperados</text>
+<text x="224" y="250" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="250" font-size="13.5" fill="#4a5560">Lee y escribe memoria, que reaparece después</text>
+<text x="224" y="272" font-size="13.5" fill="#6b3fa0" font-weight="700">•</text>
+<text x="236" y="272" font-size="13.5" fill="#4a5560">Recibe los resultados de las herramientas</text>
+<line x1="340" y1="294" x2="340" y2="312" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="315" width="640" height="62" rx="10" fill="#e7f4ec" stroke="#1f6f47" stroke-width="1.2"/>
+<rect x="20" y="315" width="7" height="62" rx="3" fill="#1f6f47" stroke="#1f6f47" stroke-width="1.2"/>
+<text x="38" y="340" font-size="15" fill="#17202a" font-weight="700">Pasarela de</text>
+<text x="38" y="360" font-size="15" fill="#17202a" font-weight="700">herramientas</text>
+<text x="224" y="338" font-size="13.5" fill="#1f6f47" font-weight="700">•</text>
+<text x="236" y="338" font-size="13.5" fill="#4a5560">Autoriza cada llamada fuera del modelo</text>
+<line x1="340" y1="378" x2="340" y2="396" stroke="#4a5560" stroke-width="1.8" marker-end="url(#punta)"/>
+<rect x="20" y="399" width="640" height="66" rx="10" fill="#f4f6f8" stroke="#57606a" stroke-width="1.2"/>
+<rect x="20" y="399" width="7" height="66" rx="3" fill="#57606a" stroke="#57606a" stroke-width="1.2"/>
+<text x="38" y="424" font-size="15" fill="#17202a" font-weight="700">Herramientas y</text>
+<text x="38" y="444" font-size="15" fill="#17202a" font-weight="700">servidores MCP</text>
+<text x="224" y="422" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="236" y="422" font-size="13.5" fill="#4a5560">Producen el efecto</text>
+<text x="224" y="444" font-size="13.5" fill="#57606a" font-weight="700">•</text>
+<text x="236" y="444" font-size="13.5" fill="#4a5560">Su resultado vuelve al modelo como contenido no confiable</text>
+<text x="20" y="504" font-size="12.5" fill="#4a5560">Tres caminos llegan al modelo con texto que nadie de confianza escribió: las fuentes, la memoria y los</text>
+<text x="20" y="520" font-size="12.5" fill="#4a5560">resultados de herramientas.</text>
+</svg>

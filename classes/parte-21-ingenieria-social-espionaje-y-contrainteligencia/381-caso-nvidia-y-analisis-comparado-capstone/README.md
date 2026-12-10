@@ -197,4 +197,4 @@ Escenario: **Helio Tango** vende sensores a un distribuidor en otro país. Irene
 
 ## ➡️ Siguiente clase
 
-[Volver al índice del programa](../../README.md)
+[Clase 382 — MITRE ATLAS a fondo: modelado de amenazas y cobertura](../../parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md)

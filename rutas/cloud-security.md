@@ -151,6 +151,16 @@ Clases concretas por las que empezar (el corazón está en la Parte 10):
   la carga llegue a la nube: imagen base, Dockerfile, dependencias y el pipeline que lo publica.
   El eslabón de CI/CD es el que tiene las credenciales de despliegue de tu infraestructura.
 
+### 🔧 Ampliación: defensa de IA con MITRE ATLAS (seguridad cloud)
+
+El endpoint de inferencia es un recurso caro, expuesto y facturado por uso. Aprendes a protegerlo como identidad y como presupuesto: quién puede invocar qué modelo, con qué cuota, y cómo se nota que unas credenciales se están usando para gastar.
+
+- **Clases:** [294](../classes/parte-15-seguridad-de-ia-y-machine-learning/294-robo-y-extraccion-de-modelos/README.md), [295](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md), [384](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/384-deteccion-y-respuesta-a-incidentes-en-sistemas-de-ia/README.md).
+- **Prerrequisitos:** Es posterior a la Parte 10.
+- **Práctica:** [`atlas-ia-defense`](../labs/atlas-ia-defense/README.md), comando `api`, y [`llmjacking-defense`](../labs/llmjacking-defense/README.md): límites de consulta, presupuesto y revocación sobre datos sintéticos.
+- **Evidencia de aprendizaje:** Una política de acceso e inferencia con cuotas, alarmas de gasto y el procedimiento de revocación probado.
+- **Progresión:** De proteger un endpoint a fijar la arquitectura de pasarela de modelos de la organización.
+
 ## 🎓 Certificaciones
 
 Certificaciones **faro** del rol (aún sin archivo en el programa, pero son el objetivo a apuntar):

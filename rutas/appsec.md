@@ -176,6 +176,16 @@ Practica en los laboratorios, que es donde se aprende de verdad:
 
 Clases [095](../classes/parte-4-seguridad-de-aplicaciones-web/095-inyeccion-de-comandos-del-sistema-operativo/README.md), [101](../classes/parte-4-seguridad-de-aplicaciones-web/101-fallos-de-autenticacion-y-bypass/README.md), [105](../classes/parte-4-seguridad-de-aplicaciones-web/105-control-de-acceso-roto-idor-y-path-traversal/README.md), [106](../classes/parte-4-seguridad-de-aplicaciones-web/106-deserializacion-insegura/README.md) y [108](../classes/parte-4-seguridad-de-aplicaciones-web/108-vulnerabilidades-en-carga-de-archivos/README.md); practica con el [laboratorio de noviembre de 2026](../labs/noviembre-2026-casos-reales/README.md) y revisa el [análisis técnico de los CVE del mes](../docs/casos-reales/2026-11/analisis-tecnico.md). Evidencia: una prueba que bloquea el caso hostil y otra que conserva el legítimo.
 
+### 🔧 Ampliación: defensa de IA con MITRE ATLAS (AppSec)
+
+La aplicación con un modelo dentro hereda todo lo que ya revisas —autorización, validación de salidas, secretos— y añade una entrada que se interpreta como instrucción. Aprendes a modelar ese flujo y a poner la autorización fuera del modelo.
+
+- **Clases:** [295](../classes/parte-15-seguridad-de-ia-y-machine-learning/295-owasp-top-10-para-aplicaciones-con-llm/README.md), [297](../classes/parte-15-seguridad-de-ia-y-machine-learning/297-seguridad-de-aplicaciones-con-llm-rag-y-agentes/README.md), [383](../classes/parte-22-defensa-avanzada-de-ia-con-mitre-atlas/383-seguridad-de-agentes-autonomos-multiagente-y-mcp/README.md).
+- **Prerrequisitos:** Es posterior a las Partes 4 y 11.
+- **Práctica:** [`atlas-ia-defense`](../labs/atlas-ia-defense/README.md), comandos `agente` y `artefacto`: permisos por herramienta, trazado de datos no confiables, aprobación humana y admisión de artefactos.
+- **Evidencia de aprendizaje:** Un modelado de amenazas de una funcionalidad con LLM y pruebas de regresión que fallan si se retira el control.
+- **Progresión:** De revisar una funcionalidad a definir el patrón de referencia que reutilizan los demás equipos.
+
 ## 🎓 Certificaciones
 
 Las certis abren puertas en filtros de RR. HH., pero lo que te contrata (o te hace ganar un

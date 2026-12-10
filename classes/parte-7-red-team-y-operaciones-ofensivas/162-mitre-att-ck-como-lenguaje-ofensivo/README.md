@@ -77,6 +77,10 @@ El **ATT&CK Navigator** es la hoja de cálculo del framework: una matriz colorea
 
 ATT&CK no es una sola matriz. **Enterprise** cubre Windows, Linux, macOS, nube y contenedores; **Mobile** cubre Android/iOS; **ICS** cubre entornos industriales (con tácticas propias como *Inhibit Response Function*). Aplicar una técnica de la matriz equivocada —emular un ataque a un PLC en una red puramente ofimática— produce un plan irreal. Elegir la matriz correcta es el primer paso de cualquier mapeo.
 
+### Cuando el objetivo es un sistema de IA
+
+ATT&CK describe lo que un adversario hace contra redes, equipos, identidades y nube. Si el objetivo incluye un modelo, un índice de recuperación o un agente, aparecen pasos que esa matriz no nombra: envenenar los datos con los que se entrena, inyectar instrucciones en un documento que el agente leerá o extraer un modelo a base de consultas. Para eso MITRE mantiene **ATLAS**, con la misma gramática de tácticas y técnicas y sus propios identificadores (`AML.*`). No sustituye a ATT&CK: en una intrusión real contra un servicio de IA el acceso inicial o el robo de credenciales se siguen describiendo con ATT&CK, y solo los pasos específicos con ATLAS. La [clase 382](../../parte-22-defensa-avanzada-de-ia-con-mitre-atlas/382-mitre-atlas-a-fondo-modelado-de-amenazas-y-cobertura/README.md) enseña a combinarlos.
+
 ## 📖 Definiciones y características
 
 - **Táctica**: objetivo táctico del adversario (Initial Access, Execution, Persistence...). Característica: responde al "por qué".
