@@ -23,6 +23,8 @@ import markdown
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mermaid_svg import dibujar as dibujar_diagramas  # noqa: E402
+from generar_atlas_web import escribir as escribir_atlas  # noqa: E402
+from graficos_svg import como_bloques  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "site")
@@ -37,6 +39,8 @@ INCLUIR_TOP = ["README.md", "ROADMAP.md", "CONTRIBUTING.md", "SECURITY.md",
                "docs/GLOSARIO-GLOBAL.md", "docs/PLATAFORMAS-DE-PRACTICA.md",
                "docs/AUDITORIA-CTF-GLOSARIO-PLATAFORMAS.md",
                "docs/modelo-operativo-game-security.md",
+               "knowledge/mitre-atlas/README.md", "knowledge/mitre-atlas/LICENCIA-ATLAS.md",
+               "docs/matriz-cobertura-atlas.md", "docs/auditoria-integracion-atlas.md",
                "soluciones/README.md",
                "soluciones/parte-01-redes.md", "soluciones/parte-02-criptografia.md",
                "soluciones/parte-03-pentesting.md", "soluciones/parte-04-web.md",
@@ -95,10 +99,16 @@ PLANTILLA = """<!doctype html>
   figure.mermaid {{ margin: 1.5rem 0; text-align: center; background: #ffffff;
                     border-radius: 10px; padding: .75rem; overflow-x: auto; }}
   figure.mermaid svg {{ max-width: 100%; height: auto; }}
+  /* En pantallas estrechas un gráfico de 680 px quedaría ilegible al encogerlo:
+     conserva un tamaño mínimo y se desplaza dentro de su marco. */
+  @media (max-width: 600px) {{
+    figure.mermaid {{ overflow-x: auto; }}
+    figure.mermaid svg[role="img"] {{ min-width: 540px; }}
+  }}
 </style>
 </head>
 <body>
-<div class="nav"><a href="{home}">🛡️ Inicio</a> · <a href="{indice}">📚 Clases</a> · <a href="{rutas}">🧭 Rutas</a> · <a href="{quiz}">📝 Autoevaluación</a> · <a href="{progreso}">✅ Progreso</a> · <a href="{certis}">🎓 Certis</a></div>
+<div class="nav"><a href="{home}">🛡️ Inicio</a> · <a href="{indice}">📚 Clases</a> · <a href="{rutas}">🧭 Rutas</a> · <a href="{quiz}">📝 Autoevaluación</a> · <a href="{progreso}">✅ Progreso</a> · <a href="{certis}">🎓 Certis</a> · <a href="{atlas}">🧠 ATLAS</a></div>
 {body}
 </body>
 </html>
@@ -178,7 +188,8 @@ def escribir(rel_md: str, md_text: str) -> None:
         quiz=f"{subir}autoevaluaciones/quiz.html" if prof else "autoevaluaciones/quiz.html",
         progreso=f"{subir}autoevaluaciones/progreso.html" if prof else "autoevaluaciones/progreso.html",
         certis=f"{subir}certificaciones/README.html" if prof else "certificaciones/README.html",
-        body=render(reescribir_enlaces(md_text, rel_md)),
+        atlas=f"{subir}atlas/index.html" if prof else "atlas/index.html",
+        body=render(reescribir_enlaces(como_bloques(md_text), rel_md)),
     )
     with open(destino, "w", encoding="utf-8") as f:
         f.write(html)
@@ -292,6 +303,7 @@ def escribir_landing(partes) -> None:
         ("🧭", "Rutas por rol", "Recorridos ordenados para pentester, red team, SOC, DFIR, AppSec, cloud y GRC.", "rutas/README.html"),
         ("🧪", "Laboratorios", "Entornos Docker que se levantan con un comando: web, SOC, Active Directory y criptografía.", "labs/README.html"),
         ("🚩", "Retos CTF", "Colección de retos con solución por categoría: web, cripto, redes, forense, OSINT y pwn.", "ctf/README.html"),
+        ("🧠", "Explorador MITRE ATLAS", "Tácticas, técnicas, mitigaciones y casos de IA, con las clases y laboratorios que los estudian.", "atlas/index.html"),
         ("📖", "Glosario global", "Términos, siglas y aliases consolidados con enlaces a las clases donde se explican.", "docs/GLOSARIO-GLOBAL.html"),
         ("🧪", "Plataformas de práctica", "Entornos autorizados por perfil, nivel y modalidad, con límites de publicación.", "docs/PLATAFORMAS-DE-PRACTICA.html"),
         ("🕸️", "Cybercrime-as-a-Service", "DDoS-for-hire, booter/stresser, CTI, mitigación y causa raíz.", "docs/cybercrime-as-a-service.html"),
@@ -301,7 +313,7 @@ def escribir_landing(partes) -> None:
         ("🎓", "Certificaciones", "Mapeo a Security+, PenTest+, CySA+, OSCP, CISSP, BTL1 y SANS con % de cobertura por dominio.", "certificaciones/README.html"),
         ("⚠️", "¿Y si cruzas la línea?", "Leyes, investigaciones, condenas y salidas profesionales legítimas, con fuentes oficiales.", "docs/cruzar-la-linea-consecuencias-reales.html"),
         ("📱", "Aplicación web", f"Las {total} clases y siete recursos transversales completos, con diagramas y progreso local.", "app/"),
-        ("📕", "Manual en PDF", f"Las {total} clases y tres recursos transversales en un único PDF (1.505 páginas A4 y 404 diagramas).", "manual/MANUAL.pdf"),
+        ("📕", "Manual en PDF", f"Las {total} clases y tres recursos transversales en un único PDF (1.789 páginas A4 y 457 diagramas).", "manual/MANUAL.pdf"),
     ]
     feats_html = "".join(
         f'<a class="feat" href="{u}"><div class="ic">{i}</div><h3>{t}</h3><p>{d}</p></a>'
@@ -430,6 +442,10 @@ def main() -> int:
         os.makedirs(destino_manual, exist_ok=True)
         shutil.copyfile(manual_pdf, os.path.join(destino_manual, "MANUAL.pdf"))
         generados += 1
+
+    # Explorador de MITRE ATLAS (datos incrustados, sin servidor).
+    escribir_atlas(OUT)
+    generados += 1
 
     # .nojekyll para que Pages no ignore archivos con nombres especiales.
     open(os.path.join(OUT, ".nojekyll"), "w").close()

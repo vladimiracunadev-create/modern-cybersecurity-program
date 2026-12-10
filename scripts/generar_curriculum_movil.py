@@ -4,8 +4,8 @@
 Recorre ``classes/parte-*/NNN-*/README.md`` y los recursos transversales —las
 fuentes de verdad del programa— y escribe ``mobile/src/data/classes.js`` con:
 
-    PARTS            — las 22 partes, con su rango de clases y nivel dominante
-    CLASSES          — las 381 clases, planas y ordenadas por número
+    PARTS            — las 23 partes, con su rango de clases y nivel dominante
+    CLASSES          — las 385 clases, planas y ordenadas por número
     CLASSES_BY_PART  — las mismas clases indexadas por slug de parte
     RESOURCES        — recursos transversales completos para lectura offline
     TOTAL_CLASSES / TOTAL_PARTS
@@ -39,7 +39,7 @@ GitHub, no a Colab.
 
 El parseo se ancla en el **emoji** del encabezado, no en su texto: el título de la
 sección puede variar ("🧪 Laboratorio guiado — Diseña tu SOC") pero el emoji es
-estable en las 381 clases. Vuelve a ejecutarlo tras cualquier edición del temario;
+estable en las 385 clases. Vuelve a ejecutarlo tras cualquier edición del temario;
 ``--check`` falla (exit 1) si el archivo generado quedó desincronizado.
 
 Uso:
@@ -58,6 +58,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from mermaid_svg import clave as clave_diagrama  # noqa: E402
 from mermaid_svg import rasterizar as rasterizar_diagramas  # noqa: E402
+from graficos_svg import como_bloques  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CLASSES_DIR = ROOT / "classes"
@@ -170,6 +171,7 @@ PART_SUBTITLE: dict[str, str] = {
     "parte-19-seguridad-de-videojuegos-cheats-y-anticheat": "Arquitectura, autoridad, cheats controlados, telemetría, detección y gobernanza",
     "parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss": "CWE, CVE, CVSS, EPSS y KEV: nombrar, medir, priorizar y corregir con evidencia",
     "parte-21-ingenieria-social-espionaje-y-contrainteligencia": "Psicología de la manipulación, captación, espionaje industrial, amenazas internas y contrainteligencia empresarial",
+    "parte-22-defensa-avanzada-de-ia-con-mitre-atlas": "Modelado con MITRE ATLAS, agentes autónomos, detección, respuesta e inteligencia con casos",
 }
 
 # Título corto y legible de cada parte para la tarjeta del Home.
@@ -196,6 +198,7 @@ PART_SHORT: dict[str, str] = {
     "parte-19-seguridad-de-videojuegos-cheats-y-anticheat": "Game Security y Anti-Cheat",
     "parte-20-debilidades-y-vulnerabilidades-cwe-cve-cvss": "Debilidades y vulnerabilidades: CWE, CVE, CVSS",
     "parte-21-ingenieria-social-espionaje-y-contrainteligencia": "Ingeniería social, espionaje y contrainteligencia",
+    "parte-22-defensa-avanzada-de-ia-con-mitre-atlas": "Defensa avanzada de IA con MITRE ATLAS",
 }
 
 # ── Reparto de secciones entre las dos pestañas de la app ────────────────────
@@ -551,7 +554,8 @@ def collect() -> tuple[list[dict], list[dict], list[dict]]:
             readme = class_dir / "README.md"
             if not readme.exists():
                 continue
-            data = parse_class(slug, class_dir.name, readme.read_text(encoding="utf-8"))
+            data = parse_class(slug, class_dir.name,
+                               como_bloques(readme.read_text(encoding="utf-8")))
             data["partNumber"] = part_number
             part_classes.append(data)
             classes.append(data)

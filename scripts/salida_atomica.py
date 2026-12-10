@@ -48,12 +48,16 @@ def publicar(origen: str, destino: str, minimo_bytes: int = 0) -> None:
     haga visible el PDF escrito por el subproceso de impresion. Esperar aqui
     evita diagnosticar ese retraso normal como una generacion fallida.
     """
-    # Un manual de miles de paginas y cientos de diagramas puede tardar unos
-    # 40 segundos en aparecer aun despues de terminar el proceso lanzador.
-    for _ in range(240):
-        if os.path.isfile(origen):
-            break
-        time.sleep(0.25)
+    # Un manual de miles de paginas y cientos de diagramas puede tardar varios
+    # minutos en aparecer aun despues de terminar el proceso lanzador, y se ve
+    # crecer mientras se escribe: publicarlo antes dejaria un PDF truncado.
+    limite = time.monotonic() + 600
+    previo, quieto = 0, 0
+    while time.monotonic() < limite and quieto < 4:
+        actual = os.path.getsize(origen) if os.path.isfile(origen) else 0
+        quieto = quieto + 1 if actual and actual == previo else 0
+        previo = actual
+        time.sleep(0.5)
     if not os.path.isfile(origen):
         raise RuntimeError(f"no se genero el fichero temporal: {origen}")
     tam = os.path.getsize(origen)

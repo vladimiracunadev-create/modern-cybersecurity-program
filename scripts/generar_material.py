@@ -41,6 +41,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mermaid_svg import dibujar as dibujar_diagramas  # noqa: E402
 from mermaid_svg import rasterizar as rasterizar_diagramas  # noqa: E402
 from salida_atomica import publicar  # noqa: E402
+from graficos_svg import como_bloques  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLASSES = os.path.join(ROOT, "classes")
@@ -378,7 +379,7 @@ def generar_parte(idx: int, solo_una: bool = False,
         readme = os.path.join(cdir, "README.md")
         if not os.path.isfile(readme):
             continue
-        md_text = open(readme, encoding="utf-8").read()
+        md_text = como_bloques(open(readme, encoding="utf-8").read())
         slug = os.path.basename(cdir)
         m = re.search(r"^#\s+(.+)$", md_text, re.MULTILINE)
         titulo = re.sub(r"[#*`]", "", m.group(1)).strip() if m else slug

@@ -31,6 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from mermaid_svg import clave as clave_diagrama  # noqa: E402
+from graficos_svg import como_bloques  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CLASSES = ROOT / "classes"
@@ -43,7 +44,8 @@ MERMAID_RE = re.compile(r"```mermaid\n(.*?)```", re.DOTALL)
 
 
 def diagramas_de_clase(readme: Path) -> list[str]:
-    return [b.strip() for b in MERMAID_RE.findall(readme.read_text(encoding="utf-8")) if b.strip()]
+    texto = como_bloques(readme.read_text(encoding="utf-8"))
+    return [b.strip() for b in MERMAID_RE.findall(texto) if b.strip()]
 
 
 # Etiqueta de nodo mermaid: A["Texto"], B(Texto), C{Texto}.
@@ -89,7 +91,11 @@ def esta_en(etiqueta: str, texto: str) -> bool:
     """
     if etiqueta in texto:
         return True
-    patron = r"\s*".join(re.escape(p) for p in etiqueta.split())
+    # El corte puede caer en un espacio o justo después de un guion.
+    patron = r"\s*".join(
+        r"-\s*".join(re.escape(trozo) for trozo in palabra.split("-"))
+        for palabra in etiqueta.split()
+    )
     return re.search(patron, texto) is not None
 
 

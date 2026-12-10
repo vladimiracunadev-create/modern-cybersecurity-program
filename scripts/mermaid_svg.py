@@ -4,7 +4,7 @@
 
 Por que existe
 --------------
-El manual junta las 381 clases y recursos en una sola pagina HTML de más de 1.500 páginas y 404
+El manual junta las 385 clases y recursos en una sola pagina HTML de más de 1.700 páginas y 457
 diagramas. La forma facil de dibujarlos —cargar mermaid.js y dejar que Chrome
 imprima— **no funciona a esa escala**: Chrome imprime cuando se agota el
 presupuesto de tiempo virtual, y con 360 diagramas mermaid no ha empezado
@@ -57,6 +57,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -280,6 +281,24 @@ def _pagina_png(svg: str, ancho: int, alto: int) -> str:
     )
 
 
+def _esperar_archivo(ruta: Path, segundos: float = 30.0) -> bool:
+    """Espera a que la captura exista y deje de crecer.
+
+    En Windows, Edge puede devolver el control antes de que su proceso hijo haya
+    escrito el PNG: comprobarlo nada más volver daba capturas «fallidas» que
+    aparecían unos segundos después.
+    """
+    limite = time.monotonic() + segundos
+    previo = 0
+    while time.monotonic() < limite:
+        actual = ruta.stat().st_size if ruta.is_file() else 0
+        if actual and actual == previo:
+            return True
+        previo = actual
+        time.sleep(0.3)
+    return False
+
+
 def _optimizar_png(ruta: Path) -> None:
     """Reduce el peso del PNG con paleta. Si no hay Pillow, se deja tal cual."""
     try:
@@ -337,11 +356,15 @@ def rasterizar(fuentes: list[str], nav: str | None = None, verbose: bool = True)
                  f"--screenshot={destino}", "file:///" + ruta_html.replace("\\", "/")],
                 capture_output=True, timeout=TIMEOUT_S,
             )
+            # Antes de borrar el HTML: el navegador puede seguir leyéndolo.
+            _esperar_archivo(destino)
         except subprocess.TimeoutExpired:
             return None
         finally:
             Path(ruta_html).unlink(missing_ok=True)
         if not destino.is_file() or destino.stat().st_size == 0:
+            if fuente.startswith("%% grafico "):
+                return None  # no es sintaxis Mermaid: el respaldo no puede dibujarlo
             with tempfile.NamedTemporaryFile("w", suffix=".mmd", delete=False,
                                              encoding="utf-8") as tmp:
                 tmp.write(fuente)
@@ -388,11 +411,13 @@ def fuentes_del_repositorio() -> list[str]:
     parecian huerfanos, se borraron, y el build del sitio se quedo sin uno.
     """
     bloque = re.compile(r"```mermaid\n(.*?)```", re.DOTALL)
+    from graficos_svg import como_bloques
+
     fuentes: list[str] = []
     for md in sorted(ROOT.rglob("*.md")):
         if EXCLUIDAS & set(md.relative_to(ROOT).parts):
             continue
-        fuentes.extend(bloque.findall(md.read_text(encoding="utf-8")))
+        fuentes.extend(bloque.findall(como_bloques(md.read_text(encoding="utf-8"))))
     return fuentes
 
 

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Genera el MANUAL del curso en PDF: consolida las 381 clases y los recursos
+Genera el MANUAL del curso en PDF: consolida las 385 clases y los recursos
 transversales en un unico documento ordenado.
 
   - manual/MANUAL.pdf  render imprimible (via Microsoft Edge/Chrome headless)
@@ -8,7 +8,7 @@ transversales en un unico documento ordenado.
 El Markdown consolidado se construye en memoria como paso intermedio (se
 convierte a HTML y de ahi a PDF); no se deja ningun .md en el repositorio.
 
-El manual respeta el orden global 001->381 agrupado en las 22 partes, con
+El manual respeta el orden global 001->385 agrupado en las 23 partes, con
 portada, aviso etico e indice enlazado a cada clase.
 
 Transformaciones sobre cada README de clase para que funcione como documento
@@ -41,6 +41,7 @@ import markdown
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mermaid_svg import dibujar as dibujar_diagramas  # noqa: E402
 from salida_atomica import publicar  # noqa: E402
+from graficos_svg import como_bloques  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLASSES = os.path.join(ROOT, "classes")
@@ -209,7 +210,7 @@ def reescribir_enlaces(md: str, clase_dir_rel: str) -> str:
 
 def procesar_clase(num: int, clase_dir_rel: str, readme: str) -> str:
     with open(readme, encoding="utf-8") as f:
-        md = f.read()
+        md = como_bloques(f.read())
     md = cortar_secciones_finales(md)
     md = reescribir_enlaces(md, clase_dir_rel)
     md = subir_headings(md, inc=1)
@@ -361,7 +362,7 @@ def md_a_html(md_text: str) -> str:
 
 TIMEOUT_S = 1200
 
-# Un manual de 381 clases no baja de varios megas; por debajo de esto la
+# Un manual de 385 clases no baja de varios megas; por debajo de esto la
 # impresion salio mal aunque el navegador diga que termino bien.
 MIN_PDF_BYTES = 5_000_000
 
